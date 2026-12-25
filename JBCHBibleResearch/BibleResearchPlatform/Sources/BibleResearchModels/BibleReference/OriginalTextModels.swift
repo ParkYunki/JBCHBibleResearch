@@ -6,6 +6,18 @@ import Foundation
 // BibleVerse/Book과 같이 정적 참조 데이터(CloudKit 동기화 대상 아님)라 SwiftData @Model이 아니라
 // 순수 값 타입 + 읽기 전용 SQLite 접근(OriginalTextStore)으로 구현한다.
 
+/// [2026-12-25 wordgloss1] 단어 뜻을 찾는 키 — Strong 번호와 영어 사전 뜻의 짝. 같은 번호라도 영어 뜻이 다르면
+/// (예: H3117 "day"/"day;_when") 다른 뜻으로 다룬다.
+public struct OriginalWordGlossKey: Sendable, Hashable {
+    public let strongCode: String
+    public let glossEn: String
+
+    public init(strongCode: String, glossEn: String) {
+        self.strongCode = strongCode
+        self.glossEn = glossEn
+    }
+}
+
 /// 절 하나에 속한 원어 단어 하나. `wordOrder`로 원문 어순대로 정렬된다.
 public struct OriginalWordInfo: Sendable, Hashable, Identifiable {
     public var id: String { "\(bookId).\(chapter).\(verse)#\(wordOrder)" }
@@ -22,8 +34,8 @@ public struct OriginalWordInfo: Sendable, Hashable, Identifiable {
     public let strongCode: String
     /// 형태소 분석 코드(원본 표기 그대로, 예: "N-NSF", "HR/Ncfsa").
     public let morphCode: String
-    /// STEPBible 원문 사전에서 뽑은 영어 뜻풀이. 관사/전치사 등 일부 기능어는
-    /// 빈 문자열일 수 있다(원본 데이터에 뜻풀이가 없는 경우 — UI에서 빈 값으로 처리).
+    /// STEPBible 원문 사전에서 뽑은 영어 뜻풀이. [2026-12-25 wordgloss1] 주로 한 절에 두 번 이상 나오는
+    /// 단어에서 빠져 있던 뜻을 원본에서 채워 지금 데이터에는 빈 값이 없다(UI의 빈 값 처리는 그대로 둔다).
     public let glossEn: String
     /// [2026-10-12] 이 절 문맥에서의 영어 번역(STEPBible TAHOT `Translation` / TAGNT `English translation` 열).
     /// `glossEn`(사전형 뜻, 예: "origin")과 달리 문맥형이다(예: "of [the] genealogy"). 형태소 경계 표시 "/"는
@@ -32,6 +44,9 @@ public struct OriginalWordInfo: Sendable, Hashable, Identifiable {
 
     /// 히브리어("H")/그리스어("G") 구분 — `strongCode`의 첫 글자로 판단한다.
     public var isHebrew: Bool { strongCode.hasPrefix("H") }
+
+    /// [2026-12-25 wordgloss1] 단어 뜻 키.
+    public var glossKey: OriginalWordGlossKey { OriginalWordGlossKey(strongCode: strongCode, glossEn: glossEn) }
 
     public init(
         bookId: Int, chapter: Int, verse: Int, wordOrder: Int,

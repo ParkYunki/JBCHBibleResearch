@@ -8,17 +8,15 @@
 //  번역본 선택이나 구간 드래그가 필요 없다. 형태소 설명은 `HebrewMorphologyDescriber`가
 //  히브리어만 지원해 그리스어는 영어 뜻풀이로 대체한다.
 //
-//  ⚠️ 한글 뜻풀이: 오픈 라이선스 한글 Strong 사전이 없어 STEPBible의 영어 뜻풀이를 Apple
-//  `Translation` 프레임워크로 번역하고, `StrongGlossTranslation`(SwiftData)에 Strong 번호
-//  단위로 캐싱해 두 번째부터는 재번역 없이 캐시를 읽는다. 기계번역 수준이라 신학적 표준
-//  역어와 다를 수 있다.
+//  한글 뜻풀이 [2026-12-25 wordgloss1]: 번들 사전(`Literal_ko.sqlite`의 `WordGloss`, AI 생성)에서 Strong 번호 + 영어 뜻으로 찾는다.
+//  사용자가 연필로 고친 뜻(`StrongGlossTranslation`)이 있으면 그것이 우선이다. 예전의 Apple 번역 캐시는 쓰지 않는다.
 //
 //  [2026-10-12] 다국어 개편(목업 승인):
 //  - 구절 카드: 성경 조회에 켜 둔 열의 번역본 본문(`verseSources`). 차이 설명이 있는 번역본이 둘 이상이면 칩으로 전환.
 //    열 정보가 없으면 예전처럼 KRV.
 //  - 직역 카드: 앱 언어 직역(AI) → 원어 어순(STEPBible 문맥 번역) → 영어 직역 LSV(항상 접힌 상태로 시작) →
 //    번역과의 차이(고른 번역본 이름 표시). 데이터 출처는 `LiteralCommentaryService`.
-//  - 단어 카드: 뜻풀이를 앱 언어로(한국어는 기존 캐시·수정 기능 그대로, 다른 언어는 기기 번역 결과를 실행 중에만
+//  - 단어 카드: 뜻풀이를 앱 언어로(한국어는 번들 사전 + 수정 기능, 다른 언어는 기기 번역 결과를 실행 중에만
 //    메모리에 보관하고 수정 기능 없음, 영어는 원문 뜻 그대로) + "문맥" 줄(`translationEn`).
 //
 //  [2026-11-02 interlin1] 원문 정보 개편(사양: original-text-interlinear-proposal-2026-10-31, 목업 승인):
@@ -106,7 +104,8 @@ struct OriginalTextInfoView: View {
     /// 번들 기본 번역본(KRV 개역한글)에서 읽은 절 본문. 원문 정보는 절에만 종속되므로
     /// 화면에 켜 둔 번역본과 무관하게 항상 KRV로 고정한다.
     @State private var krvVerseText: String = ""
-    @State private var koreanGlosses: [String: String] = [:]
+    /// 한국어 화면의 단어 뜻(번들 사전, 사용자가 고친 뜻이 우선).
+    @State private var koreanGlosses: [OriginalWordGlossKey: String] = [:]
     @State private var translationConfiguration: TranslationSession.Configuration?
     @State private var isTranslating = false
     /// 편집 중인 단어(연필 아이콘을 누른 단어). nil이면 편집 알림창이 뜨지 않는다.
@@ -263,10 +262,10 @@ struct OriginalTextInfoView: View {
             await loadVerseCounts()
         }
         .translationTask(translationConfiguration) { session in
-            await translateMissingGlosses(session: session)
+            await translateForeignGlosses(session: session)
         }
-        // Strong 번호 단위 캐시(`StrongGlossTranslation`)를 직접 고치므로, 같은 Strong 번호가 나오는
-        // 다른 모든 절에도 수정이 적용된다(알림창 메시지에 명시).
+        // 고친 뜻은 Strong 번호 + 영어 뜻 단위로 저장하므로, 같은 단어가 같은 뜻으로 쓰인
+        // 다른 모든 절에도 적용된다(알림창 메시지에 명시).
         .alert(
             "한글 뜻풀이 수정",
             isPresented: Binding(
@@ -279,7 +278,7 @@ struct OriginalTextInfoView: View {
             Button("저장") { commitKoreanEdit() }
         } message: {
             if let word = editingWord {
-                Text("\(word.originalText) (\(word.strongCode)) — 같은 Strong 번호가 나오는 다른 절에도 이 번역이 적용됩니다.")
+                Text("\(word.originalText) (\(word.strongCode)) — 이 단어가 같은 뜻으로 쓰인 다른 절에도 고친 뜻이 적용됩니다.")
             }
         }
     }
@@ -785,7 +784,7 @@ struct OriginalTextInfoView: View {
                 .stroke(isHighlighted ? linkTint : cardBorderColor, lineWidth: isHighlighted ? 2 : 1)
         )
         .overlay(alignment: .topTrailing) {
-            // 직접 수정은 한국어 뜻(`StrongGlossTranslation` 캐시)만 지원한다.
+            // 직접 수정은 한국어 뜻(`StrongGlossTranslation`)만 지원한다.
             if showsEditButton {
                 Button {
                     beginEditingKorean(for: word)
@@ -967,10 +966,12 @@ struct OriginalTextInfoView: View {
         return word.glossEn
     }
 
-    /// 단어 카드 제목(앱 언어 뜻). 한국어는 기존 캐시, 영어는 원문 뜻, 그 밖은 기기 번역 결과. 아직 없으면 nil.
+    /// 단어 카드 제목(앱 언어 뜻). 한국어는 번들 사전(사용자가 고친 뜻 우선, 없으면 영어 뜻), 영어는 원문 뜻,
+    /// 그 밖은 기기 번역 결과. 아직 없으면 nil.
     private func headlineGloss(for word: OriginalWordInfo) -> String? {
-        if AppLanguage.isKorean { return koreanGlosses[word.strongCode] }
+        if AppLanguage.isKorean, let gloss = koreanGlosses[word.glossKey] { return gloss }
         guard !word.glossEn.isEmpty else { return nil }
+        if AppLanguage.isKorean { return word.glossEn }
         if AppLanguage.baseCode == "en" { return word.glossEn }
         return foreignGlosses[word.glossEn]
     }
@@ -1094,7 +1095,7 @@ struct OriginalTextInfoView: View {
             selectedSourceCode = verseSources.first { found[$0.code] != nil }?.code ?? verseSources.first?.code
         }
 
-        loadCachedGlosses()
+        loadGlosses()
         if verseSources.isEmpty {
             loadKRVVerseText()
         }
@@ -1147,46 +1148,29 @@ struct OriginalTextInfoView: View {
         }
     }
 
-    /// 이 절에 등장하는 Strong 번호들의 캐시를 한 번에 읽어 온다. 캐시에 있어도
-    /// `sourceEnglishGloss`가 지금 원문 데이터의 영어 뜻풀이와 다르면(원문 데이터가
-    /// 나중에 갱신된 경우) 오래된 캐시로 취급해 다시 번역 대상에 포함시킨다.
-    private func loadCachedGlosses() {
+    /// 이 절 단어들의 뜻을 앱 언어로 채운다. 한국어는 번들 사전을 읽고, 사용자가 고친 뜻이 있으면 그 위에 덮는다.
+    private func loadGlosses() {
         guard AppLanguage.isKorean else {
             loadForeignGlosses()
             return
         }
+        var glosses = LiteralCommentaryService.shared.koreanWordGlosses(for: words)
+        let keys = Set(words.map(\.glossKey))
+        var keyByEditKey: [String: OriginalWordGlossKey] = [:]
+        for key in keys { keyByEditKey[StrongGlossTranslation.editKey(for: key)] = key }
         // `#Predicate`의 `contains`는 `Set`보다 `Array` 캡처가 안정적이라 배열로 넘긴다.
-        let codes = Array(Set(words.map(\.strongCode)))
-        guard !codes.isEmpty else { return }
-        let descriptor = FetchDescriptor<StrongGlossTranslation>(
-            predicate: #Predicate { codes.contains($0.strongCode) }
-        )
-        let cached = (try? modelContext.fetch(descriptor)) ?? []
-        var cacheByCode: [String: StrongGlossTranslation] = [:]
-        for entry in cached { cacheByCode[entry.strongCode] = entry }
-
-        // 캐시 조회는 영어 뜻풀이 유무와 무관하게 항상 한다(사용자가 직접 입력해 둔 값을 불러오기 위해).
-        // 자동번역 대상만 영어 뜻풀이가 있는 단어로 제한한다.
-        var freshGlosses: [String: String] = [:]
-        var missing: [(strongCode: String, glossEn: String)] = []
-        var seenCodes = Set<String>()
-        for word in words {
-            guard !seenCodes.contains(word.strongCode) else { continue }
-            seenCodes.insert(word.strongCode)
-            if let entry = cacheByCode[word.strongCode], entry.sourceEnglishGloss == word.glossEn {
-                if !entry.koreanGloss.isEmpty {
-                    freshGlosses[word.strongCode] = entry.koreanGloss
-                }
-            } else if !word.glossEn.isEmpty {
-                missing.append((word.strongCode, word.glossEn))
+        let editKeys = Array(keyByEditKey.keys)
+        if !editKeys.isEmpty {
+            // 두 기기에서 따로 고치면 동기화 뒤 같은 키의 행이 둘일 수 있다 — 오래된 순으로 읽어 마지막에 고친 뜻이 남게 한다.
+            let descriptor = FetchDescriptor<StrongGlossTranslation>(
+                predicate: #Predicate { editKeys.contains($0.strongCode) },
+                sortBy: [SortDescriptor(\.updatedAt, order: .forward)]
+            )
+            for entry in (try? modelContext.fetch(descriptor)) ?? [] where !entry.koreanGloss.isEmpty {
+                if let key = keyByEditKey[entry.strongCode] { glosses[key] = entry.koreanGloss }
             }
         }
-        koreanGlosses = freshGlosses
-
-        if !missing.isEmpty {
-            pendingTranslationRequests = missing
-            requestTranslation(target: "ko")
-        }
+        koreanGlosses = glosses
     }
 
     /// [2026-10-12] 한국어가 아닌 앱 언어의 단어 뜻. 실행 중 캐시에 없는 영어 뜻만 기기 번역에 넘긴다.
@@ -1228,41 +1212,9 @@ struct OriginalTextInfoView: View {
         }
     }
 
-    /// `loadCachedGlosses`가 채워 두는, 이번에 실제로 번역해야 할 (Strong번호, 영어)
-    /// 목록 — `translationTask`의 클로저는 `translationConfiguration`이 바뀔 때만
-    /// 다시 불리므로, 매개변수로 직접 못 넘기고 상태로 들고 있다가 여기서 읽는다.
-    @State private var pendingTranslationRequests: [(strongCode: String, glossEn: String)] = []
-    /// 한국어가 아닌 앱 언어에서 이번에 번역할 영어 뜻 목록.
+    /// 한국어가 아닌 앱 언어에서 이번에 번역할 영어 뜻 목록. `translationTask`의 클로저는 `translationConfiguration`이 바뀔 때만
+    /// 다시 불리므로, 매개변수로 직접 못 넘기고 상태로 들고 있다가 `translateForeignGlosses`가 읽는다.
     @State private var pendingForeignGlosses: [String] = []
-
-    private func translateMissingGlosses(session: TranslationSession) async {
-        guard AppLanguage.isKorean else {
-            await translateForeignGlosses(session: session)
-            return
-        }
-        let requests = pendingTranslationRequests
-        guard !requests.isEmpty else { return }
-        isTranslating = true
-        defer { isTranslating = false }
-
-        do {
-            let sessionRequests = requests.map {
-                TranslationSession.Request(sourceText: $0.glossEn, clientIdentifier: $0.strongCode)
-            }
-            let responses = try await session.translations(from: sessionRequests)
-            for response in responses {
-                guard let strongCode = response.clientIdentifier,
-                      let sourceGloss = requests.first(where: { $0.strongCode == strongCode })?.glossEn else { continue }
-                let korean = response.targetText
-                koreanGlosses[strongCode] = korean
-                upsertCache(strongCode: strongCode, sourceEnglishGloss: sourceGloss, koreanGloss: korean)
-            }
-            try? modelContext.save()
-        } catch {
-            print("[OriginalTextInfoView] 번역 실패: \(error)")
-        }
-        pendingTranslationRequests = []
-    }
 
     /// 한국어가 아닌 앱 언어의 단어 뜻 번역. 실패하면(기기 번역이 그 언어를 지원하지 않거나 언어 자료 내려받기를
     /// 거절한 경우 등) 영어 뜻을 그대로 보여준다. 결과는 메모리에만 두고 저장하지 않는다.
@@ -1296,34 +1248,37 @@ struct OriginalTextInfoView: View {
 
     /// 편집창 초기값을 현재 값(없으면 빈 문자열)으로 채운다.
     private func beginEditingKorean(for word: OriginalWordInfo) {
-        editingText = koreanGlosses[word.strongCode] ?? ""
+        editingText = koreanGlosses[word.glossKey] ?? ""
         editingWord = word
     }
 
     /// 사용자가 알림창에서 "저장"을 누르면 호출된다. 빈 문자열 저장은 막는다 —
-    /// 실수로 지우고 저장하면 자동번역 결과였는지 사용자가 일부러 비운 것인지
+    /// 실수로 지우고 저장한 것인지 사용자가 일부러 비운 것인지
     /// 구분할 수 없어 오히려 혼란스럽다(취소하고 싶으면 "취소" 버튼을 쓰면 된다).
     private func commitKoreanEdit() {
         guard let word = editingWord else { return }
         let trimmed = editingText.trimmingCharacters(in: .whitespacesAndNewlines)
         defer { editingWord = nil }
-        guard !trimmed.isEmpty else { return }
-        koreanGlosses[word.strongCode] = trimmed
-        upsertCache(strongCode: word.strongCode, sourceEnglishGloss: word.glossEn, koreanGloss: trimmed)
+        // 바꾸지 않고 저장하면 행을 만들지 않는다 — 만들면 나중에 번들 사전의 뜻을 바로잡아도 이 단어만 옛 뜻으로 남는다.
+        guard !trimmed.isEmpty, trimmed != koreanGlosses[word.glossKey] else { return }
+        koreanGlosses[word.glossKey] = trimmed
+        saveKoreanEdit(trimmed, for: word.glossKey)
         try? modelContext.save()
     }
 
-    private func upsertCache(strongCode: String, sourceEnglishGloss: String, koreanGloss: String) {
+    private func saveKoreanEdit(_ gloss: String, for key: OriginalWordGlossKey) {
+        let editKey = StrongGlossTranslation.editKey(for: key)
+        // 같은 키의 행이 둘 이상이면(위 `loadGlosses` 참고) 가장 나중에 고친 행을 고친다.
         let descriptor = FetchDescriptor<StrongGlossTranslation>(
-            predicate: #Predicate { $0.strongCode == strongCode }
+            predicate: #Predicate { $0.strongCode == editKey },
+            sortBy: [SortDescriptor(\.updatedAt, order: .reverse)]
         )
         if let existing = try? modelContext.fetch(descriptor).first {
-            existing.sourceEnglishGloss = sourceEnglishGloss
-            existing.koreanGloss = koreanGloss
+            existing.koreanGloss = gloss
             existing.updatedAt = .now
         } else {
             modelContext.insert(StrongGlossTranslation(
-                strongCode: strongCode, sourceEnglishGloss: sourceEnglishGloss, koreanGloss: koreanGloss
+                strongCode: editKey, sourceEnglishGloss: key.glossEn, koreanGloss: gloss
             ))
         }
     }

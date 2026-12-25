@@ -13,6 +13,7 @@
 //  - `Literal_<언어>.sqlite`는 아직 생성 전이라 파일이 없으면 nil을 돌려준다(에러 아님).
 //  - [2026-11-02 interlin1] 단어 짝(`alignedPhrases`): 앱 언어 `Literal_<언어>.sqlite`(한국어는 `Literal_ko.sqlite`)의 `WordAlignment`.
 //    표가 없으면 빈 결과 — 화면은 "—"로 보인다.
+//  - [2026-12-25 wordgloss1] 원어 단어의 한글 사전 뜻(`koreanWordGlosses`): `Literal_ko.sqlite`의 `WordGloss`.
 //
 
 import Foundation
@@ -49,6 +50,17 @@ final class LiteralCommentaryService {
     /// 맞지 않는 짝은 저절로 빠진다. 직역이 없거나 표·파일이 없으면 빈 결과(에러 아님).
     func alignedPhrases(bookId: Int, chapter: Int, verse: Int, literal: String?) -> [Int: String] {
         alignedPhraseSpans(bookId: bookId, chapter: chapter, verse: verse, literal: literal).mapValues(\.text)
+    }
+
+    /// [2026-12-25 wordgloss1] 원어 단어 카드의 한글 사전 뜻. 파일·표가 없거나 조회에 실패하면 빈 결과(화면은 영어 뜻을 보인다).
+    func koreanWordGlosses(for words: [OriginalWordInfo]) -> [OriginalWordGlossKey: String] {
+        guard let store = store(forLanguage: "ko") else { return [:] }
+        do {
+            return try store.wordGlosses(for: Set(words.map(\.glossKey)))
+        } catch {
+            print("[LiteralCommentaryService] 단어 뜻 조회 실패: \(error)")
+            return [:]
+        }
     }
 
     /// [2026-11-05 rowhide1] 앱 언어에 단어 짝 데이터가 있는지(`Literal_<언어>.sqlite`에 `WordAlignment` 표가 있는지, 한국어는 `Literal_ko.sqlite`).

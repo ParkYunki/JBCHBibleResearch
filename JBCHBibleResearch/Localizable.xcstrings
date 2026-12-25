@@ -2017,6 +2017,22 @@
         }
       }
     },
+    "%@ (%@) — 이 단어가 같은 뜻으로 쓰인 다른 절에도 고친 뜻이 적용됩니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$@ (%2$@) — Your edit also applies to other verses where this word has the same meaning."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ (%2$@) — 이 단어가 같은 뜻으로 쓰인 다른 절에도 고친 뜻이 적용됩니다."
+          }
+        }
+      }
+    },
     "%@ (%@) — 같은 Strong 번호가 나오는 다른 절에도 이 번역이 적용됩니다." : {
       "localizations" : {
         "de" : {
@@ -86516,6 +86532,22 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "原文資訊畫面的英文直譯使用 Literal Standard Version (LSV, © 2020 Covenant Press)，遵循 Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) 許可證。唯一的改動是將行分隔符號 (||) 顯示為換行。"
+          }
+        }
+      }
+    },
+    "원문 정보 화면의 한글 뜻풀이는 위 STEPBible 영어 뜻풀이와 성경 본문의 쓰임을 바탕으로 AI가 만든 것이며, 사용자가 직접 수정할 수 있습니다. 신학 용어의 표준 역어와 다를 수 있습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "The Korean glosses on the Original Text screen were created by AI from the STEPBible English glosses above and how each word is used in the Bible text, and you can edit them yourself. They may differ from standard renderings of theological terms."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "원문 정보 화면의 한글 뜻풀이는 위 STEPBible 영어 뜻풀이와 성경 본문의 쓰임을 바탕으로 AI가 만든 것이며, 사용자가 직접 수정할 수 있습니다. 신학 용어의 표준 역어와 다를 수 있습니다."
           }
         }
       }

@@ -29,6 +29,11 @@ private let SQLITE_TRANSIENT = unsafeBitCast(-1, to: sqlite3_destructor_type.sel
 //     phrase,       -- 그 단어에 짝지은 직역 문장 속 말
 //     start,        -- 직역 문장 속 시작 위치(Unicode scalar, 0부터)
 //     PRIMARY KEY(book_id, chapter, verse, word_index)) WITHOUT ROWID
+//   CREATE TABLE WordGloss (              -- [2026-12-25 wordgloss1] 원어 단어 카드의 사전 뜻(AI 생성). 지금은 `Literal_ko.sqlite`에만 있다.
+//     strong_code TEXT NOT NULL,
+//     gloss_en TEXT NOT NULL,             -- `original_words.gloss_en`과 글자까지 같다
+//     gloss TEXT NOT NULL,                -- 그 언어의 뜻
+//     PRIMARY KEY(strong_code, gloss_en)) WITHOUT ROWID
 //
 // 한국어(KRV)는 기존 `OriginalText.sqlite`의 `LiteralTranslation` 표를 그대로 쓴다(앱 레이어 `LiteralCommentaryService`).
 // 단, 한국어 단어 짝(`WordAlignment`)은 `Literal_ko.sqlite`에 둔다.
@@ -152,6 +157,30 @@ public final class LiteralCommentaryStore {
             ))
         }
         return rows
+    }
+
+    /// [2026-12-25 wordgloss1] 원어 단어의 사전 뜻(`WordGloss`). 찾은 것만 결과에 넣는다. 표가 없는 DB면 빈 결과(정상 상태).
+    public func wordGlosses(for keys: Set<OriginalWordGlossKey>) throws -> [OriginalWordGlossKey: String] {
+        guard !keys.isEmpty, try hasTable("WordGloss") else { return [:] }
+        var statement: OpaquePointer?
+        defer { sqlite3_finalize(statement) }
+        let sql = "SELECT gloss FROM WordGloss WHERE strong_code = ? AND gloss_en = ? LIMIT 1"
+        guard sqlite3_prepare_v2(handle, sql, -1, &statement, nil) == SQLITE_OK else {
+            throw BibleReferenceError.statementPrepareFailed(code: sqlite3_errcode(handle))
+        }
+        var glosses: [OriginalWordGlossKey: String] = [:]
+        for key in keys {
+            sqlite3_reset(statement)
+            sqlite3_bind_text(statement, 1, key.strongCode, -1, SQLITE_TRANSIENT)
+            sqlite3_bind_text(statement, 2, key.glossEn, -1, SQLITE_TRANSIENT)
+            let step = sqlite3_step(statement)
+            if step == SQLITE_DONE { continue }
+            guard step == SQLITE_ROW else { throw BibleReferenceError.stepFailed(code: step) }
+            guard let cString = sqlite3_column_text(statement, 0) else { continue }
+            let gloss = String(cString: cString)
+            if !gloss.isEmpty { glosses[key] = gloss }
+        }
+        return glosses
     }
 
     /// 표 존재 여부(파일이 읽기 전용이라 열린 동안 바뀌지 않으므로 한 번만 묻는다).
