@@ -1,0 +1,186 @@
+## 29:2:19
+JA: エホバは答えてその民に言われた。「見よ、わたしはあなたがたに穀物と新しいぶどう酒と新しい油を送る。あなたがたはそれに満ち足りる。わたしは再びあなたがたを諸国民の中でそしりとしない。
+1 וַיַּעַן = and he answered (to answer) ⟶ ZH: 回答 | EN: answer
+2 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+3 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: say
+4 לְעַמּוֹ = to people his (people) ⟶ ZH: 祂的百姓 | EN: people
+5 הִנְנִי = here I (look!) ⟶ ZH: 看哪 | EN: —
+6 שֹׁלֵחַ = [am] about to send (to send) ⟶ ZH: 赐给 | EN: sending
+7 לָכֶם = to you (you) ⟶ ZH: 你们 | EN: to you
+8 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+9 הַדָּגָן = <the> grain (grain) ⟶ ZH: 五谷 | EN: grain
+10 וְהַתִּירוֹשׁ = and <the> new wine (new wine) ⟶ ZH: 新酒 | EN: wine
+11 וְהַיִּצְהָר = and <the> fresh oil (oil) ⟶ ZH: 和新油 | EN: oil
+12 וּשְׂבַעְתֶּם = and you will be satisfied (to satisfy) ⟶ ZH: 饱足 | EN: satisfied
+13 אֹתוֹ = with it (with) ⟶ ZH: 因此 | EN: with it
+14 וְלֹא־ = and not (not) ⟶ ZH: 不 | EN: —
+15 אֶתֵּן = I will make (to give) ⟶ ZH: 使 | EN: make
+16 אֶתְכֶם = <obj.> you ⟶ ZH: 你们 | EN: you
+17 עוֹד = again (still) ⟶ ZH: 再 | EN: —
+18 חֶרְפָּה = a reproach (reproach) ⟶ ZH: 受羞辱 | EN: a reproach
+19 בַּגּוֹיִם = among the nations (nation) ⟶ ZH: 在列国中 | EN: nations
+
+## 29:2:20
+JA: わたしは北から来る者をあなたがたから遠ざけ、乾いた荒れ果てた地に追いやる。その前衛は東の海に、その後衛は西の海に入る。その悪臭は立ち上り、その腐ったにおいは上る。彼が大きなことをしたからである。
+1 וְאֶת־ = and <obj.> ⟶ ZH: — | EN: And
+2 הַצְּפוֹנִי = the northerner[s] (northern) ⟶ ZH: 那从北方来的 | EN: —
+3 אַרְחִיק = I will remove far away (to remove) ⟶ ZH: 远离 | EN: far
+4 מֵעֲלֵיכֶם = from with <the> you (upon) ⟶ ZH: 你们 | EN: —
+5 וְהִדַּחְתִּיו = and I will drive away it (to banish) ⟶ ZH: 赶 | EN: —
+6 אֶל־ = into ⟶ ZH: 到 | EN: —
+7 אֶרֶץ = a land (land) ⟶ ZH: 地 | EN: a land
+8 צִיָּה = dry (dryness) ⟶ ZH: 干旱 | EN: dry
+9 וּשְׁמָמָה = and desolation (devastation) ⟶ ZH: 荒凉 | EN: —
+10 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+11 פָּנָיו = face its (face) ⟶ ZH: 它的前队 | EN: face
+12 אֶל־ = into ⟶ ZH: 入 | EN: —
+13 הַיָּם = the sea ⟶ ZH: 海 | EN: Sea
+14 הַקַּדְמֹנִי = <the> eastern (eastern) ⟶ ZH: 东 | EN: Eastern
+15 וְסֹפוֹ = and end its (end) ⟶ ZH: 后队 | EN: —
+16 אֶל־ = into ⟶ ZH: 入 | EN: —
+17 הַיָּם = the sea ⟶ ZH: 海 | EN: Sea
+18 הָאַחֲרוֹן = <the> western (last) ⟶ ZH: 西 | EN: Western
+19 וְעָלָה = and it will go up ⟶ ZH: 上升 | EN: up
+20 בָאְשׁוֹ = stench its (stench) ⟶ ZH: 它的臭气 | EN: stench
+21 וְתַעַל = and it will go up ⟶ ZH: 腾起 | EN: up
+22 צַחֲנָתוֹ = foul smell its (stench) ⟶ ZH: 它的腥味 | EN: —
+23 כִּי = for ⟶ ZH: 因为 | EN: For
+24 הִגְדִּיל = he has made great (to magnify) ⟶ ZH: 大事 | EN: —
+25 לַעֲשׂוֹת = to do (to make) ⟶ ZH: 行了 | EN: —
+
+## 29:2:21
+JA: 地よ、恐れるな。喜び楽しめ。エホバが大きなことをされたからである。
+1 אַל־ = may not (not) ⟶ ZH: 不要 | EN: —
+2 תִּירְאִי = you fear (to fear) ⟶ ZH: 惧怕 | EN: fear
+3 אֲדָמָה = O land (land) ⟶ ZH: 地土 | EN: O land
+4 גִּילִי = be glad (to rejoice) ⟶ ZH: 欢喜 | EN: Be glad
+5 וּשְׂמָחִי = and rejoice (to rejoice) ⟶ ZH: 快乐 | EN: and rejoice
+6 כִּי־ = for ⟶ ZH: 因为 | EN: For
+7 הִגְדִּיל = he has made great (to magnify) ⟶ ZH: 大事 | EN: —
+8 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+9 לַעֲשׂוֹת = to do (to make) ⟶ ZH: 行了 | EN: —
+
+## 29:2:22
+JA: 野の獣よ、恐れるな。荒野の牧場は青々とし、木はその実を結び、いちじくの木とぶどうの木はその力を出したからである。
+1 אַל־ = may not (not) ⟶ ZH: 不要 | EN: —
+2 תִּירְאוּ = you fear (to fear) ⟶ ZH: 惧怕 | EN: fear
+3 בַּהֲמוֹת = O animals of (animal) ⟶ ZH: 走兽 | EN: —
+4 שָׂדַי = [the] field (field) ⟶ ZH: 田野 | EN: the field
+5 כִּי = for ⟶ ZH: 因为 | EN: For
+6 דָשְׁאוּ = they are green (to sprout) ⟶ ZH: 发青 | EN: —
+7 נְאוֹת = [the] pastures of (habitation) ⟶ ZH: 草场 | EN: pastures
+8 מִדְבָּר = [the] wilderness (wilderness) ⟶ ZH: 旷野 | EN: wilderness
+9 כִּי־ = for ⟶ ZH: — | EN: For
+10 עֵץ = [the] tree[s] (tree) ⟶ ZH: 树木 | EN: —
+11 נָשָׂא = it has borne (to lift) ⟶ ZH: 结 | EN: borne
+12 פִרְיוֹ = fruit its (fruit) ⟶ ZH: 果 | EN: fruit
+13 תְּאֵנָה = [the] fig tree (fig) ⟶ ZH: 无花果树 | EN: tree
+14 וָגֶפֶן = and [the] vine (vine) ⟶ ZH: 葡萄树 | EN: vine
+15 נָתְנוּ = they have given (to give) ⟶ ZH: 发出 | EN: given
+16 חֵילָם = strength their (strength) ⟶ ZH: 它们的力量 | EN: strength
+
+## 29:2:23
+JA: シオンの子らよ、あなたがたの神エホバによって喜び楽しめ。主はあなたがたに義のために秋の雨を与え、初めのように、秋の雨と春の雨とをあなたがたに降らせてくださったからである。
+1 וּבְנֵי = and O people of (son) ⟶ ZH: 儿女 | EN: —
+2 צִיּוֹן = Zion ⟶ ZH: 锡安 | EN: Zion
+3 גִּילוּ = be glad (to rejoice) ⟶ ZH: 欢喜 | EN: Be glad
+4 וְשִׂמְחוּ = and rejoice (to rejoice) ⟶ ZH: 快乐 | EN: and rejoice
+5 בַּיהוָה = in Yahweh (LORD) ⟶ ZH: 因耶和华 | EN: —
+6 אֱלֹהֵיכֶם = God your (God) ⟶ ZH: 你们的上帝 | EN: God
+7 כִּי־ = for ⟶ ZH: 因 | EN: For
+8 נָתַן = he has given (to give) ⟶ ZH: 赐给 | EN: He has given
+9 לָכֶם = to you ⟶ ZH: 你们 | EN: to you
+10 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+11 הַמּוֹרֶה = the early rain ⟶ ZH: 秋雨 | EN: Early
+12 לִצְדָקָה = for righteousness (righteousness) ⟶ ZH: 按公义 | EN: for righteousness
+13 וַיּוֹרֶד = and he has sent down (to go down) ⟶ ZH: 降下 | EN: down
+14 לָכֶם = for you ⟶ ZH: 为你们 | EN: —
+15 גֶּשֶׁם = rain ⟶ ZH: 雨水 | EN: rain
+16 מוֹרֶה = early rain ⟶ ZH: 秋雨 | EN: rain
+17 וּמַלְקוֹשׁ = and spring rain (spring rain) ⟶ ZH: 和春雨 | EN: spring
+18 בָּרִאשׁוֹן = in the first [month] (first) ⟶ ZH: 在正月 | EN: —
+
+## 29:2:24
+JA: 打ち場は穀物で満ち、酒ぶねは新しいぶどう酒と新しい油であふれる。
+1 וּמָלְאוּ = and they will be full (to fill) ⟶ ZH: 满了 | EN: full
+2 הַגֳּרָנוֹת = the threshing floors (threshing floor) ⟶ ZH: 禾场 | EN: floors
+3 בָּר = grain ⟶ ZH: 麦子 | EN: grain
+4 וְהֵשִׁיקוּ = and they will overflow (to overflow) ⟶ ZH: 盈溢 | EN: —
+5 הַיְקָבִים = the wine-vats (wine) ⟶ ZH: 酒池 | EN: —
+6 תִּירוֹשׁ = new wine ⟶ ZH: 新酒 | EN: new wine
+7 וְיִצְהָר = and fresh oil (oil) ⟶ ZH: 和新油 | EN: oil
+
+## 29:2:25
+JA: わたしがあなたがたの中に送った大軍、群れいなご、なめるいなご、食い荒らすいなご、かじるいなごが食べた年々を、わたしはあなたがたに償う。
+1 וְשִׁלַּמְתִּי = and I will restore (to complete) ⟶ ZH: 补还 | EN: I have repaid
+2 לָכֶם = to you ⟶ ZH: 你们 | EN: to you
+3 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+4 הַשָּׁנִים = the years (year) ⟶ ZH: 那些年 | EN: the years
+5 אֲשֶׁר = which ⟶ ZH: 所 | EN: that
+6 אָכַל = it has eaten (to eat) ⟶ ZH: 吃 | EN: consumed
+7 הָאַרְבֶּה = the locust[s] (locust) ⟶ ZH: 蝗虫 | EN: the locust
+8 הַיֶּלֶק = the locust[s] (locust) ⟶ ZH: 蝻子 | EN: The cankerworm
+9 וְהֶחָסִיל = and the locust[s] (locust) ⟶ ZH: 蚂蚱 | EN: and the caterpillar
+10 וְהַגָּזָם = and the locust[s] (locust) ⟶ ZH: 剪虫 | EN: and the palmer-worm
+11 חֵילִי = army my (strength) ⟶ ZH: 军 | EN: My great force
+12 הַגָּדוֹל = <the> great (great) ⟶ ZH: 大 | EN: My great force
+13 אֲשֶׁר = which ⟶ ZH: — | EN: that
+14 שִׁלַּחְתִּי = I sent (to send) ⟶ ZH: 打发 | EN: I sent
+15 בָּכֶם = among you ⟶ ZH: 到你们中间 | EN: against you
+
+## 29:2:26
+JA: あなたがたは飽きるほど食べて満ち足り、あなたがたに不思議を行われたあなたがたの神エホバの名をほめたたえる。わたしの民はとこしえに恥を受けることがない。
+1 וַאֲכַלְתֶּם = and you will eat ⟶ ZH: 饱餐 | EN: eating
+2 אָכוֹל = completely <to eat> ⟶ ZH: 饱餐 | EN: —
+3 וְשָׂבוֹעַ = and being satisfied (to satisfy) ⟶ ZH: 饱足 | EN: and being satisfied
+4 וְהִלַּלְתֶּם = and you will praise (to boast) ⟶ ZH: 赞美 | EN: —
+5 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+6 שֵׁם = [the] name of (name) ⟶ ZH: 名 | EN: the Name of
+7 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+8 אֱלֹהֵיכֶם = God your (God) ⟶ ZH: 你们上帝 | EN: God
+9 אֲשֶׁר־ = who (which) ⟶ ZH: — | EN: Who
+10 עָשָׂה = he has dealt (to make) ⟶ ZH: 对待 | EN: dealt
+11 עִמָּכֶם = with you (with) ⟶ ZH: 你们 | EN: with you
+12 לְהַפְלִיא = by doing wonderfully (to wonder) ⟶ ZH: 奇妙地 | EN: wonderfully
+13 וְלֹא־ = and not (not) ⟶ ZH: 不至 | EN: —
+14 יֵבֹשׁוּ = they will be ashamed (be ashamed) ⟶ ZH: 羞愧 | EN: ashamed
+15 עַמִּי = people my (people) ⟶ ZH: 我的百姓 | EN: people
+16 לְעוֹלָם = for ever (forever) ⟶ ZH: 永远 | EN: —
+
+## 29:2:27
+JA: あなたがたは、わたしがイスラエルの中にいること、わたしがあなたがたの神エホバであって、ほかにないことを知る。わたしの民はとこしえに恥を受けることがない。
+1 וִידַעְתֶּם = and you will know (to know) ⟶ ZH: 知道 | EN: known
+2 כִּי = that (for) ⟶ ZH: — | EN: that
+3 בְקֶרֶב = [am] in [the] midst of (entrails) ⟶ ZH: 中间 | EN: of
+4 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+5 אָנִי = I ⟶ ZH: 我 | EN: I
+6 וַאֲנִי = and I ⟶ ZH: 我 | EN: —
+7 יְהוָה = [am] Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+8 אֱלֹהֵיכֶם = God your (God) ⟶ ZH: 你们的上帝 | EN: God
+9 וְאֵין = and there not (nothing) ⟶ ZH: 没有 | EN: there
+10 עוֹד = [is] yet (still) ⟶ ZH: 再 | EN: —
+11 וְלֹא־ = and not (not) ⟶ ZH: 不至 | EN: —
+12 יֵבֹשׁוּ = they will be ashamed (be ashamed) ⟶ ZH: 羞愧 | EN: ashamed
+13 עַמִּי = people my (people) ⟶ ZH: 我的百姓 | EN: people
+14 לְעוֹלָם ס = for ever (forever) ⟶ ZH: 永远 | EN: —
+
+## 29:2:28
+JA: その後、わたしはわたしの霊をすべての肉なる者に注ぐ。あなたがたの息子と娘は預言し、あなたがたの老人は夢を見、あなたがたの若者は幻を見る。
+1 וְהָיָה = and it will be (to be) ⟶ ZH: — | EN: —
+2 אַחֲרֵי־ = after ⟶ ZH: 以后 | EN: —
+3 כֵן = thus (so) ⟶ ZH: 以后 | EN: —
+4 אֶשְׁפּוֹךְ = I will pour out (to pour) ⟶ ZH: 倒 | EN: pour
+5 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+6 רוּחִי = spirit my (spirit) ⟶ ZH: 我的灵 | EN: Spirit
+7 עַל־ = on (upon) ⟶ ZH: 在 | EN: on
+8 כָּל־ = all ⟶ ZH: 一切 | EN: all
+9 בָּשָׂר = flesh ⟶ ZH: 血肉 | EN: flesh
+10 וְנִבְּאוּ = and they will prophesy (to prophesy) ⟶ ZH: 说预言 | EN: —
+11 בְּנֵיכֶם = sons your (son) ⟶ ZH: 你们的儿 | EN: sons
+12 וּבְנוֹתֵיכֶם = and daughters your (daughter) ⟶ ZH: 女 | EN: daughters
+13 זִקְנֵיכֶם = old [men] your (old) ⟶ ZH: 你们的老年人 | EN: old
+14 חֲלֹמוֹת = dreams (dream) ⟶ ZH: 梦 | EN: dream
+15 יַחֲלֹמוּן = they will dream ! (to dream) ⟶ ZH: 作 | EN: dreams
+16 בַּחוּרֵיכֶם = young men your (youth) ⟶ ZH: 你们的少年人 | EN: young
+17 חֶזְיֹנוֹת = visions (vision) ⟶ ZH: 异象 | EN: visions
+18 יִרְאוּ = they will see (to see) ⟶ ZH: 见 | EN: see

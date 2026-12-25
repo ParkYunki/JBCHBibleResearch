@@ -1,0 +1,221 @@
+## 40:19:28
+JA: そこでイエスは彼らに言った。「アーメン、あなたがたに言う。私に従ったあなたがたは、新しい世において、人の子がその栄光の座に着くとき、あなたがたも十二の座に着いて、イスラエルの十二の部族を裁く。
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+5 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+6 ἀμὴν = Amen ⟶ ZH: 阿们 | EN: —
+7 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+8 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+9 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+10 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+11 οἱ = who (the/this/who) ⟶ ZH: 这些 | EN: who
+12 ἀκολουθήσαντές = having followed (to follow) ⟶ ZH: 跟从 | EN: followed
+13 μοι = Me (I/we) ⟶ ZH: 我 | EN: Me
+14 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+15 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+16 παλιγγενεσίᾳ = regeneration, (regeneration) ⟶ ZH: 更新 | EN: regeneration
+17 ὅταν = when (when(-ever)) ⟶ ZH: 时候 | EN: when
+18 καθίσῃ = may sit down (to seat) ⟶ ZH: 坐 | EN: may
+19 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+20 υἱὸς = Son ⟶ ZH: 人子 | EN: Son
+21 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+22 ἀνθρώπου = of Man (a human) ⟶ ZH: 人子 | EN: of Man
+23 ἐπὶ = upon (upon/to/against) ⟶ ZH: — | EN: —
+24 θρόνου = [the] throne (throne) ⟶ ZH: 宝座 | EN: throne
+25 δόξης = of glory (glory) ⟶ ZH: 荣耀的 | EN: glory
+26 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他 | EN: —
+27 καθήσεσθε = will sit (to sit) ⟶ ZH: 坐 | EN: sit
+28 καὶ = also (and) ⟶ ZH: 也 | EN: —
+29 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+30 ἐπὶ = on (upon/to/against) ⟶ ZH: — | EN: on
+31 δώδεκα = twelve ⟶ ZH: 十二个 | EN: twelve
+32 θρόνους = thrones (throne) ⟶ ZH: 宝座 | EN: thrones
+33 κρίνοντες = judging (to judge) ⟶ ZH: 审判 | EN: judging
+34 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+35 δώδεκα = twelve ⟶ ZH: 十二个 | EN: twelve
+36 φυλὰς = tribes (tribe) ⟶ ZH: 支派 | EN: tribes
+37 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+38 Ἰσραήλ = of Israel. (Israel) ⟶ ZH: 以色列的 | EN: of Israel
+
+## 40:19:29
+JA: また、私の名のために家、兄弟、姉妹、父、母、子ども、畑を捨てた者はみな、百倍を受け、永遠の命を受け継ぐ。
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 πᾶς = everyone (all) ⟶ ZH: 凡 | EN: everyone
+3 ὅστις = who (who/which) ⟶ ZH: 凡 | EN: who
+4 ἀφῆκεν = has left (to release) ⟶ ZH: 撇下 | EN: left
+5 οἰκίας = houses (home) ⟶ ZH: 房屋 | EN: houses
+6 ἢ = or (or/than) ⟶ ZH: 或 | EN: or
+7 ἀδελφοὺς = brothers (brother) ⟶ ZH: 弟兄 | EN: brothers
+8 ἢ = or (or/than) ⟶ ZH: — | EN: or
+9 ἀδελφὰς = sisters (sister) ⟶ ZH: 姊妹 | EN: sisters
+10 ἢ = or (or/than) ⟶ ZH: — | EN: or
+11 πατέρα = father ⟶ ZH: 父亲 | EN: father
+12 ἢ = or (or/than) ⟶ ZH: — | EN: or
+13 μητέρα = mother ⟶ ZH: 母亲 | EN: mother
+14 ἢ = or (or/than) ⟶ ZH: — | EN: or
+15 γυναῖκα = wife (woman) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 ἢ = or (or/than) ⟶ (직역에 없음: 짝 짓지 말 것)
+17 τέκνα = children (child) ⟶ ZH: 儿女 | EN: children
+18 ἢ = or (or/than) ⟶ ZH: — | EN: or
+19 ἀγροὺς = lands (field) ⟶ ZH: 田地 | EN: —
+20 ἕνεκεν = for the sake of (because of) ⟶ ZH: 为 | EN: sake
+21 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+22 ὀνόματός = name ⟶ ZH: 名 | EN: —
+23 μου = of Me (I/we) ⟶ ZH: 我的 | EN: —
+24 ἑκατονταπλασίονα = a hundredfold (a hundred times) ⟶ ZH: 百倍 | EN: a hundredfold
+25 λήμψεται = will receive (to take) ⟶ ZH: 必要得着 | EN: will receive
+26 καὶ = and ⟶ ZH: 并且 | EN: and
+27 ζωὴν = life ⟶ ZH: 永生 | EN: life
+28 αἰώνιον = eternal ⟶ ZH: 永生 | EN: —
+29 κληρονομήσει = will inherit. (to inherit) ⟶ ZH: 承受 | EN: will inherit
+
+## 40:19:30
+JA: しかし、先の多くの者が後になり、後の者が先になる。
+1 Πολλοὶ = Many (much) ⟶ ZH: 许多 | EN: many
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ἔσονται = will be (to be) ⟶ ZH: 将要 | EN: will be
+4 πρῶτοι = first ⟶ ZH: 前 | EN: first
+5 ἔσχατοι = last, (last/least) ⟶ ZH: 后 | EN: last
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ἔσχατοι = last (last/least) ⟶ ZH: 后 | EN: last
+8 πρῶτοι = first. (first) ⟶ ZH: 前 | EN: first
+
+## 40:20:1
+JA: なぜなら、天の国は、自分のぶどう園に労働者を雇うために朝早く出て行った家の主人である人に似ているからである。
+1 Ὁμοία = Like ⟶ ZH: 好像 | EN: like
+2 γάρ = for ⟶ ZH: 因为 | EN: For
+3 ἐστιν = is (to be) ⟶ ZH: 好像 | EN: is
+4 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+5 βασιλεία = kingdom ⟶ ZH: 天国 | EN: kingdom
+6 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+7 οὐρανῶν = heavens (heaven) ⟶ ZH: 天国 | EN: heavens
+8 ἀνθρώπῳ = to a man (a human) ⟶ ZH: 一个 | EN: to a man
+9 οἰκοδεσπότῃ = a master of a house (householder) ⟶ ZH: 家主 | EN: —
+10 ὅστις = who (who/which) ⟶ ZH: — | EN: who
+11 ἐξῆλθεν = went out (to go out) ⟶ ZH: 出去 | EN: went
+12 ἅμα = in [the] (together) ⟶ ZH: 清早 | EN: —
+13 πρωῒ = morning (early) ⟶ ZH: 清早 | EN: morning
+14 μισθώσασθαι = to hire ⟶ ZH: 雇 | EN: to hire
+15 ἐργάτας = workmen (worker) ⟶ ZH: 工人 | EN: workmen
+16 εἰς = for (toward) ⟶ ZH: 进 | EN: for
+17 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+18 ἀμπελῶνα = vineyard ⟶ ZH: 葡萄园 | EN: vineyard
+19 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 40:20:2
+JA: そして労働者たちと一日一デナリの約束をして、彼らを自分のぶどう園に送った。
+1 Καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 συμφωνήσας = Having agreed (to agree with) ⟶ ZH: 讲定 | EN: having agreed
+3 δὲ = then (but/and) ⟶ ZH: — | EN: —
+4 μετὰ = with (with/after) ⟶ ZH: 和 | EN: with
+5 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἐργατῶν = workmen (worker) ⟶ ZH: 工人 | EN: workmen
+7 ἐκ = for (out from) ⟶ ZH: 一个得拿利 | EN: for
+8 δηναρίου = a denarius (denarius) ⟶ ZH: 一个得拿利 | EN: a denarius
+9 τὴν = for the (the/this/who) ⟶ ZH: 一天 | EN: —
+10 ἡμέραν = day ⟶ ZH: 一天 | EN: day
+11 ἀπέστειλεν = he sent (to send) ⟶ ZH: 打发 | EN: he sent
+12 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+13 εἰς = into (toward) ⟶ ZH: 进 | EN: into
+14 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+15 ἀμπελῶνα = vineyard ⟶ ZH: 葡萄园 | EN: vineyard
+16 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 40:20:3
+JA: そして第三時ごろに出て行って、市場で何もせずに立っているほかの者たちを見た。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐξελθὼν = having gone out (to go out) ⟶ ZH: 出去 | EN: having
+3 περὶ = about ⟶ ZH: 约 | EN: about
+4 τήν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 τρίτην = third ⟶ ZH: 第三 | EN: third
+6 ὥραν = hour ⟶ ZH: 时 | EN: hour
+7 εἶδεν = he saw (to perceive) ⟶ ZH: 看见 | EN: he saw
+8 ἄλλους = others (another) ⟶ ZH: 另 | EN: others
+9 ἑστῶτας = already standing (to stand) ⟶ ZH: 站着 | EN: standing
+10 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+11 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+12 ἀγορᾷ = marketplace ⟶ ZH: 市场 | EN: marketplace
+13 ἀργούς = idle ⟶ ZH: 闲 | EN: idle
+
+## 40:20:4
+JA: そしてその者たちに言った。『あなたがたもぶどう園に行け。そして正当なものを与えよう。』
+1 καὶ = and
+2 ἐκείνοις = to those (that)
+3 εἶπεν· = he said; (to say)
+4 ὑπάγετε = do go (to go)
+5 καὶ = also (and)
+6 ὑμεῖς = you yourselves (you)
+7 εἰς = into (toward)
+8 τὸν = the (the/this/who)
+9 ἀμπελῶνα = vineyard, (vineyard)
+10 καὶ = and
+11 ὃ = whatever (which)
+12 ἐὰν = if
+13 ᾖ = shall be (to be)
+14 δίκαιον = right (just)
+15 δώσω = I will give (to give)
+16 ὑμῖν = you. (you)
+17 οἱ = <the> (the/this/who)
+18 δὲ = And (but/and)
+19 ἀπῆλθον = they went. (to go away)
+
+## 40:20:5
+JA: そこで彼らは行った。また第六時と第九時ごろに出て行って、同じようにした。
+1 πάλιν = [5] Again (again) ⟶ ZH: 又 | EN: Again
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐξελθὼν = having gone out (to go out) ⟶ ZH: 出去 | EN: having
+4 περὶ = about [the] (about) ⟶ ZH: 约 | EN: about the
+5 ἕκτην = sixth ⟶ ZH: 第六 | EN: sixth
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 ἐνάτην = ninth (ninth (hour)) ⟶ ZH: 第九 | EN: ninth
+8 ὥραν = hour ⟶ ZH: 时 | EN: hour
+9 ἐποίησεν = he did (to do/make) ⟶ ZH: 做 | EN: he did
+10 ὡσαύτως = likewise. (likewise) ⟶ ZH: 这样 | EN: —
+
+## 40:20:6
+JA: さて第十一時ごろに出て行くと、ほかの者たちが立っているのを見つけて、彼らに言う。『なぜ一日中ここで何もせずに立っているのか。』
+1 περὶ = About ⟶ ZH: 约 | EN: about
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἑνδεκάτην = eleventh ⟶ ZH: 第十一 | EN: eleventh
+5 ὥραν = hour ⟶ (직역에 없음: 짝 짓지 말 것)
+6 ἐξελθὼν = having gone out (to go out) ⟶ ZH: 出去 | EN: having
+7 εὗρεν = he found (to find/meet) ⟶ ZH: 看见 | EN: he found
+8 ἄλλους = others (another) ⟶ ZH: 另 | EN: others
+9 ἑστῶτας = already standing (to stand) ⟶ ZH: 站着 | EN: standing
+10 ἀργούς = idle ⟶ (직역에 없음: 짝 짓지 말 것)
+11 καὶ = and ⟶ ZH: 就 | EN: and
+12 λέγει = he says (to speak) ⟶ ZH: 说 | EN: says
+13 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+14 τί = Why (which?) ⟶ ZH: 为什么 | EN: Why
+15 ὧδε = here ⟶ ZH: 这里 | EN: here
+16 ἑστήκατε = you have stood (to stand) ⟶ ZH: 站着 | EN: stood
+17 ὅλην = all ⟶ ZH: 整 | EN: all
+18 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+19 ἡμέραν = day ⟶ ZH: 天 | EN: day
+20 ἀργοί; = idle? (idle) ⟶ ZH: 闲 | EN: idle
+
+## 40:20:7
+JA: 彼らは彼に言う。『だれも私たちを雇わないからです。』彼は彼らに言う。『あなたがたもぶどう園に行け。』
+1 λέγουσιν = They say (to speak) ⟶ ZH: 说 | EN: They say
+2 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+3 ὅτι = Because (that/since) ⟶ ZH: 因为 | EN: Because
+4 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+5 ἡμᾶς = us (I/we) ⟶ ZH: 我们 | EN: us
+6 ἐμισθώσατο = has hired. (to hire) ⟶ ZH: 雇 | EN: hired
+7 λέγει = He says (to speak) ⟶ ZH: 说 | EN: he says
+8 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+9 ὑπάγετε = do go (to go) ⟶ ZH: 去 | EN: —
+10 καὶ = also (and) ⟶ ZH: 也 | EN: —
+11 ὑμεῖς = You yourselves (you) ⟶ ZH: 你们 | EN: —
+12 εἰς = into (toward) ⟶ ZH: 进 | EN: —
+13 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+14 ἀμπελῶνα = vineyard’ (vineyard) ⟶ ZH: 葡萄园 | EN: vineyard
+15 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+16 ὃ = what (which) ⟶ (직역에 없음: 짝 짓지 말 것)
+17 ἐὰν = if ⟶ (직역에 없음: 짝 짓지 말 것)
+18 ᾖ = shall be (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 δίκαιον = right (just) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 λήψεσθε = you will receive. (to take) ⟶ (직역에 없음: 짝 짓지 말 것)

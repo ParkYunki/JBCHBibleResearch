@@ -1,0 +1,160 @@
+## 26:32:12
+JA: わたしは勇士たちの剣によってあなたの群衆を倒す。彼らはみな諸国民の中の最も残忍な者たちである。彼らはエジプトの誇りを荒らし、その群衆はことごとく滅ぼされる。
+1 בְּחַרְבוֹת = by [the] swords of (sword) ⟶ ZH: 刀 | EN: swords
+2 גִּבּוֹרִים = warriors (mighty) ⟶ ZH: 勇士 | EN: —
+3 אַפִּיל = I will make fall (to fall) ⟶ ZH: 仆倒 | EN: fall
+4 הֲמוֹנֶךָ = multitude your ⟶ ZH: 你的群众 | EN: multitude
+5 עָרִיצֵי = ruthless [ones] of (ruthless) ⟶ ZH: 强暴者 | EN: —
+6 גוֹיִם = nations (nation) ⟶ ZH: 列国 | EN: —
+7 כֻּלָּם = all of them ⟶ ZH: 他们都 | EN: all
+8 וְשָׁדְדוּ = and they will devastate (to ruin) ⟶ ZH: 毁灭 | EN: —
+9 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+10 גְּאוֹן = [the] pride of (pride) ⟶ ZH: 骄傲 | EN: —
+11 מִצְרַיִם = Egypt ⟶ ZH: 埃及 | EN: Egypt
+12 וְנִשְׁמַד = and it will be destroyed (to destroy) ⟶ ZH: 灭绝 | EN: destroyed
+13 כָּל־ = all ⟶ ZH: 一切 | EN: —
+14 הֲמוֹנָהּ = multitude its ⟶ ZH: 群众 | EN: multitude
+
+## 26:32:13
+JA: わたしはその家畜をことごとく多くの水のほとりから滅ぼす。人の足が再びその水を濁すことはなく、家畜のひづめもそれを濁さない。
+1 וְהַאֲבַדְתִּי = and I will destroy (to perish) ⟶ ZH: 除灭 | EN: And I have destroyed
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 כָּל־ = all ⟶ ZH: 一切 | EN: all
+4 בְּהֶמְתָּהּ = livestock its ⟶ ZH: 牲畜 | EN: her beasts
+5 מֵעַל = from at (upon) ⟶ ZH: 从 | EN: From beside
+6 מַיִם = waters (water) ⟶ ZH: 水 | EN: many waters
+7 רַבִּים = many ⟶ ZH: 大 | EN: many waters
+8 וְלֹא = and not ⟶ ZH: 不 | EN: does not
+9 תִדְלָחֵם = it will make turbid them ⟶ ZH: 搅浑 | EN: trouble them
+10 רֶגֶל־ = a foot of (foot) ⟶ ZH: 脚 | EN: a foot of man
+11 אָדָם = a human (man) ⟶ ZH: 人 | EN: a foot of man
+12 עוֹד = again (still) ⟶ ZH: 再 | EN: anymore
+13 וּפַרְסוֹת = and hooves of (hoof) ⟶ ZH: 蹄 | EN: the hooves of beasts
+14 בְּהֵמָה = livestock ⟶ ZH: 牲畜 | EN: the hooves of beasts
+15 לֹא = not ⟶ ZH: 不 | EN: do not
+16 תִדְלָחֵם = it will make turbid them ⟶ ZH: 搅浑 | EN: trouble them
+
+## 26:32:14
+JA: その時、わたしは彼らの水を澄ませ、彼らの川を油のように流れさせる、と主エホバは言われる。
+1 אָז = then ⟶ ZH: 那时 | EN: Then
+2 אַשְׁקִיעַ = I will make settle (to sink) ⟶ ZH: 澄清 | EN: —
+3 מֵימֵיהֶם = waters their (water) ⟶ ZH: 水 | EN: waters
+4 וְנַהֲרוֹתָם = and rivers their (river) ⟶ ZH: 江河 | EN: rivers
+5 כַּשֶּׁמֶן = like <the> oil (oil) ⟶ ZH: 像油一样 | EN: oil
+6 אוֹלִיךְ = I will make go (to go) ⟶ ZH: 流淌 | EN: go
+7 נְאֻם = [the] utterance of (utterance) ⟶ ZH: 说 | EN: —
+8 אֲדֹנָי = [the] Lord (Lord) ⟶ ZH: 主 | EN: Lord
+9 יְהוִה = Yahweh (YHWH|Yahweh) ⟶ ZH: 耶和华 | EN: —
+
+## 26:32:15
+JA: わたしがエジプトの地を荒れ地とし、その地がそれに満ちるものを失って荒れ果て、わたしがそこに住むすべての者を打つとき、彼らは、わたしがエホバであることを知る。
+1 בְּתִתִּי = when make I (to give) ⟶ ZH: 使 | EN: —
+2 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+3 אֶרֶץ = [the] land of ⟶ ZH: 地 | EN: the land of
+4 מִצְרַיִם = Egypt ⟶ ZH: 埃及 | EN: Egypt
+5 שְׁמָמָה = a desolation (devastation) ⟶ ZH: 荒凉 | EN: a desolation
+6 וּנְשַׁמָּה = and [is] made desolate (be desolate) ⟶ ZH: 失去 | EN: —
+7 אֶרֶץ = [the] land ⟶ ZH: 这地 | EN: the land
+8 מִמְּלֹאָהּ = from fullness its (fullness) ⟶ ZH: 其中所充满的 | EN: fullness
+9 בְּהַכּוֹתִי = when strike down I (to smite) ⟶ ZH: 击杀 | EN: —
+10 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+11 כָּל־ = all ⟶ ZH: 一切 | EN: all
+12 יוֹשְׁבֵי = [the] inhabitants (to dwell) ⟶ ZH: 居民 | EN: the inhabitants
+13 בָהּ = in it (her) ⟶ ZH: 其中 | EN: in it
+14 וְיָדְעוּ = and they will know (to know) ⟶ ZH: 知道 | EN: known
+15 כִּי־ = that (for) ⟶ ZH: — | EN: that
+16 אֲנִי = I ⟶ ZH: 我 | EN: I
+17 יְהוָה = [am] Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+
+## 26:32:16
+JA: これは哀歌である。人々はこれを歌って嘆く。諸国民の娘たちはこれを歌って嘆く。エジプトとそのすべての群衆のために、彼女らはこれを歌って嘆く、と主エホバは言われる。」
+1 קִינָה = [is] a lamentation (dirge) ⟶ ZH: 哀歌 | EN: a lamentation
+2 הִיא = it (he;_she;_it) ⟶ ZH: 这 | EN: It
+3 וְקוֹנְנוּהָ = and people will chant it ⟶ ZH: 唱 | EN: and they have lamented her
+4 בְּנוֹת = [the] daughters of (daughter) ⟶ ZH: 女子 | EN: Daughters of
+5 הַגּוֹיִם = the nations (nation) ⟶ ZH: 列国 | EN: the nations
+6 תְּקוֹנֵנָּה = they will chant ⟶ ZH: 唱 | EN: lament
+7 אוֹתָהּ = <obj.> it ⟶ ZH: 这哀歌 | EN: her
+8 עַל־ = over ⟶ ZH: 为 | EN: For
+9 מִצְרַיִם = Egypt ⟶ ZH: 埃及 | EN: Egypt
+10 וְעַל־ = and over ⟶ ZH: 和 | EN: and for
+11 כָּל־ = all ⟶ ZH: 一切 | EN: all her multitude
+12 הֲמוֹנָהּ = multitude its (crowd) ⟶ ZH: 群众 | EN: all her multitude
+13 תְּקוֹנֵנָּה = they will chant ⟶ ZH: — | EN: they lament
+14 אוֹתָהּ = <obj.> it ⟶ ZH: — | EN: her
+15 נְאֻם = [the] utterance of (utterance) ⟶ ZH: 说 | EN: A declaration of
+16 אֲדֹנָי = [the] Lord (Lord) ⟶ ZH: 主 | EN: Lord
+17 יְהוִה פ = Yahweh (YHWH|Yahweh) ⟶ ZH: 耶和华 | EN: YHWH
+
+## 26:32:17
+JA: 第十二年のその月の十五日に、エホバの言葉がわたしに臨んだ。
+1 וַיְהִי = and it was ⟶ ZH: — | EN: And it comes to pass
+2 בִּשְׁתֵּי = in two [plus] (two) ⟶ ZH: 第十二 | EN: in the twelfth
+3 עֶשְׂרֵה = ten ⟶ ZH: 第十二 | EN: in the twelfth
+4 שָׁנָה = year ⟶ ZH: 年 | EN: year
+5 בַּחֲמִשָּׁה = on [day] fif- (five) ⟶ ZH: 十五 | EN: on the fifteenth
+6 עָשָׂר = teen ⟶ ZH: 十五 | EN: on the fifteenth
+7 לַחֹדֶשׁ = of the month (month) ⟶ ZH: 月 | EN: of the month
+8 הָיָה = it came ⟶ ZH: 临到 | EN: has been
+9 דְבַר־ = [the] word of (word) ⟶ ZH: 话 | EN: a word of
+10 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: YHWH
+11 אֵלַי = to me (to(wards)) ⟶ ZH: 我 | EN: to me
+12 לֵאמֹר = <to> saying (to say) ⟶ ZH: 说 | EN: saying
+
+## 26:32:18
+JA: 「人の子よ、エジプトの群衆のために泣き叫べ。それと、力ある諸国民の娘たちとを、穴に下る者とともに地の深い所に下らせよ。
+1 בֶּן־ = O son of (son) ⟶ ZH: 人子 | EN: Son
+2 אָדָם = humankind (man) ⟶ ZH: 人子 | EN: —
+3 נְהֵה = wail (to wail) ⟶ ZH: 哀号 | EN: Wail
+4 עַל־ = on (upon) ⟶ ZH: 为 | EN: —
+5 הֲמוֹן = [the] multitude of (crowd) ⟶ ZH: 群众 | EN: the multitude of
+6 מִצְרַיִם = Egypt ⟶ ZH: 埃及 | EN: Egypt
+7 וְהוֹרִדֵהוּ = and bring down it ⟶ ZH: 带下 | EN: down
+8 אוֹתָהּ = <obj.> it ([Obj.]) ⟶ ZH: 它 | EN: It
+9 וּבְנוֹת = and [the] daughters of (daughter) ⟶ ZH: 众女 | EN: and the daughters of
+10 גּוֹיִם = nations (nation) ⟶ ZH: 列国 | EN: nations
+11 אַדִּרִם = mighty (great) ⟶ ZH: 强大 | EN: —
+12 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: To
+13 אֶרֶץ = [the] earth of (land) ⟶ ZH: 地 | EN: earth
+14 תַּחְתִּיּוֹת = [the] lowest parts (lower) ⟶ ZH: 最深处 | EN: parts
+15 אֶת־ = with ⟶ ZH: 与 | EN: With
+16 יוֹרְדֵי = [those who] go down of ⟶ ZH: 下 | EN: those
+17 בוֹר = [the] pit (pit) ⟶ ZH: 坑 | EN: the pit
+
+## 26:32:19
+JA: あなたはだれよりも麗しいというのか。下って行き、割礼のない者とともに横たわれ。
+1 מִמִּי = more than whom? (who?) ⟶ ZH: 比谁 | EN: Whom
+2 נָעָמְתָּ = are you lovely (be pleasant) ⟶ ZH: 美 | EN: —
+3 רְדָה = go down ! (to go down) ⟶ ZH: 下去 | EN: Go down
+4 וְהָשְׁכְּבָה = and be laid ! (to lie down) ⟶ ZH: 躺卧 | EN: and be laid
+5 אֶת־ = with ⟶ ZH: 与 | EN: with
+6 עֲרֵלִים = uncircumcised [men] (uncircumcised) ⟶ ZH: 未受割礼 | EN: uncircumcised
+
+## 26:32:20
+JA: 彼らは剣で殺された者の中に倒れる。剣は渡された。彼らはそれとそのすべての群衆を引きずり下ろした。
+1 בְּתוֹךְ = in among (midst) ⟶ ZH: 中 | EN: in the midst of
+2 חַלְלֵי־ = [those] slain of (slain) ⟶ ZH: 杀 | EN: the pierced of
+3 חֶרֶב = a sword ⟶ ZH: 刀 | EN: the sword
+4 יִפֹּלוּ = they will fall (to fall) ⟶ ZH: 仆倒 | EN: fall
+5 חֶרֶב = a sword ⟶ ZH: 刀 | EN: the sword
+6 נִתָּנָה = it has been appointed (to give) ⟶ ZH: 交出 | EN: given
+7 מָשְׁכוּ = they have drawn down (to draw) ⟶ ZH: 拉去了 | EN: They drew
+8 אוֹתָהּ = <obj.> it ([Obj.]) ⟶ ZH: 它 | EN: her
+9 וְכָל־ = and all (all) ⟶ ZH: 一切 | EN: and all her multitude
+10 הֲמוֹנֶיהָ = multitudes its (crowd) ⟶ ZH: 群众 | EN: and all her multitude
+
+## 26:32:21
+JA: 勇士の中の力ある者たちは、陰府の中から、彼とその助け手たちに語る。『彼らは下って来た。割礼のない者、剣で殺された者は横たわっている。』
+1 יְדַבְּרוּ־ = they will speak (to speak) ⟶ ZH: 说话 | EN: speak
+2 לוֹ = to him (him) ⟶ ZH: 对他 | EN: to him
+3 אֵלֵי = [the] leaders of (leader) ⟶ ZH: 强大 | EN: —
+4 גִבּוֹרִים = [the] mighty [ones] (mighty) ⟶ ZH: 勇士 | EN: mighty
+5 מִתּוֹךְ = from [the] midst of (midst) ⟶ ZH: 中间 | EN: midst
+6 שְׁאוֹל = Sheol ⟶ ZH: 阴间 | EN: Sheol
+7 אֶת־ = with ⟶ ZH: 和 | EN: With
+8 עֹזְרָיו = helpers his (to help) ⟶ ZH: 帮助 | EN: —
+9 יָרְדוּ = they have come down (to go down) ⟶ ZH: 下去了 | EN: down
+10 שָׁכְבוּ = they have lain down (to lie down) ⟶ ZH: 躺卧了 | EN: lain
+11 הָעֲרֵלִים = the uncircumcised [men] (uncircumcised) ⟶ ZH: 未受割礼 | EN: uncircumcised
+12 חַלְלֵי־ = [those] slain of (slain) ⟶ ZH: 杀 | EN: —
+13 חָרֶב = a sword (sword) ⟶ ZH: 刀 | EN: sword

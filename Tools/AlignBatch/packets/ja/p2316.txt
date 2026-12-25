@@ -1,0 +1,179 @@
+## 40:1:6
+JA: エッサイはダビデ王を生んだ。ダビデはウリヤの妻からソロモンを生んだ。
+1 Ἰεσσαὶ = Jesse ⟶ ZH: 耶西 | EN: Jesse
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Δαυὶδ = David ⟶ ZH: 大卫 | EN: David
+6 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+7 βασιλέα· = king; (king) ⟶ ZH: 王 | EN: king
+8 Δαυὶδ = David ⟶ ZH: 大卫 | EN: David
+9 δὲ = then (but/and) ⟶ ZH: — | EN: —
+10 ὁ = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 βασιλεὺς = king ⟶ (직역에 없음: 짝 짓지 말 것)
+12 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+13 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Σολομῶνα = Solomon ⟶ ZH: 所罗门 | EN: Solomon
+15 ἐκ = out of (out from) ⟶ ZH: 从 | EN: —
+16 τῆς = the [wife] (the/this/who) ⟶ ZH: 妻子 | EN: —
+17 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 Οὐρίου· = of Uriah; (Uriah) ⟶ ZH: 乌利亚的 | EN: —
+
+## 40:1:7
+JA: ソロモンはレハベアムを生んだ。レハベアムはアビヤを生んだ。アビヤはアサフを生んだ。
+1 Σολομὼν = Solomon ⟶ ZH: 所罗门 | EN: Solomon
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ῥοβοάμ· = Rehoboam; (Rehoboam) ⟶ ZH: 罗波安 | EN: Rehoboam
+6 Ῥοβοὰμ = Rehoboam ⟶ ZH: 罗波安 | EN: Rehoboam
+7 δὲ = then (but/and) ⟶ ZH: — | EN: —
+8 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἀβιά· = Abijah; (Abijah) ⟶ ZH: 亚比雅 | EN: Abijah
+11 Ἀβιὰ = Abijah ⟶ ZH: 亚比雅 | EN: Abijah
+12 δὲ = then (but/and) ⟶ ZH: — | EN: —
+13 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+14 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἀσάφ· = Asaph; (Asa) ⟶ ZH: 亚萨 | EN: —
+
+## 40:1:8
+JA: アサフはヨサパテを生んだ。ヨサパテはヨラムを生んだ。ヨラムはウジヤを生んだ。
+1 Ἀσὰφ = Asaph (Asa) ⟶ ZH: 亚萨 | EN: —
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰωσαφάτ· = Jehoshaphat; (Jehoshaphat) ⟶ ZH: 约沙法 | EN: Jehoshaphat
+6 Ἰωσαφὰτ = Jehoshaphat ⟶ ZH: 约沙法 | EN: Jehoshaphat
+7 δὲ = then (but/and) ⟶ ZH: — | EN: —
+8 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἰωράμ· = Joram; (Jehoram) ⟶ ZH: 约兰 | EN: Joram
+11 Ἰωρὰμ = Joram (Jehoram) ⟶ ZH: 约兰 | EN: Joram
+12 δὲ = then (but/and) ⟶ ZH: — | EN: —
+13 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+14 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ὀζίαν· = Uzziah; (Uzziah) ⟶ ZH: 乌西亚 | EN: Uzziah
+
+## 40:1:9
+JA: ウジヤはヨタムを生んだ。ヨタムはアハズを生んだ。アハズはヒゼキヤを生んだ。
+1 Ὀζίας = Uzziah ⟶ ZH: 乌西亚 | EN: Uzziah
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰωαθάμ· = Jotham; (Jotham) ⟶ ZH: 约坦 | EN: Jotham
+6 Ἰωαθὰμ = Jotham ⟶ ZH: 约坦 | EN: Jotham
+7 δὲ = then (but/and) ⟶ ZH: — | EN: —
+8 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἀχάζ· = Ahaz; (Ahaz) ⟶ ZH: 亚哈斯 | EN: Ahaz
+11 Ἀχὰζ = Ahaz ⟶ ZH: 亚哈斯 | EN: Ahaz
+12 δὲ = then (but/and) ⟶ ZH: — | EN: —
+13 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+14 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἑζεκίαν· = Hezekiah; (Hezekiah) ⟶ ZH: 希西家 | EN: Hezekiah
+
+## 40:1:10
+JA: ヒゼキヤはマナセを生んだ。マナセはアモスを生んだ。アモスはヨシヤを生んだ。
+1 Ἑζεκίας = Hezekiah ⟶ ZH: 希西家 | EN: Hezekiah
+2 δὲ = then (but/and) ⟶ ZH: — | EN: and
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Μανασσῆ· = Manasseh; (Manasseh) ⟶ ZH: 玛拿西 | EN: Manasseh
+6 Μανασσῆς = Manasseh ⟶ ZH: 玛拿西 | EN: Manasseh
+7 δὲ = then (but/and) ⟶ ZH: — | EN: and
+8 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἀμώς· = Amos; (Amos) ⟶ ZH: 阿摩司 | EN: Amon
+11 Ἀμὼς = Amos ⟶ ZH: 阿摩司 | EN: Amon
+12 δὲ = then (but/and) ⟶ ZH: — | EN: and
+13 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+14 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἰωσίαν· = Josiah; (Josiah) ⟶ ZH: 约西亚 | EN: Josiah
+
+## 40:1:11
+JA: ヨシヤはバビロン移住の時にエコニヤとその兄弟たちを生んだ。
+1 Ἰωσίας = Josiah ⟶ ZH: 约西亚 | EN: Josiah
+2 δὲ = then (but/and) ⟶ ZH: — | EN: and
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰεχονίαν = Jeconiah ⟶ ZH: 耶哥尼雅 | EN: Jeconiah
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+8 ἀδελφοὺς = brothers (brother) ⟶ ZH: 弟兄们 | EN: his brothers
+9 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: his brothers
+10 ἐπὶ = at [the time] (upon/to/against) ⟶ ZH: 在 | EN: at
+11 τῆς = of the (the/this/who) ⟶ ZH: — | EN: the
+12 μετοικεσίας = carrying away (deportation) ⟶ ZH: 迁 | EN: removal
+13 Βαβυλῶνος = to Babylon. (Babylon) ⟶ ZH: 到巴比伦 | EN: Babylonian
+
+## 40:1:12
+JA: バビロン移住の後、エコニヤはサラテルを生んだ。サラテルはゾロバベルを生んだ。
+1 Μετὰ = After (with/after) ⟶ ZH: 以后 | EN: after
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+4 μετοικεσίαν = carrying away (deportation) ⟶ ZH: 迁 | EN: —
+5 Βαβυλῶνος = to Babylon (Babylon) ⟶ ZH: 到巴比伦 | EN: —
+6 Ἰεχονίας = Jeconiah ⟶ ZH: 耶哥尼雅 | EN: Jeconiah
+7 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+8 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Σαλαθιήλ· = Shealtiel; (Salathiel) ⟶ ZH: 撒拉铁 | EN: Shealtiel
+10 Σαλαθιὴλ = Shealtiel (Salathiel) ⟶ ZH: 撒拉铁 | EN: Shealtiel
+11 δὲ = then (but/and) ⟶ ZH: — | EN: —
+12 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+13 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Ζοροβαβέλ· = Zerubbabel; (Zerubbabel) ⟶ ZH: 所罗巴伯 | EN: Zerubbabel
+
+## 40:1:13
+JA: ゾロバベルはアビウデを生んだ。アビウデはエリヤキムを生んだ。エリヤキムはアゾルを生んだ。
+1 Ζοροβαβὲλ = Zerubbabel ⟶ ZH: 所罗巴伯 | EN: Zerubbabel
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἀβιούδ· = Abiud; (Abiud) ⟶ ZH: 亚比玉 | EN: Abiud
+6 Ἀβιοὺδ = Abiud ⟶ ZH: 亚比玉 | EN: Abiud
+7 δὲ = then (but/and) ⟶ ZH: — | EN: —
+8 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἐλιακίμ· = Eliakim; (Eliakim) ⟶ ZH: 以利亚敬 | EN: Eliakim
+11 Ἐλιακὶμ = Eliakim ⟶ ZH: 以利亚敬 | EN: Eliakim
+12 δὲ = then (but/and) ⟶ ZH: — | EN: —
+13 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+14 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἀζώρ· = Azor; (Azor) ⟶ ZH: 亚所 | EN: Azor
+
+## 40:1:14
+JA: アゾルはサドクを生んだ。サドクはアキムを生んだ。アキムはエリウデを生んだ。
+1 Ἀζὼρ = Azor ⟶ ZH: 亚所 | EN: Azor
+2 δὲ = then (but/and) ⟶ ZH: — | EN: and
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Σαδώκ· = Zadok; (Zadok) ⟶ ZH: 撒督 | EN: Sadok
+6 Σαδὼκ = Zadok ⟶ ZH: 撒督 | EN: Sadok
+7 δὲ = then (but/and) ⟶ ZH: — | EN: and
+8 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἀχίμ· = Achim; (Akim) ⟶ ZH: 亚金 | EN: Achim
+11 Ἀχὶμ = Achim (Akim) ⟶ ZH: 亚金 | EN: Achim
+12 δὲ = then (but/and) ⟶ ZH: — | EN: and
+13 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+14 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἐλιούδ· = Eliud; (Eliud) ⟶ ZH: 以律 | EN: Eliud
+
+## 40:1:15
+JA: エリウデはエレアザルを生んだ。エレアザルはマタンを生んだ。マタンはヤコブを生んだ。
+1 Ἐλιοὺδ = Eliud ⟶ ZH: 以律 | EN: Eliud
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἐλεάζαρ· = Eleazar; (Eleazar) ⟶ ZH: 以利亚撒 | EN: Eleazar
+6 Ἐλεάζαρ = Eleazar ⟶ ZH: 以利亚撒 | EN: Eleazar
+7 δὲ = then (but/and) ⟶ ZH: — | EN: —
+8 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ματθάν· = Matthan; (Matthan) ⟶ ZH: 马但 | EN: Matthan
+11 Ματθὰν = Matthan ⟶ ZH: 马但 | EN: Matthan
+12 δὲ = then (but/and) ⟶ ZH: — | EN: —
+13 ἐγέννησεν = begat (to beget) ⟶ ZH: 生了 | EN: begot
+14 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἰακώβ· = Jacob; (Jacob) ⟶ ZH: 雅各 | EN: Jacob

@@ -1,0 +1,243 @@
+## 42:10:37
+JA: 彼は言った。「その人にあわれみを施した人です。」そこでイエスは彼に言った。「あなたも行って同じようにせよ。」
+1 ὁ = <the> (the/this/who) ⟶ ZH: 他 | EN: he said
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 εἶπεν· = he said; (to say) ⟶ ZH: 说 | EN: he said
+4 ὁ = The [one] (the/this/who) ⟶ ZH: — | EN: He who did
+5 ποιήσας = having shown (to do/make) ⟶ ZH: 施 | EN: He who did
+6 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: the kindness
+7 ἔλεος = compassion (mercy) ⟶ ZH: 怜悯 | EN: the kindness
+8 μετ᾽ = toward (with/after) ⟶ ZH: 向 | EN: with him
+9 αὐτοῦ = him. (he/she/it/self) ⟶ ZH: 他 | EN: with him
+10 εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+11 δὲ = then (but/and) ⟶ ZH: — | EN: then
+12 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+13 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+15 πορεύου = do go (to travel) ⟶ ZH: 去 | EN: Be going on
+16 καὶ = and ⟶ ZH: 也 | EN: and
+17 σὺ = you yourself (you) ⟶ ZH: 你 | EN: you be doing
+18 ποίει = do act (to do/make) ⟶ ZH: 做 | EN: you be doing
+19 ὁμοίως = likewise. (similarly) ⟶ ZH: 照样 | EN: in like manner
+
+## 42:10:38
+JA: さて彼らが旅を続けているうちに、彼はある村に入った。するとマルタという名の女が彼を迎え入れた。
+1 Ἐγένετο = it came to pass (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+2 ἐν = In (in/on/among) ⟶ ZH: 时候 | EN: in
+3 δὲ = now (but/and) ⟶ ZH: — | EN: —
+4 τῷ = the (the/this/who) ⟶ ZH: — | EN: —
+5 πορεύεσθαι = proceeding (to travel) ⟶ ZH: 走路 | EN: —
+6 αὐτοὺς = of them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+7 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+8 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+9 εἰσῆλθεν = entered (to enter) ⟶ ZH: 进了 | EN: entered
+10 εἰς = into (toward) ⟶ ZH: — | EN: into
+11 κώμην = a village (village) ⟶ ZH: 村庄 | EN: village
+12 τινά = certain. (one) ⟶ ZH: 一个 | EN: certain
+13 γυνὴ = a woman (woman) ⟶ ZH: 女人 | EN: woman
+14 δέ = now (but/and) ⟶ ZH: — | EN: —
+15 τις = certain (one) ⟶ ZH: 一个 | EN: certain
+16 ὀνόματι = named (name) ⟶ ZH: 名叫 | EN: —
+17 Μάρθα = Martha ⟶ ZH: 马大 | EN: Martha
+18 ὑπεδέξατο = received (to receive) ⟶ ZH: 接待了 | EN: received
+19 αὐτόν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+20 εἰς = into (toward) ⟶ (직역에 없음: 짝 짓지 말 것)
+21 τὸν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+22 οἶκον = house ⟶ (직역에 없음: 짝 짓지 말 것)
+23 αὐτῆς = of her (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:10:39
+JA: 彼女にはマリヤという姉妹がいたが、主の足もとに座って、その言葉に聞き入っていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 τῇδε = she (this) ⟶ ZH: 她 | EN: she
+3 ἦν = was (to be) ⟶ ZH: 有 | EN: was
+4 ἀδελφὴ = a sister (sister) ⟶ ZH: 妹妹 | EN: a sister
+5 καλουμένη = being called (to call) ⟶ ZH: 名叫 | EN: called
+6 Μαριάμ = Mary. (Mary) ⟶ ZH: 马利亚 | EN: Mary
+7 ἣ = She (which) ⟶ ZH: — | EN: —
+8 καὶ = also (and) ⟶ ZH: — | EN: also
+9 παρακαθεσθεῖσα = having sat down (to sit by) ⟶ ZH: 坐着 | EN: having
+10 πρὸς = at (to/with) ⟶ ZH: 在 | EN: —
+11 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+12 πόδας = feet (foot) ⟶ ZH: 脚 | EN: feet
+13 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+14 κυρίου = Lord ⟶ ZH: 主的 | EN: —
+15 ἤκουεν = was listening to (to hear) ⟶ ZH: 听 | EN: —
+16 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+17 λόγον = word ⟶ ZH: 话 | EN: word
+18 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:10:40
+JA: しかしマルタは、いろいろもてなしのために心が落ち着かず、彼のところに来て言った。「主よ、私の姉妹が私だけにおもてなしをさせているのを、何ともお思いにならないのですか。手伝うように彼女におっしゃってください。」
+1 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = But (but/and) ⟶ ZH: — | EN: —
+3 Μάρθα = Martha ⟶ ZH: 马大 | EN: Martha
+4 περιεσπᾶτο = was distracted (to distract) ⟶ ZH: 分心 | EN: was distracted
+5 περὶ = about ⟶ ZH: 为 | EN: about
+6 πολλὴν = much ⟶ ZH: 许多 | EN: much
+7 διακονίαν = service. (service) ⟶ ZH: 服事 | EN: —
+8 ἐπιστᾶσα = having come up (to approach) ⟶ ZH: 前来 | EN: having
+9 δὲ = now (but/and) ⟶ ZH: — | EN: —
+10 εἶπεν· = she said; (to say) ⟶ ZH: 说 | EN: she said
+11 κύριε = Lord, (lord) ⟶ ZH: 主 | EN: Lord
+12 οὐ = not (no) ⟶ ZH: 不 | EN: not
+13 μέλει = is it concerning (to concern) ⟶ ZH: 在意 | EN: —
+14 σοι = to You (you) ⟶ ZH: 你 | EN: —
+15 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+16 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+17 ἀδελφή = sister ⟶ ZH: 妹妹 | EN: sister
+18 μου = of mine (I/we) ⟶ ZH: 我的 | EN: —
+19 μόνην = alone ⟶ ZH: 一个人 | EN: alone
+20 με = me (I/we) ⟶ ZH: 我 | EN: me
+21 κατέλιπεν = has left (to leave behind) ⟶ ZH: 留下 | EN: left
+22 διακονεῖν; = to serve? (to serve) ⟶ ZH: 服事 | EN: to serve
+23 εἰπὲ = do speak (to say) ⟶ ZH: 吩咐 | EN: —
+24 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: —
+25 αὐτῇ = to her (he/she/it/self) ⟶ ZH: 她 | EN: to her
+26 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+27 μοι = me (I/we) ⟶ ZH: 我 | EN: me
+28 συναντιλάβηται = she may help! (to help) ⟶ ZH: 帮助 | EN: may
+
+## 42:10:41
+JA: しかし主は答えて彼女に言った。「マルタ、マルタ、あなたは多くのことに思い煩い、心を乱している。
+1 Ἀποκριθεὶς = Answering (to answer) ⟶ ZH: 回答 | EN: answering
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+4 αὐτῇ = to her (he/she/it/self) ⟶ ZH: 她 | EN: to her
+5 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+6 κύριος· = Lord; (lord) ⟶ ZH: 主 | EN: —
+7 Μάρθα = Martha ⟶ ZH: 马大 | EN: Martha
+8 Μάρθα = Martha, (Martha) ⟶ ZH: 马大 | EN: Martha
+9 μεριμνᾷς = you are anxious (to worry) ⟶ ZH: 忧虑 | EN: you are anxious
+10 καὶ = and ⟶ ZH: — | EN: and
+11 θορυβάζῃ = troubled (to make commotion) ⟶ ZH: 烦扰 | EN: —
+12 περὶ = about ⟶ ZH: 为 | EN: about
+13 πολλά = many things, (much) ⟶ ZH: 许多 | EN: many things
+
+## 42:10:42
+JA: しかし必要なものは少ない、いや一つだけである。マリヤはその良いほうを選んだ。それは彼女から取り去られることはない。」
+1 ὀλίγων = few (little/few) ⟶ (직역에 없음: 짝 짓지 말 것)
+2 ἢ = or (or/than) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 ἑνὸς = one [thing] (one) ⟶ ZH: 一件 | EN: one thing
+4 δέ = however (but/and) ⟶ ZH: 但 | EN: —
+5 ἐστιν = is (to be) ⟶ ZH: 有 | EN: is
+6 χρεία· = necessary: (need) ⟶ ZH: 不可少的 | EN: —
+7 Μαριὰμ = Mary ⟶ ZH: 马利亚 | EN: Mary
+8 γὰρ = for ⟶ ZH: 因为 | EN: —
+9 τὴν = the (the/this/who) ⟶ ZH: 那 | EN: the
+10 ἀγαθὴν = good (good-doer) ⟶ ZH: 上好的 | EN: good
+11 μερίδα = portion (part) ⟶ ZH: 福分 | EN: —
+12 ἐξελέξατο = has chosen (to select) ⟶ ZH: 选择了 | EN: —
+13 ἥτις = which (who/which) ⟶ ZH: — | EN: —
+14 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+15 ἀφαιρεθήσεται = will be taken away from (to remove) ⟶ ZH: 夺去 | EN: taken
+16 ἀπ᾽ = from (away from) ⟶ (직역에 없음: 짝 짓지 말 것)
+17 αὐτῆς = her. (he/she/it/self) ⟶ ZH: 她 | EN: her
+
+## 42:11:1
+JA: さて彼がある所で祈っておられたが、祈り終えると、弟子の一人が彼に言った。「主よ、ヨハネも弟子たちに教えたように、私たちにも祈ることを教えてください。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐγένετο = it came to pass (to be) ⟶ ZH: — | EN: it came to pass
+3 ἐν = while (in/on/among) ⟶ ZH: — | EN: —
+4 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 εἶναι = being (to be) ⟶ ZH: — | EN: being
+6 αὐτὸν = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+7 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+8 τόπῳ = a place (place) ⟶ ZH: 地方 | EN: place
+9 τινὶ = certain (one) ⟶ ZH: 一个 | EN: certain
+10 προσευχόμενον = praying, (to pray) ⟶ ZH: 祷告 | EN: praying
+11 ὡς = when (which/how) ⟶ ZH: 时候 | EN: —
+12 ἐπαύσατο = He ceased, (to cease) ⟶ ZH: 停下来 | EN: ceased
+13 εἶπέν = said (to say) ⟶ ZH: 说 | EN: said
+14 τις = one ⟶ ZH: 一个 | EN: one
+15 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+16 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+17 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+18 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+19 αὐτόν· = Him; (he/she/it/self) ⟶ ZH: 他 | EN: Him
+20 κύριε = Lord, (lord) ⟶ ZH: 主 | EN: Lord
+21 δίδαξον = do teach (to teach) ⟶ ZH: 教导 | EN: teach
+22 ἡμᾶς = us (I/we) ⟶ ZH: 我们 | EN: us
+23 προσεύχεσθαι = to pray ⟶ ZH: 祷告 | EN: to pray
+24 καθὼς = even as (as/just as) ⟶ ZH: 像 | EN: —
+25 καὶ = also (and) ⟶ ZH: — | EN: also
+26 Ἰωάννης = John ⟶ ZH: 约翰 | EN: John
+27 ἐδίδαξεν = taught (to teach) ⟶ ZH: 教导 | EN: taught
+28 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+29 μαθητὰς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+30 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:11:2
+JA: そこで彼は彼らに言った。「祈るときには、こう言え。『父よ、あなたの名が聖とされますように。あなたの国が来ますように。
+1 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+4 ὅταν = When (when(-ever)) ⟶ ZH: 时候 | EN: When
+5 προσεύχησθε = you may pray, (to pray) ⟶ ZH: 祷告 | EN: you may pray
+6 λέγετε· = do say: (to speak) ⟶ ZH: 说 | EN: say
+7 πάτερ = Father ⟶ ZH: 父 | EN: Father
+8 ἡμῶν = of us (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 τοῖς = to the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 οὐρανοις = heavens (heaven) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ἁγιασθήτω = should be hallowed (to sanctify) ⟶ ZH: 尊为圣 | EN: hallowed
+14 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+15 ὄνομά = name ⟶ ZH: 名 | EN: Name
+16 σου· = of You; (you) ⟶ ZH: 你的 | EN: —
+17 ἐλθέτω = should come (to come/go) ⟶ ZH: 来临 | EN: come
+18 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+19 βασιλεία = kingdom ⟶ ZH: 国 | EN: kingdom
+20 σου = of You (you) ⟶ ZH: 你的 | EN: —
+21 γενηθήτω = should be [done] (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+22 τὸ = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+23 θέλημά = will (will/desire) ⟶ (직역에 없음: 짝 짓지 말 것)
+24 σου = of you (you) ⟶ (직역에 없음: 짝 짓지 말 것)
+25 ὡς = as (which/how) ⟶ (직역에 없음: 짝 짓지 말 것)
+26 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+27 οὐρανῳ = heaven ⟶ (직역에 없음: 짝 짓지 말 것)
+28 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+29 ἐπὶ = upon (upon/to/against) ⟶ (직역에 없음: 짝 짓지 말 것)
+30 τῆς = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+31 γῆς· = earth; (earth) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:11:3
+JA: 私たちの日ごとのパンを、毎日私たちに与えてください。
+1 τὸν = The (the/this/who) ⟶ ZH: — | EN: our appointed bread
+2 ἄρτον = bread ⟶ ZH: 饼 | EN: our appointed bread
+3 ἡμῶν = of us (I/we) ⟶ ZH: 我们 | EN: our appointed bread
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 ἐπιούσιον = daily ⟶ ZH: 日用 | EN: our appointed bread
+6 δίδου = do give (to give) ⟶ ZH: 赐给 | EN: be giving
+7 ἡμῖν = us (I/we) ⟶ ZH: 我们 | EN: us
+8 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 καθ᾽ = each (according to) ⟶ ZH: 天天 | EN: daily
+10 ἡμέραν· = day; (day) ⟶ ZH: 天天 | EN: daily
+
+## 42:11:4
+JA: 私たちの罪を赦してください。私たち自身も、私たちに負い目のある者をみな赦しますから。私たちを試みに遭わせないでください。』」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἄφες = do forgive (to release) ⟶ ZH: 赦免 | EN: forgive
+3 ἡμῖν = us (I/we) ⟶ ZH: — | EN: us
+4 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἁμαρτίας = sins (sin) ⟶ ZH: 罪 | EN: sins
+6 ἡμῶν· = of us; (I/we) ⟶ ZH: 我们的 | EN: —
+7 καὶ = also (and) ⟶ ZH: 也 | EN: also
+8 γὰρ = for ⟶ ZH: 因为 | EN: for
+9 αὐτοὶ = ourselves (he/she/it/self) ⟶ ZH: 我们 | EN: ourselves
+10 ἀφίομεν = we forgive (to release) ⟶ ZH: 赦免 | EN: forgive
+11 παντὶ = to everyone (all) ⟶ ZH: 凡 | EN: everyone
+12 ὀφείλοντι = indebted (to owe) ⟶ ZH: 亏欠 | EN: indebted
+13 ἡμῖν· = to us; (I/we) ⟶ ZH: 我们 | EN: to us
+14 καὶ = and ⟶ ZH: — | EN: and
+15 μὴ = may you not (not) ⟶ ZH: 不要 | EN: may You not
+16 εἰσενέγκῃς = lead (to bring in) ⟶ ZH: 领 | EN: —
+17 ἡμᾶς = us (I/we) ⟶ ZH: 我们 | EN: us
+18 εἰς = into (toward) ⟶ ZH: 进入 | EN: into
+19 πειρασμόν = temptation (temptation/testing) ⟶ ZH: 试探 | EN: temptation
+20 ἀλλὰ = but ⟶ (직역에 없음: 짝 짓지 말 것)
+21 ῥῦσαι = do deliver (to deliver) ⟶ (직역에 없음: 짝 짓지 말 것)
+22 ἡμᾶς = us (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+23 ἀπὸ = from (away from) ⟶ (직역에 없음: 짝 짓지 말 것)
+24 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+25 πονηροῦ = evil. (evil/bad) ⟶ (직역에 없음: 짝 짓지 말 것)

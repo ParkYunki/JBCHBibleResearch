@@ -1,0 +1,201 @@
+## 27:2:2
+JA: 王は、呪法師、魔術師、呪術師、カルデヤ人を呼んで、王にその夢を告げさせるよう命じた。彼らは来て王の前に立った。
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 吩咐 | EN: says
+2 הַמֶּלֶךְ = the king ⟶ ZH: 王 | EN: the king
+3 לִקְרֹא = to summon (to call) ⟶ ZH: 召 | EN: —
+4 לַחַרְטֻמִּים = <to> the soothsayer-priests (magician) ⟶ ZH: 术士 | EN: —
+5 וְלָאַשָּׁפִים = and <to> the conjurers (enchanter) ⟶ ZH: 用法术的 | EN: conjurers
+6 וְלַמְכַשְּׁפִים = and <to> the sorcerers (to practice sorcery) ⟶ ZH: 行邪术的 | EN: sorcerers
+7 וְלַכַּשְׂדִּים = and <to> the Chaldeans (Chaldea) ⟶ ZH: 迦勒底人 | EN: Chaldeans
+8 לְהַגִּיד = to tell ⟶ ZH: 告诉 | EN: —
+9 לַמֶּלֶךְ = to the king ⟶ ZH: 王 | EN: to the king
+10 חֲלֹמֹתָיו = dreams his (dream) ⟶ ZH: 王的梦 | EN: dreams
+11 וַיָּבֹאוּ = and they came (to come (in)) ⟶ ZH: 来 | EN: And they come
+12 וַיַּעַמְדוּ = and they stood (to stand) ⟶ ZH: 站 | EN: stand
+13 לִפְנֵי = <to> before (face) ⟶ ZH: 面前 | EN: before
+14 הַמֶּלֶךְ = the king ⟶ ZH: 王 | EN: the king
+
+## 27:2:3
+JA: 王は彼らに言った。「わたしは夢を見た。その夢を知ろうとして、わたしの霊は騒いでいる。」
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: says
+2 לָהֶם = to them (them) ⟶ ZH: 对他们 | EN: to them
+3 הַמֶּלֶךְ = the king (king) ⟶ ZH: 王 | EN: the king
+4 חֲלוֹם = a dream ⟶ ZH: 梦 | EN: a dream
+5 חָלָמְתִּי = I have dreamed (to dream) ⟶ ZH: 作了 | EN: I have dreamed
+6 וַתִּפָּעֶם = and it was troubled (to trouble) ⟶ ZH: 烦乱 | EN: —
+7 רוּחִי = spirit my (spirit) ⟶ ZH: 我的灵 | EN: spirit
+8 לָדַעַת = to know ⟶ ZH: 要知道 | EN: to know
+9 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+10 הַחֲלוֹם = the dream ⟶ ZH: 这梦 | EN: the dream
+
+## 27:2:4
+JA: カルデヤ人たちはアラム語で王に言った。「王よ、とこしえに生きられますように。しもべたちに夢をお話しください。わたしたちは解き明かしを申し上げます。」
+1 וַיְדַבְּרוּ = and they spoke (to speak) ⟶ ZH: 说 | EN: speak
+2 הַכַּשְׂדִּים = the Chaldeans (Chaldea) ⟶ ZH: 迦勒底人 | EN: the Chaldeans
+3 לַמֶּלֶךְ = to the king (king) ⟶ ZH: 对王 | EN: to the king
+4 אֲרָמִית = Aramaic ⟶ ZH: 亚兰语 | EN: Aramaic
+5 מַלְכָּא = king O (king) ⟶ ZH: 王 | EN: king
+6 לְעָלְמִין = for ever (perpetuity) ⟶ ZH: 万岁 | EN: —
+7 חֱיִי = live! (to live) ⟶ ZH: 万岁 | EN: live
+8 אֱמַר = tell! (to say) ⟶ ZH: 告诉 | EN: tell
+9 חֶלְמָא = dream the (dream) ⟶ ZH: 梦 | EN: dream
+10 לְעַבְדָךְ = to servant your (servant;_slave) ⟶ ZH: 仆人 | EN: servants
+11 וּפִשְׁרָא = and interpretation the (interpretation) ⟶ ZH: 讲解 | EN: interpretation
+12 נְחַוֵּא = we will declare (to show) ⟶ ZH: 讲解 | EN: —
+
+## 27:2:5
+JA: 王はカルデヤ人たちに答えて言った。「この言葉はわたしから出て確定している。もしあなたがたがその夢とその解き明かしをわたしに知らせないなら、あなたがたは手足を切り刻まれ、あなたがたの家はごみの山とされる。
+1 עָנֵה = [was] replying (to answer) ⟶ ZH: 回答 | EN: —
+2 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: king
+3 וְאָמַר = and [was] saying (to say) ⟶ ZH: 说 | EN: said
+4 לְכַשְׂדָּאֵי = to Chaldeans the (Chaldean) ⟶ ZH: 迦勒底人 | EN: Chaldeans
+5 מִלְּתָא = word the (word) ⟶ ZH: 事 | EN: —
+6 מִנִּי = from me (from) ⟶ ZH: 我 | EN: from me
+7 אַזְדָּא = [is] assured (gone) ⟶ ZH: 已决定 | EN: —
+8 הֵן = if (look!) ⟶ ZH: 若 | EN: if
+9 לָא = not ⟶ ZH: 不 | EN: not
+10 תְהוֹדְעוּנַּנִי = you will make known to me (to know) ⟶ ZH: 告诉我 | EN: made
+11 חֶלְמָא = dream the (dream) ⟶ ZH: 梦 | EN: dream
+12 וּפִשְׁרֵהּ = and interpretation its (interpretation) ⟶ ZH: 梦的讲解 | EN: interpretation
+13 הַדָּמִין = members (piece) ⟶ ZH: 被肢解 | EN: —
+14 תִּתְעַבְדוּן = you will be made (to make) ⟶ ZH: 被肢解 | EN: made
+15 וּבָתֵּיכוֹן = and houses your (house) ⟶ ZH: 房屋 | EN: houses
+16 נְוָלִי = a refuse-heap (dunghill) ⟶ ZH: 粪堆 | EN: —
+17 יִתְּשָׂמוּן = they will be made (to set) ⟶ ZH: 成为 | EN: —
+
+## 27:2:6
+JA: しかし、もし夢とその解き明かしを示すなら、あなたがたは贈り物と報酬と大いなる栄誉をわたしから受ける。だから、夢とその解き明かしをわたしに示せ。」
+1 וְהֵן = and if ⟶ ZH: 若 | EN: and if
+2 חֶלְמָא = dream the ⟶ ZH: 梦 | EN: dream
+3 וּפִשְׁרֵהּ = and interpretation its ⟶ ZH: 梦的讲解 | EN: interpretation
+4 תְּהַחֲוֹן = you will declare ⟶ ZH: 说明 | EN: —
+5 מַתְּנָן = gifts (gift) ⟶ ZH: 礼物 | EN: gifts
+6 וּנְבִזְבָּה = and a reward (reward) ⟶ ZH: 赏赐 | EN: —
+7 וִיקָר = and honor (honor) ⟶ ZH: 尊荣 | EN: —
+8 שַׂגִּיא = great (greatly) ⟶ ZH: 大 | EN: great
+9 תְּקַבְּלוּן = you will receive (to receive) ⟶ ZH: 得 | EN: receive
+10 מִן־ = from ⟶ ZH: 从 | EN: from
+11 קֳדָמָי = before me (before) ⟶ ZH: 我这里 | EN: before me
+12 לָהֵן = therefore ⟶ ZH: 所以 | EN: therefore
+13 חֶלְמָא = dream the ⟶ ZH: 梦 | EN: dream
+14 וּפִשְׁרֵהּ = and interpretation its ⟶ ZH: 梦的讲解 | EN: interpretation
+15 הַחֲוֹנִי = declare to me ⟶ ZH: 说明 | EN: —
+
+## 27:2:7
+JA: 彼らは再び答えて言った。「王がしもべたちに夢をお話しくださいますように。そうすれば解き明かしを申し上げます。」
+1 עֲנוֹ = they replied (to answer) ⟶ ZH: 回答 | EN: —
+2 תִנְיָנוּת = a second [time] (second time) ⟶ ZH: 第二次 | EN: a second time
+3 וְאָמְרִין = and [they were] saying ⟶ ZH: 说 | EN: saying
+4 מַלְכָּא = king O (king) ⟶ ZH: 王 | EN: king
+5 חֶלְמָא = dream the (dream) ⟶ ZH: 梦 | EN: dream
+6 יֵאמַר = let him tell ⟶ ZH: 告诉 | EN: tell
+7 לְעַבְדוֹהִי = to servants his (servant;_slave) ⟶ ZH: 他的仆人 | EN: servants
+8 וּפִשְׁרָה = and interpretation the (interpretation) ⟶ ZH: 讲解 | EN: interpretation
+9 נְהַחֲוֵה = we will declare (to show) ⟶ ZH: 讲解 | EN: —
+
+## 27:2:8
+JA: 王は答えて言った。「わたしは確かに知っている。あなたがたは時を稼ごうとしている。この言葉がわたしから出て確定しているのを見たからだ。
+1 עָנֵה = [was] replying (to answer) ⟶ ZH: 回答 | EN: —
+2 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: king
+3 וְאָמַר = and [was] saying (to say) ⟶ ZH: 说 | EN: said
+4 מִן־ = according to ⟶ ZH: — | EN: —
+5 יַצִּיב = certain ⟶ ZH: 确实 | EN: —
+6 יָדַע = [am] knowing (to know) ⟶ ZH: 知道 | EN: know
+7 אֲנָה = I (me) ⟶ ZH: 我 | EN: I
+8 דִּי = that ⟶ ZH: — | EN: that
+9 עִדָּנָא = <the> time (time) ⟶ ZH: 时间 | EN: time
+10 אַנְתּוּן = you ⟶ ZH: 你们 | EN: you
+11 זָבְנִין = [are] gaining (to buy) ⟶ ZH: 拖延 | EN: are gaining
+12 כָּל־ = as to (to) ⟶ ZH: — | EN: —
+13 קֳבֵל = because (before) ⟶ ZH: 因为 | EN: because
+14 דִּי = that ⟶ ZH: — | EN: that
+15 חֲזֵיתוֹן = you have seen (to see) ⟶ ZH: 看出 | EN: you have seen
+16 דִּי = that ⟶ ZH: — | EN: that
+17 אַזְדָּא = [is] assured (gone) ⟶ ZH: 已决定了 | EN: —
+18 מִנִּי = from me ⟶ ZH: 我 | EN: from me
+19 מִלְּתָא = word the (word) ⟶ ZH: 事 | EN: —
+
+## 27:2:9
+JA: もしあなたがたがわたしに夢を知らせないなら、あなたがたへの判決はただ一つである。あなたがたは、時が変わるまで、偽りと邪悪な言葉をわたしの前で語ろうと申し合わせたのだ。だから夢をわたしに言え。そうすれば、あなたがたがその解き明かしを示せることがわかる。」
+1 דִּי = that ⟶ ZH: — | EN: that
+2 הֵן־ = if ⟶ ZH: 若 | EN: if
+3 חֶלְמָא = dream the ⟶ ZH: 梦 | EN: dream
+4 לָא = not ⟶ ZH: 不 | EN: not
+5 תְהוֹדְעֻנַּנִי = you will make known to me ⟶ ZH: 告诉我 | EN: know
+6 חֲדָה־ = [is] one (one) ⟶ ZH: 一个 | EN: —
+7 הִיא = it (he;_she;_it) ⟶ ZH: — | EN: —
+8 דָתְכוֹן = decree your (law) ⟶ ZH: 判决 | EN: —
+9 וּמִלָּה = and a word (word) ⟶ ZH: 话 | EN: word
+10 כִדְבָה = a lie (false) ⟶ ZH: 谎言 | EN: —
+11 וּשְׁחִיתָה = and corrupt (to corrupt) ⟶ ZH: 和败坏 | EN: and corrupt
+12 הִזְדְּמִנְתּוּן = you have agreed together (to agree) ⟶ ZH: 同谋 | EN: —
+13 לְמֵאמַר = to say ⟶ ZH: 说 | EN: —
+14 קָדָמַי = before me (before) ⟶ ZH: 在我面前 | EN: before me
+15 עַד = until (till) ⟶ ZH: 等候 | EN: until
+16 דִּי = that ⟶ ZH: — | EN: that
+17 עִדָּנָא = time the (time) ⟶ ZH: 时势 | EN: time
+18 יִשְׁתַּנֵּא = it will be changed (to change) ⟶ ZH: 改变 | EN: changed
+19 לָהֵן = therefore ⟶ ZH: 所以 | EN: therefore
+20 חֶלְמָא = dream the ⟶ ZH: 梦 | EN: —
+21 אֱמַרוּ = tell! ⟶ ZH: 告诉 | EN: tell
+22 לִי = to me (me) ⟶ ZH: 我 | EN: to me
+23 וְאִנְדַּע = so I may know ⟶ ZH: 知道 | EN: know
+24 דִּי = that ⟶ ZH: — | EN: —
+25 פִשְׁרֵהּ = interpretation its (interpretation) ⟶ ZH: 梦的讲解 | EN: interpretation
+26 תְּהַחֲוֻנַּנִי = you will declare to me (to show) ⟶ ZH: 说明给我 | EN: —
+
+## 27:2:10
+JA: カルデヤ人たちは王の前に答えて言った。「地の上には王のその事を示すことのできる人はいません。どんな偉大で力ある王も、このような事をどの呪術者、魔術師、カルデヤ人にも尋ねたことはありません。
+1 עֲנוֹ = they replied (to answer) ⟶ ZH: 回答 | EN: —
+2 כַשְׂדָּאֵי = Chaldeans the ⟶ ZH: 迦勒底人 | EN: Chaldeans
+3 קֳדָם־ = before ⟶ ZH: 面前 | EN: before
+4 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+5 וְאָמְרִין = and [they were] saying (to say) ⟶ ZH: 说 | EN: saying
+6 לָא־ = not ⟶ ZH: 没有 | EN: not
+7 אִיתַי = there (there is) ⟶ ZH: 没有 | EN: There
+8 אֲנָשׁ = [is] a person (man) ⟶ ZH: 人 | EN: —
+9 עַל־ = on (since) ⟶ ZH: 上 | EN: on
+10 יַבֶּשְׁתָּא = earth the (earth) ⟶ ZH: 世 | EN: earth
+11 דִּי = who ⟶ ZH: — | EN: who
+12 מִלַּת = [the] matter of ⟶ ZH: 事 | EN: matter
+13 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+14 יוּכַל = he will be able (be able) ⟶ ZH: 能 | EN: able
+15 לְהַחֲוָיָה = to declare (to show) ⟶ ZH: 说明 | EN: —
+16 כָּל־ = as to (to) ⟶ ZH: — | EN: —
+17 קֳבֵל = because (before) ⟶ ZH: — | EN: —
+18 דִּי = that ⟶ ZH: — | EN: —
+19 כָּל־ = any ⟶ ZH: 任何 | EN: any
+20 מֶלֶךְ = king ⟶ ZH: 王 | EN: —
+21 רַב = great ⟶ ZH: 大 | EN: —
+22 וְשַׁלִּיט = and powerful (ruling) ⟶ ZH: 有权 | EN: —
+23 מִלָּה = a matter ⟶ ZH: 事 | EN: —
+24 כִדְנָה = like this (this) ⟶ ZH: 这样 | EN: this
+25 לָא = not ⟶ ZH: 没有 | EN: —
+26 שְׁאֵל = he has asked (to ask) ⟶ ZH: 问过 | EN: asked
+27 לְכָל־ = to any ⟶ ZH: 向 | EN: —
+28 חַרְטֹּם = magician ⟶ ZH: 术士 | EN: —
+29 וְאָשַׁף = and conjurer (enchanter) ⟶ ZH: 用法术的 | EN: —
+30 וְכַשְׂדָּי = and Chaldean ⟶ ZH: 迦勒底人 | EN: and Chaldean
+
+## 27:2:11
+JA: 王の尋ねられる事は難しく、肉なる者とともに住まない神々のほかには、王の前にそれを示すことのできる者はいません。」
+1 וּמִלְּתָא = and matter the (word) ⟶ ZH: 事 | EN: —
+2 דִי־ = which ⟶ ZH: 所 | EN: —
+3 מַלְכָּה = king the ⟶ ZH: 王 | EN: king
+4 שָׁאֵל = [is] asking (to ask) ⟶ ZH: 问 | EN: is asking
+5 יַקִּירָה = [is] difficult (honorable) ⟶ ZH: 甚难 | EN: —
+6 וְאָחֳרָן = and [is] another (another) ⟶ ZH: 别人 | EN: —
+7 לָא = not ⟶ ZH: 没有 | EN: not
+8 אִיתַי = there ⟶ ZH: 没有 | EN: there
+9 דִּי = who ⟶ ZH: — | EN: —
+10 יְחַוִּנַּהּ = he will declare it (to show) ⟶ ZH: 说明 | EN: —
+11 קֳדָם = before ⟶ ZH: 面前 | EN: before
+12 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+13 לָהֵן = except ⟶ ZH: 除了 | EN: except
+14 אֱלָהִין = gods (god) ⟶ ZH: 神明 | EN: gods
+15 דִּי = who ⟶ ZH: — | EN: —
+16 מְדָרְהוֹן = dwelling place their (dwelling) ⟶ ZH: 住 | EN: dwelling
+17 עִם־ = [is] with (with) ⟶ ZH: 与 | EN: —
+18 בִּשְׂרָא = <the> flesh (flesh) ⟶ ZH: 血肉 | EN: flesh
+19 לָא = not ⟶ ZH: 不 | EN: —
+20 אִיתוֹהִי = there it ⟶ ZH: — | EN: —

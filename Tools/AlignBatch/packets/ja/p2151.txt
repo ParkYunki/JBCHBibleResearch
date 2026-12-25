@@ -1,0 +1,154 @@
+## 26:40:23
+JA: 内庭には、北の門と東の門に向かい合って門があった。彼が門から門までを測ると百キュビトであった。
+1 וְשַׁעַר = and a gate ⟶ ZH: 门 | EN: gate
+2 לֶחָצֵר = to the courtyard (court) ⟶ ZH: 院 | EN: —
+3 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+4 נֶגֶד = [was] before (before) ⟶ ZH: 相对 | EN: —
+5 הַשַּׁעַר = the gate ⟶ ZH: 门 | EN: the gate
+6 לַצָּפוֹן = to the north (north) ⟶ ZH: 北 | EN: north
+7 וְלַקָּדִים = and to the east (east) ⟶ ZH: 东 | EN: east
+8 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: and he measures
+9 מִשַּׁעַר = from gate ⟶ ZH: 从门 | EN: from gate
+10 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: to
+11 שַׁעַר = gate ⟶ ZH: 门 | EN: —
+12 מֵאָה = a hundred (hundred) ⟶ ZH: 一百 | EN: hundred
+13 אַמָּה = cubit[s] (cubit) ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:24
+JA: 彼はわたしを南の方に導いた。見よ、南に面する門があった。彼がその柱と玄関を測ると、これらの寸法と同じであった。
+1 וַיּוֹלִכֵנִי = and he led me (to go) ⟶ ZH: 领 | EN: —
+2 דֶּרֶךְ = [the] direction of ⟶ ZH: 往 | EN: —
+3 הַדָּרוֹם = the south ⟶ ZH: 南 | EN: —
+4 וְהִנֵּה־ = and there! (behold) ⟶ ZH: 看哪 | EN: —
+5 שַׁעַר = a gate (gate) ⟶ ZH: 门 | EN: a gate
+6 דֶּרֶךְ = [the] direction of ⟶ ZH: 朝 | EN: —
+7 הַדָּרוֹם = the south ⟶ ZH: 南 | EN: —
+8 וּמָדַד = and he measured (to measure) ⟶ ZH: 量 | EN: measured
+9 אֵילָיו = pillars its (pillar) ⟶ ZH: 柱子 | EN: its
+10 וְאֵילַמָּיו = and porches its (arches) ⟶ ZH: 和廊子 | EN: its
+11 כַּמִּדּוֹת = according to the measurements (measure) ⟶ ZH: 尺寸 | EN: measurements
+12 הָאֵלֶּה = <the> these (these) ⟶ ZH: 这些 | EN: these
+
+## 26:40:25
+JA: それとその玄関には、周りにそれらの窓のような窓があった。長さは五十キュビト、幅は二十五キュビトであった。
+1 וְחַלּוֹנִים = and windows ⟶ ZH: 窗 | EN: and windows
+2 לוֹ = [belonged] to it (him) ⟶ ZH: 门 | EN: —
+3 וּלְאֵילַמָּיו = and to porches its (arches) ⟶ ZH: 和廊子 | EN: its
+4 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+5 סָבִיב = all around ⟶ ZH: — | EN: —
+6 כְּהַחֲלֹּנוֹת = like the windows ⟶ ZH: 窗 | EN: windows
+7 הָאֵלֶּה = <the> these (these) ⟶ ZH: 那些 | EN: these
+8 חֲמִשִּׁים = [was] fifty (fifty) ⟶ ZH: 五十 | EN: —
+9 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+10 אֹרֶךְ = [the] length (length) ⟶ ZH: 长 | EN: —
+11 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: —
+12 חָמֵשׁ = [was] five (five) ⟶ ZH: 二十五 | EN: —
+13 וְעֶשְׂרִים = and twenty (twenty) ⟶ ZH: 二十五 | EN: —
+14 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:26
+JA: その階段は七段で、その玄関は階段の前にあり、その柱にはこちら側に一つ、あちら側に一つ、なつめやしの模様があった。
+1 וּמַעֲלוֹת = and [was] steps (step) ⟶ ZH: 台阶 | EN: steps
+2 שִׁבְעָה = seven ⟶ ZH: 七 | EN: seven
+3 עֹלוֹתָיו = stairways its (ascent) ⟶ ZH: 上到 | EN: its
+4 וְאֵלַמָּיו = and porches its (arches) ⟶ ZH: 廊子 | EN: its
+5 לִפְנֵיהֶם = [were] <to> before them (face) ⟶ ZH: 前面 | EN: before
+6 וְתִמֹרִים = and palm trees (palm) ⟶ ZH: 棕树 | EN: —
+7 לוֹ = [belonged] to it (him) ⟶ ZH: 这门 | EN: —
+8 אֶחָד = one ⟶ ZH: 一 | EN: one
+9 מִפּוֹ = from here ⟶ ZH: 这边 | EN: —
+10 וְאֶחָד = and one ⟶ ZH: 一 | EN: and one
+11 מִפּוֹ = from here ⟶ ZH: 那边 | EN: —
+12 אֶל־ = to (to(wards)) ⟶ ZH: 上 | EN: —
+13 אֵילָיו = pillars its (pillar) ⟶ ZH: 柱 | EN: its
+
+## 26:40:27
+JA: 内庭には南に面する門があった。彼が南の方へ門から門までを測ると百キュビトであった。
+1 וְשַׁעַר = and a gate ⟶ ZH: 门 | EN: gate
+2 לֶחָצֵר = [belonged] to the courtyard (court) ⟶ ZH: 院 | EN: —
+3 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+4 דֶּרֶךְ = [the] direction of ⟶ ZH: 朝 | EN: —
+5 הַדָּרוֹם = the south ⟶ ZH: 南 | EN: —
+6 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: and he measures
+7 מִשַּׁעַר = from gate ⟶ ZH: 从这门 | EN: from gate
+8 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: to
+9 הַשַּׁעַר = the gate ⟶ ZH: 那门 | EN: gate
+10 דֶּרֶךְ = [the] direction of ⟶ ZH: 朝 | EN: —
+11 הַדָּרוֹם = the south ⟶ ZH: 南 | EN: —
+12 מֵאָה = a hundred (hundred) ⟶ ZH: 一百 | EN: hundred
+13 אַמּוֹת = cubits (cubit) ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:28
+JA: 彼はわたしを南の門から内庭に連れて行き、南の門を測ると、これらの寸法と同じであった。
+1 וַיְבִיאֵנִי = and he brought me (to come (in)) ⟶ ZH: 带 | EN: And he brings me
+2 אֶל־ = into (to(wards)) ⟶ ZH: 到 | EN: into
+3 חָצֵר = a courtyard (court) ⟶ ZH: 院 | EN: —
+4 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+5 בְּשַׁעַר = by [the] gate of ⟶ ZH: 门 | EN: gate
+6 הַדָּרוֹם = the south ⟶ ZH: 南 | EN: the south
+7 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: and he measures
+8 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+9 הַשַּׁעַר = the gate ⟶ ZH: 门 | EN: gate
+10 הַדָּרוֹם = the south ⟶ ZH: 南 | EN: the south
+11 כַּמִּדּוֹת = according to the measurements (measure) ⟶ ZH: 尺寸 | EN: measurements
+12 הָאֵלֶּה = <the> these (these) ⟶ ZH: 这些 | EN: these
+
+## 26:40:29
+JA: その控え室、柱、玄関はこれらの寸法と同じで、それとその玄関には周りに窓があった。長さは五十キュビト、幅は二十五キュビトであった。
+1 וְתָאָיו = and chambers its (chamber) ⟶ ZH: 卫房 | EN: chambers
+2 וְאֵילָיו = and pillars its (pillar) ⟶ ZH: 柱子 | EN: its
+3 וְאֵלַמָּיו = and porches its ⟶ ZH: 廊子 | EN: its
+4 כַּמִּדּוֹת = [were] according to the measurements (measure) ⟶ ZH: 尺寸 | EN: measurements
+5 הָאֵלֶּה = <the> these (these) ⟶ ZH: 这些 | EN: these
+6 וְחַלּוֹנוֹת = and windows (window) ⟶ ZH: 窗 | EN: and windows
+7 לוֹ = [belonged] to it (him) ⟶ ZH: 门 | EN: —
+8 וּלְאֵלַמָּיו = and to porches its ⟶ ZH: 廊子 | EN: its
+9 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+10 סָבִיב = all around ⟶ ZH: — | EN: —
+11 חֲמִשִּׁים = [was] fifty (fifty) ⟶ ZH: 五十 | EN: —
+12 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+13 אֹרֶךְ = [the] length (length) ⟶ ZH: 长 | EN: —
+14 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: —
+15 עֶשְׂרִים = [was] twenty (twenty) ⟶ ZH: 二十五 | EN: —
+16 וְחָמֵשׁ = and five (five) ⟶ ZH: 二十五 | EN: —
+17 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:30
+JA: 周りには玄関があり、長さ二十五キュビト、幅五キュビトであった。
+1 וְאֵלַמּוֹת = and porches (arches) ⟶ ZH: 廊子 | EN: arches
+2 סָבִיב = [were] all around ⟶ ZH: 四围 | EN: all around
+3 סָבִיב = all around ⟶ ZH: — | EN: all around
+4 אֹרֶךְ = [the] length (length) ⟶ ZH: 长 | EN: length
+5 חָמֵשׁ = [was] five ⟶ ZH: 二十五 | EN: twenty-five
+6 וְעֶשְׂרִים = and twenty (twenty) ⟶ ZH: 二十五 | EN: twenty-five
+7 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+8 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: breadth
+9 חָמֵשׁ = [was] five ⟶ ZH: 五 | EN: five
+10 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:31
+JA: その玄関は外庭に面し、その柱にはなつめやしの模様があり、その階段は八段であった。
+1 וְאֵלַמָּיו = and porches its (arches) ⟶ ZH: 廊子 | EN: its
+2 אֶל־ = [was] to ⟶ ZH: 朝着 | EN: —
+3 חָצֵר = a courtyard (court) ⟶ ZH: 院 | EN: —
+4 הַחִצוֹנָה = <the> outer (outer) ⟶ ZH: 外 | EN: outer
+5 וְתִמֹרִים = and palm trees (palm) ⟶ ZH: 棕树 | EN: —
+6 אֶל־ = [were] to ⟶ ZH: 上 | EN: —
+7 אֵילָיו = pillars its (pillar) ⟶ ZH: 柱 | EN: its
+8 וּמַעֲלוֹת = and [was] steps (step) ⟶ ZH: 台阶 | EN: steps
+9 שְׁמוֹנֶה = eight ⟶ ZH: 八 | EN: eight
+10 מַעֲלָיו = ascents its (ascent) ⟶ ZH: 上去 | EN: ascent
+
+## 26:40:32
+JA: 彼はわたしを東の方の内庭に連れて行き、門を測ると、これらの寸法と同じであった。
+1 וַיְבִיאֵנִי = and he brought me (to come (in)) ⟶ ZH: 带 | EN: And he brings me
+2 אֶל־ = into (to(wards)) ⟶ ZH: 到 | EN: into
+3 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院 | EN: —
+4 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+5 דֶּרֶךְ = [the] direction of (way) ⟶ ZH: 东面 | EN: —
+6 הַקָּדִים = the east (east) ⟶ ZH: 东面 | EN: —
+7 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: and he measures
+8 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+9 הַשַּׁעַר = the gate (gate) ⟶ ZH: 那门 | EN: the gate
+10 כַּמִּדּוֹת = according to the measurements (measure) ⟶ ZH: 尺寸 | EN: measurements
+11 הָאֵלֶּה = <the> these (these) ⟶ ZH: 这些 | EN: these

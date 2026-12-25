@@ -1,0 +1,187 @@
+## 41:4:27
+JA: 夜も昼も寝起きしているうちに、種は芽を出して伸びるが、どうしてそうなるのか、彼自身は知らない。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 καθεύδῃ = he may sleep (to sleep) ⟶ ZH: 睡觉 | EN: sleep
+3 καὶ = and ⟶ ZH: — | EN: and
+4 ἐγείρηται = he may be risen (to arise) ⟶ ZH: 起来 | EN: may
+5 νύκτα = night ⟶ ZH: 黑夜 | EN: night
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ἡμέραν = day, (day) ⟶ ZH: 白日 | EN: day
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+10 σπόρος = seed ⟶ ZH: 种子 | EN: seed
+11 βλαστᾷ = may sprout (to sprout) ⟶ ZH: 发芽 | EN: may
+12 καὶ = and ⟶ ZH: — | EN: and
+13 μηκύνηται = it may grow (to grow) ⟶ ZH: 长大 | EN: grows
+14 ὡς = how (which/how) ⟶ ZH: 怎么 | EN: how
+15 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+16 οἶδεν = knows (to perceive) ⟶ ZH: 知道 | EN: known
+17 αὐτός = he himself. (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 41:4:28
+JA: 地はひとりでに実を結ぶ。初めに苗、次に穂、次に穂の中に満ちた穀粒。
+1 αὐτομάτη = Of itself (by itself) ⟶ ZH: 自然 | EN: of itself
+2 γὰρ = for ⟶ (직역에 없음: 짝 짓지 말 것)
+3 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+4 γῆ = earth ⟶ ZH: 地 | EN: earth
+5 καρποφορεῖ = brings forth fruit — (to bear fruit) ⟶ ZH: 结出果实 | EN: fruit
+6 πρῶτον = first ⟶ ZH: 先 | EN: first
+7 χόρτον = a plant (grass) ⟶ ZH: 苗 | EN: —
+8 εἶτα = then ⟶ ZH: 后 | EN: —
+9 στάχυν = an ear (head of grain) ⟶ ZH: 穗 | EN: an ear
+10 εἶτα = then ⟶ ZH: 再后 | EN: —
+11 πλήρης = full ⟶ ZH: 满了 | EN: full
+12 σῖτον = grain ⟶ ZH: 子粒 | EN: grain
+13 ἐν = in (in/on/among) ⟶ ZH: 上 | EN: in
+14 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+15 στάχυϊ = ear. (head of grain) ⟶ ZH: 穗 | EN: ear
+
+## 41:4:29
+JA: しかし実が熟すと、すぐに鎌を入れる。収穫の時が来たからである。」
+1 ὅταν = When (when(-ever)) ⟶ ZH: — | EN: —
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 παραδοῖ = it may produce (to deliver) ⟶ ZH: 熟了 | EN: may
+4 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+5 καρπός = fruit, (fruit) ⟶ ZH: 果实 | EN: fruit
+6 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+7 ἀποστέλλει = he sends (to send) ⟶ ZH: 割 | EN: he sends
+8 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+9 δρέπανον = sickle ⟶ ZH: 镰刀 | EN: sickle
+10 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+11 παρέστηκεν = has come (to stand by) ⟶ ZH: 到了 | EN: has come
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 θερισμός = harvest. (harvest) ⟶ ZH: 收割 | EN: harvest
+
+## 41:4:30
+JA: そして彼は言っていた。「神の国を何にたとえようか。またどんな譬えでそれを示そうか。
+1 Καὶ = And ⟶ ZH: 又 | EN: And
+2 ἔλεγεν· = He was saying; (to speak) ⟶ ZH: 说 | EN: said
+3 πῶς = how (how?!) ⟶ ZH: 怎样 | EN: —
+4 ὁμοιώσωμεν = shall we liken (to liken) ⟶ ZH: 比喻 | EN: liken
+5 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+6 βασιλείαν = kingdom ⟶ ZH: 国 | EN: Kingdom
+7 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 θεοῦ = of God (God) ⟶ ZH: 上帝 | EN: of God
+9 ἢ = Or (or/than) ⟶ ZH: 或者 | EN: or
+10 ἐν = in (in/on/among) ⟶ ZH: 用 | EN: in
+11 τίνι = which (which?) ⟶ ZH: 什么 | EN: —
+12 αὐτὴν = it (he/she/it/self) ⟶ ZH: 它 | EN: it
+13 παραβολῇ = parable ⟶ ZH: 比喻 | EN: —
+14 θῶμεν; = let us present (to place) ⟶ ZH: 表明 | EN: —
+
+## 41:4:31
+JA: からし種のようである。それは地にまかれるときには、地上のどの種よりも小さいが、
+1 ὡς = As (which/how) ⟶ ZH: 好像 | EN: As
+2 κόκκῳ = a grain (seed) ⟶ ZH: 种 | EN: a grain
+3 σινάπεως = of mustard (mustard) ⟶ ZH: 芥菜 | EN: of mustard
+4 ὃς = which ⟶ ZH: — | EN: which
+5 ὅταν = when (when(-ever)) ⟶ ZH: 时候 | EN: —
+6 σπαρῇ = it may be sown (to sow) ⟶ ZH: 种 | EN: it may be sown
+7 ἐπὶ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+8 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+9 γῆς = earth, (earth) ⟶ ZH: 地 | EN: earth
+10 μικρότερον = smaller than (small) ⟶ ZH: 小 | EN: than
+11 ὂν = is (to be) ⟶ ZH: — | EN: is
+12 πάντων = all ⟶ ZH: 一切 | EN: —
+13 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+14 σπερμάτων = seeds (seed) ⟶ ZH: 种子 | EN: seeds
+15 τῶν = which [are] (the/this/who) ⟶ ZH: — | EN: —
+16 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+17 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+18 γῆς = earth. (earth) ⟶ ZH: 地 | EN: earth
+
+## 41:4:32
+JA: まかれると伸びて、どの野菜よりも大きくなり、大きな枝を張って、空の鳥がその陰に宿ることができるほどになる。」
+1 καὶ = and ⟶ ZH: 但 | EN: and
+2 ὅταν = when (when(-ever)) ⟶ ZH: 以后 | EN: —
+3 σπαρῇ = it may be sown, (to sow) ⟶ ZH: 种 | EN: it may be sown
+4 ἀναβαίνει = it grows up (to ascend) ⟶ ZH: 长起来 | EN: up
+5 καὶ = and ⟶ ZH: 就 | EN: and
+6 γίνεται = becomes (to be) ⟶ ZH: — | EN: becomes
+7 μεῖζον = greater (great) ⟶ ZH: 大 | EN: greater
+8 πάντων = than all (all) ⟶ ZH: 一切 | EN: than
+9 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+10 λαχάνων = garden plants (plant) ⟶ ZH: 菜 | EN: —
+11 καὶ = and ⟶ ZH: 又 | EN: and
+12 ποιεῖ = it produces (to do/make) ⟶ ZH: 长出 | EN: —
+13 κλάδους = branches (branch) ⟶ ZH: 枝子 | EN: branches
+14 μεγάλους = great ⟶ ZH: 大 | EN: great
+15 ὥστε = so that (so) ⟶ ZH: 以致 | EN: so that
+16 δύνασθαι = to be able (be able) ⟶ ZH: 可以 | EN: able
+17 ὑπὸ = under (by/under) ⟶ ZH: 下 | EN: under
+18 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+19 σκιὰν = shadow ⟶ ZH: 荫 | EN: —
+20 αὐτοῦ = of it (he/she/it/self) ⟶ ZH: 它 | EN: —
+21 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+22 πετεινὰ = birds (bird) ⟶ ZH: 飞鸟 | EN: birds
+23 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+24 οὐρανοῦ = air (heaven) ⟶ ZH: 天空 | EN: —
+25 κατασκηνοῦν = to perch. (to dwell) ⟶ ZH: 栖息 | EN: —
+
+## 41:4:33
+JA: そして彼は、このような多くの譬えで、人々が聞くことのできる力に応じて御言葉を語っていた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 τοιαύταις = with such (such as this) ⟶ ZH: 这样 | EN: such
+3 παραβολαῖς = parables (parable) ⟶ ZH: 比喻 | EN: —
+4 πολλαῖς = many (much) ⟶ ZH: 许多 | EN: many
+5 ἐλάλει = He was speaking (to speak) ⟶ ZH: 讲 | EN: He was speaking
+6 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+7 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+8 λόγον = word ⟶ ZH: 道 | EN: word
+9 καθὼς = even as (as/just as) ⟶ ZH: 照 | EN: —
+10 ἠδύναντο = they were able (be able) ⟶ ZH: 能 | EN: they were able
+11 ἀκούειν = to hear. (to hear) ⟶ ZH: 听 | EN: to hear
+
+## 41:4:34
+JA: そして譬えによらないでは彼らに語らなかった。しかし自分の弟子たちには、ひそかにすべてを解き明かしていた。
+1 χωρὶς = Without ⟶ ZH: 不用 | EN: without an allegory
+2 δὲ = then (but/and) ⟶ ZH: — | EN: and
+3 παραβολῆς = parables (parable) ⟶ ZH: 比喻 | EN: without an allegory
+4 οὐκ = not (no) ⟶ ZH: 不 | EN: He was not speaking
+5 ἐλάλει = was He speaking (to speak) ⟶ ZH: 讲 | EN: He was not speaking
+6 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+7 κατ᾽ = in (according to) ⟶ ZH: 私下 | EN: by themselves
+8 ἰδίαν = private (one's own/private) ⟶ ZH: 私下 | EN: by themselves
+9 δὲ = however (but/and) ⟶ ZH: 只是 | EN: and
+10 τοῖς = <the> (the/this/who) ⟶ ZH: — | EN: to His disciples
+11 ἰδίοις = to [His] own (one's own/private) ⟶ ZH: 自己 | EN: to His disciples
+12 μαθηταῖς = disciples (disciple) ⟶ ZH: 门徒 | EN: to His disciples
+13 ἐπέλυεν = He was explaining (to explain) ⟶ ZH: 解释 | EN: He was expounding
+14 πάντα = all things. (all) ⟶ ZH: 一切 | EN: all
+
+## 41:4:35
+JA: そしてその日、夕方になると、彼は彼らに言う。「向こう岸へ渡ろう。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 λέγει = He says (to speak) ⟶ ZH: 说 | EN: He says
+3 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+4 ἐν = on (in/on/among) ⟶ ZH: — | EN: on
+5 ἐκείνῃ = that [very] (that) ⟶ ZH: 那 | EN: —
+6 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 ἡμέρᾳ = day ⟶ ZH: 天 | EN: day
+8 ὀψίας = evening ⟶ ZH: 傍晚 | EN: evening
+9 γενομένης· = having come; (to be) ⟶ ZH: — | EN: having come
+10 διέλθωμεν = let us pass over (to pass through) ⟶ ZH: 渡 | EN: over
+11 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+12 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+13 πέραν = other side. (other side) ⟶ ZH: 对岸 | EN: other side
+
+## 41:4:36
+JA: そして彼らは群衆を後に残して、舟にいるままの彼を連れて行く。またほかの舟も彼とともにいた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἀφέντες = having dismissed (to release) ⟶ ZH: 离开 | EN: having
+3 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+4 ὄχλον = crowd ⟶ ZH: 群众 | EN: —
+5 παραλαμβάνουσιν = they take with [them] (to take) ⟶ ZH: 带去 | EN: take
+6 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+7 ὡς = since (which/how) ⟶ ZH: 照 | EN: —
+8 ἦν = He was (to be) ⟶ ZH: — | EN: He was
+9 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+10 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+11 πλοίῳ = boat, (boat) ⟶ ZH: 船 | EN: boat
+12 καὶ = also (and) ⟶ ZH: 也 | EN: also
+13 ἄλλα = other (another) ⟶ ZH: 别的 | EN: other
+14 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 πλοῖα = boats (boat) ⟶ ZH: 船 | EN: boats
+16 ἦν = were (to be) ⟶ ZH: 有 | EN: were
+17 μετ᾽ = with (with/after) ⟶ ZH: — | EN: with
+18 αὐτοῦ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him

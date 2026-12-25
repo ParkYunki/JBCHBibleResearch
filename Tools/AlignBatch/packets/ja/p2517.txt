@@ -1,0 +1,218 @@
+## 42:6:14
+JA: すなわち、彼がペテロと名づけたシモンとその兄弟アンデレ、ヤコブとヨハネ、ピリポとバルトロマイ、
+1 Σίμωνα = Simon ⟶ ZH: 西门 | EN: Simon
+2 ὃν = whom (which) ⟶ ZH: 他 | EN: whom
+3 καὶ = also (and) ⟶ ZH: 又 | EN: also
+4 ὠνόμασεν = He named (to name) ⟶ ZH: 起名 | EN: named
+5 Πέτρον = Peter ⟶ ZH: 彼得 | EN: Peter
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 Ἀνδρέαν = Andrew ⟶ ZH: 安得烈 | EN: Andrew
+8 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+9 ἀδελφὸν = brother ⟶ ZH: 兄弟 | EN: brother
+10 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+11 καὶ = and ⟶ ZH: — | EN: and
+12 Ἰάκωβον = James ⟶ ZH: 雅各 | EN: James
+13 καὶ = and ⟶ ZH: 和 | EN: and
+14 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+15 καὶ = and ⟶ ZH: — | EN: —
+16 Φίλιππον = Philip ⟶ ZH: 腓力 | EN: Philip
+17 καὶ = and ⟶ ZH: 和 | EN: —
+18 Βαρθολομαῖον = Bartholomew ⟶ ZH: 巴多罗买 | EN: Bartholomew
+
+## 42:6:15
+JA: マタイとトマス、アルパヨの子ヤコブと熱心党と呼ばれるシモン、
+1 καὶ = and ⟶ ZH: — | EN: and
+2 Μαθθαῖον = Matthew ⟶ ZH: 马太 | EN: Matthew
+3 καὶ = and ⟶ ZH: 和 | EN: and
+4 Θωμᾶν = Thomas ⟶ ZH: 多马 | EN: Thomas
+5 καὶ = and ⟶ ZH: — | EN: —
+6 Ἰάκωβον = James ⟶ ZH: 雅各 | EN: James
+7 τὸν = <the [son]> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 Ἁλφαίου = of Alphaeus (Alphaeus) ⟶ ZH: 亚勒腓的 | EN: of Alphaeus
+10 καὶ = and ⟶ ZH: 和 | EN: —
+11 Σίμωνα = Simon ⟶ ZH: 西门 | EN: Simon
+12 τὸν = the [one] (the/this/who) ⟶ ZH: — | EN: —
+13 καλούμενον = being called (to call) ⟶ ZH: 称为 | EN: called
+14 ζηλωτὴν = Zealot ⟶ ZH: 奋锐党 | EN: Zealot
+
+## 42:6:16
+JA: ヤコブの子ユダと、裏切る者となったイスカリオテのユダである。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 Ἰούδαν = Judas [son] (Judah/Judas/Jude) ⟶ ZH: 犹大 | EN: Judas
+3 Ἰακώβου = of James (James) ⟶ ZH: 雅各的 | EN: of James
+4 καὶ = and ⟶ ZH: 和 | EN: —
+5 Ἰούδαν = Judas (Judah/Judas/Jude) ⟶ ZH: 犹大 | EN: Judas
+6 Ἰσκαριὼθ = Iscariot ⟶ ZH: 加略人 | EN: Iscariot
+7 ὃς = who (which) ⟶ ZH: 就是 | EN: who
+8 καὶ = also (and) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 ἐγένετο = became (to be) ⟶ ZH: 成了 | EN: became
+10 προδότης = [the] betrayer. (traitor) ⟶ ZH: 出卖者 | EN: betrayer
+
+## 42:6:17
+JA: そして彼は彼らと共に下って行き、平らな所に立った。そして大勢の弟子たちの群れと、ユダヤ全土、エルサレム、ツロとシドンの海岸地方からの大勢の民がいた。
+1 καὶ = And
+2 καταβὰς = having descended (to come/go down)
+3 μετ᾽ = with (with/after)
+4 αὐτῶν = them (he/she/it/self)
+5 ἔστη = He stood (to stand)
+6 ἐπὶ = on (upon/to/against)
+7 τόπου = a place (place)
+8 πεδινοῦ = level. (level)
+9 καὶ = and
+10 ὄχλος = a crowd (crowd)
+11 πολὺς = large (much)
+12 μαθητῶν = of disciples (disciple)
+13 αὐτοῦ = of Him (he/she/it/self)
+14 καὶ = and
+15 πλῆθος = a multitude (multitude)
+16 πολὺ = great (much)
+17 τοῦ = of the (the/this/who)
+18 λαοῦ = people (a people)
+19 ἀπὸ = from (away from)
+20 πάσης = all
+21 τῆς = <the> (the/this/who)
+22 Ἰουδαίας = Judea
+23 καὶ = and
+24 Ἰερουσαλὴμ = Jerusalem
+25 καὶ = and
+26 τῆς = the (the/this/who)
+27 παραλίου = sea coast (seaside)
+28 Τύρου = of Tyre (Tyre)
+29 καὶ = and
+30 Σιδῶνος = Sidon
+31 οἳ = who (which)
+32 ἦλθον = came (to come/go)
+33 ἀκοῦσαι = to hear
+34 αὐτοῦ = Him (he/she/it/self)
+35 καὶ = and
+36 ἰαθῆναι = to be healed (to heal)
+37 ἀπὸ = of (away from)
+38 τῶν = the (the/this/who)
+39 νόσων = diseases (illness)
+40 αὐτῶν = of them. (he/she/it/self)
+
+## 42:6:18
+JA: 彼らは彼の教えを聞き、病気をいやしてもらうために来た。そして汚れた霊に悩まされていた者たちもいやされた。
+1 καὶ = [18] And (and) ⟶ ZH: — | EN: —
+2 οἱ = those (the/this/who) ⟶ ZH: 那些 | EN: those
+3 ἐνοχλούμενοι = being troubled (to trouble) ⟶ ZH: 缠磨 | EN: —
+4 ἀπὸ = with (away from) ⟶ ZH: 被 | EN: —
+5 πνευμάτων = spirits (spirit/breath) ⟶ ZH: 灵 | EN: spirits
+6 ἀκαθάρτων = unclean ⟶ ZH: 污秽 | EN: unclean
+7 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+8 ἐθεραπεύοντο = were healed. (to serve/heal) ⟶ ZH: 得了医治 | EN: were healed
+
+## 42:6:19
+JA: そして群衆は皆、彼に触ろうとしていた。力が彼から出て、すべての人をいやしていたからである。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 πᾶς = all ⟶ ZH: 全 | EN: all
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ὄχλος = multitude (crowd) ⟶ ZH: 群众 | EN: multitude
+5 ἐζήτουν = were seeking (to seek) ⟶ ZH: 想要 | EN: were seeking
+6 ἅπτεσθαι = to touch (to kindle) ⟶ ZH: 摸 | EN: to touch
+7 αὐτοῦ = Him, (he/she/it/self) ⟶ ZH: 他 | EN: Him
+8 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+9 δύναμις = power ⟶ ZH: 能力 | EN: power
+10 παρ᾽ = from (from with) ⟶ ZH: 从 | EN: from
+11 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+12 ἐξήρχετο = was going out (to go out) ⟶ ZH: 发出来 | EN: going
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἰᾶτο = was healing (to heal) ⟶ ZH: 医好了 | EN: was healing
+15 πάντας = all. (all) ⟶ ZH: 众人 | EN: all
+
+## 42:6:20
+JA: そして彼は目を上げて弟子たちを見て言っていた。「幸いだ、貧しい者たち。神の国はあなたがたのものだからである。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+3 ἐπάρας = having lifted up (to lift up) ⟶ ZH: 举 | EN: having lifted up
+4 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+5 ὀφθαλμοὺς = gaze (eye) ⟶ ZH: 目 | EN: —
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: — | EN: —
+7 εἰς = upon (toward) ⟶ ZH: 看着 | EN: —
+8 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+9 μαθητὰς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+10 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+11 ἔλεγεν· = was saying: (to speak) ⟶ ZH: 说 | EN: said
+12 μακάριοι = Blessed [are] (blessed) ⟶ ZH: 有福了 | EN: Blessed
+13 οἱ = the (the/this/who) ⟶ ZH: 的人 | EN: —
+14 πτωχοί = poor, (poor) ⟶ ZH: 贫穷 | EN: —
+15 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+16 ὑμετέρα = yours (your) ⟶ ZH: 你们的 | EN: yours
+17 ἐστὶν = is (to be) ⟶ ZH: 是 | EN: is
+18 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+19 βασιλεία = kingdom ⟶ ZH: 国 | EN: Kingdom
+20 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+21 θεοῦ = of God. (God) ⟶ ZH: 上帝的 | EN: of God
+
+## 42:6:21
+JA: 幸いだ、今飢えている者たち。あなたがたは満たされるからである。幸いだ、今泣いている者たち。あなたがたは笑うようになるからである。
+1 Μακάριοι = Blessed [are] (blessed) ⟶ ZH: 有福了 | EN: Blessed
+2 οἱ = those (the/this/who) ⟶ ZH: 的人 | EN: those
+3 πεινῶντες = hungering (to hunger) ⟶ ZH: 饥饿 | EN: hungering
+4 νῦν = now, (now) ⟶ ZH: 现在 | EN: —
+5 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+6 χορτασθήσεσθε = you will be filled. (to feed) ⟶ ZH: 将要饱足 | EN: you will be filled
+7 Μακάριοι = Blessed [are] (blessed) ⟶ ZH: 有福了 | EN: Blessed
+8 οἱ = those (the/this/who) ⟶ ZH: 的人 | EN: those
+9 κλαίοντες = weeping (to weep) ⟶ ZH: 哀哭 | EN: weeping
+10 νῦν = now, (now) ⟶ ZH: 现在 | EN: —
+11 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+12 γελάσετε = you will laugh. (to laugh) ⟶ ZH: 将要喜笑 | EN: you will laugh
+
+## 42:6:22
+JA: 人々があなたがたを憎み、人の子のゆえにあなたがたを除け者にし、ののしり、あなたがたの名を悪いものとして捨てるとき、あなたがたは幸いである。
+1 Μακάριοί = Blessed ⟶ ZH: 有福了 | EN: Blessed
+2 ἐστε = are you (to be) ⟶ ZH: — | EN: are you
+3 ὅταν = when (when(-ever)) ⟶ ZH: — | EN: when
+4 μισήσωσιν = may hate (to hate) ⟶ ZH: 恨恶 | EN: hate
+5 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+6 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 ἄνθρωποι = men (a human) ⟶ ZH: 人 | EN: men
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ὅταν = when (when(-ever)) ⟶ ZH: — | EN: when
+10 ἀφορίσωσιν = they may exclude (to separate) ⟶ ZH: 排斥 | EN: —
+11 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ὀνειδίσωσιν = they may insult [you] (to revile) ⟶ ZH: 辱骂 | EN: —
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἐκβάλωσιν = they may cast out (to expel) ⟶ ZH: 弃掉 | EN: cast
+16 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+17 ὄνομα = name ⟶ ZH: 名 | EN: name
+18 ὑμῶν = of you (you) ⟶ ZH: 你们的 | EN: —
+19 ὡς = as (which/how) ⟶ ZH: 当作 | EN: as
+20 πονηρὸν = evil (evil/bad) ⟶ ZH: 恶 | EN: evil
+21 ἕνεκα = on account of (because of) ⟶ ZH: 缘故 | EN: —
+22 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+23 υἱοῦ = Son ⟶ ZH: 人子的 | EN: Son
+24 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+25 ἀνθρώπου = of Man. (a human) ⟶ ZH: 人子的 | EN: —
+
+## 42:6:23
+JA: その日には喜び、躍り上がれ。見よ、天においてあなたがたの報いは大きいからである。彼らの父祖たちも預言者たちに同じようにしていたのである。
+1 χάρητε = do rejoice (to rejoice) ⟶ ZH: 欢喜 | EN: rejoice
+2 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+3 ἐκείνῃ = that [very] (that) ⟶ ZH: 那 | EN: —
+4 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 ἡμέρᾳ = day ⟶ ZH: 日 | EN: day
+6 καὶ = and ⟶ ZH: — | EN: and
+7 σκιρτήσατε· = do leap for joy; (to leap) ⟶ ZH: 跳跃 | EN: leap
+8 ἰδοὺ = behold (look!) ⟶ ZH: 看哪 | EN: behold
+9 γὰρ = for ⟶ ZH: 因为 | EN: for
+10 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+11 μισθὸς = reward (wage) ⟶ ZH: 赏赐 | EN: reward
+12 ὑμῶν = of you (you) ⟶ ZH: 你们 | EN: —
+13 πολὺς = [is] great (much) ⟶ ZH: 大 | EN: great
+14 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+15 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 οὐρανῷ = heaven. (heaven) ⟶ ZH: 天 | EN: Heaven
+17 κατὰ = According to ⟶ ZH: 这样 | EN: according to
+18 τὰ = the [things] (the/this/who) ⟶ ZH: 这样 | EN: things
+19 αὐτὰ = of them (he/she/it/self) ⟶ ZH: 这样 | EN: —
+20 γὰρ = for ⟶ ZH: 因为 | EN: for
+21 ἐποίουν = were treating (to do/make) ⟶ ZH: 待 | EN: —
+22 τοῖς = the (the/this/who) ⟶ ZH: — | EN: —
+23 προφήταις = prophets (prophet) ⟶ ZH: 先知 | EN: prophets
+24 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+25 πατέρες = fathers (father) ⟶ ZH: 祖宗 | EN: fathers
+26 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们的 | EN: —

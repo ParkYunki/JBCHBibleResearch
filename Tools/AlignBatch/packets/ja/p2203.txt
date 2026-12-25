@@ -1,0 +1,203 @@
+## 27:10:5
+JA: わたしが目を上げて見ると、見よ、一人の人が亜麻布の衣を着て、腰にウバズの金の帯を締めていた。
+1 וָאֶשָּׂא = and I lifted up (to lift) ⟶ ZH: 举 | EN: and I lift up
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 עֵינַי = eyes my (eye) ⟶ ZH: 目 | EN: eyes
+4 וָאֵרֶא = and I saw (to see) ⟶ ZH: 观看 | EN: —
+5 וְהִנֵּה = and there! (behold) ⟶ ZH: 看哪 | EN: —
+6 אִישׁ־ = a man (man) ⟶ ZH: 人 | EN: —
+7 אֶחָד = one ⟶ ZH: 一个 | EN: one
+8 לָבוּשׁ = clothed (to clothe) ⟶ ZH: 身穿 | EN: clothed
+9 בַּדִּים = linen<s> (linen) ⟶ ZH: 细麻衣 | EN: —
+10 וּמָתְנָיו = and loins his (loin) ⟶ ZH: 腰 | EN: loins
+11 חֲגֻרִים = [were] girded (to gird) ⟶ ZH: 束 | EN: —
+12 בְּכֶתֶם = with [the] gold of (gold) ⟶ ZH: 纯金 | EN: gold
+13 אוּפָז = Uphaz ⟶ ZH: 乌法 | EN: Uphaz
+
+## 27:10:6
+JA: その体は黄玉のようで、その顔は稲妻のよう、その目は燃えるたいまつのよう、その腕と足は磨いた青銅のよう、その言葉の声は群衆の声のようであった。
+1 וּגְוִיָּתוֹ = and body his (body) ⟶ ZH: 身体 | EN: body
+2 כְתַרְשִׁישׁ = [was] like topaz (jasper) ⟶ ZH: 如黄玉 | EN: —
+3 וּפָנָיו = and face his (face) ⟶ ZH: 面貌 | EN: face
+4 כְּמַרְאֵה = [was] like [the] appearance of (appearance) ⟶ ZH: 如 | EN: appearance
+5 בָרָק = lightning ⟶ ZH: 闪电 | EN: lightning
+6 וְעֵינָיו = and eyes his ⟶ ZH: 眼目 | EN: eyes
+7 כְּלַפִּידֵי = [were] like torches of (torch) ⟶ ZH: 如火把 | EN: —
+8 אֵשׁ = fire ⟶ ZH: 如火把 | EN: fire
+9 וּזְרֹעֹתָיו = and arms his (arm) ⟶ ZH: 手臂 | EN: arms
+10 וּמַרְגְּלֹתָיו = and feet his (feet) ⟶ ZH: 脚 | EN: feet
+11 כְּעֵין = [were] like [the] appearance of ⟶ ZH: 如 | EN: —
+12 נְחֹשֶׁת = bronze ⟶ ZH: 铜 | EN: bronze
+13 קָלָל = burnished ⟶ ZH: 磨亮 | EN: —
+14 וְקוֹל = and [the] sound of ⟶ ZH: 声音 | EN: —
+15 דְּבָרָיו = words his (word) ⟶ ZH: 说话 | EN: words
+16 כְּקוֹל = [was] like [the] sound of ⟶ ZH: 如 | EN: —
+17 הָמוֹן = a multitude (crowd) ⟶ ZH: 群众 | EN: a multitude
+
+## 27:10:7
+JA: わたしダニエルだけがその幻を見た。わたしとともにいた人々はその幻を見なかったが、大きな恐れが彼らに臨み、彼らは逃げて身を隠した。
+1 וְרָאִיתִי = and I saw ⟶ ZH: 看见 | EN: seen
+2 אֲנִי = I ⟶ ZH: 我 | EN: I
+3 דָנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+4 לְבַדִּי = to alone me (alone) ⟶ ZH: 一人 | EN: —
+5 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+6 הַמַּרְאָה = the vision ⟶ ZH: 这异象 | EN: the vision
+7 וְהָאֲנָשִׁים = and the men (human) ⟶ ZH: 人 | EN: and the men
+8 אֲשֶׁר = who (which) ⟶ ZH: — | EN: who
+9 הָיוּ = they were (to be) ⟶ ZH: — | EN: —
+10 עִמִּי = with me (with) ⟶ ZH: 同着我 | EN: with me
+11 לֹא = not ⟶ ZH: 没有 | EN: not
+12 רָאוּ = they saw ⟶ ZH: 看见 | EN: seen
+13 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+14 הַמַּרְאָה = the vision ⟶ ZH: 这异象 | EN: the vision
+15 אֲבָל = but (truly) ⟶ ZH: 却 | EN: but
+16 חֲרָדָה = terror (trembling) ⟶ ZH: 战兢 | EN: —
+17 גְדֹלָה = great ⟶ ZH: 大 | EN: great
+18 נָפְלָה = it fell (to fall) ⟶ ZH: 落 | EN: —
+19 עֲלֵיהֶם = on them (upon) ⟶ ZH: 在他们身上 | EN: on them
+20 וַיִּבְרְחוּ = and they fled (to flee) ⟶ ZH: 逃跑 | EN: —
+21 בְּהֵחָבֵא = in hiding themselves (to hide) ⟶ ZH: 躲藏 | EN: —
+
+## 27:10:8
+JA: わたしは一人残されて、この大いなる幻を見た。わたしには力が残らず、わたしの輝きは衰えに変わり、力を保つことができなかった。
+1 וַאֲנִי = and I (I) ⟶ ZH: 我 | EN: and I
+2 נִשְׁאַרְתִּי = I was left behind ⟶ ZH: 只剩下 | EN: left
+3 לְבַדִּי = to alone me (alone) ⟶ ZH: 一人 | EN: by myself
+4 וָאֶרְאֶה = and I saw (to see) ⟶ ZH: 见了 | EN: I see
+5 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+6 הַמַּרְאָה = the vision (vision) ⟶ ZH: 异象 | EN: this great vision
+7 הַגְּדֹלָה = <the> great (great) ⟶ ZH: 大 | EN: this great vision
+8 הַזֹּאת = <the> this (this) ⟶ ZH: 这 | EN: this great vision
+9 וְלֹא = and not ⟶ ZH: 毫无 | EN: and there has been no power left in me
+10 נִשְׁאַר־ = it remained ⟶ ZH: 毫无 | EN: and there has been no power left in me
+11 בִּי = in me (me) ⟶ ZH: — | EN: and there has been no power left in me
+12 כֹּח = strength ⟶ ZH: 力量 | EN: and there has been no power left in me
+13 וְהוֹדִי = and vigor my (splendor) ⟶ ZH: 容貌 | EN: and my splendor
+14 נֶהְפַּךְ = it was changed (to overturn) ⟶ ZH: 变得 | EN: turned
+15 עָלַי = on me (upon) ⟶ ZH: — | EN: in me
+16 לְמַשְׁחִית = into destruction (destruction) ⟶ ZH: 毁坏 | EN: to corruption
+17 וְלֹא = and not ⟶ ZH: 毫无 | EN: I have not retained power
+18 עָצַרְתִּי = I retained (to restrain) ⟶ ZH: 毫无 | EN: I have not retained power
+19 כֹּחַ = strength ⟶ ZH: 气力 | EN: I have not retained power
+
+## 27:10:9
+JA: わたしはその言葉の声を聞いた。その言葉の声を聞いたとき、わたしはうつ伏せのまま深い眠りに落ち、顔を地につけていた。
+1 וָאֶשְׁמַע = and I heard ⟶ ZH: 听见 | EN: I hear
+2 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+3 קוֹל = [the] sound of ⟶ ZH: 声音 | EN: the voice of
+4 דְּבָרָיו = words his ⟶ ZH: 说话 | EN: his words
+5 וּכְשָׁמְעִי = and just as heard I ⟶ ZH: 一听见 | EN: when I hear
+6 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+7 קוֹל = [the] sound of ⟶ ZH: 声音 | EN: the voice of
+8 דְּבָרָיו = words his ⟶ ZH: 说话 | EN: his words
+9 וַאֲנִי = and I (I) ⟶ ZH: — | EN: then I have been
+10 הָיִיתִי = I was (to be) ⟶ ZH: — | EN: then I have been
+11 נִרְדָּם = dazed (to sleep) ⟶ ZH: 沉睡 | EN: trance
+12 עַל־ = on (upon) ⟶ ZH: 在 | EN: on my face
+13 פָּנַי = face my ⟶ ZH: 面 | EN: on my face
+14 וּפָנַי = and face my ⟶ ZH: 脸 | EN: my face
+15 אָרְצָה = [was] ground towards (land) ⟶ ZH: 朝地 | EN: to the earth
+
+## 27:10:10
+JA: 見よ、一つの手がわたしに触れ、わたしをひざと手のひらで震えながら立たせた。
+1 וְהִנֵּה־ = and there! (behold) ⟶ ZH: 看哪 | EN: —
+2 יָד = a hand ⟶ ZH: 手 | EN: a hand
+3 נָגְעָה = it touched (to touch) ⟶ ZH: 摸 | EN: —
+4 בִּי = <in> me (me) ⟶ ZH: 我 | EN: —
+5 וַתְּנִיעֵנִי = and it shook me (to shake) ⟶ ZH: 颤抖着 | EN: —
+6 עַל־ = on (upon) ⟶ ZH: 用 | EN: on
+7 בִּרְכַּי = knees my (knee) ⟶ ZH: 膝 | EN: knees
+8 וְכַפּוֹת = and [the] palms of (palm) ⟶ ZH: 手掌 | EN: and the palms of
+9 יָדָי = hands my ⟶ ZH: 手掌 | EN: hands
+
+## 27:10:11
+JA: 彼はわたしに言った。「非常に愛されている人ダニエルよ、わたしがあなたに語る言葉を悟り、自分の所に立て。今わたしはあなたのもとに遣わされたからだ。」彼がこの言葉をわたしに語ったとき、わたしは震えながら立ち上がった。
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: And he says
+2 אֵלַי = to me ⟶ ZH: 对我 | EN: to me
+3 דָּנִיֵּאל = O Daniel (Daniel) ⟶ ZH: 但以理 | EN: Daniel
+4 אִישׁ־ = man of (man) ⟶ ZH: 人 | EN: man
+5 חֲמֻדוֹת = preciousness<es> (desirable thing) ⟶ ZH: 大蒙爱 | EN: —
+6 הָבֵן = understand (to understand) ⟶ ZH: 明白 | EN: —
+7 בַּדְּבָרִים = <in> the words ⟶ ZH: 话 | EN: words
+8 אֲשֶׁר = which ⟶ ZH: 所 | EN: —
+9 אָנֹכִי = I ⟶ ZH: 我 | EN: I
+10 דֹבֵר = [am] about to speak ⟶ ZH: 说 | EN: speaking
+11 אֵלֶיךָ = to you ⟶ ZH: 对你 | EN: to you
+12 וַעֲמֹד = and stand ⟶ ZH: 站 | EN: and stand
+13 עַל־ = on (upon) ⟶ ZH: 在 | EN: on
+14 עָמְדֶךָ = standing place your (post) ⟶ ZH: 原处 | EN: stood
+15 כִּי = for ⟶ ZH: 因为 | EN: for
+16 עַתָּה = now ⟶ ZH: 现在 | EN: now
+17 שֻׁלַּחְתִּי = I have been sent (to send) ⟶ ZH: 奉差遣 | EN: I have been sent
+18 אֵלֶיךָ = to you ⟶ ZH: 到你这里 | EN: to you
+19 וּבְדַבְּרוֹ = and when spoke he ⟶ ZH: 说 | EN: speaks
+20 עִמִּי = with me (with) ⟶ ZH: 对我 | EN: with me
+21 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+22 הַדָּבָר = the word ⟶ ZH: 话 | EN: word
+23 הַזֶּה = <the> this (this) ⟶ ZH: 这 | EN: this
+24 עָמַדְתִּי = I stood up ⟶ ZH: 站起来 | EN: —
+25 מַרְעִיד = trembling (to tremble) ⟶ ZH: 战兢地 | EN: trembling
+
+## 27:10:12
+JA: 彼はわたしに言った。「ダニエルよ、恐れるな。あなたが悟ろうと心を定め、あなたの神の前に身を低くした最初の日から、あなたの言葉は聞かれた。わたしはあなたの言葉のために来たのだ。
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: And he says
+2 אֵלַי = to me (to(wards)) ⟶ ZH: 对我 | EN: to me
+3 אַל־ = may not (not) ⟶ ZH: 不要 | EN: —
+4 תִּירָא = you fear (to fear) ⟶ ZH: 惧怕 | EN: fear
+5 דָנִיֵּאל = O Daniel (Daniel) ⟶ ZH: 但以理 | EN: Daniel
+6 כִּי = for ⟶ ZH: 因为 | EN: for
+7 מִן־ = from ⟶ ZH: 从 | EN: from
+8 הַיּוֹם = the day (day;_when) ⟶ ZH: 日 | EN: day
+9 הָרִאשׁוֹן = <the> first (first) ⟶ ZH: 第一 | EN: first
+10 אֲשֶׁר = which ⟶ ZH: — | EN: —
+11 נָתַתָּ = you gave (to give) ⟶ ZH: 专心 | EN: you gave
+12 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+13 לִבְּךָ = heart your (heart) ⟶ ZH: 专心 | EN: heart
+14 לְהָבִין = to understand ⟶ ZH: 明白 | EN: to understand
+15 וּלְהִתְעַנּוֹת = and to humble yourself (to afflict) ⟶ ZH: 刻苦己心 | EN: and to humble yourself
+16 לִפְנֵי = <to> before (face) ⟶ ZH: 面前 | EN: before
+17 אֱלֹהֶיךָ = God your (God) ⟶ ZH: 上帝 | EN: God, your
+18 נִשְׁמְעוּ = they were heard (to hear) ⟶ ZH: 已蒙垂听 | EN: heard
+19 דְבָרֶיךָ = words your ⟶ ZH: 话 | EN: words
+20 וַאֲנִי־ = and I (I) ⟶ ZH: 我 | EN: and I
+21 בָאתִי = I have come (to come (in)) ⟶ ZH: 来 | EN: come
+22 בִּדְבָרֶיךָ = on words your ⟶ ZH: 因你的话 | EN: words
+
+## 27:10:13
+JA: しかし、ペルシャの国の君が二十一日の間わたしの前に立ちはだかった。見よ、第一の君たちの一人ミカエルがわたしを助けに来た。わたしはそこでペルシャの王たちのそばに残っていた。
+1 וְשַׂר = and [the] prince of ⟶ ZH: 君 | EN: —
+2 מַלְכוּת = [the] kingdom of (royalty) ⟶ ZH: 国 | EN: the kingdom of
+3 פָּרַס = Persia ⟶ ZH: 波斯 | EN: Persia
+4 עֹמֵד = [was] standing (to stand) ⟶ ZH: 站 | EN: is standing
+5 לְנֶגְדִּי = to before me (before) ⟶ ZH: 在我面前 | EN: —
+6 עֶשְׂרִים = twenty ⟶ ZH: 二十 | EN: —
+7 וְאֶחָד = and one ⟶ ZH: 一 | EN: —
+8 יוֹם = day[s] (day;_when) ⟶ ZH: 日 | EN: days
+9 וְהִנֵּה = and there! (behold) ⟶ ZH: 看哪 | EN: there
+10 מִיכָאֵל = Michael ⟶ ZH: 米迦勒 | EN: Michael
+11 אַחַד = one of ⟶ ZH: 一位 | EN: —
+12 הַשָּׂרִים = the princes ⟶ ZH: 君 | EN: —
+13 הָרִאשֹׁנִים = <the> chief (first) ⟶ ZH: 首要 | EN: chief
+14 בָּא = he came (to come (in)) ⟶ ZH: 来 | EN: come
+15 לְעָזְרֵנִי = to help me (to help) ⟶ ZH: 帮助我 | EN: to help me
+16 וַאֲנִי = and I (I) ⟶ ZH: 我 | EN: and I
+17 נוֹתַרְתִּי = I remained behind (to remain) ⟶ ZH: 留 | EN: remained
+18 שָׁם = there ⟶ ZH: 那里 | EN: —
+19 אֵצֶל = beside ⟶ ZH: 在 | EN: —
+20 מַלְכֵי = [the] kings of (king) ⟶ ZH: 诸王 | EN: the kings of
+21 פָרָס = Persia ⟶ ZH: 波斯 | EN: Persia
+
+## 27:10:14
+JA: わたしは、終わりの日にあなたの民に起こることをあなたに悟らせるために来た。この幻はなお、その日々に関するものだからである。」
+1 וּבָאתִי = and I have come (to come (in)) ⟶ ZH: 来 | EN: and I have come
+2 לַהֲבִינְךָ = to make understand you (to understand) ⟶ ZH: 明白 | EN: understand
+3 אֵת = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+4 אֲשֶׁר־ = [that] which (which) ⟶ ZH: 事 | EN: that which
+5 יִקְרָה = it will happen (to meet) ⟶ ZH: 遭遇 | EN: happens
+6 לְעַמְּךָ = to people your (people) ⟶ ZH: 百姓 | EN: people
+7 בְּאַחֲרִית = at [the] end of (end) ⟶ ZH: 末后 | EN: end
+8 הַיָּמִים = the days ⟶ ZH: 日子 | EN: the days
+9 כִּי־ = for ⟶ ZH: 因为 | EN: for
+10 עוֹד = still ⟶ ZH: 还 | EN: —
+11 חָזוֹן = [the] vision (vision) ⟶ ZH: 异象 | EN: the vision
+12 לַיָּמִים = [is] for the days ⟶ ZH: 日子 | EN: days

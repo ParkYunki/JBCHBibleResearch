@@ -1,0 +1,207 @@
+## 2:33:12
+JA: そしてモーセはエホバに言った。「ご覧ください。あなたは私に『この民を導き上れ』と言われますが、だれを私と共に遣わされるのかを私に知らせてくださいません。しかもあなたは『私はあなたを名によって知っており、あなたはまた私の目に恵みを得た』と言われました。
+1 וַיֹּאמֶר = and he said ⟶ ZH: 说 | EN: says
+2 מֹשֶׁה = Moses ⟶ ZH: 摩西 | EN: Moses
+3 אֶל־ = to ⟶ ZH: 对 | EN: to
+4 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+5 רְאֵה = see (to see) ⟶ ZH: 看哪 | EN: See
+6 אַתָּה = you ⟶ ZH: 你 | EN: You
+7 אֹמֵר = [are] saying ⟶ ZH: 说 | EN: are saying
+8 אֵלַי = to me ⟶ ZH: 对我 | EN: to me
+9 הַעַל = bring up (to ascend) ⟶ ZH: 领上去 | EN: Bring up
+10 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+11 הָעָם = the people (people) ⟶ ZH: 百姓 | EN: people
+12 הַזֶּה = <the> this (this) ⟶ ZH: 这 | EN: this
+13 וְאַתָּה = and you ⟶ ZH: 你 | EN: and You
+14 לֹא = not ⟶ ZH: 没有 | EN: not
+15 הוֹדַעְתַּנִי = you have made know me ⟶ ZH: 知道 | EN: know
+16 אֵת = <obj.> ⟶ ZH: — | EN: —
+17 אֲשֶׁר־ = whom (which) ⟶ ZH: 谁 | EN: whom
+18 תִּשְׁלַח = you will send (to send) ⟶ ZH: 差 | EN: send
+19 עִמִּי = with me (with) ⟶ ZH: 与我 | EN: with me
+20 וְאַתָּה = and you ⟶ ZH: 你 | EN: and you
+21 אָמַרְתָּ = you have said ⟶ ZH: 说 | EN: said
+22 יְדַעְתִּיךָ = I know you ⟶ ZH: 认识你 | EN: known
+23 בְשֵׁם = by name (name) ⟶ ZH: 按名字 | EN: by name
+24 וְגַם־ = and also (also) ⟶ ZH: 也 | EN: also
+25 מָצָאתָ = you have found (to find) ⟶ ZH: 蒙了恩 | EN: found
+26 חֵן = favor ⟶ ZH: 蒙了恩 | EN: —
+27 בְּעֵינָי = in view my (eye) ⟶ ZH: 在我眼中 | EN: —
+
+## 9:12:1
+JA: サムエルは全イスラエルに言った。「見よ、私はあなたがたが私に言ったことにすべて聞き従い、あなたがたの上に王を立てた。
+1 וַיֹּאמֶר = and he said ⟶ ZH: 说 | EN: says
+2 שְׁמוּאֵל = Samuel ⟶ ZH: 撒母耳 | EN: Samuel
+3 אֶל־ = to (to(wards)) ⟶ ZH: 对 | EN: to
+4 כָּל־ = all ⟶ ZH: 众人 | EN: all
+5 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+6 הִנֵּה = here! (behold) ⟶ ZH: 看哪 | EN: —
+7 שָׁמַעְתִּי = I have listened (to hear) ⟶ ZH: 听从 | EN: I have listened
+8 בְקֹלְכֶם = to voice your (voice) ⟶ ZH: 声音 | EN: voice
+9 לְכֹל = to all ⟶ ZH: 一切 | EN: to all
+10 אֲשֶׁר־ = that (which) ⟶ ZH: 所 | EN: that
+11 אֲמַרְתֶּם = you have said ⟶ ZH: 说 | EN: said
+12 לִי = to <the> me (me) ⟶ ZH: 对我 | EN: —
+13 וָאַמְלִיךְ = and I have made king (to reign) ⟶ ZH: 立了 | EN: king
+14 עֲלֵיכֶם = over you (upon) ⟶ ZH: 为你们 | EN: over you
+15 מֶלֶךְ = a king (king) ⟶ ZH: 王 | EN: —
+
+## 11:8:11
+JA: 祭司たちは、その雲のために立って仕えることができなかった。エホバの栄光がエホバの宮に満ちたからである。
+1 וְלֹא־ = and not (not) ⟶ ZH: 不 | EN: —
+2 יָכְלוּ = they were able (be able) ⟶ ZH: 能 | EN: able
+3 הַכֹּהֲנִים = the priests (priest) ⟶ ZH: 祭司 | EN: the priests
+4 לַעֲמֹד = to stand ⟶ ZH: 站立 | EN: to stand
+5 לְשָׁרֵת = to serve (to minister) ⟶ ZH: 供职 | EN: —
+6 מִפְּנֵי = <from> because of (face) ⟶ ZH: 因为 | EN: because
+7 הֶעָנָן = the cloud (cloud) ⟶ ZH: 云 | EN: the cloud
+8 כִּי־ = for ⟶ ZH: 因为 | EN: for
+9 מָלֵא = it filled (to fill) ⟶ ZH: 充满了 | EN: filled
+10 כְבוֹד־ = [the] glory of (glory) ⟶ ZH: 荣光 | EN: the glory of
+11 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+12 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+13 בֵּית = [the] house of (house) ⟶ ZH: 殿 | EN: the house of
+14 יְהוָה פ = Yahweh ⟶ ZH: 耶和华 | EN: —
+
+## 14:19:6
+JA: そして裁き人たちに言った。「あなたがたが何をするか見よ。あなたがたは人のためではなくエホバのために裁くのであり、裁きのことにおいて彼があなたがたとともにおられるからである。
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: says
+2 אֶל־ = to (to(wards)) ⟶ ZH: 对 | EN: to
+3 הַשֹּׁפְטִים = the judges ⟶ ZH: 审判官 | EN: judging
+4 רְאוּ = consider (to see) ⟶ ZH: 察看 | EN: —
+5 מָה־ = what? ⟶ ZH: 所 | EN: what
+6 אַתֶּם = [are] you (you(m.p.)) ⟶ ZH: 你们 | EN: —
+7 עֹשִׂים = doing (to make) ⟶ ZH: 做 | EN: —
+8 כִּי = for ⟶ ZH: 因为 | EN: for
+9 לֹא = not ⟶ ZH: 不 | EN: not
+10 לְאָדָם = for humankind (man) ⟶ ZH: 为人 | EN: —
+11 תִּשְׁפְּטוּ = you will judge ⟶ ZH: 审判 | EN: judge
+12 כִּי = for ⟶ ZH: 乃是 | EN: for
+13 לַיהוָה = for Yahweh (LORD) ⟶ ZH: 为耶和华 | EN: —
+14 וְעִמָּכֶם = and with you (with) ⟶ ZH: 与你们同在 | EN: —
+15 בִּדְבַר = in a matter of (word) ⟶ ZH: 事上 | EN: matter
+16 מִשְׁפָּט = judgment (justice) ⟶ ZH: 审判 | EN: judgment
+
+## 14:34:21
+JA: 「行って、私のため、またイスラエルとユダに残っている者のために、見つかったこの書の言葉についてエホバに尋ねよ。私たちの上に注がれたエホバの怒りは大きいからである。私たちの父祖がエホバの言葉を守らず、この書に書かれているすべてのことを行わなかったからである」。
+1 לְכוּ = go (to go) ⟶ ZH: 去 | EN: Go
+2 דִרְשׁוּ = consult (to seek) ⟶ ZH: 求问 | EN: —
+3 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+4 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+5 בַּעֲדִי = for me ⟶ ZH: 为我 | EN: for me
+6 וּבְעַד = and for ⟶ ZH: 为 | EN: and for
+7 הַנִּשְׁאָר = the remnant (to remain) ⟶ ZH: 剩下的人 | EN: —
+8 בְּיִשְׂרָאֵל = among Israel (Israel) ⟶ ZH: 以色列 | EN: Israel
+9 וּבִיהוּדָה = and among Judah (Judah) ⟶ ZH: 犹大 | EN: Judah
+10 עַל־ = on ⟶ ZH: 就 | EN: on
+11 דִּבְרֵי = [the] words of ⟶ ZH: 话 | EN: the words of
+12 הַסֵּפֶר = the scroll ⟶ ZH: 书 | EN: the scroll
+13 אֲשֶׁר = which ⟶ ZH: — | EN: —
+14 נִמְצָא = it has been found (to find) ⟶ ZH: 找到 | EN: found
+15 כִּי־ = for ⟶ ZH: 因为 | EN: for
+16 גְדוֹלָה = [is] great (great) ⟶ ZH: 大 | EN: great
+17 חֲמַת־ = [the] anger of (rage) ⟶ ZH: 烈怒 | EN: —
+18 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+19 אֲשֶׁר = which ⟶ ZH: — | EN: —
+20 נִתְּכָה = it has been poured out (to pour) ⟶ ZH: 倒 | EN: poured
+21 בָנוּ = on us (us) ⟶ ZH: 我们身上 | EN: —
+22 עַל = on ⟶ ZH: 因为 | EN: on
+23 אֲשֶׁר = that ⟶ ZH: 因为 | EN: that
+24 לֹא־ = not ⟶ ZH: 没有 | EN: not
+25 שָׁמְרוּ = they took care (to keep) ⟶ ZH: 谨守 | EN: —
+26 אֲבוֹתֵינוּ = ancestors our (father) ⟶ ZH: 我们的列祖 | EN: —
+27 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+28 דְּבַר = [the] word of ⟶ ZH: 话 | EN: the word of
+29 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+30 לַעֲשׂוֹת = to observe (to make) ⟶ ZH: 去行 | EN: —
+31 כְּכָל־ = according to every (all) ⟶ ZH: 一切 | EN: according
+32 הַכָּתוּב = <the> [thing] written (to write) ⟶ ZH: 写 | EN: written
+33 עַל־ = on ⟶ ZH: 上 | EN: —
+34 הַסֵּפֶר = the scroll ⟶ ZH: 书 | EN: scroll
+35 הַזֶּה פ = <the> this (this) ⟶ ZH: 这 | EN: this
+
+## 17:4:14
+JA: もしあなたがこの時に本当に黙っているなら、助けと救いはほかの所からユダヤ人に起こるだろう。しかしあなたとあなたの父の家は滅びる。あなたが王妃の位に達したのは、このような時のためでないと誰が知ろうか」。
+1 כִּי = that ⟶ ZH: — | EN: —
+2 אִם־ = except ⟶ ZH: 若 | EN: —
+3 הַחֲרֵשׁ = certainly <to keep quiet> ⟶ ZH: 真 | EN: keep
+4 תַּחֲרִישִׁי = you will keep quiet ⟶ ZH: 闭口不言 | EN: —
+5 בָּעֵת = at the time ⟶ ZH: 时 | EN: time
+6 הַזֹּאת = <the> this ⟶ ZH: 此 | EN: this
+7 רֶוַח = relief (space) ⟶ ZH: 解脱 | EN: —
+8 וְהַצָּלָה = and deliverance (deliverance) ⟶ ZH: 和拯救 | EN: and deliverance
+9 יַעֲמוֹד = it will arise (to stand) ⟶ ZH: 得到 | EN: —
+10 לַיְּהוּדִים = for the Jews (Jew) ⟶ ZH: 犹太人 | EN: Jews
+11 מִמָּקוֹם = from a place (standing place) ⟶ ZH: 处 | EN: place
+12 אַחֵר = another ⟶ ZH: 别 | EN: another
+13 וְאַתְּ = and you (you(f.s.)) ⟶ ZH: 你 | EN: and you
+14 וּבֵית־ = and [the] house of (house) ⟶ ZH: 家 | EN: and the house of
+15 אָבִיךְ = father your (father) ⟶ ZH: 父 | EN: fathers
+16 תֹּאבֵדוּ = you will perish (to perish) ⟶ ZH: 灭亡 | EN: —
+17 וּמִי = and who? (who?) ⟶ ZH: 谁 | EN: and who
+18 יוֹדֵעַ = [is] knowing (to know) ⟶ ZH: 知道 | EN: knows
+19 אִם־ = if ⟶ ZH: — | EN: if
+20 לְעֵת = for a time ⟶ ZH: 时候 | EN: for a time
+21 כָּזֹאת = like this ⟶ ZH: 这样 | EN: like this
+22 הִגַּעַתְּ = you have reached (to touch) ⟶ ZH: 得了 | EN: —
+23 לַמַּלְכוּת = <to> the queenhood (royalty) ⟶ ZH: 王后的位分 | EN: —
+
+## 17:9:18
+JA: しかしスサにいるユダヤ人は、その十三日と十四日に集まり、その十五日に休み、その日を宴会と喜びの日とした。
+1 וְהַיְּהוּדִים = and the Jews (Jew) ⟶ ZH: 犹太人 | EN: And the Jews
+2 אֲשֶׁר־ = who (which) ⟶ ZH: — | EN: who
+3 בְּשׁוּשָׁן = [were] in Susa (Susa) ⟶ ZH: 书珊 | EN: in Shushan
+4 נִקְהֲלוּ = they assembled (to gather) ⟶ ZH: 聚集 | EN: have been assembled
+5 בִּשְׁלֹשָׁה = on [day] thir- (three) ⟶ ZH: 十三 | EN: on the thirteenth
+6 עָשָׂר = teen ⟶ ZH: 十三 | EN: on the thirteenth
+7 בּוֹ = in it ⟶ ZH: — | EN: of it
+8 וּבְאַרְבָּעָה = and on [day] four- (four) ⟶ ZH: 十四 | EN: and on the fourteenth
+9 עָשָׂר = teen ⟶ ZH: 十四 | EN: and on the fourteenth
+10 בּוֹ = in it ⟶ ZH: — | EN: of it
+11 וְנוֹחַ = and they rested (to rest) ⟶ ZH: 安息 | EN: even to rest
+12 בַּחֲמִשָּׁה = on [day] fif- (five) ⟶ ZH: 十五 | EN: on the fifteenth
+13 עָשָׂר = teen ⟶ ZH: 十五 | EN: on the fifteenth
+14 בּוֹ = in it ⟶ ZH: — | EN: of it
+15 וְעָשֹׂה = and they made (to make) ⟶ ZH: 以 | EN: and to make it
+16 אֹתוֹ = <obj.> it ([Obj.]) ⟶ ZH: 这日 | EN: and to make it
+17 יוֹם = a day of (day;_when) ⟶ ZH: 日子 | EN: a day of
+18 מִשְׁתֶּה = feast ⟶ ZH: 设筵 | EN: banquet
+19 וְשִׂמְחָה = and joy (joy) ⟶ ZH: 欢乐 | EN: and of joy
+
+## 23:1:30
+JA: あなたがたは葉のしおれた樫の木のように、水のない園のようになる。
+1 כִּי = for ⟶ ZH: 因为 | EN: For
+2 תִהְיוּ = you will be (to be) ⟶ ZH: — | EN: you are
+3 כְּאֵלָה = like an oak (oak) ⟶ ZH: 橡树 | EN: as an oak
+4 נֹבֶלֶת = [which is] withering (to wither) ⟶ ZH: 枯干 | EN: is fading
+5 עָלֶהָ = <of> leafage its (leaf) ⟶ ZH: 叶子 | EN: leaf
+6 וּכְגַנָּה = and like a garden (garden) ⟶ ZH: 园子 | EN: And as a garden
+7 אֲשֶׁר־ = which ⟶ ZH: — | EN: that
+8 מַיִם = water ⟶ ZH: 水 | EN: water
+9 אֵין = not (nothing) ⟶ ZH: 无 | EN: has no
+10 לָהּ = [belongs] to it (her) ⟶ ZH: — | EN: has no
+
+## 23:59:10
+JA: わたしたちは盲人のように壁を手探りし、目のない者のように手探りする。真昼にも夕暮れのようにつまずき、強壮な者たちの中で死人のようである。
+1 נְגַשְׁשָׁה = we grope for ⟶ ZH: 摸索 | EN: —
+2 כַעִוְרִים = like <the> blind [people] (blind) ⟶ ZH: 好像瞎子 | EN: blind
+3 קִיר = a wall (wall) ⟶ ZH: 墙壁 | EN: wall
+4 וּכְאֵין = and like there not (nothing) ⟶ ZH: 如同无 | EN: like
+5 עֵינַיִם = [are] eyes (eye) ⟶ ZH: 目 | EN: eyes
+6 נְגַשֵּׁשָׁה = we grope ⟶ ZH: 摸索 | EN: —
+7 כָּשַׁלְנוּ = we have stumbled (to stumble) ⟶ ZH: 绊脚 | EN: We have stumbled
+8 בַצָּהֳרַיִם = at <the> noon<s> (midday) ⟶ ZH: 晌午 | EN: —
+9 כַּנֶּשֶׁף = like the twilight (twilight) ⟶ ZH: 黄昏 | EN: twilight
+10 בָּאַשְׁמַנִּים = among the fat people (strong) ⟶ ZH: 强壮 | EN: —
+11 כַּמֵּתִים = like <the> dead [people] (to die) ⟶ ZH: 像死人 | EN: dead
+
+## 24:18:9
+JA: またある時、わたしがある国民、ある王国について、建て、植えると語っても、
+1 וְרֶגַע = and a moment (moment) ⟶ ZH: 何时 | EN: moment
+2 אֲדַבֵּר = I will speak (to speak) ⟶ ZH: 说 | EN: speak
+3 עַל־ = on ⟶ ZH: 论到 | EN: —
+4 גּוֹי = a nation (nation) ⟶ ZH: 国 | EN: a nation
+5 וְעַל־ = and on ⟶ ZH: — | EN: —
+6 מַמְלָכָה = a kingdom (kingdom) ⟶ ZH: 邦 | EN: a kingdom
+7 לִבְנֹת = to build up (to build) ⟶ ZH: 建立 | EN: build
+8 וְלִנְטֹעַ = and to plant (to plant) ⟶ ZH: 栽植 | EN: and to plant

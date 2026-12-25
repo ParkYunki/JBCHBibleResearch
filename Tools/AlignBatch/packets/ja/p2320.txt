@@ -1,0 +1,213 @@
+## 40:2:21
+JA: そして彼は起きて、幼子とその母を連れて、イスラエルの地に入った。
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: 就 | EN: And
+3 ἐγερθεὶς = having arisen (to arise) ⟶ ZH: 起来 | EN: having
+4 παρέλαβεν = he took (to take) ⟶ ZH: 带着 | EN: took
+5 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+6 παιδίον = Child ⟶ ZH: 小孩子 | EN: Child
+7 καὶ = and ⟶ ZH: 和 | EN: and
+8 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+9 μητέρα = mother ⟶ ZH: 母亲 | EN: mother
+10 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+11 καὶ = and ⟶ ZH: — | EN: and
+12 εἰσῆλθεν = entered (to enter) ⟶ ZH: 进了 | EN: —
+13 εἰς = into (toward) ⟶ ZH: — | EN: —
+14 γῆν = [the] land (earth) ⟶ ZH: 地 | EN: land
+15 Ἰσραήλ = of Israel. (Israel) ⟶ ZH: 以色列 | EN: of Israel
+
+## 40:2:22
+JA: さて、アケラオが父ヘロデに代わってユダヤを治めていると聞いて、そこへ行くことを恐れた。そして夢でお告げを受けて、ガリラヤの地方へ退き、
+1 Ἀκούσας = Having heard (to hear) ⟶ ZH: 听见 | EN: having heard
+2 δὲ = now (but/and) ⟶ ZH: 但 | EN: —
+3 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+4 Ἀρχέλαος = Archelaus ⟶ ZH: 亚基老 | EN: Archelaus
+5 βασιλεύει = rules (to reign) ⟶ ZH: 王 | EN: —
+6 ἐπὶ = upon (upon/to/against) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Ἰουδαίας = Judea ⟶ ZH: 犹太 | EN: Judea
+9 ἀντὶ = in place of (for) ⟶ ZH: 代替 | EN: —
+10 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+11 πατρὸς = father ⟶ ZH: 父亲 | EN: father
+12 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+13 Ἡρῴδου = Herod ⟶ ZH: 希律 | EN: Herod
+14 ἐφοβήθη = he was afraid (to fear) ⟶ ZH: 怕 | EN: he was afraid
+15 ἐκεῖ = there ⟶ ZH: 那里 | EN: there
+16 ἀπελθεῖν = to go. (to go away) ⟶ ZH: 去 | EN: to go
+17 χρηματισθεὶς = having been divinely warned (to announce) ⟶ ZH: 得了指示 | EN: having been divinely warned
+18 δὲ = now (but/and) ⟶ ZH: 又 | EN: —
+19 κατ᾽ = in (according to) ⟶ ZH: 在 | EN: in
+20 ὄναρ = a dream (dream) ⟶ ZH: 梦中 | EN: a dream
+21 ἀνεχώρησεν = he withdrew (to leave) ⟶ ZH: 退 | EN: he withdrew
+22 εἰς = into (toward) ⟶ ZH: 到 | EN: —
+23 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+24 μέρη = district (part) ⟶ ZH: 境内 | EN: —
+25 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+26 Γαλιλαίας = of Galilee, (Galilee) ⟶ ZH: 加利利 | EN: of Galilee
+
+## 40:2:23
+JA: 来て、ナザレと呼ばれる町に住んだ。それは、預言者たちを通して「彼はナザレ人と呼ばれる」と言われたことが成就するためであった。
+1 καὶ = and ⟶ ZH: 就 | EN: and
+2 ἐλθὼν = having come (to come/go) ⟶ ZH: 来到 | EN: —
+3 κατῴκησεν = he dwelt (to dwell) ⟶ ZH: 住 | EN: he dwelt
+4 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+5 πόλιν = a city (city) ⟶ ZH: 城 | EN: a city
+6 λεγομένην = being named (to speak) ⟶ ZH: 名叫 | EN: named
+7 Ναζαρέτ = Nazareth, (Nazareth) ⟶ ZH: 拿撒勒 | EN: Nazareth
+8 ὅπως = so that (that) ⟶ ZH: 为要 | EN: —
+9 πληρωθῇ = it may be fulfilled (to fulfill) ⟶ ZH: 应验 | EN: fulfilled
+10 τὸ = that (the/this/who) ⟶ ZH: 话 | EN: that
+11 ῥηθὲν = having been spoken (to say) ⟶ ZH: 所说 | EN: spoken
+12 διὰ = through (through/because of) ⟶ ZH: 藉着 | EN: through
+13 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+14 προφητῶν = prophets (prophet) ⟶ ZH: 众先知 | EN: Prophets
+15 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+16 Ναζωραῖος = A Nazarene (Nazarene) ⟶ ZH: 拿撒勒人 | EN: a Nazarene
+17 κληθήσεται = He will be called. (to call) ⟶ ZH: 将被称为 | EN: He will be called
+
+## 40:3:1
+JA: さてその日々に、バプテスマのヨハネが来て、ユダヤの荒野で宣べ伝え、
+1 Ἐν = In (in/on/among) ⟶ ZH: — | EN: in
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἡμέραις = days (day) ⟶ ZH: 日子 | EN: days
+5 ἐκείναις = those (that) ⟶ ZH: 那些 | EN: those
+6 παραγίνεται = comes (to come) ⟶ ZH: 来了 | EN: comes
+7 Ἰωάννης = John ⟶ ZH: 约翰 | EN: John
+8 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+9 βαπτιστὴς = Baptist (one who baptizes) ⟶ ZH: 施洗的 | EN: —
+10 κηρύσσων = preaching (to preach) ⟶ ZH: 传道 | EN: —
+11 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+12 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+13 ἐρήμῳ = wilderness (deserted) ⟶ ZH: 旷野 | EN: wilderness
+14 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἰουδαίας = of Judea (Judea) ⟶ ZH: 犹太 | EN: of Judea
+
+## 40:3:2
+JA: 言う。「悔い改めよ。なぜなら、天の国は近づいたからである。」
+1 καὶ = and ⟶ ZH: 并且 | EN: and
+2 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+3 μετανοεῖτε· = do repent; (to repent) ⟶ ZH: 悔改 | EN: —
+4 ἤγγικεν = has drawn near (to come near) ⟶ ZH: 近了 | EN: near
+5 γὰρ = for ⟶ ZH: 因为 | EN: for
+6 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+7 βασιλεία = kingdom ⟶ ZH: 国 | EN: kingdom
+8 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+9 οὐρανῶν = heavens. (heaven) ⟶ ZH: 天 | EN: heavens
+
+## 40:3:3
+JA: なぜなら、これは預言者イザヤを通して言われた者である。言わく、「荒野で叫ぶ者の声、主の道を備えよ、その道筋をまっすぐにせよ。」
+1 οὗτος = This (this/he/she/it) ⟶ ZH: 这人 | EN: this
+2 γάρ = for ⟶ ZH: 因为 | EN: for
+3 ἐστιν = is (to be) ⟶ ZH: 就是 | EN: is
+4 ὁ = the [One] (the/this/who) ⟶ ZH: 的 | EN: one
+5 ῥηθεὶς = having been spoken of (to say) ⟶ ZH: 所说 | EN: having been spoken of
+6 διὰ = through (through/because of) ⟶ ZH: 藉着 | EN: —
+7 Ἠσαΐου = Isaiah ⟶ ZH: 以赛亚 | EN: Isaiah
+8 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+9 προφήτου = prophet ⟶ ZH: 先知 | EN: prophet
+10 λέγοντος· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+11 φωνὴ = [The] voice (voice/sound) ⟶ ZH: 声音 | EN: voice
+12 βοῶντος = of one crying (to cry out) ⟶ ZH: 呼喊者的 | EN: crying
+13 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+14 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+15 ἐρήμῳ = wilderness (deserted) ⟶ ZH: 旷野 | EN: wilderness
+16 ἑτοιμάσατε = do prepare (to make ready) ⟶ ZH: 预备 | EN: Prepare
+17 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+18 ὁδὸν = way (road) ⟶ ZH: 道 | EN: way
+19 κυρίου = of [the] Lord, (lord) ⟶ ZH: 主的 | EN: of the LORD
+20 εὐθείας = straight (straight/upright) ⟶ ZH: 直 | EN: straight
+21 ποιεῖτε = do make (to do/make) ⟶ ZH: 修 | EN: Make
+22 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+23 τρίβους = paths (path) ⟶ ZH: 路 | EN: paths
+24 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 40:3:4
+JA: さてヨハネ自身は、らくだの毛の衣を着、腰の周りに皮の帯を締めていた。そして彼の食物はいなごと野蜜であった。
+1 Αὐτὸς = Himself (he/she/it/self) ⟶ ZH: 这 | EN: this John
+2 δὲ = now (but/and) ⟶ ZH: — | EN: And
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰωάννης = John ⟶ ZH: 约翰 | EN: this John
+5 εἶχεν = was having (to have/be) ⟶ ZH: 穿着 | EN: had
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+7 ἔνδυμα = garment (clothing) ⟶ ZH: 衣服 | EN: his clothing
+8 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: — | EN: his clothing
+9 ἀπὸ = of (away from) ⟶ ZH: — | EN: of camel’s hair
+10 τριχῶν = hair ⟶ ZH: 毛 | EN: of camel’s hair
+11 καμήλου = of a camel (camel) ⟶ ZH: 骆驼 | EN: of camel’s hair
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ζώνην = a belt (belt/sash/girdle) ⟶ ZH: 带 | EN: a girdle
+14 δερματίνην = of leather (made of leather) ⟶ ZH: 皮 | EN: of skin
+15 περὶ = around (about) ⟶ ZH: 间 | EN: around
+16 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+17 ὀσφὺν = waist (loins) ⟶ ZH: 腰 | EN: his loins
+18 αὐτοῦ· = of him; (he/she/it/self) ⟶ ZH: — | EN: his loins
+19 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 δὲ = and (but/and) ⟶ ZH: — | EN: and
+21 τροφὴ = [the] food (food) ⟶ ZH: 食物 | EN: his nourishment
+22 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+23 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: his nourishment
+24 ἀκρίδες = locusts (locust) ⟶ ZH: 蝗虫 | EN: locusts
+25 καὶ = and ⟶ ZH: 和 | EN: and
+26 μέλι = honey ⟶ ZH: 蜜 | EN: honey
+27 ἄγριον = wild. (wild) ⟶ ZH: 野 | EN: of the field
+
+## 40:3:5
+JA: そのとき、エルサレムとユダヤ全土とヨルダン周辺の全地方が彼のもとへ出て行った。
+1 Τότε = At that time (then) ⟶ ZH: 那时 | EN: —
+2 ἐξεπορεύετο = were going out (to depart) ⟶ ZH: 出去 | EN: going
+3 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+4 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+5 Ἱεροσόλυμα = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 πᾶσα = all ⟶ ZH: 全 | EN: all
+8 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Ἰουδαία = Judea ⟶ ZH: 犹太 | EN: Judea
+10 καὶ = and ⟶ ZH: 并 | EN: and
+11 πᾶσα = all ⟶ ZH: 全 | EN: all
+12 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+13 περίχωρος = region around (surrounding region) ⟶ ZH: 周围 | EN: region around
+14 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+15 Ἰορδάνου = Jordan, (Jordan) ⟶ ZH: 约但河 | EN: Jordan
+
+## 40:3:6
+JA: そして彼らは自分たちの罪を告白しつつ、ヨルダン川で彼からバプテスマを受けていた。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 ἐβαπτίζοντο = were being baptized (to baptize) ⟶ ZH: 洗 | EN: —
+3 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+4 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+5 Ἰορδάνῃ = Jordan ⟶ ZH: 约但 | EN: Jordan
+6 ποταμῷ = River ⟶ ZH: 河 | EN: —
+7 ὑπ᾽ = by (by/under) ⟶ ZH: 受 | EN: by
+8 αὐτοῦ = him (he/she/it/self) ⟶ ZH: 他的 | EN: him
+9 ἐξομολογούμενοι = confessing (to agree) ⟶ ZH: 承认 | EN: confessing
+10 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+11 ἁμαρτίας = sins (sin) ⟶ ZH: 罪 | EN: sins
+12 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+
+## 40:3:7
+JA: さて彼は、パリサイ人とサドカイ人の多くが彼のバプテスマに来るのを見て、彼らに言った。「まむしの子らよ、来たるべき怒りから逃れるよう誰があなたがたに警告したのか。
+1 Ἰδὼν = Having seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 πολλοὺς = many (much) ⟶ ZH: 许多 | EN: many
+4 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+5 Φαρισαίων = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 Σαδδουκαίων = Sadducees (Sadducee) ⟶ ZH: 撒都该人 | EN: Sadducees
+8 ἐρχομένους = coming (to come/go) ⟶ ZH: 来 | EN: coming
+9 ἐπὶ = to (upon/to/against) ⟶ ZH: 受 | EN: to
+10 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+11 βάπτισμα = baptism ⟶ ZH: 洗 | EN: —
+12 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+13 εἶπεν = he said (to say) ⟶ ZH: 说 | EN: he said
+14 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: —
+15 γεννήματα = Brood (offspring) ⟶ ZH: 种类 | EN: Brood
+16 ἐχιδνῶν = of vipers, (snake) ⟶ ZH: 毒蛇的 | EN: of vipers
+17 τίς = who (which?) ⟶ ZH: 谁 | EN: Who
+18 ὑπέδειξεν = forewarned (to show) ⟶ ZH: 警告 | EN: —
+19 ὑμῖν = you ⟶ ZH: 你们 | EN: you
+20 φυγεῖν = to flee ⟶ ZH: 逃避 | EN: to flee
+21 ἀπὸ = from (away from) ⟶ ZH: — | EN: from
+22 τῆς = the (the/this/who) ⟶ ZH: — | EN: —
+23 μελλούσης = coming (to ensue) ⟶ ZH: 将来的 | EN: coming
+24 ὀργῆς; = wrath? (wrath) ⟶ ZH: 忿怒 | EN: wrath

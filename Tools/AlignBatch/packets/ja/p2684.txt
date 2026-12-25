@@ -1,0 +1,239 @@
+## 43:19:5
+JA: そこでイエスは、いばらの冠をかぶり、紫の衣を着て、外に出て来られた。ピラトは彼らに言う。「見よ、この人だ。」
+1 Ἐξῆλθεν = Went forth (to go out) ⟶ ZH: 出来 | EN: forth
+2 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: therefore
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 ἔξω = outside (out/outside(r)) ⟶ ZH: 出来 | EN: outside
+6 φορῶν = wearing (to wear) ⟶ ZH: 戴着 | EN: —
+7 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἀκάνθινον = thorny ⟶ ZH: 荆棘 | EN: thorny
+9 στέφανον = crown ⟶ ZH: 冠冕 | EN: —
+10 καὶ = and ⟶ ZH: — | EN: and
+11 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+12 πορφυροῦν = purple ⟶ ZH: 紫袍 | EN: purple
+13 ἱμάτιον = robe. (clothing) ⟶ ZH: 紫袍 | EN: —
+14 καὶ = And ⟶ ZH: — | EN: and
+15 λέγει = he says (to speak) ⟶ ZH: 说 | EN: he says
+16 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+17 ἰδοὺ = behold (look!) ⟶ ZH: 看哪 | EN: Behold
+18 ὁ = the (the/this/who) ⟶ ZH: 这个 | EN: the
+19 ἄνθρωπος = man! (a human) ⟶ ZH: 人 | EN: Man
+
+## 43:19:6
+JA: 祭司長たちと下役たちは、彼を見ると叫んで言った。「十字架につけよ。十字架につけよ。」ピラトは彼らに言う。「あなたがたが引き取って十字架につけよ。私には彼に罪を見いだせない。」
+1 ὅτε = When ⟶ ZH: — | EN: When
+2 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: therefore
+3 εἶδον = saw (to perceive) ⟶ ZH: 看见 | EN: saw
+4 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἀρχιερεῖς = chief priests (high-priest) ⟶ ZH: 祭司长 | EN: chief priests
+7 καὶ = and ⟶ ZH: 和 | EN: and
+8 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+9 ὑπηρέται = officers, (servant) ⟶ ZH: 差役 | EN: officers
+10 ἐκραύγασαν = they cried out (to shout) ⟶ ZH: 喊着 | EN: they cried out
+11 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+12 σταύρωσον = do crucify (to crucify) ⟶ ZH: 钉十字架 | EN: Crucify
+13 σταύρωσον = do crucify (to crucify) ⟶ ZH: 钉十字架 | EN: Crucify
+14 αὐτόν = him. (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 Λέγει = Says (to speak) ⟶ ZH: 说 | EN: says
+16 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+17 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 Πιλᾶτος· = Pilate; (Pilate) ⟶ ZH: 彼拉多 | EN: Pilate
+19 λάβετε = do take (to take) ⟶ ZH: 带去 | EN: Take
+20 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+21 ὑμεῖς = yourselves (you) ⟶ ZH: 你们自己 | EN: yourselves
+22 καὶ = and ⟶ ZH: — | EN: and
+23 σταυρώσατε· = do crucify [him]; (to crucify) ⟶ ZH: 钉十字架 | EN: crucify
+24 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+25 γὰρ = for ⟶ ZH: 因为 | EN: for
+26 οὐχ = no ⟶ ZH: 不 | EN: no
+27 εὑρίσκω = find (to find/meet) ⟶ ZH: 查 | EN: find
+28 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+29 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+30 αἰτίαν = guilt. (cause/charge) ⟶ ZH: 罪 | EN: —
+
+## 43:19:7
+JA: ユダヤ人たちは彼に答えた。「私たちには律法があります。その律法によれば、彼は死ななければなりません。自分を神の子としたからです。」
+1 ἀπεκρίθησαν = Answered (to answer) ⟶ ZH: 回答 | EN: answered
+2 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: —
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 Ἰουδαῖοι· = Jews; (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+5 ἡμεῖς = We ourselves (I/we) ⟶ ZH: 我们 | EN: —
+6 νόμον = a law (law) ⟶ ZH: 律法 | EN: a law
+7 ἔχομεν = have, (to have/be) ⟶ ZH: 有 | EN: have
+8 καὶ = and ⟶ ZH: — | EN: and
+9 κατὰ = according to ⟶ ZH: 按 | EN: according to
+10 τὸν = the (the/this/who) ⟶ ZH: 那 | EN: —
+11 νόμον = law ⟶ ZH: 律法 | EN: law
+12 ἡμῶν = of us (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ὀφείλει = He ought (to owe) ⟶ ZH: — | EN: He ought
+14 ἀποθανεῖν = to die, (to die) ⟶ ZH: — | EN: to die
+15 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: —
+16 υἱὸν = [the] Son (son) ⟶ ZH: 儿子 | EN: Son
+17 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+18 ἑαυτὸν = Himself (my/your/him-self) ⟶ ZH: 自己 | EN: Himself
+19 ἐποίησεν = He made. (to do/make) ⟶ ZH: 以 | EN: He made
+
+## 43:19:8
+JA: ピラトはこの言葉を聞くと、ますます恐れた。
+1 Ὅτε = When ⟶ ZH: — | EN: When
+2 οὖν = therefore (therefore/then) ⟶ ZH: 就 | EN: therefore
+3 ἤκουσεν = heard (to hear) ⟶ ZH: 听见 | EN: heard
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Πιλᾶτος = Pilate ⟶ ZH: 彼拉多 | EN: Pilate
+6 τοῦτον = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+7 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 λόγον = word ⟶ ZH: 话 | EN: word
+9 μᾶλλον = [the] more (more) ⟶ ZH: 更加 | EN: more
+10 ἐφοβήθη = he was afraid (to fear) ⟶ ZH: 害怕 | EN: afraid
+
+## 43:19:9
+JA: そして再び官邸に入って、イエスに言う。「あなたはどこから来たのか。」しかしイエスは彼に答えを与えられなかった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 εἰσῆλθεν = he went (to enter) ⟶ ZH: 进了 | EN: —
+3 εἰς = into (toward) ⟶ ZH: 进了 | EN: into
+4 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+5 πραιτώριον = Praetorium ⟶ ZH: 总督府 | EN: Praetorium
+6 πάλιν = again ⟶ ZH: 又 | EN: again
+7 καὶ = and ⟶ ZH: — | EN: and
+8 λέγει = he says (to speak) ⟶ ZH: 说 | EN: says
+9 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἰησοῦ· = to Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: to Jesus
+11 πόθεν = From where (whence/how) ⟶ ZH: 从哪里 | EN: Where
+12 εἶ = are (to be) ⟶ ZH: 是 | EN: are
+13 σύ; = You yourself? (you) ⟶ ZH: 你 | EN: —
+14 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 δὲ = But (but/and) ⟶ ZH: 却 | EN: —
+16 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+17 ἀπόκρισιν = an answer (answer) ⟶ ZH: 回答 | EN: answer
+18 οὐκ = not (no) ⟶ ZH: 不 | EN: —
+19 ἔδωκεν = did give (to give) ⟶ ZH: 回答 | EN: gave
+20 αὐτῷ = to him. (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 43:19:10
+JA: そこでピラトは彼に言う。「私に話さないのか。私にはあなたを釈放する権威があり、また十字架につける権威もあることを、知らないのか。」
+1 λέγει = Says (to speak) ⟶ ZH: 说 | EN: says
+2 οὖν = therefore (therefore/then) ⟶ ZH: 于是 | EN: therefore
+3 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Πιλᾶτος· = Pilate; (Pilate) ⟶ ZH: 彼拉多 | EN: Pilate
+6 ἐμοὶ = To me myself (I/we) ⟶ ZH: 我 | EN: —
+7 οὐ = not (no) ⟶ ZH: 不 | EN: not
+8 λαλεῖς; = speak You? (to speak) ⟶ ZH: 说话 | EN: speak
+9 οὐκ = Surely (no) ⟶ ZH: 不 | EN: —
+10 οἶδας = You know (to perceive) ⟶ ZH: 知道 | EN: known
+11 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+12 ἐξουσίαν = authority ⟶ ZH: 权柄 | EN: authority
+13 ἔχω = I have (to have/be) ⟶ ZH: 有 | EN: I have
+14 ἀπολῦσαί = to release ⟶ ZH: 释放 | EN: to release
+15 σε = You ⟶ ZH: 你 | EN: You
+16 καὶ = and ⟶ ZH: 也 | EN: and
+17 ἐξουσίαν = authority ⟶ ZH: 权柄 | EN: authority
+18 ἔχω = I have (to have/be) ⟶ ZH: 有 | EN: I have
+19 σταυρῶσαί = to crucify ⟶ ZH: 钉十字架 | EN: to crucify
+20 σε; = You? (you) ⟶ ZH: 你 | EN: You
+
+## 43:19:11
+JA: イエスは彼に答えられた。「上から与えられているのでなければ、あなたには私に対して何の権威もない。だから、私をあなたに引き渡した者の罪はもっと大きい。」
+1 ἀπεκρίθη = Answered (to answer) ⟶ ZH: 回答 | EN: answered
+2 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: —
+3 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 οὐκ = Not (no) ⟶ ZH: 毫无 | EN: not
+5 εἶχες = you were having (to have/be) ⟶ ZH: — | EN: having
+6 ἐξουσίαν = authority ⟶ ZH: 权柄 | EN: authority
+7 κατ᾽ = against (according to) ⟶ ZH: 办 | EN: against
+8 ἐμοῦ = Me (I/we) ⟶ ZH: 我 | EN: Me
+9 οὐδεμίαν = none, (none) ⟶ ZH: 毫无 | EN: —
+10 εἰ = only (if) ⟶ ZH: 若 | EN: —
+11 μὴ = unless (not) ⟶ ZH: 不 | EN: —
+12 ἦν = it were (to be) ⟶ ZH: 是 | EN: it were
+13 δεδομένον = given (to give) ⟶ ZH: 赐给 | EN: given
+14 σοι = to you (you) ⟶ ZH: 你 | EN: to you
+15 ἄνωθεν· = from above; (from above/again) ⟶ ZH: 从上头 | EN: from above
+16 διὰ = Because of (through/because of) ⟶ ZH: 所以 | EN: because of
+17 τοῦτο = this (this/he/she/it) ⟶ ZH: 所以 | EN: this
+18 ὁ = the [one] (the/this/who) ⟶ ZH: 那人 | EN: —
+19 παραδούς = having betrayed (to deliver) ⟶ ZH: 交给 | EN: —
+20 μέ = Me (I/we) ⟶ ZH: 我 | EN: Me
+21 σοι = to you (you) ⟶ ZH: 你 | EN: —
+22 μείζονα = greater (great) ⟶ ZH: 更重 | EN: greater
+23 ἁμαρτίαν = sin ⟶ ZH: 罪 | EN: sin
+24 ἔχει = has. (to have/be) ⟶ ZH: — | EN: has
+
+## 43:19:12
+JA: このためピラトは彼を釈放しようと努めた。しかしユダヤ人たちは叫んで言った。「もしこの人を釈放するなら、あなたはカイザルの友ではない。自分を王とする者はみな、カイザルに逆らっているのだ。」
+1 ἐκ = Out of (out from) ⟶ ZH: 从此 | EN: out
+2 τούτου = this (this/he/she/it) ⟶ ZH: 从此 | EN: this
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Πιλᾶτος = Pilate ⟶ ZH: 彼拉多 | EN: Pilate
+5 ἐζήτει = was seeking (to seek) ⟶ ZH: 想要 | EN: was seeking
+6 ἀπολῦσαι = to release ⟶ ZH: 释放 | EN: to release
+7 αὐτόν = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+8 Οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 δὲ = but (but/and) ⟶ ZH: 但 | EN: —
+10 Ἰουδαῖοι = the Jews (Jewish) ⟶ ZH: 犹太人 | EN: the Jews
+11 ἐκραύγασαν = cried out (to shout) ⟶ ZH: 喊着 | EN: —
+12 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+13 ἐὰν = If ⟶ ZH: 若 | EN: If
+14 τοῦτον = this [man] (this/he/she/it) ⟶ ZH: 这个人 | EN: this
+15 ἀπολύσῃς = you shall release, (to release) ⟶ ZH: 释放 | EN: release
+16 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+17 εἶ = you are (to be) ⟶ ZH: 是 | EN: you are
+18 φίλος = a friend (friendly/friend) ⟶ ZH: 朋友 | EN: a friend
+19 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 Καίσαρος = of Caesar. (Caesar) ⟶ ZH: 该撒的 | EN: of Caesar
+21 πᾶς = Everyone (all) ⟶ ZH: 凡 | EN: everyone
+22 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+23 βασιλέα = a king (king) ⟶ ZH: 王 | EN: a king
+24 ἑαυτὸν = himself (my/your/him-self) ⟶ ZH: 自己 | EN: himself
+25 ποιῶν = making (to do/make) ⟶ ZH: 以 | EN: making
+26 ἀντιλέγει = speaks against (to dispute) ⟶ ZH: 反对 | EN: speaks against
+27 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+28 Καίσαρι = Caesar. (Caesar) ⟶ ZH: 该撒 | EN: Caesar
+
+## 43:19:13
+JA: ピラトはこれらの言葉を聞くと、イエスを外に連れ出し、敷石、ヘブル語でガバタと呼ばれる所で、裁判の席に着いた。
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 οὖν = Therefore (therefore/then) ⟶ ZH: 就 | EN: therefore
+3 Πιλᾶτος = Pilate ⟶ ZH: 彼拉多 | EN: Pilate
+4 ἀκούσας = having heard (to hear) ⟶ ZH: 听见 | EN: having heard
+5 τῶν = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 λόγων = words (word) ⟶ ZH: 话 | EN: word
+7 τούτων = these (this/he/she/it) ⟶ ZH: 这些 | EN: —
+8 ἤγαγεν = brought (to bring) ⟶ ZH: 带 | EN: brought
+9 ἔξω = out (out/outside(r)) ⟶ ZH: 出来 | EN: —
+10 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἐκάθισεν = sat down (to seat) ⟶ ZH: 坐 | EN: sat down
+14 ἐπὶ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+15 τοῦ = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 βήματος = judgment seat (judgement seat) ⟶ ZH: 审判座 | EN: judgment
+17 εἰς = at (toward) ⟶ ZH: 在 | EN: —
+18 τόπον = a place (place) ⟶ ZH: 地方 | EN: a place
+19 λεγόμενον = being named (to speak) ⟶ ZH: 名叫 | EN: —
+20 Λιθόστρωτον = [the] Stone Pavement, (pavement) ⟶ ZH: 铺石处 | EN: Pavement
+21 Ἑβραϊστὶ = in Hebrew (in Aramaic) ⟶ ZH: 希伯来话 | EN: in Hebrew
+22 δὲ = now (but/and) ⟶ ZH: — | EN: —
+23 Γαββαθα = Gabbatha. (Gabbatha) ⟶ ZH: 厄巴大 | EN: Gabbatha
+
+## 43:19:14
+JA: その日は過越の準備の日で、時は第六時ごろであった。ピラトはユダヤ人たちに言う。「見よ、あなたがたの王だ。」
+1 ἦν = It was (to be) ⟶ ZH: 是 | EN: it was
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 παρασκευὴ = [the] Day of Preparation (Preparation Day) ⟶ ZH: 预备日 | EN: Preparation
+4 τοῦ = of the (the/this/who) ⟶ ZH: 逾越节的 | EN: of the
+5 πάσχα = Passover, (Passover) ⟶ ZH: 逾越节的 | EN: Passover
+6 ὥρα = [the] hour (hour) ⟶ ZH: 时 | EN: hour
+7 ἦν = was (to be) ⟶ ZH: 是 | EN: were
+8 ὡς = about (which/how) ⟶ ZH: 约 | EN: —
+9 ἕκτη = [the] sixth. (sixth) ⟶ ZH: 第六 | EN: the sixth
+10 καὶ = And ⟶ ZH: — | EN: and
+11 λέγει = he says (to speak) ⟶ ZH: 说 | EN: he says
+12 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: to the
+13 Ἰουδαίοις· = Jews; (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+14 ἴδε = Behold (look!) ⟶ ZH: 看哪 | EN: Behold
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+16 βασιλεὺς = king ⟶ ZH: 王 | EN: King
+17 ὑμῶν = of you! (you) ⟶ ZH: 你们的 | EN: —

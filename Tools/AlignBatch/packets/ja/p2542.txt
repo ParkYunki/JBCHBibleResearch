@@ -1,0 +1,219 @@
+## 42:11:5
+JA: また彼は彼らに言った。「あなたがたのうちのだれかに友人がいて、真夜中にその人のところに行き、『友よ、パンを三つ貸してくれ。
+1 Καὶ = And ⟶ ZH: 又 | EN: And
+2 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+3 πρὸς = to (to/with) ⟶ ZH: — | EN: to
+4 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 τίς = Who (which?) ⟶ ZH: 谁 | EN: Who
+6 ἐξ = among (out from) ⟶ ZH: 中间 | EN: —
+7 ὑμῶν = you ⟶ ZH: 你们 | EN: you
+8 ἕξει = will have (to have/be) ⟶ ZH: 有 | EN: will have
+9 φίλον = a friend, (friendly/friend) ⟶ ZH: 朋友 | EN: a friend
+10 καὶ = and ⟶ ZH: — | EN: and
+11 πορεύσεται = will go (to travel) ⟶ ZH: 去 | EN: will go
+12 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+13 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+14 μεσονυκτίου = at midnight (midnight) ⟶ ZH: 半夜 | EN: at midnight
+15 καὶ = and ⟶ ZH: — | EN: and
+16 εἴπῃ = say (to say) ⟶ ZH: 说 | EN: say
+17 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 他 | EN: to him
+18 φίλε = Friend, (friendly/friend) ⟶ ZH: 朋友 | EN: Friend
+19 χρῆσόν = do lend (to lend) ⟶ ZH: 借 | EN: lend
+20 μοι = me (I/we) ⟶ ZH: 我 | EN: me
+21 τρεῖς = three ⟶ ZH: 三个 | EN: three
+22 ἄρτους = loaves, (bread) ⟶ ZH: 饼 | EN: loaves
+
+## 42:11:6
+JA: 友人が旅の途中で私のところに来たが、出してやるものが何もないのだ』と言ったとする。
+1 ἐπειδὴ = since ⟶ ZH: 因为 | EN: —
+2 φίλος = a friend (friendly/friend) ⟶ ZH: 朋友 | EN: a friend
+3 μου = of mine (I/we) ⟶ ZH: 我 | EN: of mine
+4 παρεγένετο = is come (to come) ⟶ ZH: 来到 | EN: came
+5 ἐξ = off (out from) ⟶ ZH: 行路 | EN: —
+6 ὁδοῦ = a journey (road) ⟶ ZH: 行路 | EN: —
+7 πρός = to (to/with) ⟶ ZH: 我这里 | EN: to
+8 με = me, (I/we) ⟶ ZH: 我这里 | EN: me
+9 καὶ = and ⟶ ZH: — | EN: and
+10 οὐκ = nothing (no) ⟶ ZH: 没 | EN: —
+11 ἔχω = I have (to have/be) ⟶ ZH: 有 | EN: I have
+12 ὃ = what (which) ⟶ ZH: 什么 | EN: what
+13 παραθήσω = I will set before (to set before) ⟶ ZH: 摆上 | EN: I will set before
+14 αὐτῷ· = him; (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 42:11:7
+JA: すると彼は内から答えて、『面倒をかけないでくれ。もう戸を閉めてしまったし、子どもたちも私と一緒に寝床に入っている。起きてあなたに何かをあげることはできない』と言うかもしれない。
+1 κἀκεῖνος = And he (and that one) ⟶ ZH: 那人 | EN: and he
+2 ἔσωθεν = from within (inwardly) ⟶ ZH: 在里面 | EN: from within
+3 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+4 εἴπῃ· = may say; (to say) ⟶ ZH: 说 | EN: may say
+5 μή = Not ⟶ ZH: 不要 | EN: not
+6 μοι = me (I/we) ⟶ ZH: 我 | EN: me
+7 κόπους = trouble (labor) ⟶ ZH: 搅扰 | EN: trouble
+8 πάρεχε = do cause. (to furnish occasion) ⟶ ZH: 搅扰 | EN: —
+9 ἤδη = already ⟶ ZH: 已经 | EN: already
+10 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+11 θύρα = door ⟶ ZH: 门 | EN: door
+12 κέκλεισται = has been shut, (to shut) ⟶ ZH: 关了 | EN: shut
+13 καὶ = and ⟶ ZH: 也 | EN: and
+14 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+15 παιδία = children (child) ⟶ ZH: 孩子们 | EN: children
+16 μου = of mine (I/we) ⟶ ZH: 我的 | EN: —
+17 μετ᾽ = with (with/after) ⟶ ZH: 同 | EN: with
+18 ἐμοῦ = me (I/we) ⟶ ZH: 我 | EN: me
+19 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+20 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+21 κοίτην = bed ⟶ ZH: 床 | EN: bed
+22 εἰσίν· = are; (to be) ⟶ ZH: — | EN: am
+23 οὐ = not (no) ⟶ ZH: 不 | EN: not
+24 δύναμαι = I am able (be able) ⟶ ZH: 能 | EN: able
+25 ἀναστὰς = having risen up (to arise) ⟶ ZH: 起来 | EN: risen
+26 δοῦναί = to give ⟶ ZH: 给 | EN: to give
+27 σοι = to you. (you) ⟶ ZH: 你 | EN: to you
+
+## 42:11:8
+JA: あなたがたに言う。友人だからというだけでは起きて何かを与えないとしても、しつこく頼むので、起き上がって必要なものを何でも与えるであろう。
+1 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+2 ὑμῖν· = to you; (you) ⟶ ZH: 你们 | EN: to you
+3 εἰ = if ⟶ ZH: 虽然 | EN: if
+4 καὶ = even (and) ⟶ ZH: 虽然 | EN: even
+5 οὐ = not (no) ⟶ ZH: 不 | EN: not
+6 δώσει = he will give (to give) ⟶ ZH: 给 | EN: he will give
+7 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+8 ἀναστὰς = having risen up (to arise) ⟶ ZH: 起来 | EN: risen
+9 διὰ = because of (through/because of) ⟶ ZH: 因 | EN: because of
+10 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 εἶναι = being (to be) ⟶ ZH: 是 | EN: being
+12 φίλον = friend (friendly/friend) ⟶ ZH: 朋友 | EN: friend
+13 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+14 διά = because of (through/because of) ⟶ ZH: 因 | EN: because of
+15 γε = yet (indeed) ⟶ ZH: 但 | EN: yet
+16 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+17 ἀναίδειαν = persistence (shamelessnes) ⟶ ZH: 不顾羞耻地坚持 | EN: persistence
+18 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+19 ἐγερθεὶς = having risen (to arise) ⟶ ZH: 起来 | EN: having risen
+20 δώσει = he will give (to give) ⟶ ZH: 给 | EN: give
+21 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: —
+22 ὅσων = as many as (just as/how much) ⟶ ZH: 所 | EN: as many as
+23 χρῄζει = he needs. (to need) ⟶ ZH: 需要 | EN: he needs
+
+## 42:11:9
+JA: そこで私はあなたがたに言う。求めよ、そうすれば与えられる。捜せ、そうすれば見つかる。たたけ、そうすれば開かれる。
+1 κἀγὼ = And I myself (and I) ⟶ ZH: 我也 | EN: —
+2 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+3 λέγω· = say; (to speak) ⟶ ZH: 告诉 | EN: say
+4 αἰτεῖτε = do ask (to ask) ⟶ ZH: 祈求 | EN: ask
+5 καὶ = and ⟶ ZH: — | EN: and
+6 δοθήσεται = it will be given (to give) ⟶ ZH: 给 | EN: it will be given
+7 ὑμῖν· = to you; (you) ⟶ ZH: 你们 | EN: to you
+8 ζητεῖτε = do seek (to seek) ⟶ ZH: 寻找 | EN: seek
+9 καὶ = and ⟶ ZH: — | EN: and
+10 εὑρήσετε· = you will find; (to find/meet) ⟶ ZH: 寻见 | EN: you will find
+11 κρούετε = do knock (to knock) ⟶ ZH: 叩 | EN: knock
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἀνοιγήσεται = it will be opened (to open) ⟶ ZH: 开 | EN: it will be opened
+14 ὑμῖν = to you. (you) ⟶ ZH: 你们 | EN: to you
+
+## 42:11:10
+JA: だれでも求める者は受け、捜す者は見つけ、たたく者には開かれるからである。
+1 πᾶς = Everyone (all) ⟶ ZH: 凡 | EN: everyone
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+4 αἰτῶν = asking (to ask) ⟶ ZH: 祈求 | EN: asking
+5 λαμβάνει = receives, (to take) ⟶ ZH: 得着 | EN: receives
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+8 ζητῶν = seeking (to seek) ⟶ ZH: 寻找 | EN: seeking
+9 εὑρίσκει = finds, (to find/meet) ⟶ ZH: 寻见 | EN: finds
+10 καὶ = and ⟶ ZH: — | EN: and
+11 τῷ = to the [one] (the/this/who) ⟶ ZH: — | EN: —
+12 κρούοντι = knocking (to knock) ⟶ ZH: 叩 | EN: knocking
+13 ἀνοιγήσεται = it will be opened. (to open) ⟶ ZH: 开 | EN: it will be opened
+
+## 42:11:11
+JA: あなたがたのうちの、父親である者で、息子が魚を求めるのに、魚の代わりに蛇を与える者があろうか。
+1 Τίνα = Which (which?) ⟶ ZH: 谁 | EN: which
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐξ = of (out from) ⟶ ZH: 中间 | EN: of
+4 ὑμῶν = you ⟶ ZH: 你们 | EN: —
+5 τὸν = who [is] (the/this/who) ⟶ ZH: — | EN: —
+6 πατέρα = a father (father) ⟶ ZH: 父亲 | EN: —
+7 αἰτήσει = will ask for (to ask) ⟶ ZH: 求 | EN: for
+8 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+9 υἱὸς = son ⟶ ZH: 儿子 | EN: son
+10 ἄρτον = bread ⟶ (직역에 없음: 짝 짓지 말 것)
+11 μὴ = surely not (not) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 λίθον = stone ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ἐπιδώσει = will he give (to give/deliver) ⟶ (직역에 없음: 짝 짓지 말 것)
+14 αὐτῷ = to him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 εἰ = if ⟶ (직역에 없음: 짝 짓지 말 것)
+16 ἰχθύν = a fish, (fish) ⟶ ZH: 鱼 | EN: a fish
+17 καὶ = and ⟶ ZH: 反 | EN: And
+18 μὴ = surely not (not) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 ἀντὶ = instead of (for) ⟶ ZH: 代替 | EN: instead of
+20 ἰχθύος = a fish (fish) ⟶ ZH: 鱼 | EN: a fish
+21 ὄφιν = a serpent (snake) ⟶ ZH: 蛇 | EN: a serpent
+22 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+23 ἐπιδώσει; = will he give (to give/deliver) ⟶ ZH: — | EN: —
+
+## 42:11:12
+JA: また卵を求めるのに、さそりを与えるだろうか。
+1 ἢ = Or (or/than) ⟶ ZH: 或者 | EN: —
+2 καὶ = also (and) ⟶ ZH: — | EN: —
+3 ἐὰν = if ⟶ (직역에 없음: 짝 짓지 말 것)
+4 αἰτήσει = he will ask for (to ask) ⟶ ZH: 求 | EN: ask
+5 ᾠόν = an egg, (an egg) ⟶ ZH: 鸡蛋 | EN: an egg
+6 μὴ = surely not (not) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 ἐπιδώσει = will he give (to give/deliver) ⟶ ZH: 给 | EN: —
+8 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+9 σκορπίον; = a scorpion? (scorpion) ⟶ ZH: 蝎子 | EN: a scorpion
+
+## 42:11:13
+JA: このように、あなたがたは悪い者であっても、自分の子どもたちには良い贈り物を与えることを知っている。まして天の父は、求める者たちに聖霊を与えてくださらないことがあろうか。」
+1 εἰ = If ⟶ ZH: 虽然 | EN: If
+2 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: —
+3 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+4 πονηροὶ = evil (evil/bad) ⟶ ZH: 恶 | EN: evil
+5 ὑπάρχοντες = being (to be) ⟶ ZH: 是 | EN: being
+6 οἴδατε = you know (to perceive) ⟶ ZH: 知道 | EN: known
+7 δόματα = gifts (gift) ⟶ ZH: 东西 | EN: gifts
+8 ἀγαθὰ = good (good-doer) ⟶ ZH: 好 | EN: good
+9 διδόναι = to give ⟶ ZH: 给 | EN: give
+10 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: —
+11 τέκνοις = children (child) ⟶ ZH: 儿女 | EN: children
+12 ὑμῶν = of you, (you) ⟶ ZH: 你们的 | EN: —
+13 πόσῳ = how much (how much/many) ⟶ ZH: 何况 | EN: how much
+14 μᾶλλον = more ⟶ ZH: 更 | EN: more
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+16 πατὴρ = Father ⟶ ZH: 父 | EN: Father
+17 ὁ = who [is] (the/this/who) ⟶ ZH: — | EN: who is
+18 ἐξ = in (out from) ⟶ ZH: — | EN: —
+19 οὐρανοῦ = heaven ⟶ ZH: 天 | EN: Heaven
+20 δώσει = will give (to give) ⟶ ZH: 给 | EN: —
+21 πνεῦμα = [the] Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+22 ἅγιον = Holy ⟶ ZH: 圣灵 | EN: Holy
+23 τοῖς = to those (the/this/who) ⟶ ZH: — | EN: to those
+24 αἰτοῦσιν = asking (to ask) ⟶ ZH: 求 | EN: asking
+25 αὐτόν = Him! (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:11:14
+JA: さて彼は悪霊を追い出していた。それは口をきけなくする悪霊であった。悪霊が出て行くと、口のきけない人がものを言い出したので、群衆は驚いた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἦν = He was (to be) ⟶ ZH: — | EN: He was
+3 ἐκβάλλων = casting out (to expel) ⟶ ZH: 赶出 | EN: casting
+4 δαιμόνιον = a demon (demon) ⟶ ZH: 鬼 | EN: a demon
+5 καὶ = and ⟶ ZH: — | EN: and
+6 αὐτὸ = it (he/she/it/self) ⟶ ZH: 那鬼 | EN: it
+7 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+8 κωφόν = mute. (deaf/mute) ⟶ ZH: 哑巴 | EN: mute
+9 ἐγένετο = it came to pass (to be) ⟶ ZH: — | EN: it came to pass
+10 δὲ = then (but/and) ⟶ ZH: — | EN: —
+11 τοῦ = from the (the/this/who) ⟶ ZH: — | EN: —
+12 δαιμονίου = demon ⟶ ZH: 鬼 | EN: demon
+13 ἐξελθόντος = having gone out (to go out) ⟶ ZH: 出去了 | EN: having
+14 ἐλάλησεν = spoke (to speak) ⟶ ZH: 说话了 | EN: spoke
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+16 κωφός = mute (deaf/mute) ⟶ ZH: 哑巴 | EN: mute
+17 καὶ = And ⟶ ZH: — | EN: and
+18 ἐθαύμασαν = marveled (to marvel) ⟶ ZH: 希奇 | EN: —
+19 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+20 ὄχλοι = crowds. (crowd) ⟶ ZH: 群众 | EN: —

@@ -1,0 +1,205 @@
+## 41:4:37
+JA: すると激しい突風が起こり、波が舟に打ち込んで、舟はもう水でいっぱいになるほどであった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 γίνεται = comes (to be) ⟶ ZH: 起了 | EN: comes
+3 λαῖλαψ = a storm (storm) ⟶ ZH: 风暴 | EN: storm
+4 μεγάλη = violent (great) ⟶ ZH: 大 | EN: —
+5 ἀνέμου = of wind (wind) ⟶ ZH: 风暴 | EN: of wind
+6 καὶ = And ⟶ ZH: — | EN: and
+7 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+8 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 κύματα = waves (a wave) ⟶ ZH: 波浪 | EN: waves
+10 ἐπέβαλλεν = were breaking (to put on/seize) ⟶ ZH: 打 | EN: —
+11 εἰς = over (toward) ⟶ ZH: 进 | EN: —
+12 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+13 πλοῖον = boat ⟶ ZH: 船 | EN: boat
+14 ὥστε = so that (so) ⟶ ZH: 以致 | EN: so that
+15 ἤδη = already ⟶ ZH: 快要 | EN: —
+16 γεμίζεσθαι = is being filled up (to fill) ⟶ ZH: 满了水 | EN: being
+17 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+18 πλοῖον = boat. (boat) ⟶ ZH: 船 | EN: —
+
+## 41:4:38
+JA: しかし彼自身は艫の方で枕をして眠っていた。そして彼らは彼を起こして言う。「先生、私たちが滅びても構わないのですか。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 自己 | EN: He Himself
+3 ἦν = was (to be) ⟶ ZH: — | EN: was
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: —
+5 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+6 πρύμνῃ = stern ⟶ ZH: 船尾 | EN: stern
+7 ἐπὶ = on (upon/to/against) ⟶ ZH: 枕着 | EN: on
+8 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+9 προσκεφάλαιον = cushion ⟶ ZH: 枕头 | EN: —
+10 καθεύδων = sleeping. (to sleep) ⟶ ZH: 睡觉 | EN: sleeping
+11 καὶ = And ⟶ ZH: — | EN: and
+12 ἐγείρουσιν = they wake (to arise) ⟶ ZH: 叫醒 | EN: they wake
+13 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+14 καὶ = and ⟶ ZH: — | EN: and
+15 λέγουσιν = say (to speak) ⟶ ZH: 说 | EN: say
+16 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+17 διδάσκαλε = Teacher, (teacher) ⟶ ZH: 老师 | EN: Teacher
+18 οὐ = not (no) ⟶ ZH: 不 | EN: not
+19 μέλει = is it concern (to concern) ⟶ ZH: 在乎 | EN: —
+20 σοι = to You (you) ⟶ ZH: 你 | EN: —
+21 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+22 ἀπολλύμεθα; = we perish? (to destroy) ⟶ ZH: 灭亡了 | EN: we perish
+
+## 41:4:39
+JA: そして彼は起き上がって風を叱り、湖に言った。「黙れ、静まれ。」すると風はやみ、大きな凪になった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 διεγερθεὶς = having been awoken (to arouse) ⟶ ZH: 醒了 | EN: awoken
+3 ἐπετίμησεν = He rebuked (to rebuke) ⟶ ZH: 斥责 | EN: He rebuked
+4 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἀνέμῳ = wind ⟶ ZH: 风 | EN: wind
+6 καὶ = and ⟶ ZH: — | EN: and
+7 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+8 τῇ = to the (the/this/who) ⟶ ZH: — | EN: to the
+9 θαλάσσῃ· = sea; (sea) ⟶ ZH: 海 | EN: sea
+10 σιώπα = Silence! (be quiet) ⟶ ZH: 安静 | EN: —
+11 πεφίμωσο = you must be still! (to muzzle) ⟶ ZH: 静下来 | EN: stilled
+12 καὶ = And ⟶ ZH: — | EN: and
+13 ἐκόπασεν = abated (to abate) ⟶ ZH: 止住 | EN: —
+14 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+15 ἄνεμος = wind, (wind) ⟶ ZH: 风 | EN: wind
+16 καὶ = and ⟶ ZH: — | EN: and
+17 ἐγένετο = there was (to be) ⟶ ZH: 平静了 | EN: there was
+18 γαλήνη = a calm (calm) ⟶ ZH: 平静了 | EN: calm
+19 μεγάλη = great. (great) ⟶ ZH: 大大地 | EN: great
+
+## 41:4:40
+JA: そして彼は彼らに言った。「なぜ恐れるのか。まだ信仰がないのか。」
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+3 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+4 τί = Why (which?) ⟶ ZH: 为什么 | EN: Why
+5 δειλοί = fearful (timid) ⟶ ZH: 胆怯 | EN: fearful
+6 ἐστε; = are you? (to be) ⟶ ZH: — | EN: are you
+7 οὔπω = Still not (not yet) ⟶ ZH: 还没 | EN: —
+8 πῶς = how (how?) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 οὐκ = not (no) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 ἔχετε = have you (to have/be) ⟶ ZH: 有 | EN: have you
+11 πίστιν; = faith? (faith) ⟶ ZH: 信心 | EN: faith
+
+## 41:4:41
+JA: そして彼らは非常に恐れて、互いに言っていた。「この方はいったいだれなのか。風も湖も彼に従うとは。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐφοβήθησαν = they feared (to fear) ⟶ ZH: 惧怕 | EN: they feared
+3 φόβον = [with] fear (fear) ⟶ ZH: 惧怕 | EN: fear
+4 μέγαν = great ⟶ ZH: 大大地 | EN: great
+5 καὶ = and ⟶ ZH: — | EN: and
+6 ἔλεγον = were saying (to speak) ⟶ ZH: 说 | EN: said
+7 πρὸς = to (to/with) ⟶ ZH: — | EN: to
+8 ἀλλήλους· = each other; (one another) ⟶ ZH: 彼此 | EN: —
+9 τίς = Who (which?) ⟶ ZH: 谁 | EN: Who
+10 ἄρα = then (therefore) ⟶ ZH: 到底 | EN: then
+11 οὗτός = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+12 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+13 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+14 καὶ = even (and) ⟶ ZH: 连 | EN: even
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+16 ἄνεμος = wind ⟶ ZH: 风 | EN: wind
+17 καὶ = and ⟶ ZH: 和 | EN: and
+18 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+19 θάλασσα = sea ⟶ ZH: 海 | EN: sea
+20 ὑπακούει = it obeys (to obey) ⟶ ZH: 听从 | EN: obey
+21 αὐτῷ; = Him? (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 41:5:1
+JA: そして彼らは湖の向こう岸、ゲラサ人の地方に来た。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἦλθον = they came (to come/go) ⟶ ZH: 来 | EN: they came
+3 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+4 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+5 πέραν = other side ⟶ ZH: 对岸 | EN: other side
+6 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+7 θαλάσσης = sea ⟶ ZH: 海 | EN: sea
+8 εἰς = to (toward) ⟶ ZH: — | EN: to
+9 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+10 χώραν = region (country) ⟶ ZH: 地方 | EN: region
+11 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 Γερασηνῶν = Gerasenes. (Gerasene) ⟶ ZH: 格拉森人 | EN: —
+
+## 41:5:2
+JA: そして彼が舟から上がると、すぐに汚れた霊につかれた人が墓から出て来て彼に会った。
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 ἐξελθόντος = when was exiting (to go out) ⟶ ZH: 下 | EN: —
+3 αὐτοῦ = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+4 ἐκ = out of (out from) ⟶ ZH: — | EN: out of
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 πλοίου = boat ⟶ ZH: 船 | EN: boat
+7 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+8 ὑπήντησεν = met with (to go meet) ⟶ ZH: 迎着 | EN: met
+9 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+10 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+11 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+12 μνημείων = tombs (grave) ⟶ ZH: 坟墓 | EN: tombs
+13 ἄνθρωπος = a man (a human) ⟶ ZH: 人 | EN: a man
+14 ἐν = with (in/on/among) ⟶ ZH: 附着 | EN: with
+15 πνεύματι = a spirit (spirit/breath) ⟶ ZH: 灵 | EN: spirit
+16 ἀκαθάρτῳ = unclean ⟶ ZH: 污秽 | EN: unclean
+
+## 41:5:3
+JA: この人は墓に住みかを持っていて、もはやだれも鎖でさえ彼を縛っておくことができなかった。
+1 ὃς = who (which) ⟶ ZH: 那人 | EN: who
+2 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+3 κατοίκησιν = dwelling ⟶ ZH: 住 | EN: dwelling
+4 εἶχεν = had (to have/be) ⟶ ZH: 住 | EN: had
+5 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+6 τοῖς = the (the/this/who) ⟶ ZH: — | EN: —
+7 μνήμασιν = tombs. (tomb) ⟶ ZH: 坟墓 | EN: tombs
+8 καὶ = And ⟶ ZH: — | EN: and
+9 οὐδὲ = not even (and not) ⟶ ZH: 也不 | EN: not even
+10 ἁλύσει = with a chain (chain) ⟶ ZH: 铁链 | EN: chains
+11 οὐκέτι = no longer (no + ἔτι=still) ⟶ ZH: 再 | EN: —
+12 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: —
+13 ἐδύνατο = was able (be able) ⟶ ZH: 能 | EN: able
+14 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+15 δῆσαι = to bind ⟶ ZH: 捆住 | EN: to bind
+
+## 41:5:4
+JA: なぜなら、彼はたびたび足かせと鎖で縛られたが、鎖を引きちぎり、足かせを砕いてしまい、だれも彼を押さえつけることができなかったからである。
+1 διὰ = because (through/because of) ⟶ ZH: 因为 | EN: because
+2 τὸ = that (the/this/who) ⟶ ZH: — | EN: that
+3 αὐτὸν = he (he/she/it/self) ⟶ ZH: 他 | EN: he
+4 πολλάκις = often ⟶ ZH: 屡次 | EN: —
+5 πέδαις = with shackles (fetter) ⟶ ZH: 脚镣 | EN: with shackles
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 ἁλύσεσιν = with chains (chain) ⟶ ZH: 铁链 | EN: chains
+8 δεδέσθαι = to have been bound (to bind) ⟶ ZH: 捆锁 | EN: bound
+9 καὶ = and ⟶ ZH: — | EN: and
+10 διεσπάσθαι = to have been torn apart (to tear apart) ⟶ ZH: 挣断了 | EN: —
+11 ὑπ᾽ = by (by/under) ⟶ ZH: 被 | EN: by
+12 αὐτοῦ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+13 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+14 ἁλύσεις = chains (chain) ⟶ ZH: 铁链 | EN: chains
+15 καὶ = and ⟶ ZH: 也 | EN: and
+16 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+17 πέδας = shackles (fetter) ⟶ ZH: 脚镣 | EN: shackles
+18 συντετρῖφθαι = to have been shattered, (to break) ⟶ ZH: 弄碎了 | EN: —
+19 καὶ = and ⟶ ZH: — | EN: and
+20 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: —
+21 ἴσχυεν = was able (be strong) ⟶ ZH: 能 | EN: was able
+22 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+23 δαμάσαι = to subdue. (to tame) ⟶ ZH: 制伏 | EN: —
+
+## 41:5:5
+JA: そして夜も昼も絶えず、墓場や山で叫び続け、石で自分の体を傷つけていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 διὰ = through (through/because of) ⟶ ZH: 常 | EN: —
+3 παντὸς = all [times] (all) ⟶ ZH: 常 | EN: —
+4 νυκτὸς = night ⟶ ZH: 夜 | EN: night
+5 καὶ = and ⟶ ZH: — | EN: and
+6 ἡμέρας = day ⟶ ZH: 昼 | EN: day
+7 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+8 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+9 μνήμασιν = tombs (tomb) ⟶ ZH: 坟墓 | EN: tombs
+10 καὶ = and ⟶ ZH: 和 | EN: and
+11 ἐν = in (in/on/among) ⟶ ZH: 中 | EN: in
+12 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+13 ὄρεσιν = mountains (mountain) ⟶ ZH: 山 | EN: mountains
+14 ἦν = he was (to be) ⟶ ZH: — | EN: he was
+15 κράζων = crying out (to cry) ⟶ ZH: 喊叫 | EN: crying
+16 καὶ = and ⟶ ZH: 又 | EN: and
+17 κατακόπτων = cutting (to cut) ⟶ ZH: 砍 | EN: cutting
+18 ἑαυτὸν = himself (my/your/him-self) ⟶ ZH: 自己 | EN: himself
+19 λίθοις = with stones. (stone) ⟶ ZH: 石头 | EN: with stones

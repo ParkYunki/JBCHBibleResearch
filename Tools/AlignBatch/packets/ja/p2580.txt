@@ -1,0 +1,209 @@
+## 42:20:11
+JA: そこでまた、ほかの僕を送ったが、農夫たちはこの僕をも袋だたきにし、侮辱して、何も持たせないで追い返した。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 προσέθετο = he proceeded (to add (to)) ⟶ ZH: 又 | EN: —
+3 ἕτερον = another (other) ⟶ ZH: 另一 | EN: another
+4 πέμψαι = to send ⟶ ZH: 打发 | EN: to send
+5 δοῦλον· = a servant; (slave) ⟶ ZH: 仆人 | EN: servant
+6 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 δὲ = but (but/and) ⟶ ZH: — | EN: —
+8 κἀκεῖνον = him (and that one) ⟶ ZH: 他 | EN: him
+9 δείραντες = having beaten (to beat up) ⟶ ZH: 打了 | EN: having beaten
+10 καὶ = and ⟶ ZH: — | EN: and
+11 ἀτιμάσαντες = having dishonored (to dishonor) ⟶ ZH: 凌辱 | EN: dishonored
+12 ἐξαπέστειλαν = they sent away (to send out/away) ⟶ ZH: 回去 | EN: sent
+13 κενόν = empty-handed. (empty) ⟶ ZH: 空手 | EN: —
+
+## 42:20:12
+JA: さらに三人目の僕を送ったが、これにも傷を負わせてほうり出した。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 προσέθετο = he proceeded (to add (to)) ⟶ ZH: 又 | EN: —
+3 τρίτον = a third (third) ⟶ ZH: 第三 | EN: a third
+4 πέμψαι· = to send; (to send) ⟶ ZH: 打发 | EN: to send
+5 οἱ = They (the/this/who) ⟶ ZH: 他们 | EN: they
+6 δὲ = then (but/and) ⟶ ZH: — | EN: —
+7 καὶ = also (and) ⟶ ZH: 也 | EN: also
+8 τοῦτον = him (this/he/she/it) ⟶ ZH: 他 | EN: —
+9 τραυματίσαντες = having wounded (to wound) ⟶ ZH: 打伤了 | EN: having wounded
+10 ἐξέβαλον = they cast out. (to expel) ⟶ ZH: 推出去了 | EN: cast
+
+## 42:20:13
+JA: そこで、ぶどう園の主人は言った。『どうしようか。私の愛する息子を送ってみよう。この子ならたぶん敬ってくれるだろう。』
+1 Εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 κύριος = master (lord) ⟶ ZH: 主人 | EN: —
+5 τοῦ = of the (the/this/who) ⟶ ZH: 的 | EN: —
+6 ἀμπελῶνος· = vineyard; (vineyard) ⟶ ZH: 葡萄园 | EN: vineyard
+7 τί = What (which?) ⟶ ZH: 怎么 | EN: What
+8 ποιήσω; = shall I do? (to do/make) ⟶ ZH: 办 | EN: —
+9 πέμψω = I will send (to send) ⟶ ZH: 打发 | EN: I will send
+10 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+11 υἱόν = son ⟶ ZH: 子 | EN: son
+12 μου = of mine (I/we) ⟶ ZH: 我的 | EN: —
+13 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+14 ἀγαπητόν· = beloved; (beloved) ⟶ ZH: 爱 | EN: beloved
+15 ἴσως = perhaps ⟶ ZH: 或者 | EN: perhaps
+16 τοῦτον = him (this/he/she/it) ⟶ ZH: 他 | EN: him
+17 ἰδόντες = having seen (to perceive) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 ἐντραπήσονται = they will respect. (to cause shame) ⟶ ZH: 尊敬 | EN: they will respect
+
+## 42:20:14
+JA: 農夫たちは息子を見て、互いに論じ合った。『これは跡取りだ。殺してしまおう。そうすれば、相続財産は我々のものになる。』
+1 ἰδόντες = Having seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+2 δὲ = now (but/and) ⟶ ZH: 但 | EN: —
+3 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+5 γεωργοὶ = farmers (farmer) ⟶ ZH: 园户 | EN: farmers
+6 διελογίζοντο = were reasoning (to reason) ⟶ ZH: 商量 | EN: reasoned
+7 πρὸς = among (to/with) ⟶ ZH: — | EN: among
+8 ἀλλήλους = one another ⟶ ZH: 彼此 | EN: —
+9 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+10 οὗτός = This (this/he/she/it) ⟶ ZH: 这 | EN: This
+11 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 κληρονόμος· = heir; (heir) ⟶ ZH: 继承人 | EN: heir
+14 δεῦτε = come ⟶ (직역에 없음: 짝 짓지 말 것)
+15 ἀποκτείνωμεν = let us kill (to kill) ⟶ ZH: 杀 | EN: kill
+16 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+17 ἵνα = so that (in order that/to) ⟶ ZH: 使 | EN: —
+18 ἡμῶν = ours (I/we) ⟶ ZH: 我们 | EN: ours
+19 γένηται = may become (to be) ⟶ ZH: 归于 | EN: may become
+20 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+21 κληρονομία = inheritance. (inheritance) ⟶ ZH: 产业 | EN: inheritance
+
+## 42:20:15
+JA: そして息子をぶどう園の外に放り出して殺してしまった。さて、ぶどう園の主人は農夫たちをどうするだろうか。
+1 καὶ = And ⟶ ZH: 于是 | EN: and
+2 ἐκβαλόντες = having cast forth (to expel) ⟶ ZH: 推出 | EN: cast
+3 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 ἔξω = outside (out/outside(r)) ⟶ ZH: 外 | EN: outside
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἀμπελῶνος = vineyard ⟶ ZH: 葡萄园 | EN: vineyard
+7 ἀπέκτειναν = they killed [him]. (to kill) ⟶ ZH: 杀了 | EN: him
+8 τί = What (which?) ⟶ ZH: 怎样 | EN: what
+9 οὖν = therefore (therefore/then) ⟶ ZH: 那么 | EN: —
+10 ποιήσει = will do (to do/make) ⟶ ZH: 处置 | EN: —
+11 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 κύριος = master (lord) ⟶ ZH: 主人 | EN: —
+14 τοῦ = of the (the/this/who) ⟶ ZH: 的 | EN: —
+15 ἀμπελῶνος; = vineyard? (vineyard) ⟶ ZH: 葡萄园 | EN: vineyard
+
+## 42:20:16
+JA: 戻って来て、この農夫たちを殺し、ぶどう園をほかの人たちに与えるにちがいない。」彼らはこれを聞いて、「そんなことがあってはなりません」と言った。
+1 ἐλεύσεται = He will come (to come/go) ⟶ ZH: 来 | EN: He will come
+2 καὶ = and ⟶ ZH: — | EN: and
+3 ἀπολέσει = he will destroy (to destroy) ⟶ ZH: 除灭 | EN: destroy
+4 τοὺς = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 γεωργοὺς = farmers (farmer) ⟶ ZH: 园户 | EN: farmers
+6 τούτους = these (this/he/she/it) ⟶ ZH: 这些 | EN: these
+7 καὶ = and ⟶ ZH: — | EN: and
+8 δώσει = will give (to give) ⟶ ZH: 转给 | EN: will give
+9 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἀμπελῶνα = vineyard ⟶ ZH: 葡萄园 | EN: vineyard
+11 ἄλλοις = to others. (another) ⟶ ZH: 别人 | EN: to others
+12 ἀκούσαντες = Having heard [it] (to hear) ⟶ ZH: 听见了 | EN: heard
+13 δὲ = then (but/and) ⟶ ZH: — | EN: —
+14 εἶπαν· = they said; (to say) ⟶ ZH: 说 | EN: they said
+15 μὴ = Never (not) ⟶ ZH: 但愿不会这样 | EN: —
+16 γένοιτο = would it be! (to be) ⟶ ZH: 但愿不会这样 | EN: —
+
+## 42:20:17
+JA: イエスは彼らを見つめて言った。「それでは、『家を建てる者の捨てた石、これが隅のかしら石になった』と書いてあるのは、何の意味か。
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = But (but/and) ⟶ ZH: — | EN: —
+3 ἐμβλέψας = having looked (to look into/upon) ⟶ ZH: 看着 | EN: having looked
+4 αὐτοῖς = at them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+5 εἶπεν· = He said; (to say) ⟶ ZH: 说 | EN: said
+6 τί = What (which?) ⟶ ZH: 什么 | EN: What
+7 οὖν = then (therefore/then) ⟶ ZH: 那么 | EN: then
+8 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+9 τὸ = that (the/this/who) ⟶ ZH: 所 | EN: that
+10 γεγραμμένον = written (to write) ⟶ ZH: 记 | EN: written
+11 τοῦτο· = this: (this/he/she/it) ⟶ ZH: 这 | EN: this
+12 λίθον = [The] stone (stone) ⟶ ZH: 石头 | EN: stone
+13 ὃν = which ⟶ ZH: 所 | EN: —
+14 ἀπεδοκίμασαν = rejected (to reject) ⟶ ZH: 弃 | EN: —
+15 οἱ = those (the/this/who) ⟶ ZH: — | EN: —
+16 οἰκοδομοῦντες = building, (to build) ⟶ ZH: 匠人 | EN: —
+17 οὗτος = this (this/he/she/it) ⟶ ZH: 石头 | EN: —
+18 ἐγενήθη = has become (to be) ⟶ ZH: 成了 | EN: —
+19 εἰς = into (toward) ⟶ ZH: — | EN: —
+20 κεφαλὴν = [the] head (head) ⟶ ZH: 头块 | EN: head
+21 γωνίας; = of [the] corner’? (corner) ⟶ ZH: 房角 | EN: corner
+
+## 42:20:18
+JA: その石の上に落ちる者はだれでも打ち砕かれ、その石がだれかの上に落ちれば、その人は粉みじんになってしまう。」
+1 πᾶς = Everyone (all) ⟶ ZH: 凡 | EN: Everyone
+2 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+3 πεσὼν = falling (to collapse) ⟶ ZH: 跌 | EN: fall
+4 ἐπ᾽ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+5 ἐκεῖνον = that [very] (that) ⟶ ZH: 那 | EN: —
+6 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 λίθον = stone ⟶ ZH: 石头 | EN: stone
+8 συνθλασθήσεται· = will be broken; (to shatter) ⟶ ZH: 被摔碎 | EN: will be broken
+9 ἐφ᾽ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+10 ὃν = whomever (which) ⟶ ZH: 谁 | EN: —
+11 δ᾽ = but (but/and) ⟶ ZH: — | EN: —
+12 ἂν = maybe (if) ⟶ ZH: — | EN: —
+13 πέσῃ = it may fall, (to collapse) ⟶ ZH: 掉 | EN: may
+14 λικμήσει = it will grind into powder (to crush) ⟶ ZH: 砸得粉碎 | EN: —
+15 αὐτόν = him. (he/she/it/self) ⟶ ZH: 谁 | EN: him
+
+## 42:20:19
+JA: そのとき、律法学者たちや祭司長たちは、イエスが自分たちに当てつけてこの譬えを話されたと気づいたので、イエスに手を下そうとしたが、民衆を恐れた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐζήτησαν = sought (to seek) ⟶ ZH: 想要 | EN: sought
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+7 ἀρχιερεῖς = chief priests (high-priest) ⟶ ZH: 祭司长 | EN: chief priests
+8 ἐπιβαλεῖν = to lay (to put on/seize) ⟶ ZH: 拿 | EN: to lay
+9 ἐπ᾽ = on (upon/to/against) ⟶ ZH: — | EN: on
+10 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+11 τὰς = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 χεῖρας = hands (hand) ⟶ ZH: 下手 | EN: hands
+13 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+14 αὐτῇ = that (he/she/it/self) ⟶ ZH: 那 | EN: that
+15 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 ὥρᾳ = hour ⟶ ZH: 时 | EN: hour
+17 καὶ = and ⟶ ZH: 但 | EN: and
+18 ἐφοβήθησαν = they feared (to fear) ⟶ ZH: 惧怕 | EN: they feared
+19 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+20 λαόν· = people; (a people) ⟶ ZH: 百姓 | EN: people
+21 ἔγνωσαν = they perceived (to know) ⟶ ZH: 看出 | EN: —
+22 γὰρ = for ⟶ ZH: 因为 | EN: for
+23 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+24 πρὸς = against (to/with) ⟶ ZH: 指着 | EN: against
+25 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+26 εἶπεν = He was speaking (to say) ⟶ ZH: 说 | EN: spoke
+27 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+28 παραβολὴν = parable ⟶ ZH: 比喻 | EN: —
+29 ταύτην = this. (this/he/she/it) ⟶ ZH: 这 | EN: this
+
+## 42:20:20
+JA: そこで、機会をねらっていた彼らは、正しい人を装う回し者を遣わし、イエスの言葉じりをとらえ、総督の支配と権力にイエスを渡そうとした。
+1 Καὶ = And ⟶ ZH: 于是 | EN: And
+2 παρατηρήσαντες = having watched [Him] (to observe) ⟶ ZH: 窥探 | EN: Him
+3 ἀπέστειλαν = they sent (to send) ⟶ ZH: 打发 | EN: they sent
+4 ἐγκαθέτους = spies (a spy) ⟶ ZH: 奸细 | EN: —
+5 ὑποκρινομένους = feigning (to pretend) ⟶ ZH: 装作 | EN: feigning
+6 ἑαυτοὺς = themselves (my/your/him-self) ⟶ ZH: — | EN: themselves
+7 δικαίους = righteous (just) ⟶ ZH: 义人 | EN: righteous
+8 εἶναι = to be, (to be) ⟶ ZH: — | EN: to be
+9 ἵνα = that (in order that/to) ⟶ ZH: 要 | EN: that
+10 ἐπιλάβωνται = they may catch (to catch) ⟶ ZH: 抓住 | EN: —
+11 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他的 | EN: Him
+12 λόγου = in talk, (word) ⟶ ZH: 话 | EN: —
+13 ὥστε = in order (so) ⟶ ZH: 好 | EN: —
+14 παραδοῦναι = to deliver ⟶ ZH: 交 | EN: to deliver
+15 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+16 τῇ = to the (the/this/who) ⟶ ZH: — | EN: to the
+17 ἀρχῇ = rule (beginning) ⟶ ZH: 政权 | EN: rule
+18 καὶ = and ⟶ ZH: 和 | EN: and
+19 τῇ = to the (the/this/who) ⟶ ZH: — | EN: to the
+20 ἐξουσίᾳ = authority ⟶ ZH: 权柄 | EN: authority
+21 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+22 ἡγεμόνος = governor. (ruler) ⟶ ZH: 总督的 | EN: governor

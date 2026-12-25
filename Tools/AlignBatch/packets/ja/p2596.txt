@@ -1,0 +1,145 @@
+## 42:23:15
+JA: ヘロデとても同じであった。それで、我々のもとに送り返してきたのだが、この男は死刑に当たるようなことは何もしていない。
+1 ἀλλ᾽ = But ⟶ ZH: 就是 | EN: —
+2 οὐδὲ = not even [did] (and not) ⟶ ZH: 也没有 | EN: —
+3 Ἡρῴδης· = Herod; (Herod) ⟶ ZH: 希律 | EN: Herod
+4 ἀνέπεμψεν = he sent back (to send back) ⟶ ZH: 送回 | EN: sent
+5 γὰρ = for ⟶ ZH: 因为 | EN: for
+6 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+7 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+8 ἡμᾶς = us (I/we) ⟶ ZH: 我们 | EN: us
+9 καὶ = And ⟶ ZH: — | EN: and
+10 ἰδοὺ = behold (look!) ⟶ ZH: 看哪 | EN: behold
+11 οὐδὲν = no [thing] (none) ⟶ ZH: 没有 | EN: no
+12 ἄξιον = worthy ⟶ ZH: — | EN: worthy
+13 θανάτου = of death (death) ⟶ ZH: 该死 | EN: of death
+14 ἐστὶν = is (to be) ⟶ ZH: — | EN: been
+15 πεπραγμένον = done (to do/require) ⟶ ZH: 做过 | EN: done
+16 αὐτῷ = by Him. (he/she/it/self) ⟶ ZH: 他 | EN: by Him
+
+## 42:23:16
+JA: だから、鞭で懲らしめて釈放しよう。」
+1 παιδεύσας = Having chastised (to instruct) ⟶ ZH: 责打 | EN: having
+2 οὖν = therefore (therefore/then) ⟶ ZH: 所以 | EN: therefore
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 ἀπολύσω = I will release [Him]. (to release) ⟶ ZH: 释放了 | EN: release
+
+## 42:23:17
+JA: 祭りのたびに、ピラトは彼らに一人を釈放してやらなければならなかった。
+1 ἀνάγκην = necessity ⟶ ZH: 必须 | EN: necessary
+2 δέ = now (but/and) ⟶ ZH: — | EN: for
+3 εἶχεν = had (to have/be) ⟶ ZH: — | EN: was
+4 ἀπολύειν = to release ⟶ ZH: 释放 | EN: to release
+5 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+6 κατὰ = according to ⟶ ZH: 每逢 | EN: at every celebration
+7 ἑορτὴν = feast (festival) ⟶ ZH: 节期 | EN: at every celebration
+8 ἕνα = one. (one) ⟶ ZH: 一个 | EN: one
+
+## 42:23:18
+JA: しかし、人々は一斉に、「その男を殺せ。バラバを釈放しろ」と叫んだ。
+1 ἀνέκραγον = They cried out (to yell) ⟶ ZH: 喊着 | EN: they cried out
+2 δὲ = however (but/and) ⟶ ZH: 却 | EN: and
+3 παμπληθεὶ = all together (together) ⟶ ZH: 一齐 | EN: multitude
+4 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+5 αἶρε = do remove (to take up) ⟶ ZH: 除掉 | EN: Away with
+6 τοῦτον = this [man], (this/he/she/it) ⟶ ZH: 这个人 | EN: this One
+7 ἀπόλυσον = do release (to release) ⟶ ZH: 释放 | EN: release
+8 δὲ = now (but/and) ⟶ ZH: — | EN: and
+9 ἡμῖν = to us (I/we) ⟶ ZH: 我们 | EN: to us
+10 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Βαραββᾶν· = Barabbas; (Barabbas) ⟶ ZH: 巴拉巴 | EN: Barabbas
+
+## 42:23:19
+JA: このバラバは、都に起こった暴動と殺人のかどで投獄されていたのである。
+1 ὅστις = who (who/which) ⟶ ZH: 这 | EN: who
+2 ἦν = was (to be) ⟶ ZH: 是 | EN: been
+3 διὰ = on account of (through/because of) ⟶ ZH: 因为 | EN: —
+4 στάσιν = insurrection (uprising) ⟶ ZH: 暴乱 | EN: —
+5 τινὰ = a certain (one) ⟶ ZH: 一场 | EN: a certain
+6 γενομένην = having been made (to be) ⟶ ZH: 发生 | EN: made
+7 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+8 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+9 πόλει = city ⟶ ZH: 城 | EN: city
+10 καὶ = and ⟶ ZH: 和 | EN: and
+11 φόνον = murder ⟶ ZH: 杀人 | EN: murder
+12 βληθεὶς = being cast (to throw) ⟶ ZH: 关 | EN: cast
+13 ἐν = into (in/on/among) ⟶ ZH: 在 | EN: into
+14 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+15 φυλακῇ = prison. (prison/watch) ⟶ ZH: 监里 | EN: prison
+
+## 42:23:20
+JA: ピラトはイエスを釈放しようと思って、改めて呼びかけた。
+1 Πάλιν = Again ⟶ ZH: 又 | EN: again
+2 δὲ = therefore (but/and) ⟶ ZH: — | EN: then
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Πιλᾶτος = Pilate ⟶ ZH: 彼拉多 | EN: Pilate
+5 προσεφώνησεν = called (to call to/summon) ⟶ ZH: 呼吁 | EN: called
+6 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 向他们 | EN: to them
+7 θέλων = wishing (to will/desire) ⟶ ZH: 愿意 | EN: wishing
+8 ἀπολῦσαι = to release ⟶ ZH: 释放 | EN: to release
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἰησοῦν = Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+
+## 42:23:21
+JA: しかし人々は、「十字架につけろ、十字架につけろ」と叫び続けた。
+1 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = But (but/and) ⟶ ZH: 却 | EN: but
+3 ἐπεφώνουν = they were crying out (to shout) ⟶ ZH: 喊着 | EN: out
+4 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+5 σταύρου = do crucify (to crucify) ⟶ ZH: 钉 | EN: Crucify
+6 σταύρου = do crucify (to crucify) ⟶ ZH: 钉 | EN: Crucify
+7 αὐτόν = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:23:22
+JA: ピラトは三度目に言った。「いったい、どんな悪事を働いたと言うのか。この男には死刑に当たる犯罪は何も見つからなかった。だから、鞭で懲らしめて釈放しよう。」
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 τρίτον = a third [time] (third) ⟶ ZH: 第三次 | EN: a third time
+4 εἶπεν = he said (to say) ⟶ ZH: 说 | EN: he said
+5 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+6 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+7 τί = What (which?) ⟶ ZH: 为什么 | EN: what
+8 γὰρ = for ⟶ ZH: — | EN: —
+9 κακὸν = evil (evil/harm) ⟶ ZH: 恶事 | EN: evil
+10 ἐποίησεν = did commit (to do/make) ⟶ ZH: 做了 | EN: —
+11 οὗτος; = this [man]? (this/he/she/it) ⟶ ZH: 这人 | EN: —
+12 οὐδὲν = No [thing] (none) ⟶ ZH: 没有 | EN: no
+13 αἴτιον = worthy (causer) ⟶ ZH: 罪 | EN: —
+14 θανάτου = of death (death) ⟶ ZH: 该死 | EN: of death
+15 εὗρον = found I (to find/meet) ⟶ ZH: 查出 | EN: found
+16 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+17 αὐτῷ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+18 παιδεύσας = Having chastised (to instruct) ⟶ ZH: 责打 | EN: having
+19 οὖν = therefore (therefore/then) ⟶ ZH: 所以 | EN: —
+20 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+21 ἀπολύσω = I will release [Him]. (to release) ⟶ ZH: 释放了 | EN: release
+
+## 42:23:23
+JA: ところが人々は、イエスを十字架につけるようにあくまでも大声で要求し続けた。その声はますます強くなった。
+1 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = But (but/and) ⟶ ZH: 却 | EN: —
+3 ἐπέκειντο = they were urgent (to lay on) ⟶ ZH: 催逼 | EN: —
+4 φωναῖς = with voices (voice/sound) ⟶ ZH: 声 | EN: voices
+5 μεγάλαις = loud (great) ⟶ ZH: 大 | EN: loud
+6 αἰτούμενοι = asking for (to ask) ⟶ ZH: 求 | EN: asking
+7 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+8 σταυρωθῆναι = to be crucified, (to crucify) ⟶ ZH: 钉十字架 | EN: to be crucified
+9 καὶ = And ⟶ ZH: 就 | EN: and
+10 κατίσχυον = were prevailing (to prevail) ⟶ ZH: 占了上风 | EN: were prevailing
+11 αἱ = the (the/this/who) ⟶ ZH: — | EN: the
+12 φωναὶ = voices (voice/sound) ⟶ ZH: 声音 | EN: voices
+13 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+14 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+15 τῶν = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 ἀρχιερέων = chief priests. (high-priest) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:23:24
+JA: そこで、ピラトは彼らの要求をいれる決定を下した。
+1 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+2 καὶ = and ⟶ ZH: 就 | EN: and
+3 Πιλᾶτος = Pilate ⟶ ZH: 彼拉多 | EN: Pilate
+4 ἐπέκρινεν = sentenced (to decide) ⟶ ZH: 定案 | EN: gave judgment
+5 γενέσθαι = to be done (to be) ⟶ ZH: 做 | EN: being done
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+7 αἴτημα = demand (request) ⟶ ZH: 求 | EN: their request
+8 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们 | EN: their request

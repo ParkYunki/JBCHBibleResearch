@@ -1,0 +1,225 @@
+## 42:4:37
+JA: そして彼のうわさは、周辺の地方の至る所に広まっていった。
+1 Καὶ = And ⟶ ZH: 于是 | EN: And
+2 ἐξεπορεύετο = was spreading (to depart) ⟶ ZH: 传遍了 | EN: —
+3 ἦχος = [the] report (sound) ⟶ ZH: 名声 | EN: —
+4 περὶ = concerning (about) ⟶ ZH: — | EN: concerning
+5 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他的 | EN: Him
+6 εἰς = into (toward) ⟶ ZH: — | EN: —
+7 πάντα = every (all) ⟶ ZH: 各 | EN: every
+8 τόπον = place ⟶ ZH: 处 | EN: place
+9 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+10 περιχώρου = surrounding region. (surrounding region) ⟶ ZH: 周围地区的 | EN: surrounding region
+
+## 42:4:38
+JA: そして彼は会堂から立ち上がってシモンの家に入った。シモンのしゅうとめがひどい熱に苦しんでいたので、人々は彼女のために彼に願った。
+1 Ἀναστὰς = Having risen up (to arise) ⟶ ZH: 起身 | EN: risen
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἀπὸ = out of (away from) ⟶ ZH: 离开 | EN: out of
+4 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+5 συναγωγῆς = synagogue ⟶ ZH: 会堂 | EN: synagogue
+6 εἰσῆλθεν = He entered (to enter) ⟶ ZH: 进了 | EN: He entered
+7 εἰς = into (toward) ⟶ ZH: 进了 | EN: into
+8 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+9 οἰκίαν = house (home) ⟶ ZH: 家 | EN: house
+10 Σίμωνος = of Simon. (Simon) ⟶ ZH: 西门的 | EN: of Simon
+11 ἡ = The (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 πενθερὰ = mother-in-law ⟶ ZH: 岳母 | EN: mother-in-law
+13 δὲ = then (but/and) ⟶ ZH: — | EN: —
+14 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Σίμωνος = of Simon (Simon) ⟶ ZH: 西门的 | EN: of Simon
+16 ἦν = was (to be) ⟶ ZH: 正 | EN: was
+17 συνεχομένη = oppressed with (to hold/oppress) ⟶ ZH: 发 | EN: —
+18 πυρετῷ = a fever (fever) ⟶ ZH: 烧 | EN: fever
+19 μεγάλῳ = great, (great) ⟶ ZH: 高 | EN: great
+20 καὶ = and ⟶ ZH: — | EN: and
+21 ἠρώτησαν = they appealed (to ask) ⟶ ZH: 求 | EN: —
+22 αὐτὸν = to Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+23 περὶ = for (about) ⟶ ZH: 为她 | EN: —
+24 αὐτῆς = her. (he/she/it/self) ⟶ ZH: 为她 | EN: her
+
+## 42:4:39
+JA: そこで彼は彼女のそばに立って熱を叱りつけた。すると熱は彼女から去り、彼女はすぐに起き上がって彼らに仕え始めた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐπιστὰς = having stood (to approach) ⟶ ZH: 站 | EN: having stood
+3 ἐπάνω = over (above) ⟶ ZH: 旁边 | EN: over
+4 αὐτῆς = her (he/she/it/self) ⟶ ZH: 她 | EN: her
+5 ἐπετίμησεν = He rebuked (to rebuke) ⟶ ZH: 斥责 | EN: He rebuked
+6 τῷ = the (the/this/who) ⟶ ZH: 那 | EN: the
+7 πυρετῷ = fever, (fever) ⟶ ZH: 热病 | EN: fever
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἀφῆκεν = it left (to release) ⟶ ZH: 退了 | EN: it left
+10 αὐτήν· = her; (he/she/it/self) ⟶ ZH: — | EN: her
+11 παραχρῆμα = immediately (instantly) ⟶ ZH: 立刻 | EN: immediately
+12 δὲ = then (but/and) ⟶ ZH: — | EN: —
+13 ἀναστᾶσα = having arisen (to arise) ⟶ ZH: 起来 | EN: having
+14 διηκόνει = she was serving (to serve) ⟶ ZH: 服事 | EN: —
+15 αὐτοῖς = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 42:4:40
+JA: さて日が沈むころ、さまざまな病気で弱っている者を抱えている人々は皆、彼らを彼のもとに連れて来た。彼はその一人一人に手を置いて、彼らをいやしていた。
+1 Δύνοντος = When is setting (to set) ⟶ ZH: 落 | EN: setting
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἡλίου = sun ⟶ ZH: 日 | EN: sun
+5 ἅπαντες = all ⟶ ZH: 都 | EN: all
+6 ὅσοι = as many as (just as/how much) ⟶ ZH: 凡 | EN: as many as
+7 εἶχον = had [any] (to have/be) ⟶ ZH: 有 | EN: had any
+8 ἀσθενοῦντας = ailing (be weak) ⟶ ZH: 病人 | EN: ailing
+9 νόσοις = with diseases (illness) ⟶ ZH: 疾病 | EN: diseases
+10 ποικίλαις = various ⟶ ZH: 各样 | EN: —
+11 ἤγαγον = brought (to bring) ⟶ ZH: 带 | EN: brought
+12 αὐτοὺς = them (he/she/it/self) ⟶ ZH: — | EN: them
+13 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+14 αὐτόν· = Him; (he/she/it/self) ⟶ ZH: 他 | EN: Him
+15 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 δὲ = and (but/and) ⟶ ZH: — | EN: and
+17 ἑνὶ = on one (one) ⟶ ZH: 一个 | EN: one
+18 ἑκάστῳ = each ⟶ ZH: 每 | EN: each
+19 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们 | EN: of them
+20 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+21 χεῖρας = hands (hand) ⟶ ZH: 手 | EN: hands
+22 ἐπιτιθεὶς = having laid (to put/lay on) ⟶ ZH: 按 | EN: having
+23 ἐθεράπευεν = He was healing (to serve/heal) ⟶ ZH: 治好了 | EN: healed
+24 αὐτούς = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 42:4:41
+JA: また悪霊どもも、「あなたは神の子だ」と叫びながら多くの人から出て行った。しかし彼は彼らを叱って、ものを言うことを許さなかった。彼らは彼がキリストであることを知っていたからである。
+1 ἐξήρχετο = Were going out (to go out) ⟶ ZH: 出来 | EN: out
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 καὶ = also (and) ⟶ ZH: 又 | EN: also
+4 δαιμόνια = demons (demon) ⟶ ZH: 鬼 | EN: demons
+5 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+6 πολλῶν = many (much) ⟶ ZH: 许多 | EN: many
+7 κραυγάζοντα = shouting out (to shout) ⟶ ZH: 喊着 | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 λέγοντα = saying (to speak) ⟶ ZH: 说 | EN: saying
+10 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+11 σὺ = You yourself (you) ⟶ ZH: 你 | EN: —
+12 εἶ = are (to be) ⟶ ZH: 是 | EN: are
+13 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+14 χριστὸς = Christ ⟶ (직역에 없음: 짝 짓지 말 것)
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+16 υἱὸς = Son ⟶ ZH: 儿子 | EN: Son
+17 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 θεοῦ = of God. (God) ⟶ ZH: 上帝的 | EN: of God
+19 καὶ = And ⟶ ZH: — | EN: and
+20 ἐπιτιμῶν = rebuking [them] (to rebuke) ⟶ ZH: 斥责 | EN: rebuking
+21 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+22 εἴα = was He allowing (to allow) ⟶ ZH: 许 | EN: —
+23 αὐτὰ = them (he/she/it/self) ⟶ ZH: 它们 | EN: them
+24 λαλεῖν = to speak ⟶ ZH: 说话 | EN: to speak
+25 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+26 ᾔδεισαν = they knew (to perceive) ⟶ ZH: 知道 | EN: they knew
+27 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+28 χριστὸν = Christ ⟶ ZH: 基督 | EN: Christ
+29 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+30 εἶναι = to be. (to be) ⟶ ZH: 是 | EN: to be
+
+## 42:4:42
+JA: さて朝になると、彼は出て行って寂しい所へ行った。すると群衆は彼を捜して彼のところに来て、彼らから離れて行かないように引き止めようとした。
+1 Γενομένης = When was arriving (to be) ⟶ ZH: 亮 | EN: —
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἡμέρας = daybreak (day) ⟶ ZH: 天 | EN: —
+4 ἐξελθὼν = having gone out (to go out) ⟶ ZH: 出来 | EN: having
+5 ἐπορεύθη = He went (to travel) ⟶ ZH: 走 | EN: He went
+6 εἰς = into (toward) ⟶ ZH: 到 | EN: —
+7 ἔρημον = a solitary (deserted) ⟶ ZH: 荒野 | EN: —
+8 τόπον = place, (place) ⟶ ZH: 地方 | EN: place
+9 καὶ = and ⟶ ZH: — | EN: and
+10 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ὄχλοι = crowds (crowd) ⟶ ZH: 群众 | EN: —
+12 ἐπεζήτουν = were sought after (to seek after) ⟶ ZH: 寻找 | EN: —
+13 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἦλθον = they came (to come/go) ⟶ ZH: 来 | EN: they came
+16 ἕως = up to (until) ⟶ ZH: 到 | EN: —
+17 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+18 καὶ = and ⟶ ZH: — | EN: and
+19 κατεῖχον = were detaining (to hold back/fast) ⟶ ZH: 留住 | EN: —
+20 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+21 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+22 μὴ = not ⟶ ZH: 不 | EN: —
+23 πορεύεσθαι = to go (to travel) ⟶ ZH: 离开 | EN: to go
+24 ἀπ᾽ = from (away from) ⟶ ZH: — | EN: from
+25 αὐτῶν = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 42:4:43
+JA: しかし彼は彼らに言った。「ほかの町々にも神の国の福音を告げ知らせなければならない。私はそのために遣わされたのだから。」
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = But (but/and) ⟶ ZH: 但 | EN: —
+3 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+4 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+5 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+6 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+7 καὶ = Also (and) ⟶ ZH: 也 | EN: Also
+8 ταῖς = to the (the/this/who) ⟶ ZH: — | EN: —
+9 ἑτέραις = other ⟶ ZH: 别的 | EN: other
+10 πόλεσιν = towns (city) ⟶ ZH: 城 | EN: —
+11 εὐαγγελίσασθαί = to evangelise (to speak good news) ⟶ ZH: 传 | EN: —
+12 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+13 δεῖ = it behooves (be necessary) ⟶ ZH: 必须 | EN: —
+14 τὴν = of the (the/this/who) ⟶ ZH: — | EN: of the
+15 βασιλείαν = kingdom ⟶ ZH: 国 | EN: Kingdom
+16 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 θεοῦ = of God, (God) ⟶ ZH: 上帝 | EN: of God
+18 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+19 ἐπὶ = for (upon/to/against) ⟶ ZH: 为 | EN: for
+20 τοῦτο = this (this/he/she/it) ⟶ ZH: 此 | EN: this
+21 ἀπεστάλην = have I been sent forth. (to send) ⟶ ZH: 奉差遣 | EN: sent
+
+## 42:4:44
+JA: そして彼はユダヤの諸会堂で宣べ伝えていた。
+1 καὶ = And ⟶ ZH: 于是 | EN: and
+2 ἦν = He was (to be) ⟶ ZH: — | EN: He was
+3 κηρύσσων = preaching (to preach) ⟶ ZH: 传道 | EN: preaching
+4 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+5 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+6 συναγωγὰς = synagogues (synagogue) ⟶ ZH: 会堂 | EN: synagogues
+7 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Ἰουδαίας = of Judea. (Judea) ⟶ ZH: 犹太的 | EN: —
+
+## 42:5:1
+JA: さて群衆が神の言葉を聞こうとして彼に押し迫っていたとき、彼自身はゲネサレ湖のほとりに立っていた。
+1 Ἐγένετο = It came to pass (to be) ⟶ ZH: — | EN: it came to pass
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐν = in (in/on/among) ⟶ ZH: 那时 | EN: in
+4 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+6 ὄχλον = crowd ⟶ ZH: 群众 | EN: —
+7 ἐπικεῖσθαι = pressing on (to lay on) ⟶ ZH: 拥挤 | EN: pressing on
+8 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+9 καὶ = also (and) ⟶ ZH: — | EN: —
+10 ἀκούειν = to hear ⟶ ZH: 听 | EN: to hear
+11 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+12 λόγον = word ⟶ ZH: 道 | EN: word
+13 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+15 καὶ = and ⟶ ZH: — | EN: And
+16 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+17 ἦν = was (to be) ⟶ ZH: — | EN: was
+18 ἑστὼς = already standing (to stand) ⟶ ZH: 站 | EN: standing
+19 παρὰ = by (from with) ⟶ ZH: 边 | EN: —
+20 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+21 λίμνην = lake ⟶ ZH: 湖 | EN: Lake
+22 Γεννησαρὲτ = of Gennesaret (Gennesaret) ⟶ ZH: 革尼撒勒 | EN: of Gennesaret
+
+## 42:5:2
+JA: そして湖のほとりに二そうの舟が寄せてあるのを見た。漁師たちはそこから降りて網を洗っていた。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 εἶδεν = He saw (to perceive) ⟶ ZH: 看见 | EN: He saw
+3 δύο = two ⟶ ZH: 两只 | EN: two
+4 πλοῖα = boats (boat) ⟶ ZH: 船 | EN: boats
+5 ἑστῶτα = already lying (to stand) ⟶ ZH: 停 | EN: —
+6 παρὰ = by (from with) ⟶ ZH: 边 | EN: —
+7 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+8 λίμνην = lake. (lake) ⟶ ZH: 湖 | EN: lake
+9 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 δὲ = but (but/and) ⟶ ZH: 却 | EN: —
+11 ἁλιεῖς = the fishermen (fisherman) ⟶ ZH: 渔夫 | EN: —
+12 ἀπ᾽ = from (away from) ⟶ ZH: — | EN: from
+13 αὐτῶν = them (he/she/it/self) ⟶ ZH: 船 | EN: them
+14 ἀποβάντες = having gone out (to get out) ⟶ ZH: 离开 | EN: having
+15 ἔπλυνον = were washing (to wash) ⟶ ZH: 洗 | EN: were washing
+16 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+17 δίκτυα = nets. (net) ⟶ ZH: 网 | EN: nets

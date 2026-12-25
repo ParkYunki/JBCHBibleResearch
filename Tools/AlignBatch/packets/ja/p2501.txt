@@ -1,0 +1,184 @@
+## 42:2:27
+JA: そして彼は御霊によって宮に入った。そして両親が律法の慣例に従って彼のために行うために、幼子イエスを連れて入って来たとき、
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἦλθεν = he came (to come/go) ⟶ ZH: 进入 | EN: he came
+3 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+4 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+5 πνεύματι = Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+6 εἰς = into (toward) ⟶ ZH: 进入 | EN: into
+7 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἱερόν· = temple; (temple) ⟶ ZH: 圣殿 | EN: temple
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἐν = in (in/on/among) ⟶ ZH: 正当 | EN: in
+11 τῷ = the [time when] (the/this/who) ⟶ ZH: — | EN: —
+12 εἰσαγαγεῖν = bringing in (to bring in) ⟶ ZH: 进来 | EN: bringing in
+13 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+14 γονεῖς = parents (parent) ⟶ ZH: 父母 | EN: parents
+15 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+16 παιδίον = child ⟶ ZH: 孩子 | EN: child
+17 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+18 τοῦ = for the [thing] (the/this/who) ⟶ ZH: — | EN: —
+19 ποιῆσαι = [were] doing (to do/make) ⟶ ZH: 办理 | EN: doing
+20 αὐτοὺς = they (he/she/it/self) ⟶ ZH: — | EN: —
+21 κατὰ = according to ⟶ ZH: 照 | EN: according to
+22 τὸ = that (the/this/who) ⟶ ZH: — | EN: —
+23 εἰθισμένον = accustomed (be accustomed) ⟶ ZH: 规矩 | EN: —
+24 τοῦ = by the (the/this/who) ⟶ ZH: — | EN: —
+25 νόμου = law ⟶ ZH: 律法的 | EN: Law
+26 περὶ = for (about) ⟶ ZH: 为 | EN: for
+27 αὐτοῦ = Him, (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:2:28
+JA: 彼自身が彼を腕に抱き、神をほめたたえて言った。
+1 καὶ = then (and) ⟶ ZH: 就 | EN: then
+2 αὐτὸς = he himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+3 ἐδέξατο = received (to receive) ⟶ ZH: 接过 | EN: —
+4 αὐτὸ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 εἰς = into (toward) ⟶ ZH: — | EN: —
+6 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+7 ἀγκάλας = arms (arm) ⟶ ZH: 手臂 | EN: arms
+8 αὐτοῦ = of him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 καὶ = and ⟶ ZH: — | EN: and
+10 εὐλόγησεν = blessed (to praise/bless) ⟶ ZH: 称颂 | EN: blessed
+11 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 θεὸν = God ⟶ ZH: 上帝 | EN: God
+13 καὶ = and ⟶ ZH: — | EN: and
+14 εἶπεν· = said: (to say) ⟶ ZH: 说 | EN: said
+
+## 42:2:29
+JA: 「主よ、今こそあなたは、あなたの言葉どおり、あなたの僕を安らかに去らせてくださいます。
+1 νῦν = Now ⟶ ZH: 如今 | EN: Now
+2 ἀπολύεις = You dismiss (to release) ⟶ ZH: 释放 | EN: —
+3 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+4 δοῦλόν = servant (slave) ⟶ ZH: 仆人 | EN: servant
+5 σου = of You, (you) ⟶ ZH: 你的 | EN: —
+6 δέσποτα = Lord, (master) ⟶ ZH: 主 | EN: LORD
+7 κατὰ = according to ⟶ ZH: 照 | EN: according to
+8 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+9 ῥῆμά = declaration ⟶ ZH: 话 | EN: —
+10 σου = of You (you) ⟶ ZH: 你的 | EN: —
+11 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+12 εἰρήνῃ = peace ⟶ ZH: 安然 | EN: peace
+
+## 42:2:30
+JA: 私の目があなたの救いを見たからです。
+1 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: because
+2 εἶδον = have seen (to perceive) ⟶ ZH: 看见 | EN: saw
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: my eyes
+4 ὀφθαλμοί = eyes (eye) ⟶ ZH: 眼睛 | EN: my eyes
+5 μου = of mine (I/we) ⟶ ZH: 我的 | EN: my eyes
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: Your salvation
+7 σωτήριόν = salvation (saving) ⟶ ZH: 救恩 | EN: Your salvation
+8 σου = of You (you) ⟶ ZH: 你的 | EN: Your salvation
+
+## 42:2:31
+JA: これはあなたがすべての民の前に備えられたもので、
+1 ὃ = which ⟶ ZH: 所 | EN: which
+2 ἡτοίμασας = You have prepared (to make ready) ⟶ ZH: 预备 | EN: prepared
+3 κατὰ = before (according to) ⟶ ZH: 在 | EN: before
+4 πρόσωπον = [the] face (face) ⟶ ZH: 面前 | EN: the face
+5 πάντων = of all (all) ⟶ ZH: 万 | EN: of all
+6 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+7 λαῶν = peoples, (a people) ⟶ ZH: 民 | EN: peoples
+
+## 42:2:32
+JA: 異邦人を照らす啓示の光、あなたの民イスラエルの栄光です。」
+1 φῶς = a light (light) ⟶ ZH: 光 | EN: a light
+2 εἰς = for (toward) ⟶ ZH: — | EN: —
+3 ἀποκάλυψιν = revelation ⟶ ZH: 照亮 | EN: —
+4 ἐθνῶν = of [the] Gentiles (Gentile nation) ⟶ ZH: 外邦人的 | EN: —
+5 καὶ = and ⟶ ZH: 又 | EN: and
+6 δόξαν = glory ⟶ ZH: 荣耀 | EN: glory
+7 λαοῦ = of [the] people (a people) ⟶ ZH: 民 | EN: people
+8 σου = of You (you) ⟶ ZH: 你 | EN: —
+9 Ἰσραήλ = of Israel. (Israel) ⟶ ZH: 以色列的 | EN: Israel
+
+## 42:2:33
+JA: そして彼の父と母は、彼について語られることに驚いていた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἦν = were (to be) ⟶ ZH: — | EN: were
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 πατὴρ = father ⟶ ZH: 父亲 | EN: —
+5 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+8 μήτηρ = mother ⟶ ZH: 母亲 | EN: mother
+9 θαυμάζοντες = marveling (to marvel) ⟶ ZH: 希奇 | EN: —
+10 ἐπὶ = at (upon/to/against) ⟶ ZH: 因 | EN: at
+11 τοῖς = the [things] (the/this/who) ⟶ ZH: 这些 | EN: things
+12 λαλουμένοις = being spoken (to speak) ⟶ ZH: 话 | EN: spoken
+13 περὶ = concerning (about) ⟶ ZH: 论 | EN: concerning
+14 αὐτοῦ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:2:34
+JA: そしてシメオンは彼らを祝福し、彼の母マリヤに言った。「見よ、この子はイスラエルの多くの人の倒れと立ち上がりのために、また反対を受けるしるしとして定められている。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 εὐλόγησεν = blessed (to praise/bless) ⟶ ZH: 祝福 | EN: blessed
+3 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+4 Συμεὼν = Simeon ⟶ ZH: 西面 | EN: Simeon
+5 καὶ = and ⟶ ZH: 又 | EN: and
+6 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+7 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+8 Μαριὰμ = Mary ⟶ ZH: 马利亚 | EN: Mary
+9 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+10 μητέρα = mother ⟶ ZH: 母亲 | EN: mother
+11 αὐτοῦ· = of Him: (he/she/it/self) ⟶ ZH: 他 | EN: —
+12 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: Behold
+13 οὗτος = this [Child] (this/he/she/it) ⟶ ZH: 这孩子 | EN: this
+14 κεῖται = is appointed (to lay/be appointed) ⟶ ZH: 被立 | EN: —
+15 εἰς = for (toward) ⟶ ZH: — | EN: for
+16 πτῶσιν = [the] falling (fall) ⟶ ZH: 跌倒 | EN: falling
+17 καὶ = and ⟶ ZH: 和 | EN: and
+18 ἀνάστασιν = rising up (resurrection) ⟶ ZH: 兴起 | EN: rising
+19 πολλῶν = of many (much) ⟶ ZH: 许多 | EN: of many
+20 ἐν = in (in/on/among) ⟶ ZH: 中 | EN: in
+21 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+22 Ἰσραὴλ = Israel ⟶ ZH: 以色列 | EN: Israel
+23 καὶ = and ⟶ ZH: 又 | EN: and
+24 εἰς = for (toward) ⟶ ZH: 作 | EN: for
+25 σημεῖον = a sign (sign) ⟶ ZH: 记号 | EN: a sign
+26 ἀντιλεγόμενον = spoken against —. (to dispute) ⟶ ZH: 被人反对 | EN: spoken against
+
+## 42:2:35
+JA: そしてあなた自身の魂をも剣が刺し貫くであろう。それは多くの心の思いが現されるためである。」
+1 καὶ = and ⟶ ZH: — | EN: and
+2 σοῦ = of you (you) ⟶ ZH: 你 | EN: —
+3 δὲ = also (but/and) ⟶ ZH: 也 | EN: also
+4 αὐτῆς = of her (he/she/it/self) ⟶ ZH: 自己的 | EN: —
+5 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+6 ψυχὴν = soul ⟶ ZH: 灵魂 | EN: —
+7 διελεύσεται = will go through (to pass through) ⟶ ZH: 刺透 | EN: through
+8 ῥομφαία = a sword — (sword) ⟶ ZH: 刀 | EN: a sword
+9 ὅπως = so that (that) ⟶ ZH: — | EN: —
+10 ἂν = maybe (if) ⟶ ZH: — | EN: —
+11 ἀποκαλυφθῶσιν = may be revealed (to reveal) ⟶ ZH: 显露 | EN: may be revealed
+12 ἐκ = of (out from) ⟶ ZH: — | EN: of
+13 πολλῶν = many (much) ⟶ ZH: 许多 | EN: many
+14 καρδιῶν = hearts (heart) ⟶ ZH: 心 | EN: hearts
+15 διαλογισμοί = [the] thoughts. (reasoning) ⟶ ZH: 意念 | EN: —
+
+## 42:2:36
+JA: またアシェル族のパヌエルの娘で、アンナという女預言者がいた。彼女は非常に年老いていて、処女の時から夫と七年共に暮らし、
+1 Καὶ = And ⟶ ZH: 又 | EN: And
+2 ἦν = there was (to be) ⟶ ZH: 有 | EN: there was
+3 Ἅννα = Anna ⟶ ZH: 亚拿 | EN: Anna
+4 προφῆτις = a prophetess, (prophetess) ⟶ ZH: 女先知 | EN: a prophetess
+5 θυγάτηρ = daughter ⟶ ZH: 女儿 | EN: daughter
+6 Φανουήλ = of Phanuel, (Phanuel) ⟶ ZH: 法内力的 | EN: of Phanuel
+7 ἐκ = of (out from) ⟶ ZH: — | EN: of
+8 φυλῆς = [the] tribe (tribe) ⟶ ZH: 支派 | EN: the tribe
+9 Ἀσήρ· = of Asher; (Asher) ⟶ ZH: 亚设 | EN: of Asher
+10 αὕτη = she (this/he/she/it) ⟶ ZH: — | EN: she
+11 προβεβηκυῖα = having advanced (to advance) ⟶ ZH: 老迈 | EN: advanced
+12 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+13 ἡμέραις = years (day) ⟶ ZH: 年纪 | EN: years
+14 πολλαῖς = great, (much) ⟶ ZH: — | EN: —
+15 ζήσασα = having lived (to live) ⟶ ZH: 住了 | EN: having lived
+16 μετὰ = with (with/after) ⟶ ZH: 同 | EN: with
+17 ἀνδρὸς = a husband (man) ⟶ ZH: 丈夫 | EN: a husband
+18 ἔτη = years (year) ⟶ ZH: 年 | EN: —
+19 ἑπτὰ = seven ⟶ ZH: 七 | EN: seven
+20 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+21 τῆς = the (the/this/who) ⟶ ZH: — | EN: —
+22 παρθενίας = marriage (virginity) ⟶ ZH: 童女 | EN: —
+23 αὐτῆς· = of herself; (he/she/it/self) ⟶ ZH: — | EN: —

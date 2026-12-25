@@ -1,0 +1,234 @@
+## 41:6:53
+JA: そして渡って陸に着き、ゲネサレに来て舟をつないだ。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 διαπεράσαντες = having passed over (to cross) ⟶ ZH: 渡 | EN: having passed over
+3 ἐπὶ = to (upon/to/against) ⟶ ZH: 到 | EN: to
+4 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+5 γῆν = land (earth) ⟶ ZH: 岸 | EN: land
+6 ἦλθον = they came (to come/go) ⟶ ZH: 来到 | EN: they came
+7 εἰς = to (toward) ⟶ ZH: 来到 | EN: —
+8 Γεννησαρὲτ = Gennesaret ⟶ ZH: 革尼撒勒 | EN: Gennesaret
+9 καὶ = and ⟶ ZH: 就 | EN: and
+10 προσωρμίσθησαν = drew to shore. (to moor/anchor) ⟶ ZH: 靠了岸 | EN: shore
+
+## 41:6:54
+JA: そして彼らが舟から出ると、すぐに人々は彼に気づいて、
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐξελθόντων = when were exiting (to go out) ⟶ ZH: 下 | EN: —
+3 αὐτῶν = they (he/she/it/self) ⟶ ZH: 他们 | EN: they
+4 ἐκ = out of (out from) ⟶ ZH: 下 | EN: out of
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 πλοίου = boat ⟶ ZH: 船 | EN: boat
+7 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+8 ἐπιγνόντες = having recognized (to come to know) ⟶ ZH: 认出 | EN: having recognized
+9 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 41:6:55
+JA: その地方一帯を駆け巡り、彼がいると聞いた所へ、病人たちを床に乗せて運び始めた。
+1 περιέδραμον = they ran around (to run around) ⟶ ZH: 跑 | EN: they ran around
+2 ὅλην = all ⟶ ZH: 遍 | EN: all
+3 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+4 χώραν = region (country) ⟶ ZH: 地方 | EN: region
+5 ἐκείνην = that ⟶ ZH: 那 | EN: that
+6 καὶ = and ⟶ ZH: 就 | EN: and
+7 ἤρξαντο = they began (be first) ⟶ ZH: 开始 | EN: they began
+8 ἐπὶ = on (upon/to/against) ⟶ ZH: 用 | EN: on
+9 τοῖς = the (the/this/who) ⟶ ZH: — | EN: —
+10 κραβάττοις = mats (bed) ⟶ ZH: 褥子 | EN: —
+11 τοὺς = those (the/this/who) ⟶ ZH: — | EN: those
+12 κακῶς = sick (badly) ⟶ ZH: 有病 | EN: —
+13 ἔχοντας = being (to have/be) ⟶ ZH: 有病 | EN: being
+14 περιφέρειν = to carry about (to carry (around)) ⟶ ZH: 抬 | EN: carry
+15 ὅπου = to wherever (where(-ever)) ⟶ ZH: 地方 | EN: —
+16 ἤκουον = they were hearing (to hear) ⟶ ZH: 听见 | EN: they were hearing
+17 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+18 ἐκεῖ = there ⟶ (직역에 없음: 짝 짓지 말 것)
+19 ἐστίν = He is. (to be) ⟶ ZH: 在 | EN: He is
+
+## 41:6:56
+JA: そして彼が入って行く所は、村でも町でも里でも、人々は病人たちを広場に置き、せめて彼の衣の房にでも触れさせてくださいと願った。そして触れた者はみないやされた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ὅπου = wherever (where(-ever)) ⟶ ZH: 凡 | EN: wherever
+3 ἂν = maybe (if) ⟶ ZH: — | EN: —
+4 εἰσεπορεύετο = He was entering (to enter) ⟶ ZH: 进 | EN: —
+5 εἰς = into (toward) ⟶ ZH: 中 | EN: —
+6 κώμας = villages (village) ⟶ ZH: 村 | EN: villages
+7 ἢ = or (or/than) ⟶ ZH: 或 | EN: or
+8 εἰς = into (toward) ⟶ ZH: 里 | EN: —
+9 πόλεις = cities (city) ⟶ ZH: 城 | EN: cities
+10 ἢ = or (or/than) ⟶ ZH: 或 | EN: or
+11 εἰς = into (toward) ⟶ ZH: 乡间 | EN: —
+12 ἀγροὺς = fields (field) ⟶ ZH: 乡间 | EN: fields
+13 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+14 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+15 ἀγοραῖς = marketplaces (marketplace) ⟶ ZH: 市场 | EN: marketplaces
+16 ἐτίθεσαν = they were laying (to place) ⟶ ZH: 放 | EN: they were laying
+17 τοὺς = those (the/this/who) ⟶ ZH: — | EN: —
+18 ἀσθενοῦντας = ailing (be weak) ⟶ ZH: 病人 | EN: ailing
+19 καὶ = and ⟶ ZH: — | EN: and
+20 παρεκάλουν = were begging (to plead/comfort) ⟶ ZH: 求 | EN: —
+21 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+22 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+23 κἂν = only (and/even if) ⟶ ZH: 只 | EN: —
+24 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+25 κρασπέδου = fringe (edge) ⟶ ZH: 穗子 | EN: fringe
+26 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+27 ἱματίου = clothing ⟶ ZH: 衣服的 | EN: —
+28 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+29 ἅψωνται = they shall touch, (to kindle) ⟶ ZH: 摸 | EN: touching
+30 καὶ = and ⟶ ZH: — | EN: and
+31 ὅσοι = as many as (just as/how much) ⟶ ZH: 凡 | EN: as many as
+32 ἂν = maybe (if) ⟶ ZH: — | EN: —
+33 ἥψαντο = touched (to kindle) ⟶ ZH: 摸着 | EN: touch
+34 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他的 | EN: Him
+35 ἐσῴζοντο = were being healed. (to save) ⟶ ZH: 痊愈了 | EN: —
+
+## 41:7:1
+JA: そしてパリサイ人たちと、エルサレムから来た律法学者たちのある者が彼のもとに集まる。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 συνάγονται = are gathered together (to assemble) ⟶ ZH: 聚集 | EN: together
+3 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+4 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+6 Φαρισαῖοι = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+7 καί = and ⟶ ZH: 和 | EN: and
+8 τινες = some (one) ⟶ ZH: 几个 | EN: —
+9 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+10 γραμματέων = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+11 ἐλθόντες = having come (to come/go) ⟶ ZH: 来 | EN: having come
+12 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+13 Ἱεροσολύμων = Jerusalem. (Jerusalem) ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+
+## 41:7:2
+JA: そして彼らは、彼の弟子たちのある者が汚れた手、すなわち洗わない手でパンを食べているのを見た。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἰδόντες = they had seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+3 τινὰς = some (one) ⟶ ZH: 有人 | EN: certain
+4 τῶν = of the (the/this/who) ⟶ ZH: 中 | EN: His disciples
+5 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒 | EN: His disciples
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: His disciples
+7 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+8 κοιναῖς = with defiled (common) ⟶ ZH: 不洁 | EN: with defiled
+9 χερσίν = hands, (hand) ⟶ ZH: 手 | EN: hands
+10 τοῦτ᾽ = That (this/he/she/it) ⟶ ZH: 就是 | EN: that is
+11 ἔστιν = is (to be) ⟶ ZH: 就是 | EN: that is
+12 ἀνίπτοις = unwashed, (unwashed) ⟶ ZH: 没有洗 | EN: unwashed
+13 ἐσθίουσιν = are eating (to eat) ⟶ ZH: 吃 | EN: eating
+14 τοὺς = the (the/this/who) ⟶ ZH: — | EN: bread
+15 ἄρτους = bread ⟶ ZH: 饼 | EN: bread
+16 ἐμέμψαντο· = they found fault; (to blame) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 41:7:3
+JA: なぜならパリサイ人やすべてのユダヤ人は、長老たちの言い伝えを固く守って、こぶしで手を洗わなければ食べないからである。
+1 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 γὰρ = For ⟶ ZH: 因为 | EN: for
+3 Φαρισαῖοι = the Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: the Pharisees
+4 καὶ = and ⟶ ZH: 和 | EN: and
+5 πάντες = all ⟶ ZH: 所有 | EN: all
+6 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+7 Ἰουδαῖοι = Jews (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+8 ἐὰν = only (if) ⟶ ZH: 若 | EN: —
+9 μὴ = unless (not) ⟶ ZH: 不 | EN: —
+10 πυγμῇ = with a fist (fist) ⟶ ZH: 拳头 | EN: —
+11 νίψωνται = they shall wash (to wash) ⟶ ZH: 洗 | EN: wash
+12 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+13 χεῖρας = hands, (hand) ⟶ ZH: 手 | EN: hands
+14 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+15 ἐσθίουσιν = eat (to eat) ⟶ ZH: 吃饭 | EN: eat
+16 κρατοῦντες = holding (to grasp/seize) ⟶ ZH: 拘守 | EN: holding
+17 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+18 παράδοσιν = tradition ⟶ ZH: 遗传 | EN: tradition
+19 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+20 πρεσβυτέρων· = elders; (elder) ⟶ ZH: 长老的 | EN: elders
+
+## 41:7:4
+JA: また市場から帰ったときは、身を清めなければ食べない。またほかにも、杯や水差しや銅の器や寝台を洗うなど、受け継いで守っていることが多くある。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 ἀπ᾽ = [on coming] from (away from) ⟶ ZH: 从 | EN: coming
+3 ἀγορᾶς = [the] market (marketplace) ⟶ ZH: 市场 | EN: —
+4 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 ὅταν = when (when(-ever)) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 ἔλθωσιν = may come (to come/go) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 ἐὰν = only (if) ⟶ ZH: 若 | EN: —
+8 μὴ = unless (not) ⟶ ZH: 不 | EN: —
+9 βαπτίσωνται = they shall wash (to baptize) ⟶ ZH: 洗浴 | EN: —
+10 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+11 ἐσθίουσιν· = they eat; (to eat) ⟶ ZH: 吃饭 | EN: eat
+12 καὶ = and ⟶ ZH: 还有 | EN: and
+13 ἄλλα = other things (another) ⟶ ZH: 别的 | EN: other things
+14 πολλά = many (much) ⟶ ZH: 许多 | EN: many
+15 ἐστιν = there are (to be) ⟶ ZH: 还有 | EN: there are
+16 ἃ = which ⟶ ZH: — | EN: —
+17 παρέλαβον = they received (to take) ⟶ ZH: 领受了 | EN: they received
+18 κρατεῖν = to keep (to grasp/seize) ⟶ ZH: 拘守 | EN: —
+19 βαπτισμοὺς = washings (baptism) ⟶ ZH: 洗 | EN: —
+20 ποτηρίων = of cups (cup) ⟶ ZH: 杯 | EN: of cups
+21 καὶ = and ⟶ ZH: — | EN: and
+22 ξεστῶν = vessels (pitcher) ⟶ ZH: 罐 | EN: vessels
+23 καὶ = and ⟶ ZH: — | EN: and
+24 χαλκίων = utensils (kettle) ⟶ ZH: 铜器 | EN: —
+25 καὶ = and ⟶ ZH: 和 | EN: and
+26 κλινῶν = couches for dining. (bed) ⟶ ZH: 卧榻 | EN: couches
+
+## 41:7:5
+JA: そしてパリサイ人たちと律法学者たちは彼に問うた。「なぜあなたの弟子たちは長老たちの言い伝えに従って歩まず、汚れた手でパンを食べるのか。」
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 ἐπερωτῶσιν = questioned (to question) ⟶ ZH: 问 | EN: question
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+5 Φαρισαῖοι = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+6 καὶ = and ⟶ ZH: 和 | EN: —
+7 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+8 γραμματεῖς· = scribes; (scribe) ⟶ ZH: 文士 | EN: scribes
+9 διὰ = Because of (through/because of) ⟶ ZH: 为 | EN: —
+10 τί = why (which?) ⟶ ZH: 什么 | EN: Why
+11 οὐ = not (no) ⟶ ZH: 不 | EN: not
+12 περιπατοῦσιν = walk (to walk) ⟶ ZH: 行 | EN: walk
+13 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+14 μαθηταί = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+15 σου = of You (you) ⟶ ZH: 你的 | EN: —
+16 κατὰ = according to ⟶ ZH: 照 | EN: according to
+17 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+18 παράδοσιν = tradition ⟶ ZH: 遗传 | EN: tradition
+19 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+20 πρεσβυτέρων = elders, (elder) ⟶ ZH: 长老的 | EN: elders
+21 ἀλλὰ = but ⟶ ZH: 而 | EN: but
+22 κοιναῖς = with unsanctified (common) ⟶ ZH: 不洁 | EN: —
+23 χερσὶν = hands (hand) ⟶ ZH: 手 | EN: hands
+24 ἐσθίουσιν = eat (to eat) ⟶ ZH: 吃 | EN: eat
+25 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+26 ἄρτον; = bread? (bread) ⟶ ZH: 饼 | EN: bread
+
+## 41:7:6
+JA: そこで彼は彼らに言った。「イザヤはあなたがた偽善者について正しく預言した。こう書かれているとおりである。『この民は唇で私を敬うが、その心は私から遠く離れている。
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 ἀποκριθεὶς = answering (to answer) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+5 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+6 ὅτι· = that: (that/since) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 καλῶς = Rightly (well) ⟶ ZH: 对的 | EN: —
+8 ἐπροφήτευσεν = prophesied (to prophesy) ⟶ ZH: 预言 | EN: —
+9 Ἠσαΐας = Isaiah ⟶ ZH: 以赛亚 | EN: Isaiah
+10 περὶ = concerning (about) ⟶ ZH: 指着 | EN: concerning
+11 ὑμῶν = you ⟶ ZH: 你们 | EN: you
+12 τῶν = <the> (the/this/who) ⟶ ZH: 这些 | EN: —
+13 ὑποκριτῶν = hypocrites, (hypocrite) ⟶ ZH: 假冒为善的人 | EN: hypocrites
+14 ὡς = as (which/how) ⟶ ZH: 如 | EN: as
+15 γέγραπται = it has been written (to write) ⟶ ZH: 记着 | EN: it has been written
+16 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+17 οὗτος = This (this/he/she/it) ⟶ ZH: 这 | EN: This
+18 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+19 λαὸς = people (a people) ⟶ ZH: 百姓 | EN: people
+20 τοῖς = with the (the/this/who) ⟶ ZH: 用 | EN: with the
+21 χείλεσίν = lips (lip) ⟶ ZH: 嘴唇 | EN: lips
+22 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+23 τιμᾷ = honors, (to honor) ⟶ ZH: 尊敬 | EN: honors
+24 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+25 δὲ = but (but/and) ⟶ ZH: 却 | EN: —
+26 καρδία = the heart (heart) ⟶ ZH: 心 | EN: heart
+27 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+28 πόρρω = far away (far (away)) ⟶ ZH: 远 | EN: far
+29 ἀπέχει = is kept (to have in full) ⟶ ZH: 离 | EN: —
+30 ἀπ᾽ = from (away from) ⟶ ZH: 离 | EN: from
+31 ἐμοῦ = Me. (I/we) ⟶ ZH: 我 | EN: Me

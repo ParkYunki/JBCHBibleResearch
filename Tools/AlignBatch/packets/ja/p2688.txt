@@ -1,0 +1,179 @@
+## 43:20:3
+JA: そこでペテロともう一人の弟子は出て、墓へ向かった。
+1 Ἐξῆλθεν = Went forth (to go out) ⟶ ZH: 出来 | EN: went forth
+2 οὖν = therefore (therefore/then) ⟶ ZH: 就 | EN: therefore
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Πέτρος = Peter ⟶ ZH: 彼得 | EN: Peter
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+7 ἄλλος = other (another) ⟶ ZH: 另一个 | EN: other
+8 μαθητὴς = disciple ⟶ ZH: 门徒 | EN: disciple
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἤρχοντο = were coming (to come/go) ⟶ ZH: 去 | EN: were coming
+11 εἰς = to (toward) ⟶ ZH: 往 | EN: to
+12 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+13 μνημεῖον· = tomb; (grave) ⟶ ZH: 坟墓 | EN: tomb
+
+## 43:20:4
+JA: 二人は一緒に走ったが、もう一人の弟子のほうがペテロより速く走って、先に墓に着いた。
+1 ἔτρεχον = Were running (to run) ⟶ ZH: 跑 | EN: were running
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 δύο = two ⟶ ZH: 两个人 | EN: two
+5 ὁμοῦ· = together; (together) ⟶ ZH: 一同 | EN: together
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+8 ἄλλος = other (another) ⟶ ZH: 另一个 | EN: other
+9 μαθητὴς = disciple ⟶ ZH: 门徒 | EN: disciple
+10 προέδραμεν = ran ahead (to outrun) ⟶ ZH: 跑 | EN: ran
+11 τάχιον = quicker (more quickly) ⟶ ZH: 更快 | EN: —
+12 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 Πέτρου = than Peter (Peter) ⟶ ZH: 比彼得 | EN: than Peter
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἦλθεν = came (to come/go) ⟶ ZH: 到了 | EN: came
+16 πρῶτος = first ⟶ ZH: 先 | EN: first
+17 εἰς = to (toward) ⟶ ZH: — | EN: to
+18 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+19 μνημεῖον = tomb, (grave) ⟶ ZH: 坟墓 | EN: tomb
+
+## 43:20:5
+JA: そして身をかがめて、亜麻布が置いてあるのを見るが、中には入らなかった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 παρακύψας = having stooped down (to stoop) ⟶ ZH: 弯腰往里看 | EN: having stooped down
+3 βλέπει = he sees (to see) ⟶ ZH: 看见 | EN: sees
+4 κείμενα = lying [there] (to lay/be appointed) ⟶ ZH: 放在那里 | EN: lying
+5 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ὀθόνια = linen cloths, (bandages) ⟶ ZH: 细麻布 | EN: linen clothes
+7 οὐ = not (no) ⟶ ZH: 没有 | EN: not
+8 μέντοι = however (yet) ⟶ ZH: 只是 | EN: —
+9 εἰσῆλθεν = he entered. (to enter) ⟶ ZH: 进去 | EN: enter
+
+## 43:20:6
+JA: 続いてシモン・ペテロも来て、墓の中に入り、亜麻布が置いてあるのを見る。
+1 Ἔρχεται = Comes (to come/go) ⟶ ZH: 到了 | EN: comes
+2 οὖν = then (therefore/then) ⟶ ZH: — | EN: —
+3 καὶ = also (and) ⟶ ZH: 也 | EN: —
+4 Σίμων = Simon ⟶ ZH: 西门 | EN: Simon
+5 Πέτρος = Peter ⟶ ZH: 彼得 | EN: Peter
+6 ἀκολουθῶν = following (to follow) ⟶ ZH: 随后 | EN: following
+7 αὐτῷ = after him (he/she/it/self) ⟶ ZH: — | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 εἰσῆλθεν = he entered (to enter) ⟶ ZH: 进了 | EN: he entered
+10 εἰς = into (toward) ⟶ ZH: — | EN: into
+11 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+12 μνημεῖον = tomb (grave) ⟶ ZH: 坟墓 | EN: tomb
+13 καὶ = and ⟶ ZH: — | EN: and
+14 θεωρεῖ = sees (to see/experience) ⟶ ZH: 看见 | EN: —
+15 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+16 ὀθόνια = linen cloths (bandages) ⟶ ZH: 细麻布 | EN: linen clothes
+17 κείμενα = lying [there] (to lay/be appointed) ⟶ ZH: 放在那里 | EN: there
+
+## 43:20:7
+JA: また、イエスの頭を包んでいた手ぬぐいは、亜麻布と一緒には置いてなく、離れた所に丸めてあった。
+1 καὶ = and ⟶ ZH: 又 | EN: and
+2 τὸ = the (the/this/who) ⟶ ZH: 那块 | EN: the
+3 σουδάριον = soudarion (handkerchief) ⟶ ZH: 裹头巾 | EN: —
+4 ὃ = which ⟶ ZH: — | EN: —
+5 ἦν = was (to be) ⟶ ZH: 在 | EN: was
+6 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+7 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+8 κεφαλῆς = head ⟶ ZH: 头 | EN: head
+9 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+10 οὐ = not (no) ⟶ ZH: 没有 | EN: not
+11 μετὰ = with (with/after) ⟶ ZH: 和 | EN: with
+12 τῶν = the (the/this/who) ⟶ ZH: — | EN: —
+13 ὀθονίων = linen cloths (bandages) ⟶ ZH: 细麻布 | EN: linen clothes
+14 κείμενον = lying (to lay/be appointed) ⟶ ZH: 放 | EN: lying
+15 ἀλλὰ = but ⟶ ZH: 而是 | EN: but
+16 χωρὶς = by itself (without) ⟶ ZH: 另 | EN: —
+17 ἐντετυλιγμένον = folded up (to wrap up) ⟶ ZH: 卷着 | EN: folded up
+18 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+19 ἕνα = a (one) ⟶ ZH: 一处 | EN: —
+20 τόπον = place. (place) ⟶ ZH: 一处 | EN: place
+
+## 43:20:8
+JA: そのとき、先に墓に着いたもう一人の弟子も入って来て、見て、信じた。
+1 Τότε = Then ⟶ ZH: — | EN: then
+2 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: therefore
+3 εἰσῆλθεν = entered (to enter) ⟶ ZH: 进去 | EN: entered
+4 καὶ = also (and) ⟶ ZH: 也 | EN: also
+5 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+6 ἄλλος = other (another) ⟶ ZH: 另一个 | EN: other
+7 μαθητὴς = disciple ⟶ ZH: 门徒 | EN: disciple
+8 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 ἐλθὼν = having come (to come/go) ⟶ ZH: 到 | EN: came
+10 πρῶτος = first ⟶ ZH: 先 | EN: first
+11 εἰς = to (toward) ⟶ ZH: — | EN: to
+12 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+13 μνημεῖον = tomb (grave) ⟶ ZH: 坟墓 | EN: tomb
+14 καὶ = and ⟶ ZH: — | EN: and
+15 εἶδεν = he saw (to perceive) ⟶ ZH: 看见 | EN: he saw
+16 καὶ = and ⟶ ZH: — | EN: and
+17 ἐπίστευσεν· = believed; (to trust (in)) ⟶ ZH: 信了 | EN: believed
+
+## 43:20:9
+JA: 彼らは、イエスが死人の中からよみがえらなければならないという聖書を、まだ理解していなかったのである。
+1 οὐδέπω = not yet ⟶ ZH: 还不 | EN: not yet
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ᾔδεισαν = they knew (to perceive) ⟶ ZH: 明白 | EN: know
+4 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+5 γραφὴν = Scripture (a writing) ⟶ ZH: 圣经 | EN: —
+6 ὅτι = that (that/since) ⟶ ZH: 就是 | EN: that
+7 δεῖ = it is necessary for (be necessary) ⟶ ZH: 必须 | EN: it was necessary for
+8 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+9 ἐκ = out from ⟶ ZH: 从 | EN: out
+10 νεκρῶν = [the] dead (dead) ⟶ ZH: 死人中 | EN: the dead
+11 ἀναστῆναι = to rise. (to arise) ⟶ ZH: 复活 | EN: to rise
+
+## 43:20:10
+JA: それから、弟子たちは再び自分たちの所へ帰って行った。
+1 ἀπῆλθον = Went away (to go away) ⟶ ZH: 去了 | EN: went away
+2 οὖν = therefore (therefore/then) ⟶ ZH: 于是 | EN: therefore
+3 πάλιν = again ⟶ ZH: 又 | EN: again
+4 πρὸς = to (to/with) ⟶ ZH: 回 | EN: to
+5 αὐτοὺς = their [homes] (he/she/it/self) ⟶ ZH: 自己那里 | EN: —
+6 οἱ = the (the/this/who) ⟶ ZH: — | EN: The
+7 μαθηταί = disciples. (disciple) ⟶ ZH: 门徒 | EN: disciples
+
+## 43:20:11
+JA: しかしマリヤは、墓の外に立って泣いていた。泣きながら、身をかがめて墓の中をのぞくと、
+1 Μαρία = Mary ⟶ ZH: 马利亚 | EN: Mary
+2 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+3 εἱστήκει = had stood (to stand) ⟶ ZH: 站 | EN: standing
+4 πρὸς = at (to/with) ⟶ ZH: 在 | EN: —
+5 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+6 μνημείῳ = tomb (grave) ⟶ ZH: 坟墓 | EN: tomb
+7 ἔξω = outside (out/outside(r)) ⟶ ZH: 外面 | EN: outside
+8 κλαίουσα = weeping. (to weep) ⟶ ZH: 哭 | EN: weeping
+9 ὡς = As (which/how) ⟶ ZH: 时候 | EN: as
+10 οὖν = therefore (therefore/then) ⟶ ZH: 就 | EN: —
+11 ἔκλαιεν = she was weeping, (to weep) ⟶ ZH: 哭 | EN: weeping
+12 παρέκυψεν = she stooped down (to stoop) ⟶ ZH: 弯腰 | EN: she stooped down
+13 εἰς = into (toward) ⟶ ZH: 往 | EN: into
+14 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+15 μνημεῖον = tomb, (grave) ⟶ ZH: 坟墓里 | EN: tomb
+
+## 43:20:12
+JA: 白い衣を着た二人の御使いが、イエスの体が置かれていた所に、一人は頭のほうに、一人は足のほうに座っているのが見える。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 θεωρεῖ = she sees (to see/experience) ⟶ ZH: 看见 | EN: —
+3 δύο = two ⟶ ZH: 两个 | EN: —
+4 ἀγγέλους = angels (angel) ⟶ ZH: 天使 | EN: —
+5 ἐν = in (in/on/among) ⟶ ZH: 穿着 | EN: —
+6 λευκοῖς = white ⟶ ZH: 白衣 | EN: —
+7 καθεζομένους = sitting (to sit down) ⟶ ZH: 坐着 | EN: —
+8 ἕνα = one ⟶ ZH: 一个 | EN: one
+9 πρὸς = at (to/with) ⟶ ZH: 在 | EN: at
+10 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+11 κεφαλῇ = head ⟶ ZH: 头 | EN: head
+12 καὶ = and ⟶ ZH: — | EN: —
+13 ἕνα = one ⟶ ZH: 一个 | EN: one
+14 πρὸς = at (to/with) ⟶ ZH: 在 | EN: at
+15 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+16 ποσίν = feet, (foot) ⟶ ZH: 脚 | EN: feet
+17 ὅπου = where (where(-ever)) ⟶ ZH: 地方 | EN: where
+18 ἔκειτο = was laying (to lay/be appointed) ⟶ ZH: 安放 | EN: —
+19 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+20 σῶμα = body ⟶ ZH: 身体 | EN: body
+21 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+22 Ἰησοῦ = of Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: of Jesus

@@ -1,0 +1,169 @@
+## 26:42:18
+JA: 南側を測ると、測り竿で五百竿であった。
+1 אֵת = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+2 רוּחַ = [the] side of (spirit) ⟶ ZH: 面 | EN: side
+3 הַדָּרוֹם = the south (south) ⟶ ZH: 南 | EN: The south
+4 מָדָד = he measured (to measure) ⟶ ZH: 量 | EN: measured
+5 חֲמֵשׁ־ = five ⟶ ZH: 五百 | EN: five
+6 מֵאוֹת = hundred<s> (hundred) ⟶ ZH: 五百 | EN: —
+7 קָנִים = reeds ⟶ ZH: 竿 | EN: reeds
+8 בִּקְנֵה = by [the] reed of ⟶ ZH: 竿 | EN: —
+9 הַמִּדָּה = <the> measurement (measure) ⟶ ZH: 量度 | EN: —
+
+## 26:42:19
+JA: 彼は西側に向きを変えて測ると、測り竿で五百竿であった。
+1 סָבַב = he turned (to turn) ⟶ ZH: 转 | EN: turned
+2 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: to
+3 רוּחַ = [the] side of (spirit) ⟶ ZH: 面 | EN: side
+4 הַיָּם = the sea (sea) ⟶ ZH: 西 | EN: —
+5 מָדַד = he measured [it] (to measure) ⟶ ZH: 量了 | EN: measured
+6 חֲמֵשׁ־ = five ⟶ ZH: 五百 | EN: five
+7 מֵאוֹת = hundred<s> (hundred) ⟶ ZH: 五百 | EN: —
+8 קָנִים = reeds ⟶ ZH: 竿 | EN: reeds
+9 בִּקְנֵה = by [the] reed of ⟶ ZH: 竿 | EN: —
+10 הַמִּדָּה = <the> measurement (measure) ⟶ ZH: 量度 | EN: —
+
+## 26:42:20
+JA: 彼はその四方を測った。その周りには壁があり、長さ五百、幅五百で、聖なるものと俗なるものとを区別していた。
+1 לְאַרְבַּע = to four (four) ⟶ ZH: 四 | EN: four
+2 רוּחוֹת = sides (spirit) ⟶ ZH: 面 | EN: sides
+3 מְדָדוֹ = he measured it (to measure) ⟶ ZH: 量 | EN: measured
+4 חוֹמָה = a wall (wall) ⟶ ZH: 墙 | EN: a wall
+5 לוֹ = [belonged] to it (him) ⟶ ZH: — | EN: —
+6 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+7 סָבִיב = all around ⟶ ZH: 四围 | EN: —
+8 אֹרֶךְ = [the] length (length) ⟶ ZH: 长 | EN: —
+9 חֲמֵשׁ = [was] five ⟶ ZH: 五百 | EN: —
+10 מֵאוֹת = hundred [cubits] ⟶ ZH: 五百 | EN: hundred
+11 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: —
+12 חֲמֵשׁ = [was] five ⟶ ZH: 五百 | EN: —
+13 מֵאוֹת = hundred [cubits] ⟶ ZH: 五百 | EN: hundred
+14 לְהַבְדִּיל = to make a distinction (to separate) ⟶ ZH: 分别 | EN: —
+15 בֵּין = between ⟶ ZH: 和 | EN: between
+16 הַקֹּדֶשׁ = <the> holy thing (holiness) ⟶ ZH: 圣 | EN: holy
+17 לְחֹל = and a profane thing (common) ⟶ ZH: 俗 | EN: profane
+
+## 26:43:1
+JA: 彼はわたしを門、東に面する門に連れて行った。
+1 וַיּוֹלִכֵנִי = and he led me (to go) ⟶ ZH: 领 | EN: And he causes me to go
+2 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: to
+3 הַשָּׁעַר = the gate ⟶ ZH: 门 | EN: the gate
+4 שַׁעַר = [the] gate ⟶ ZH: 门 | EN: the gate
+5 אֲשֶׁר = which ⟶ ZH: 就是 | EN: that
+6 פֹּנֶה = [was] facing (to turn) ⟶ ZH: 朝 | EN: looking
+7 דֶּרֶךְ = [the] direction of (way) ⟶ ZH: 朝 | EN: eastward
+8 הַקָּדִים = the east (east) ⟶ ZH: 东 | EN: eastward
+
+## 26:43:2
+JA: 見よ、イスラエルの神の栄光が東の方から来た。その音は大水の音のようで、地はその栄光で輝いた。
+1 וְהִנֵּה = and there! (behold) ⟶ ZH: 看哪 | EN: —
+2 כְּבוֹד = [the] glory of ⟶ ZH: 荣耀 | EN: the glory of
+3 אֱלֹהֵי = [the] God of (God) ⟶ ZH: 上帝 | EN: the God of
+4 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+5 בָּא = [was] coming (to come (in)) ⟶ ZH: 来 | EN: —
+6 מִדֶּרֶךְ = from [the] direction of (way) ⟶ ZH: 从 | EN: —
+7 הַקָּדִים = the east (east) ⟶ ZH: 东方 | EN: the east
+8 וְקוֹלוֹ = and sound its ⟶ ZH: 祂的声音 | EN: —
+9 כְּקוֹל = [was] like [the] sound of ⟶ ZH: 如同 | EN: —
+10 מַיִם = waters (water) ⟶ ZH: 水 | EN: waters
+11 רַבִּים = many ⟶ ZH: 大 | EN: many
+12 וְהָאָרֶץ = and the earth (land) ⟶ ZH: 地 | EN: and the earth
+13 הֵאִירָה = it gave light (to light) ⟶ ZH: 发光 | EN: —
+14 מִכְּבֹדוֹ = from glory his ⟶ ZH: 因祂的荣耀 | EN: glory
+
+## 26:43:3
+JA: わたしが見た幻の姿は、わたしが都を滅ぼすために来た時に見た幻のようであり、またケバル川のほとりで見た幻のようであった。わたしはひれ伏した。
+1 וּכְמַרְאֵה = and like [the] appearance of ⟶ ZH: — | EN: according to the appearance
+2 הַמַּרְאֶה = the vision ⟶ ZH: 异象 | EN: the appearance
+3 אֲשֶׁר = which ⟶ ZH: 所 | EN: that
+4 רָאִיתִי = I saw ⟶ ZH: 见 | EN: I saw
+5 כַּמַּרְאֶה = [was] like the vision ⟶ ZH: 如同 | EN: as the appearance
+6 אֲשֶׁר־ = which ⟶ ZH: 所 | EN: that
+7 רָאִיתִי = I had seen ⟶ ZH: 见 | EN: I saw
+8 בְּבֹאִי = when came I (to come (in)) ⟶ ZH: 来 | EN: my coming in
+9 לְשַׁחֵת = to destroy (to ruin) ⟶ ZH: 灭 | EN: to destroy
+10 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+11 הָעִיר = the city (city) ⟶ ZH: 城 | EN: the city
+12 וּמַרְאוֹת = and visions (vision) ⟶ ZH: 异象 | EN: the appearances
+13 כַּמַּרְאֶה = like the vision ⟶ ZH: 如 | EN: as the appearance
+14 אֲשֶׁר = which ⟶ ZH: 所 | EN: that
+15 רָאִיתִי = I had seen ⟶ ZH: 见 | EN: I saw
+16 אֶל־ = to ⟶ ZH: 在 | EN: at
+17 נְהַר־ = [the] river of (river) ⟶ ZH: 河 | EN: the river
+18 כְּבָר = Kebar (Chebar) ⟶ ZH: 迦巴鲁 | EN: Chebar
+19 וָאֶפֹּל = and I fell (to fall) ⟶ ZH: 俯伏 | EN: I fall
+20 אֶל־ = to ⟶ ZH: 在 | EN: on my face
+21 פָּנָי = face my (face) ⟶ ZH: 地 | EN: on my face
+
+## 26:43:4
+JA: エホバの栄光は、東に面する門の道から宮に入った。
+1 וּכְבוֹד = and [the] glory of (glory) ⟶ ZH: 荣耀 | EN: And the glory of
+2 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+3 בָּא = it came (to come (in)) ⟶ ZH: 进 | EN: come
+4 אֶל־ = into (to(wards)) ⟶ ZH: 入 | EN: into
+5 הַבָּיִת = the house (house) ⟶ ZH: 殿 | EN: the house
+6 דֶּרֶךְ = [the] way of ⟶ ZH: 从 | EN: the way of
+7 שַׁעַר = [the] gate (gate) ⟶ ZH: 门 | EN: the gate
+8 אֲשֶׁר = which ⟶ ZH: — | EN: —
+9 פָּנָיו = face its (face) ⟶ ZH: 朝 | EN: face
+10 דֶּרֶךְ = [was] [the] direction of ⟶ ZH: 朝 | EN: —
+11 הַקָּדִים = the east (east) ⟶ ZH: 东 | EN: —
+
+## 26:43:5
+JA: 霊がわたしを引き上げ、内庭に連れて行った。見よ、エホバの栄光が宮に満ちていた。
+1 וַתִּשָּׂאֵנִי = and it lifted up me (to lift) ⟶ ZH: 举起 | EN: up
+2 רוּחַ = a spirit (spirit) ⟶ ZH: 灵 | EN: Spirit
+3 וַתְּבִיאֵנִי = and it brought me (to come (in)) ⟶ ZH: 带 | EN: brings
+4 אֶל־ = into (to(wards)) ⟶ ZH: 进入 | EN: into
+5 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院 | EN: —
+6 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+7 וְהִנֵּה = and there! (behold) ⟶ ZH: 看哪 | EN: —
+8 מָלֵא = it filled (to fill) ⟶ ZH: 充满了 | EN: filled
+9 כְבוֹד־ = [the] glory of (glory) ⟶ ZH: 荣耀 | EN: the glory of
+10 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+11 הַבָּיִת = the house (house) ⟶ ZH: 殿 | EN: the house
+
+## 26:43:6
+JA: わたしは宮の中からわたしに語る者の声を聞いた。一人の人がわたしのそばに立っていた。
+1 וָאֶשְׁמַע = and I heard (to hear) ⟶ ZH: 听见 | EN: And I hear
+2 מִדַּבֵּר = [one who] spoke (to speak) ⟶ ZH: 说话 | EN: speaking
+3 אֵלַי = to me (to(wards)) ⟶ ZH: 对我 | EN: to me
+4 מֵהַבָּיִת = from the house (house) ⟶ ZH: 从殿中 | EN: from the house
+5 וְאִישׁ = and a man (man) ⟶ ZH: 一人 | EN: and a man
+6 הָיָה = he was (to be) ⟶ ZH: 有 | EN: —
+7 עֹמֵד = standing (to stand) ⟶ ZH: 站 | EN: standing
+8 אֶצְלִי = beside me (beside) ⟶ ZH: 在我旁边 | EN: —
+
+## 26:43:7
+JA: その方はわたしに言われた。「人の子よ、ここはわたしの王座の所、わたしの足の裏を置く所、わたしがとこしえにイスラエルの子らの中に住む所である。イスラエルの家は、彼らもその王たちも、その淫行と、その高き所での王たちの死体とによって、再びわたしの聖なる名を汚すことはない。
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: and He says
+2 אֵלַי = to me (to(wards)) ⟶ ZH: 对我 | EN: to me
+3 בֶּן־ = O son of ⟶ ZH: 子 | EN: Son
+4 אָדָם = humankind (man) ⟶ ZH: 人 | EN: —
+5 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+6 מְקוֹם = [the] place of ⟶ ZH: 之处 | EN: the place of
+7 כִּסְאִי = throne my (throne) ⟶ ZH: 我宝座 | EN: throne
+8 וְאֶת־ = and <obj.> ⟶ ZH: — | EN: And
+9 מְקוֹם = [the] place of ⟶ ZH: 之处 | EN: the place of
+10 כַּפּוֹת = [the] soles of (palm) ⟶ ZH: 我脚掌 | EN: the soles of
+11 רַגְלַי = feet my (foot) ⟶ ZH: 我脚掌 | EN: feet
+12 אֲשֶׁר = where (which) ⟶ ZH: — | EN: Where
+13 אֶשְׁכָּן־ = I will dwell (to dwell) ⟶ ZH: 住 | EN: dwell
+14 שָׁם = there ⟶ ZH: 在这里 | EN: —
+15 בְּתוֹךְ = in among (midst) ⟶ ZH: 中间 | EN: —
+16 בְּנֵי־ = [the] people of ⟶ ZH: 人 | EN: —
+17 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+18 לְעוֹלָם = for ever (forever) ⟶ ZH: 直到永远 | EN: —
+19 וְלֹא = and not (not) ⟶ ZH: 必不 | EN: —
+20 יְטַמְּאוּ = they will defile (to defile) ⟶ ZH: 玷污 | EN: —
+21 עוֹד = again (still) ⟶ ZH: 再 | EN: —
+22 בֵּית־ = [the] house of (house) ⟶ ZH: 家 | EN: The house of
+23 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+24 שֵׁם = [the] name of (name) ⟶ ZH: 名 | EN: Name
+25 קָדְשִׁי = holiness my (holiness) ⟶ ZH: 我的圣 | EN: —
+26 הֵמָּה = they (they(masc.)) ⟶ ZH: 他们 | EN: They
+27 וּמַלְכֵיהֶם = and kings their ⟶ ZH: 王 | EN: kings
+28 בִּזְנוּתָם = by prostitution their (fornication) ⟶ ZH: 他们的淫行 | EN: —
+29 וּבְפִגְרֵי = and by [the] corpses of (corpse) ⟶ ZH: 尸首 | EN: —
+30 מַלְכֵיהֶם = kings their ⟶ ZH: 他们王的 | EN: —
+31 בָּמוֹתָם = high places their (high place) ⟶ ZH: 在他们的高处 | EN: high

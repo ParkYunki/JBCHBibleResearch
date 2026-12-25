@@ -1,0 +1,260 @@
+## 66:13:2
+JA: わたしが見たこの獣は、豹に似ており、足は熊の足のようで、口は獅子の口のようであった。竜はこの獣に、自分の力と王座と大きな権威とを与えた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+3 θηρίον = beast (wild animal) ⟶ ZH: 兽 | EN: beast
+4 ὃ = that (which) ⟶ ZH: 所 | EN: that
+5 εἶδον = I saw (to perceive) ⟶ ZH: 看见的 | EN: I saw
+6 ἦν = was (to be) ⟶ ZH: — | EN: was
+7 ὅμοιον = like ⟶ ZH: 像 | EN: like
+8 παρδάλει = as a leopard (leopard) ⟶ ZH: 豹 | EN: leopard
+9 καὶ = and ⟶ ZH: — | EN: and
+10 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+11 πόδες = feet (foot) ⟶ ZH: 脚 | EN: feet
+12 αὐτοῦ = of it (he/she/it/self) ⟶ ZH: — | EN: —
+13 ὡς = like (which/how) ⟶ ZH: 像 | EN: —
+14 ἄρκου = a bear’s (bear) ⟶ ZH: 熊的 | EN: —
+15 καὶ = and ⟶ ZH: — | EN: and
+16 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+17 στόμα = mouth ⟶ ZH: 口 | EN: mouth
+18 αὐτοῦ = of it (he/she/it/self) ⟶ ZH: — | EN: —
+19 ὡς = like (which/how) ⟶ ZH: 像 | EN: —
+20 στόμα = [the] mouth (mouth) ⟶ ZH: 口 | EN: mouth
+21 λέοντος = of a lion. (lion) ⟶ ZH: 狮子的 | EN: of a lion
+22 καὶ = And ⟶ ZH: — | EN: and
+23 ἔδωκεν = gave (to give) ⟶ ZH: 给了 | EN: gave
+24 αὐτῷ = to it (he/she/it/self) ⟶ ZH: 它 | EN: to it
+25 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: —
+26 δράκων = dragon ⟶ ZH: 龙 | EN: dragon
+27 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+28 δύναμιν = power ⟶ ZH: 能力 | EN: power
+29 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 自己的 | EN: —
+30 καὶ = and ⟶ ZH: — | EN: and
+31 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+32 θρόνον = throne ⟶ ZH: 座位 | EN: throne
+33 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: — | EN: —
+34 καὶ = and ⟶ ZH: 和 | EN: and
+35 ἐξουσίαν = authority ⟶ ZH: 权柄 | EN: authority
+36 μεγάλην = great. (great) ⟶ ZH: 大 | EN: great
+
+## 66:13:3
+JA: その頭の一つが傷を受けて死んだようであったが、この致命的な傷も治ってしまった。そこで、全地は驚いてこの獣に従った。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εἶδον = I saw (to perceive) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 μίαν = one ⟶ ZH: 一个 | EN: one
+4 ἐκ = of (out from) ⟶ ZH: 中 | EN: of
+5 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+6 κεφαλῶν = heads (head) ⟶ ZH: 头 | EN: heads
+7 αὐτοῦ = of it (he/she/it/self) ⟶ ZH: 兽的 | EN: —
+8 ὡς = [was] as (which/how) ⟶ ZH: 似乎 | EN: —
+9 ἐσφαγμένην = slain (to slaughter) ⟶ ZH: 受了 | EN: slain
+10 εἰς = to (toward) ⟶ ZH: 死伤 | EN: to
+11 θάνατον = death, (death) ⟶ ZH: 死伤 | EN: death
+12 καὶ = And ⟶ ZH: 却 | EN: and
+13 ἡ = the (the/this/who) ⟶ ZH: 那 | EN: the
+14 πληγὴ = wound (plague/blow/wound) ⟶ ZH: 伤 | EN: wound
+15 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+16 θανάτου = of death (death) ⟶ ZH: 死 | EN: —
+17 αὐτοῦ = of it (he/she/it/self) ⟶ ZH: — | EN: —
+18 ἐθεραπεύθη = was healed, (to serve/heal) ⟶ ZH: 医好了 | EN: was healed
+19 καὶ = and ⟶ ZH: — | EN: and
+20 ἐθαυμάσθη = marveled (to marvel) ⟶ ZH: 希奇 | EN: —
+21 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+22 ὅλη = all ⟶ ZH: 全 | EN: all
+23 ἡ = [on] the (the/this/who) ⟶ ZH: — | EN: —
+24 γῆ = earth ⟶ ZH: 地 | EN: earth
+25 ὀπίσω = after ⟶ ZH: 跟从 | EN: after
+26 τοῦ = the (the/this/who) ⟶ ZH: 那 | EN: —
+27 θηρίου = beast. (wild animal) ⟶ ZH: 兽 | EN: beast
+
+## 66:13:4
+JA: 竜が自分の権威をこの獣に与えたので、人々は竜を拝んだ。人々はまた、この獣をも拝んで言った。「だれが、この獣と肩を並べることができようか。だれが、この獣と戦うことができようか。」
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 προσεκύνησαν = they worshiped (to worship) ⟶ ZH: 拜 | EN: they worshiped
+3 τῷ = the (the/this/who) ⟶ ZH: 那 | EN: the
+4 δράκοντι = dragon ⟶ ZH: 龙 | EN: dragon
+5 ὅτι = that (that/since) ⟶ ZH: 因为 | EN: —
+6 ἔδωκεν = gave (to give) ⟶ ZH: 给了 | EN: gave
+7 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 ἐξουσίαν = authority ⟶ ZH: 权柄 | EN: authority
+9 τῷ = to the (the/this/who) ⟶ ZH: — | EN: to the
+10 θηρίῳ = beast (wild animal) ⟶ ZH: 兽 | EN: beast
+11 καὶ = and ⟶ ZH: 也 | EN: and
+12 προσεκύνησαν = they worshiped (to worship) ⟶ ZH: 拜 | EN: they worshiped
+13 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+14 θηρίῳ = beast (wild animal) ⟶ ZH: 兽 | EN: beast
+15 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+16 τίς = Who (which?) ⟶ ZH: 谁 | EN: Who
+17 ὅμοιος = [is] like (like) ⟶ ZH: 比 | EN: like
+18 τῷ = as the (the/this/who) ⟶ ZH: 这 | EN: —
+19 θηρίῳ = beast (wild animal) ⟶ ZH: 兽 | EN: beast
+20 καὶ = And ⟶ ZH: — | EN: —
+21 τίς = who (which?) ⟶ ZH: 谁 | EN: Who
+22 δύναται = is able (be able) ⟶ ZH: 能 | EN: is able
+23 πολεμῆσαι = to make war (to fight) ⟶ ZH: 交战 | EN: war
+24 μετ᾽ = against (with/after) ⟶ ZH: 与 | EN: —
+25 αὐτοῦ; = it? (he/she/it/self) ⟶ ZH: 它 | EN: it
+
+## 66:13:5
+JA: この獣にはまた、大言と冒涜の言葉を吐く口が与えられ、四十二か月の間、活動する権威が与えられた。
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 ἐδόθη = was given (to give) ⟶ ZH: 赐给 | EN: was given
+3 αὐτῷ = to it (he/she/it/self) ⟶ ZH: 它 | EN: to it
+4 στόμα = a mouth (mouth) ⟶ ZH: 口 | EN: a mouth
+5 λαλοῦν = speaking (to speak) ⟶ ZH: 说 | EN: speaking
+6 μεγάλα = great things (great) ⟶ ZH: 夸大 | EN: great things
+7 καὶ = and ⟶ ZH: — | EN: and
+8 βλασφημίας = blasphemies (blasphemy) ⟶ ZH: 亵渎话的 | EN: —
+9 καὶ = and ⟶ ZH: 又 | EN: and
+10 ἐδόθη = was given (to give) ⟶ ZH: 赐给 | EN: was given
+11 αὐτῷ = to it (he/she/it/self) ⟶ ZH: 它 | EN: to it
+12 ἐξουσία = authority ⟶ ZH: 权柄 | EN: authority
+13 πόλεμον = war ⟶ (직역에 없음: 짝 짓지 말 것)
+14 ποιῆσαι = to act (to do/make) ⟶ ZH: 任意而行 | EN: —
+15 μῆνας = months (month) ⟶ ZH: 月 | EN: months
+16 τεσσεράκοντα = forty ⟶ ZH: 四十 | EN: —
+17 καὶ = and ⟶ ZH: — | EN: —
+18 δύο = two. (two) ⟶ ZH: 二个 | EN: —
+
+## 66:13:6
+JA: そこで、獣は口を開いて神を冒涜し、神の名と神の幕屋、すなわち天に住む者たちを冒涜した。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἤνοιξεν = it opened (to open) ⟶ ZH: 开 | EN: opened
+3 τὸ = the (the/this/who) ⟶ ZH: — | EN: its mouth
+4 στόμα = mouth ⟶ ZH: 口 | EN: its mouth
+5 αὐτοῦ = of it (he/she/it/self) ⟶ ZH: — | EN: its mouth
+6 εἰς = unto (toward) ⟶ ZH: — | EN: for slander
+7 βλασφημίας = blasphemies (blasphemy) ⟶ ZH: 亵渎的话 | EN: for slander
+8 πρὸς = against (to/with) ⟶ ZH: 向 | EN: toward
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: God
+10 θεὸν = God ⟶ ZH: 上帝 | EN: God
+11 βλασφημῆσαι = to blaspheme ⟶ ZH: 亵渎 | EN: to slander
+12 τὸ = the (the/this/who) ⟶ ZH: — | EN: His Name
+13 ὄνομα = name ⟶ ZH: 名 | EN: His Name
+14 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 上帝的 | EN: His Name
+15 καὶ = and ⟶ ZH: 和 | EN: and
+16 τὴν = the (the/this/who) ⟶ ZH: — | EN: His dwelling place
+17 σκηνὴν = tabernacle (tent) ⟶ ZH: 帐幕 | EN: His dwelling place
+18 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他的 | EN: His dwelling place
+19 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+20 τοὺς = those (the/this/who) ⟶ ZH: 那些 | EN: those who dwell
+21 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+22 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: Heaven
+23 οὐρανῷ = heaven ⟶ ZH: 天上 | EN: Heaven
+24 σκηνοῦντας = dwelling. (to dwell) ⟶ ZH: 住 | EN: those who dwell
+
+## 66:13:7
+JA: 獣は聖徒たちと戦い、これに勝つことが許された。また、あらゆる部族、民族、言語、国民を支配する権威が与えられた。
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 ἐδόθη = there was given (to give) ⟶ ZH: 任凭 | EN: there was given
+3 αὐτῷ = to it (he/she/it/self) ⟶ ZH: 它 | EN: to it
+4 ποιῆσαι = to make (to do/make) ⟶ ZH: 争战 | EN: to make
+5 πόλεμον = war ⟶ ZH: 争战 | EN: war
+6 μετὰ = with (with/after) ⟶ ZH: 与 | EN: with
+7 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἁγίων = saints (holy) ⟶ ZH: 圣徒 | EN: —
+9 καὶ = and ⟶ ZH: 并且 | EN: and
+10 νικῆσαι = to overcome (to conquer) ⟶ ZH: 得胜 | EN: to overcome
+11 αὐτοὺς = them (he/she/it/self) ⟶ ZH: — | EN: them
+12 καὶ = And ⟶ ZH: 也 | EN: and
+13 ἐδόθη = was given (to give) ⟶ ZH: 赐给 | EN: was given
+14 αὐτῷ = to it (he/she/it/self) ⟶ ZH: 它 | EN: to it
+15 ἐξουσία = authority ⟶ ZH: 权柄 | EN: authority
+16 ἐπὶ = over (upon/to/against) ⟶ ZH: 制伏 | EN: over
+17 πᾶσαν = every (all) ⟶ ZH: 各 | EN: every
+18 φυλὴν = tribe ⟶ ZH: 族 | EN: tribe
+19 καὶ = and ⟶ ZH: — | EN: and
+20 λαὸν = people (a people) ⟶ ZH: 民 | EN: —
+21 καὶ = and ⟶ ZH: — | EN: and
+22 γλῶσσαν = tongue ⟶ ZH: 方 | EN: tongue
+23 καὶ = and ⟶ ZH: — | EN: —
+24 ἔθνος = nation. (Gentile nation) ⟶ ZH: 国 | EN: nation
+
+## 66:13:8
+JA: 地上に住む者で、天地創造の時から、屠られた小羊の命の書にその名が記されていない者たちは皆、この獣を拝むであろう。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 προσκυνήσουσιν = will worship (to worship) ⟶ ZH: 拜 | EN: will worship
+3 αὐτὸν = it (he/she/it/self) ⟶ ZH: 它 | EN: —
+4 πάντες = all ⟶ ZH: 凡 | EN: all
+5 οἱ = those (the/this/who) ⟶ ZH: — | EN: —
+6 κατοικοῦντες = dwelling (to dwell) ⟶ ZH: 住 | EN: dwelling
+7 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+8 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+9 γῆς = earth, (earth) ⟶ ZH: 地上 | EN: earth
+10 οὗ = each of whom (which) ⟶ ZH: — | EN: —
+11 οὐ = not (no) ⟶ ZH: 没有 | EN: not
+12 γέγραπται = have been written (to write) ⟶ ZH: 记 | EN: written
+13 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+14 ὄνομα = name ⟶ ZH: 名字 | EN: —
+15 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: — | EN: —
+16 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+17 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+18 βιβλίῳ = book (scroll) ⟶ ZH: 册 | EN: —
+19 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 ζωῆς = of life (life) ⟶ ZH: 生命 | EN: of Life
+21 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+22 ἀρνίου = Lamb ⟶ ZH: 羔羊 | EN: Lamb
+23 τοῦ = which (the/this/who) ⟶ ZH: — | EN: —
+24 ἐσφαγμένου = slain (to slaughter) ⟶ ZH: 被杀之 | EN: slain
+25 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+26 καταβολῆς = [the] founding (beginning) ⟶ ZH: 创世 | EN: —
+27 κόσμου = of [the] world. (world) ⟶ ZH: 创世 | EN: world
+
+## 66:13:9
+JA: 耳ある者は、聞け。
+1 Εἴ = If ⟶ ZH: — | EN: if
+2 τις = anyone (one) ⟶ ZH: 凡 | EN: anyone
+3 ἔχει = has (to have/be) ⟶ ZH: 有 | EN: has
+4 οὖς = an ear, (ear) ⟶ ZH: 耳 | EN: —
+5 ἀκουσάτω = he should hear. (to hear) ⟶ ZH: 应当听 | EN: hear
+
+## 66:13:10
+JA: 捕らわれるべき者は、捕らわれて行く。剣で殺されるべき者は、剣で殺される。ここに、聖徒たちの忍耐と信仰がある。
+1 εἴ = If ⟶ ZH: 若 | EN: if
+2 τις = anyone (one) ⟶ ZH: 有人 | EN: anyone
+3 εἰς = into (toward) ⟶ ZH: — | EN: into
+4 αἰχμαλωσίαν = captivity ⟶ ZH: 被掳掠 | EN: captivity
+5 συνάγει = gathers (to assemble) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 εἰς = into (toward) ⟶ ZH: — | EN: into
+7 αἰχμαλωσίαν = captivity ⟶ ZH: 被掳掠 | EN: captivity
+8 ὑπάγει = he goes, (to go) ⟶ ZH: — | EN: he goes
+9 εἴ = If ⟶ ZH: 若 | EN: if
+10 τις = anyone (one) ⟶ ZH: 有人 | EN: anyone
+11 ἐν = with (in/on/among) ⟶ ZH: — | EN: with
+12 μαχαίρῃ = [the] sword (sword) ⟶ ZH: 刀 | EN: sword
+13 ἀποκτανθῆναι = is to be killed, (to kill) ⟶ ZH: 杀 | EN: is to be killed
+14 δεῖ = it is necessary for (be necessary) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 αὐτὸν = him (he/she/it/self) ⟶ ZH: — | EN: him
+16 ἐν = by (in/on/among) ⟶ ZH: — | EN: by
+17 μαχαίρῃ = [the] sword (sword) ⟶ ZH: 刀 | EN: sword
+18 ἀποκτανθῆναι· = [is] to be killed; (to kill) ⟶ ZH: 杀 | EN: killed
+19 ὧδέ = Here ⟶ ZH: 在此 | EN: here
+20 ἐστιν = is (to be) ⟶ ZH: 就是 | EN: is
+21 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+22 ὑπομονὴ = endurance (perseverance) ⟶ ZH: 忍耐 | EN: endurance
+23 καὶ = and ⟶ ZH: 和 | EN: and
+24 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+25 πίστις = faith ⟶ ZH: 信心 | EN: faith
+26 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+27 ἁγίων = saints. (holy) ⟶ ZH: 圣徒的 | EN: —
+
+## 66:13:11
+JA: わたしはまた、もう一匹の獣が地中から上って来るのを見た。この獣は、小羊の角に似た二本の角があって、竜のようにものを言っていた。
+1 Καὶ = And ⟶ ZH: 又 | EN: And
+2 εἶδον = I saw (to perceive) ⟶ ZH: 看见 | EN: I saw
+3 ἄλλο = another ⟶ ZH: 另 | EN: another
+4 θηρίον = beast (wild animal) ⟶ ZH: 兽 | EN: beast
+5 ἀναβαῖνον = rising (to ascend) ⟶ ZH: 上来 | EN: —
+6 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+7 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+8 γῆς = earth, (earth) ⟶ ZH: 地中 | EN: earth
+9 καὶ = and ⟶ ZH: — | EN: and
+10 εἶχεν = it had (to have/be) ⟶ ZH: 有 | EN: it had
+11 κέρατα = horns (horn) ⟶ ZH: 角 | EN: horns
+12 δύο = two ⟶ ZH: 两 | EN: two
+13 ὅμοια = like ⟶ ZH: 如同 | EN: like
+14 ἀρνίῳ = as a lamb (lamb) ⟶ ZH: 羊羔 | EN: lamb
+15 καὶ = and ⟶ ZH: — | EN: and
+16 ἐλάλει = it was speaking (to speak) ⟶ ZH: 说话 | EN: it was speaking
+17 ὡς = like (which/how) ⟶ ZH: 好像 | EN: —
+18 δράκων = a dragon. (dragon) ⟶ ZH: 龙 | EN: a dragon

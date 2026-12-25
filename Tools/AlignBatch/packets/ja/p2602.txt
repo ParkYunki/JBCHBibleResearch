@@ -1,0 +1,211 @@
+## 42:24:19
+JA: イエスが、「どんなことですか」と言われると、二人は言った。「ナザレのイエスのことです。この方は、神と民全体の前で、行いにも言葉にも力のある預言者でした。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+3 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+4 ποῖα; = What things? (what?) ⟶ ZH: 什么事 | EN: What things
+5 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 δὲ = And (but/and) ⟶ ZH: — | EN: And
+7 εἶπαν = they said (to say) ⟶ ZH: 说 | EN: they said
+8 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+9 τὰ = The [things] (the/this/who) ⟶ ZH: 事 | EN: The things
+10 περὶ = concerning (about) ⟶ ZH: — | EN: —
+11 Ἰησοῦ = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+12 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 Ναζαρηνοῦ = of Nazareth, (Nazarene) ⟶ ZH: 拿撒勒人 | EN: of Nazareth
+14 ὃς = who (which) ⟶ ZH: 他 | EN: who
+15 ἐγένετο = was (to be) ⟶ ZH: 是 | EN: —
+16 ἀνὴρ = a man (man) ⟶ ZH: 一位 | EN: —
+17 προφήτης = a prophet (prophet) ⟶ ZH: 先知 | EN: —
+18 δυνατὸς = mighty (able) ⟶ ZH: 大能 | EN: —
+19 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+20 ἔργῳ = deed (work) ⟶ ZH: 行事 | EN: deed
+21 καὶ = and ⟶ ZH: — | EN: and
+22 λόγῳ = word ⟶ ZH: 说话 | EN: word
+23 ἐναντίον = before (in front of) ⟶ ZH: 面前 | EN: before
+24 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+25 θεοῦ = God ⟶ ZH: 上帝 | EN: God
+26 καὶ = and ⟶ ZH: 和 | EN: and
+27 παντὸς = all ⟶ ZH: 众 | EN: all
+28 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+29 λαοῦ = people, (a people) ⟶ ZH: 百姓 | EN: people
+
+## 42:24:20
+JA: それなのに、私たちの祭司長たちや議員たちは、死刑にするため引き渡して、十字架につけてしまったのです。
+1 ὅπως = that ⟶ ZH: — | EN: —
+2 τε = then (and/both) ⟶ ZH: — | EN: —
+3 παρέδωκαν = delivered up (to deliver) ⟶ ZH: 交出去 | EN: delivered
+4 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἀρχιερεῖς = chief priests (high-priest) ⟶ ZH: 祭司长 | EN: chief priests
+7 καὶ = and ⟶ ZH: 和 | EN: and
+8 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+9 ἄρχοντες = rulers (ruler) ⟶ ZH: 官长 | EN: rulers
+10 ἡμῶν = of us (I/we) ⟶ ZH: 我们的 | EN: —
+11 εἰς = to (toward) ⟶ ZH: — | EN: to
+12 κρίμα = [the] judgment (judgment) ⟶ ZH: 罪 | EN: judgment
+13 θανάτου = of death (death) ⟶ ZH: 死 | EN: of death
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἐσταύρωσαν = crucified (to crucify) ⟶ ZH: 钉 | EN: crucified
+16 αὐτόν = Him. (he/she/it/self) ⟶ ZH: — | EN: Him
+
+## 42:24:21
+JA: 私たちは、あの方こそイスラエルを解放してくださると望みをかけていました。しかも、そのことがあってから、もう今日で三日目になります。
+1 ἡμεῖς = We ourselves (I/we) ⟶ ZH: 我们 | EN: —
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ἠλπίζομεν = were hoping (to hope/expect) ⟶ ZH: 盼望 | EN: were hoping
+4 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+5 αὐτός = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+6 ἐστιν = it is (to be) ⟶ ZH: 就是 | EN: it is
+7 ὁ = who (the/this/who) ⟶ ZH: 的 | EN: who
+8 μέλλων = is about (to ensue) ⟶ ZH: 要 | EN: is about
+9 λυτροῦσθαι = to redeem (to ransom) ⟶ ZH: 救赎 | EN: to redeem
+10 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Ἰσραήλ = Israel. (Israel) ⟶ ZH: 以色列 | EN: Israel
+12 ἀλλά = But ⟶ ZH: 不但 | EN: —
+13 γε = indeed ⟶ ZH: 不但 | EN: —
+14 καὶ = also (and) ⟶ ZH: 不但 | EN: also
+15 σὺν = with ⟶ ZH: 如此 | EN: with
+16 πᾶσιν = all ⟶ ZH: 如此 | EN: all
+17 τούτοις = these things (this/he/she/it) ⟶ ZH: 如此 | EN: these things
+18 τρίτην = [the] third (third) ⟶ ZH: 第三 | EN: third
+19 ταύτην = this (this/he/she/it) ⟶ ZH: — | EN: this
+20 ἡμέραν = day ⟶ ZH: 天 | EN: day
+21 ἄγει = brings (to bring) ⟶ ZH: 是 | EN: —
+22 σήμερον = today ⟶ (직역에 없음: 짝 짓지 말 것)
+23 ἀφ᾽ = away from ⟶ ZH: 到 | EN: —
+24 οὗ = which ⟶ ZH: 到 | EN: —
+25 ταῦτα = these things (this/he/she/it) ⟶ ZH: 这事 | EN: these things
+26 ἐγένετο = came to pass. (to be) ⟶ ZH: 发生 | EN: —
+
+## 42:24:22
+JA: ところが、仲間の婦人たちが私たちを驚かせました。婦人たちは朝早く墓へ行きましたが、
+1 ἀλλὰ = However (but) ⟶ ZH: 再者 | EN: —
+2 καὶ = also (and) ⟶ ZH: 再者 | EN: also
+3 γυναῖκές = women (woman) ⟶ ZH: 妇女 | EN: women
+4 τινες = certain (one) ⟶ ZH: 几个 | EN: certain
+5 ἐξ = out from ⟶ ZH: 中间 | EN: —
+6 ἡμῶν = us (I/we) ⟶ ZH: 我们 | EN: us
+7 ἐξέστησαν = amazed (to amaze) ⟶ ZH: 惊奇 | EN: —
+8 ἡμᾶς = us (I/we) ⟶ ZH: 我们 | EN: —
+9 γενόμεναι = Having been (to be) ⟶ ZH: — | EN: —
+10 ὀρθριναὶ = at dawn (dawn) ⟶ ZH: 清早 | EN: —
+11 ἐπὶ = to (upon/to/against) ⟶ ZH: 到了 | EN: to
+12 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+13 μνημεῖον = tomb (grave) ⟶ ZH: 坟墓 | EN: tomb
+
+## 42:24:23
+JA: 遺体を見つけずに戻って来ました。そして、天使たちが現れ、『イエスは生きておられる』と告げたと言うのです。
+1 καὶ = and ⟶ ZH: 就 | EN: and
+2 μὴ = not ⟶ ZH: 不 | EN: not
+3 εὑροῦσαι = having found (to find/meet) ⟶ ZH: 找 | EN: found
+4 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+5 σῶμα = body ⟶ ZH: 身体 | EN: body
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+7 ἦλθον = they came (to come/go) ⟶ ZH: 回来 | EN: they came
+8 λέγουσαι = declaring (to speak) ⟶ ZH: 说 | EN: —
+9 καὶ = also (and) ⟶ ZH: — | EN: also
+10 ὀπτασίαν = a vision (vision) ⟶ ZH: 异象 | EN: —
+11 ἀγγέλων = of angels (angel) ⟶ ZH: 天使的 | EN: —
+12 ἑωρακέναι = to have seen (to see) ⟶ ZH: 看见了 | EN: seen
+13 οἳ = who (which) ⟶ ZH: 天使 | EN: who
+14 λέγουσιν = say (to speak) ⟶ ZH: 说 | EN: say
+15 αὐτὸν = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+16 ζῆν = [is] living. (to live) ⟶ ZH: 活了 | EN: —
+
+## 42:24:24
+JA: 仲間の者が何人か墓へ行ってみたのですが、婦人たちが言ったとおりで、あの方は見当たりませんでした。」
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 ἀπῆλθόν = went (to go away) ⟶ ZH: 去 | EN: went
+3 τινες = some (one) ⟶ ZH: 几个 | EN: —
+4 τῶν = of those (the/this/who) ⟶ ZH: — | EN: of those
+5 σὺν = with ⟶ ZH: 中间 | EN: with
+6 ἡμῖν = us (I/we) ⟶ ZH: 我们 | EN: us
+7 ἐπὶ = to (upon/to/against) ⟶ ZH: 往 | EN: to
+8 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+9 μνημεῖον = tomb (grave) ⟶ ZH: 坟墓 | EN: tomb
+10 καὶ = and ⟶ ZH: — | EN: and
+11 εὗρον = found [it] (to find/meet) ⟶ ZH: 遇见 | EN: it
+12 οὕτως = so (thus(-ly)) ⟶ ZH: 正 | EN: so
+13 καθὼς = even as (as/just as) ⟶ ZH: 如 | EN: even as
+14 καὶ = also (and) ⟶ ZH: — | EN: —
+15 αἱ = the (the/this/who) ⟶ ZH: — | EN: the
+16 γυναῖκες = women (woman) ⟶ ZH: 妇女们 | EN: women
+17 εἶπον = said, (to say) ⟶ ZH: 说 | EN: said
+18 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+19 δὲ = however (but/and) ⟶ ZH: 只是 | EN: —
+20 οὐκ = not (no) ⟶ ZH: 没有 | EN: not
+21 εἶδον = they saw. (to perceive) ⟶ ZH: 看见 | EN: see
+
+## 42:24:25
+JA: そこで、イエスは言われた。「ああ、物分かりが悪く、心が鈍く預言者たちの言ったことすべてを信じられない者たち、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+3 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+4 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+5 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+6 ὦ = O (oh!) ⟶ ZH: 哪 | EN: O
+7 ἀνόητοι = foolish ⟶ ZH: 愚蠢 | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 βραδεῖς = slow ⟶ ZH: 迟钝 | EN: slow
+10 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 καρδίᾳ = of heart (heart) ⟶ ZH: 心 | EN: heart
+12 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 πιστεύειν = to believe (to trust (in)) ⟶ ZH: 信 | EN: to believe
+14 ἐπὶ = in (upon/to/against) ⟶ ZH: — | EN: in
+15 πᾶσιν = all ⟶ ZH: 一切 | EN: all
+16 οἷς = that (which) ⟶ ZH: 所 | EN: that
+17 ἐλάλησαν = spoke (to speak) ⟶ ZH: 说 | EN: spoke
+18 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+19 προφῆται· = prophets; (prophet) ⟶ ZH: 先知 | EN: prophets
+
+## 42:24:26
+JA: キリストは、これらの苦しみを受けて、栄光に入るはずだったのではないか。」
+1 οὐχὶ = Surely (not) ⟶ ZH: 不是 | EN: —
+2 ταῦτα = these things (this/he/she/it) ⟶ ZH: 这些 | EN: these things
+3 ἔδει = it was necessary for (be necessary) ⟶ ZH: 必须 | EN: necessary
+4 παθεῖν = to suffer ⟶ ZH: 受 | EN: to suffer
+5 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+6 χριστὸν = Christ ⟶ ZH: 基督 | EN: Christ
+7 καὶ = and ⟶ ZH: 然后 | EN: and
+8 εἰσελθεῖν = to enter ⟶ ZH: 进入 | EN: to enter
+9 εἰς = into (toward) ⟶ ZH: 进入 | EN: into
+10 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+11 δόξαν = glory ⟶ ZH: 荣耀 | EN: glory
+12 αὐτοῦ; = of Him? (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:24:27
+JA: そして、モーセとすべての預言者から始めて、聖書全体にわたり、御自分について書かれていることを説明された。
+1 καὶ = And ⟶ ZH: 于是 | EN: And
+2 ἀρξάμενος = having begun (be first) ⟶ ZH: 起 | EN: having begun
+3 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+4 Μωϋσέως = Moses ⟶ ZH: 摩西 | EN: Moses
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 ἀπὸ = from (away from) ⟶ ZH: — | EN: from
+7 πάντων = all ⟶ ZH: 众 | EN: all
+8 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+9 προφητῶν = Prophets (prophet) ⟶ ZH: 先知 | EN: Prophets
+10 διερμήνευσεν = He interpreted (to interpret) ⟶ ZH: 讲解 | EN: —
+11 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+12 ἐν = in (in/on/among) ⟶ ZH: 上 | EN: in
+13 πάσαις = all ⟶ ZH: 凡 | EN: all
+14 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+15 γραφαῖς = Scriptures (a writing) ⟶ ZH: 经 | EN: —
+16 τὰ = the [things] (the/this/who) ⟶ ZH: 话 | EN: the things
+17 περὶ = concerning (about) ⟶ ZH: 指着 | EN: —
+18 ἑαυτοῦ = of Himself. (my/your/him-self) ⟶ ZH: 他自己 | EN: Himself
+
+## 42:24:28
+JA: 一行は目指す村に近づいたが、イエスはなおも先へ行こうとされる様子だった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἤγγισαν = they drew near (to come near) ⟶ ZH: 将近 | EN: near
+3 εἰς = to (toward) ⟶ ZH: — | EN: to
+4 τὴν = the (the/this/who) ⟶ ZH: 那 | EN: the
+5 κώμην = village ⟶ ZH: 村子 | EN: village
+6 οὗ = where (whither) ⟶ ZH: 所 | EN: where
+7 ἐπορεύοντο = they were going, (to travel) ⟶ ZH: 去 | EN: they were going
+8 καὶ = and ⟶ ZH: — | EN: and
+9 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+10 προσεποιήσατο = appeared (to pretend) ⟶ ZH: 好像 | EN: —
+11 πορρώτερον = farther (far (away)) ⟶ ZH: 往前 | EN: —
+12 πορεύεσθαι = to be going. (to travel) ⟶ ZH: 行 | EN: going

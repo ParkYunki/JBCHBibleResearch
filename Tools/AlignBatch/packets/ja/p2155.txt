@@ -1,0 +1,152 @@
+## 26:41:14
+JA: 宮の正面と東の区切られた所の幅は百キュビトであった。
+1 וְרֹחַב = and [the] breadth of (width) ⟶ ZH: 宽 | EN: and the breadth of
+2 פְּנֵי = [the] face of (face) ⟶ ZH: 前面 | EN: —
+3 הַבַּיִת = the house (house) ⟶ ZH: 殿 | EN: the house
+4 וְהַגִּזְרָה = and the separate place (cutting|separation) ⟶ ZH: 空地 | EN: separate
+5 לַקָּדִים = to the east (east) ⟶ ZH: 东边 | EN: —
+6 מֵאָה = [was] a hundred (hundred) ⟶ ZH: 一百 | EN: hundred
+7 אַמָּה = cubit[s] (cubit) ⟶ ZH: 肘 | EN: cubits
+
+## 26:41:15
+JA: 彼は、後ろにある区切られた所の前の建物の長さと、こちら側とあちら側の回廊を測ると百キュビトであった。また内側の本殿と庭の玄関も。
+1 וּמָדַד = and he measured (to measure) ⟶ ZH: 量 | EN: measured
+2 אֹרֶךְ־ = [the] length of (length) ⟶ ZH: 长度 | EN: the length of
+3 הַבִּנְיָן = the structure (building) ⟶ ZH: 建筑 | EN: —
+4 אֶל־ = to (to(wards)) ⟶ ZH: — | EN: to
+5 פְּנֵי = [the] face of (face) ⟶ ZH: — | EN: —
+6 הַגִּזְרָה = the separate place (cutting|separation) ⟶ ZH: 空地 | EN: the separate place
+7 אֲשֶׁר = which ⟶ ZH: — | EN: —
+8 עַל־ = [was] at (upon) ⟶ ZH: — | EN: at
+9 אַחֲרֶיהָ = behind it (after) ⟶ ZH: 后面 | EN: —
+10 וְאַתִּיקֶיהָא = and galleries its (gallery) ⟶ ZH: 楼廊 | EN: galleries
+11 מִפּוֹ = from here ⟶ ZH: 两旁 | EN: —
+12 וּמִפּוֹ = and from here ⟶ ZH: 两旁 | EN: —
+13 מֵאָה = a hundred (hundred) ⟶ ZH: 一百 | EN: hundred
+14 אַמָּה = cubit[s] (cubit) ⟶ ZH: 肘 | EN: cubits
+15 וְהַהֵיכָל = and the temple (temple) ⟶ ZH: 殿 | EN: temple
+16 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+17 וְאֻלַמֵּי = and [the] porches of (porch) ⟶ ZH: 廊子 | EN: and the porches of
+18 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院子 | EN: —
+
+## 26:41:16
+JA: 敷居、閉じた窓、三層の周りの回廊は、敷居の向かいが周りじゅう木で張られ、床から窓まで張られていた。窓は覆われていた。
+1 הַסִּפִּים = the thresholds ⟶ ZH: 门槛 | EN: the thresholds
+2 וְהַחַלּוֹנִים = and the windows ⟶ ZH: 窗 | EN: and the windows
+3 הָאֲטֻמוֹת = <the> closed (to shutter) ⟶ ZH: 严紧 | EN: —
+4 וְהָאַתִּיקִים = and the galleries (gallery) ⟶ ZH: 楼廊 | EN: and the galleries
+5 סָבִיב = [were] all around ⟶ ZH: 四围 | EN: around
+6 לִשְׁלָשְׁתָּם = <to> [the] three of them (three) ⟶ ZH: 三层 | EN: three
+7 נֶגֶד = before ⟶ ZH: 对着 | EN: —
+8 הַסַּף = the threshold ⟶ ZH: 门槛 | EN: the threshold
+9 שְׂחִיף = paneled of (paneled) ⟶ ZH: 镶着 | EN: paneled
+10 עֵץ = wood (tree) ⟶ ZH: 木板 | EN: wood
+11 סָבִיב = all around ⟶ ZH: 四围 | EN: all
+12 סָבִיב = all around ⟶ ZH: 四围 | EN: —
+13 וְהָאָרֶץ = and the ground (land) ⟶ ZH: 地 | EN: ground
+14 עַד־ = to (till) ⟶ ZH: 到 | EN: to
+15 הַחַלֹּנוֹת = the windows ⟶ ZH: 窗 | EN: the windows
+16 וְהַחַלֹּנוֹת = and the windows ⟶ ZH: 窗 | EN: windows
+17 מְכֻסּוֹת = [were] covered (to cover) ⟶ ZH: 遮盖 | EN: were covered
+
+## 26:41:17
+JA: 入口の上まで、内側の宮まで、外側まで、周りのすべての壁にわたって、内側も外側も、寸法があった。
+1 עַל־ = over ⟶ ZH: 以上 | EN: over
+2 מֵעַל = from above ⟶ ZH: 以上 | EN: above
+3 הַפֶּתַח = the entrance (entrance) ⟶ ZH: — | EN: —
+4 וְעַד־ = and to (till) ⟶ ZH: 到 | EN: and to
+5 הַבַּיִת = the house (house) ⟶ ZH: 殿 | EN: —
+6 הַפְּנִימִי = <the> inner ⟶ ZH: 内 | EN: —
+7 וְלַחוּץ = and to the outside (outside) ⟶ ZH: 外面 | EN: outside
+8 וְאֶל־ = and to (to(wards)) ⟶ ZH: — | EN: —
+9 כָּל־ = every (all) ⟶ ZH: 一切 | EN: —
+10 הַקִּיר = <the> wall (wall) ⟶ ZH: 墙 | EN: wall
+11 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+12 סָבִיב = all around ⟶ ZH: 四围 | EN: all
+13 בַּפְּנִימִי = in the inner [part] ⟶ ZH: 里 | EN: —
+14 וּבַחִיצוֹן = and in the outer [part] (outer) ⟶ ZH: 外 | EN: —
+15 מִדּוֹת = measurements (measure) ⟶ ZH: 尺寸 | EN: measurements
+
+## 26:41:18
+JA: ケルビムとなつめやしが作られていた。ケルブとケルブの間になつめやしがあり、ケルブにはそれぞれ二つの顔があった。
+1 וְעָשׂוּי = and [was] made (to make) ⟶ ZH: 刻着 | EN: made
+2 כְּרוּבִים = cherubim ⟶ ZH: 基路伯 | EN: cherubim
+3 וְתִמֹרִים = and palm trees ⟶ ZH: 棕树 | EN: —
+4 וְתִמֹרָה = and a palm tree ⟶ ZH: 棕树 | EN: —
+5 בֵּין־ = [was] between (between) ⟶ ZH: 中间 | EN: between
+6 כְּרוּב = a cherub ⟶ ZH: 基路伯 | EN: cherub
+7 לִכְרוּב = and a cherub ⟶ ZH: 基路伯 | EN: cherub
+8 וּשְׁנַיִם = and two (two) ⟶ ZH: 两个 | EN: and two
+9 פָּנִים = faces (face) ⟶ ZH: 脸 | EN: faces
+10 לַכְּרוּב = [belonged] to the cherub ⟶ ZH: 基路伯 | EN: cherub
+
+## 26:41:19
+JA: 人の顔がこちら側のなつめやしに向かい、若獅子の顔があちら側のなつめやしに向かっていた。宮の周りじゅうにそのように作られていた。
+1 וּפְנֵי = and [the] face of ⟶ ZH: 脸 | EN: the face
+2 אָדָם = a human (man) ⟶ ZH: 人 | EN: man
+3 אֶל־ = [was] to ⟶ ZH: 向着 | EN: toward
+4 הַתִּמֹרָה = the palm tree ⟶ ZH: 棕树 | EN: the palm-tree
+5 מִפּוֹ = from here ⟶ ZH: 这边 | EN: on this side
+6 וּפְנֵי־ = and [the] face of ⟶ ZH: 脸 | EN: the face
+7 כְפִיר = a young lion (lion) ⟶ ZH: 少壮狮子 | EN: young lion
+8 אֶל־ = [was] to ⟶ ZH: 向着 | EN: toward
+9 הַתִּמֹרָה = the palm tree ⟶ ZH: 棕树 | EN: the palm-tree
+10 מִפּוֹ = from here ⟶ ZH: 那边 | EN: on that side
+11 עָשׂוּי = [it was] done (to make) ⟶ ZH: 刻 | EN: made
+12 אֶל־ = to ⟶ ZH: — | EN: to
+13 כָּל־ = all ⟶ ZH: 全 | EN: all
+14 הַבַּיִת = the house (house) ⟶ ZH: 殿 | EN: house
+15 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+16 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+
+## 26:41:20
+JA: 床から入口の上まで、ケルビムとなつめやしが作られていた。本殿の壁も。
+1 מֵהָאָרֶץ = from the ground (land) ⟶ ZH: 地 | EN: —
+2 עַד־ = to (till) ⟶ ZH: 到 | EN: to
+3 מֵעַל = from above (upon) ⟶ ZH: 以上 | EN: above
+4 הַפֶּתַח = the entrance (entrance) ⟶ ZH: 门 | EN: —
+5 הַכְּרוּבִים = the cherubim (cherub) ⟶ ZH: 基路伯 | EN: the cherubim
+6 וְהַתִּמֹרִים = and the palm trees (palm) ⟶ ZH: 棕树 | EN: —
+7 עֲשׂוּיִם = [were] made (to make) ⟶ ZH: 刻着 | EN: made
+8 וְקִיר = and [the] wall of (wall) ⟶ ZH: 墙 | EN: wall
+9 הַהֵיכָל = the temple of (temple) ⟶ ZH: 殿 | EN: temple
+
+## 26:41:21
+JA: 本殿には四角い戸柱があった。聖所の前も、その姿は同じ姿であった。
+1 הַהֵיכָל = the temple (temple) ⟶ ZH: 殿 | EN: the temple
+2 מְזוּזַת = a doorpost of (doorpost) ⟶ ZH: 门框 | EN: doorpost
+3 רְבֻעָה = a square (to square) ⟶ ZH: 方 | EN: square
+4 וּפְנֵי = and [the] face of (face) ⟶ ZH: 前面 | EN: —
+5 הַקֹּדֶשׁ = the holy place (Holy Place) ⟶ ZH: 圣所 | EN: —
+6 הַמַּרְאֶה = the appearance ⟶ ZH: 形状 | EN: the appearance
+7 כַּמַּרְאֶה = [was] like the appearance ⟶ ZH: 形状 | EN: appearance
+
+## 26:41:22
+JA: 祭壇は木で、高さ三キュビト、長さ二キュビトで、隅があり、その長さと側面も木であった。彼はわたしに言った。「これはエホバの前にある台である。」
+1 הַמִּזְבֵּחַ = the altar (altar) ⟶ ZH: 祭坛 | EN: the altar
+2 עֵץ = [was] wood ⟶ ZH: 木头 | EN: wood
+3 שָׁלוֹשׁ = three ⟶ ZH: 三 | EN: three
+4 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+5 גָּבֹהַּ = high ⟶ ZH: 高 | EN: —
+6 וְאָרְכּוֹ = and length its ⟶ ZH: 长 | EN: length
+7 שְׁתַּיִם־ = [was] two (two) ⟶ ZH: 二 | EN: —
+8 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+9 וּמִקְצֹעוֹתָיו = and corners its (corner) ⟶ ZH: 角 | EN: corners
+10 לוֹ = [belonged] to it (him) ⟶ ZH: 它 | EN: —
+11 וְאָרְכּוֹ = and length its ⟶ ZH: 长度 | EN: its
+12 וְקִירֹתָיו = and sides its (wall) ⟶ ZH: 四旁 | EN: its
+13 עֵץ = [were] wood ⟶ ZH: 木头 | EN: wood
+14 וַיְדַבֵּר = and he spoke (to speak) ⟶ ZH: 说 | EN: and he speaks
+15 אֵלַי = to me (to(wards)) ⟶ ZH: 对我 | EN: to me
+16 זֶה = this ⟶ ZH: 这 | EN: This
+17 הַשֻּׁלְחָן = [is] the table (table) ⟶ ZH: 桌子 | EN: table
+18 אֲשֶׁר = which ⟶ ZH: — | EN: —
+19 לִפְנֵי = [is] <to> before (face) ⟶ ZH: 面前 | EN: before
+20 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+
+## 26:41:23
+JA: 本殿と聖所には二つの扉があった。
+1 וּשְׁתַּיִם = and two (two) ⟶ ZH: 两扇 | EN: two
+2 דְּלָתוֹת = doors (door) ⟶ ZH: 门 | EN: doors
+3 לַהֵיכָל = [belonged] to the temple (temple) ⟶ ZH: 殿 | EN: temple
+4 וְלַקֹּדֶשׁ = and to the holy place (Holy Place) ⟶ ZH: 圣所 | EN: —

@@ -1,0 +1,235 @@
+## 42:5:33
+JA: すると彼らは彼に言った。「ヨハネの弟子たちはしばしば断食し、祈りをしています。パリサイ人の弟子たちも同様です。しかしあなたの弟子たちは食べたり飲んだりしています。」
+1 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 εἶπαν = they said (to say) ⟶ ZH: 说 | EN: they said
+4 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+5 αὐτόν· = Him; (he/she/it/self) ⟶ ZH: 他 | EN: Him
+6 διὰ = through (through/because of) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 τί = why (which?) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 οἱ = The (the/this/who) ⟶ ZH: — | EN: the
+9 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+10 Ἰωάννου = of John (John) ⟶ ZH: 约翰的 | EN: of John
+11 νηστεύουσιν = fast (to fast) ⟶ ZH: 禁食 | EN: fast
+12 πυκνὰ = often ⟶ ZH: 常常 | EN: often
+13 καὶ = and ⟶ ZH: — | EN: and
+14 δεήσεις = prayers (petition) ⟶ ZH: 祈祷 | EN: —
+15 ποιοῦνται = make, (to do/make) ⟶ ZH: 祈祷 | EN: make
+16 ὁμοίως = likewise (similarly) ⟶ ZH: 这样 | EN: —
+17 καὶ = also (and) ⟶ ZH: 也 | EN: also
+18 οἱ = those (the/this/who) ⟶ ZH: 门徒 | EN: those
+19 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+20 Φαρισαίων = Pharisees, (Pharisee) ⟶ ZH: 法利赛人的 | EN: —
+21 οἱ = those (the/this/who) ⟶ ZH: 门徒 | EN: —
+22 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+23 σοὶ = of You (your) ⟶ ZH: 你的 | EN: —
+24 ἐσθίουσιν = eat (to eat) ⟶ ZH: 吃 | EN: eat
+25 καὶ = and ⟶ ZH: 又 | EN: and
+26 πίνουσιν = drink. (to drink) ⟶ ZH: 喝 | EN: drink
+
+## 42:5:34
+JA: するとイエスは彼らに言った。「花婿が一緒にいるのに、婚礼の客に断食させることができるだろうか。
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: —
+4 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+5 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+6 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+7 μὴ = Not ⟶ ZH: 岂 | EN: —
+8 δύνασθε = are you able (be able) ⟶ ZH: 能 | EN: Are you able
+9 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+10 υἱοὺς = sons (son) ⟶ ZH: 子 | EN: sons
+11 τοῦ = of the (the/this/who) ⟶ ZH: 之 | EN: of the
+12 νυμφῶνος = bridechamber (bridegroom) ⟶ ZH: 新房 | EN: —
+13 ἐν = in (in/on/among) ⟶ ZH: 的时候 | EN: —
+14 ᾧ = which [time] (which) ⟶ ZH: 的时候 | EN: —
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+16 νυμφίος = bridegroom ⟶ ZH: 新郎 | EN: Bridegroom
+17 μετ᾽ = with (with/after) ⟶ ZH: 同 | EN: with
+18 αὐτῶν = them (he/she/it/self) ⟶ ZH: — | EN: —
+19 ἐστιν = is, (to be) ⟶ ZH: 在 | EN: —
+20 ποιῆσαι = to make (to do/make) ⟶ ZH: 叫 | EN: to make
+21 νηστεῦσαι; = to fast? (to fast) ⟶ ZH: 禁食 | EN: fast
+
+## 42:5:35
+JA: しかし花婿が彼らから取り去られる日々が来る。その日々には彼らは断食するであろう。」
+1 ἐλεύσονται = Will come (to come/go) ⟶ ZH: 将到 | EN: will come
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ἡμέραι = days (day) ⟶ ZH: 日子 | EN: days
+4 καὶ = also (and) ⟶ ZH: — | EN: —
+5 ὅταν = when (when(-ever)) ⟶ ZH: — | EN: when
+6 ἀπαρθῇ = may be taken away (to take away) ⟶ ZH: 取去 | EN: may be taken away
+7 ἀπ᾽ = from (away from) ⟶ ZH: 从 | EN: from
+8 αὐτῶν = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+9 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+10 νυμφίος = bridegroom, (bridegroom) ⟶ ZH: 新郎 | EN: Bridegroom
+11 τότε = then ⟶ ZH: 就 | EN: then
+12 νηστεύσουσιν = they will fast (to fast) ⟶ ZH: 禁食 | EN: they will fast
+13 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+14 ἐκείναις = those (that) ⟶ ZH: 那些 | EN: those
+15 ταῖς = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 ἡμέραις = days. (day) ⟶ ZH: 日子 | EN: days
+
+## 42:5:36
+JA: また彼は彼らに譬えを語った。「だれも新しい衣から布切れを裂き取って、古い衣に当てたりはしない。そんなことをすれば、新しいものを裂くことになり、また新しいものから取った布切れも古いものに合わない。
+1 ἔλεγεν = He was speaking (to speak) ⟶ ZH: 讲 | EN: spoke
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 καὶ = also (and) ⟶ ZH: 又 | EN: also
+4 παραβολὴν = a parable (parable) ⟶ ZH: 比喻 | EN: —
+5 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+6 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+7 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+8 οὐδεὶς = No [one] (none) ⟶ ZH: 没有人 | EN: No one
+9 ἐπίβλημα = a piece (patch) ⟶ ZH: 一块 | EN: —
+10 ἀπὸ = of (away from) ⟶ ZH: 从 | EN: of
+11 ἱματίου = a garment (clothing) ⟶ ZH: 衣服 | EN: —
+12 καινοῦ = new ⟶ ZH: 新 | EN: new
+13 σχίσας = having torn (to split) ⟶ ZH: 撕下 | EN: —
+14 ἐπιβάλλει = puts [it] (to put on/seize) ⟶ ZH: 补 | EN: puts
+15 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+16 ἱμάτιον = a garment (clothing) ⟶ ZH: 衣服 | EN: —
+17 παλαιόν· = old; (old) ⟶ ZH: 旧 | EN: old
+18 εἰ = lest (if) ⟶ ZH: 不然 | EN: —
+19 δὲ = then (but/and) ⟶ ZH: 不然 | EN: —
+20 μή = except (not) ⟶ ZH: 不然 | EN: —
+21 γε = indeed ⟶ ZH: 不然 | EN: —
+22 καὶ = also (and) ⟶ ZH: 也 | EN: also
+23 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+24 καινὸν = new ⟶ ZH: 新的 | EN: new
+25 σχίσει = will tear, (to split) ⟶ ZH: 撕破了 | EN: —
+26 καὶ = and ⟶ ZH: — | EN: and
+27 τῷ = to the (the/this/who) ⟶ ZH: — | EN: —
+28 παλαιῷ = old ⟶ ZH: 旧的 | EN: old
+29 οὐ = not (no) ⟶ ZH: 不 | EN: not
+30 συμφωνήσει = it will match (to agree with) ⟶ ZH: 相称 | EN: —
+31 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+32 ἐπίβλημα = piece (patch) ⟶ ZH: 那块 | EN: —
+33 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+34 ἀπὸ = of (away from) ⟶ ZH: 从 | EN: —
+35 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+36 καινοῦ = new. (new) ⟶ ZH: 新 | EN: new
+
+## 42:5:37
+JA: また、だれも新しいぶどう酒を古い革袋に入れはしない。そんなことをすれば、新しいぶどう酒は革袋を裂いて流れ出し、革袋もだめになる。
+1 καὶ = And ⟶ ZH: 也 | EN: And
+2 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+3 βάλλει = puts (to throw) ⟶ ZH: 装 | EN: puts
+4 οἶνον = wine ⟶ ZH: 酒 | EN: wine
+5 νέον = new ⟶ ZH: 新 | EN: new
+6 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+7 ἀσκοὺς = wineskins (wineskin) ⟶ ZH: 皮袋里 | EN: —
+8 παλαιούς· = old; (old) ⟶ ZH: 旧 | EN: old
+9 εἰ = lest (if) ⟶ ZH: 不然 | EN: —
+10 δὲ = then (but/and) ⟶ ZH: 不然 | EN: —
+11 μή = except (not) ⟶ ZH: 不然 | EN: —
+12 γε = indeed ⟶ ZH: 不然 | EN: —
+13 ῥήξει = will burst (to throw violently) ⟶ ZH: 裂开 | EN: will burst
+14 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+15 οἶνος = wine ⟶ ZH: 酒 | EN: wine
+16 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 νέος = new ⟶ ZH: 新 | EN: new
+18 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+19 ἀσκοὺς = wineskins (wineskin) ⟶ ZH: 皮袋 | EN: —
+20 καὶ = and ⟶ ZH: 就 | EN: and
+21 αὐτὸς = it (he/she/it/self) ⟶ ZH: 酒 | EN: —
+22 ἐκχυθήσεται = will be spilled out, (to pour out) ⟶ ZH: 漏出来 | EN: out
+23 καὶ = and ⟶ ZH: 也 | EN: and
+24 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+25 ἀσκοὶ = wineskins (wineskin) ⟶ ZH: 皮袋 | EN: —
+26 ἀπολοῦνται· = will be destroyed; (to destroy) ⟶ ZH: 坏了 | EN: will be destroyed
+
+## 42:5:38
+JA: 新しいぶどう酒は新しい革袋に入れなければならない。
+1 ἀλλ᾽ = But ⟶ ZH: 但 | EN: but
+2 οἶνον = wine ⟶ ZH: 酒 | EN: wine
+3 νέον = new ⟶ ZH: 新 | EN: new
+4 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+5 ἀσκοὺς = wineskins (wineskin) ⟶ ZH: 皮袋 | EN: —
+6 καινοὺς = fresh (new) ⟶ ZH: 新 | EN: —
+7 βλητέον = must be put ⟶ ZH: 必须装 | EN: put
+8 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+9 ἀμφότεροι = both ⟶ (직역에 없음: 짝 짓지 말 것)
+10 συντηροῦνται = are preserved. (to preserve) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:5:39
+JA: また古いものを飲んだ者は、だれも新しいものを望まない。『古いのが良い』と言うからである。」
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+3 πιὼν = having drunk (to drink) ⟶ ZH: 喝了 | EN: having drunk
+4 παλαιὸν = old [wine] (old) ⟶ ZH: 陈酒 | EN: old
+5 εὐθέως = immediately ⟶ (직역에 없음: 짝 짓지 말 것)
+6 θέλει = desires (to will/desire) ⟶ ZH: 想 | EN: —
+7 νέον = new, (new) ⟶ ZH: 新 | EN: new
+8 λέγει = he says (to speak) ⟶ ZH: 说 | EN: he says
+9 γάρ· = for; (for) ⟶ ZH: 因为 | EN: for
+10 ὁ = The (the/this/who) ⟶ ZH: — | EN: The
+11 παλαιὸς = old ⟶ ZH: 陈 | EN: old
+12 χρηστός = good (good/kind) ⟶ ZH: 好 | EN: —
+13 ἐστιν = is. (to be) ⟶ ZH: — | EN: is
+
+## 42:6:1
+JA: さてある安息日に、彼が麦畑を通っていると、弟子たちが穂を摘み、手でもみながら食べていた。
+1 Ἐγένετο = It came to pass (to be) ⟶ ZH: 有 | EN: it came to pass
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐν = on (in/on/among) ⟶ ZH: — | EN: on
+4 σαββάτῳ = a Sabbath (Sabbath) ⟶ ZH: 安息日 | EN: a Sabbath
+5 δευτεροπρώτῳ = second [after the] first (second-first) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 διαπορεύεσθαι = [is] passing along (to travel through) ⟶ ZH: 经过 | EN: —
+7 αὐτὸν = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+8 διὰ = through (through/because of) ⟶ ZH: 从 | EN: through
+9 τῶν = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 σπορίμων = grainfields, (grainfield) ⟶ ZH: 麦田 | EN: grainfields
+11 καὶ = and ⟶ ZH: — | EN: and
+12 ἔτιλλον = were plucking (to pluck) ⟶ ZH: 掐了 | EN: were plucking
+13 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+14 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+15 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+16 καὶ = and ⟶ ZH: — | EN: And
+17 ἤσθιον = were eating (to eat) ⟶ ZH: 吃 | EN: were eating
+18 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+19 στάχυας = heads of grain (head of grain) ⟶ ZH: 麦穗 | EN: —
+20 ψώχοντες = rubbing [them] (to rub) ⟶ ZH: 搓着 | EN: rubbing
+21 ταῖς = in the (the/this/who) ⟶ ZH: 用 | EN: —
+22 χερσίν = hands. (hand) ⟶ ZH: 手 | EN: hands
+
+## 42:6:2
+JA: するとパリサイ人のある者たちが言った。「なぜあなたがたは、安息日にしてはならないことをするのか。」
+1 τινὲς = Some (one) ⟶ ZH: 有几个 | EN: —
+2 δὲ = however (but/and) ⟶ ZH: — | EN: —
+3 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+4 Φαρισαίων = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+5 εἶπαν = said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτοῖς· = to them: (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 τί = Why (which?) ⟶ ZH: 为什么 | EN: Why
+8 ποιεῖτε = do you (to do/make) ⟶ ZH: 做 | EN: do you
+9 ὃ = that which (which) ⟶ ZH: 的事 | EN: that which
+10 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+11 ἔξεστιν = it is lawful (it is permitted) ⟶ ZH: 可 | EN: lawful
+12 ποιεῖν = to do (to do/make) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+14 τοῖς = [on] the (the/this/who) ⟶ ZH: — | EN: on the
+15 σάββασιν; = Sabbaths? (Sabbath) ⟶ ZH: 安息日 | EN: Sabbaths
+
+## 42:6:3
+JA: するとイエスは彼らに答えて言った。「ダビデが、彼自身と共にいた者たちが飢えたときに何をしたか、このことさえ読まなかったのか。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+3 πρὸς = to (to/with) ⟶ ZH: — | EN: to
+4 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+6 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+8 οὐδὲ = Surely (and not) ⟶ ZH: 连 | EN: —
+9 τοῦτο = this (this/he/she/it) ⟶ ZH: 这个 | EN: this
+10 ἀνέγνωτε = have you read (to read) ⟶ ZH: 念过 | EN: read
+11 ὃ = what (which) ⟶ ZH: 所 | EN: —
+12 ἐποίησεν = did (to do/make) ⟶ ZH: 做 | EN: did
+13 Δαυίδ = David, (David) ⟶ ZH: 大卫 | EN: David
+14 ὅτε = when ⟶ ZH: 的时候 | EN: when
+15 ἐπείνασεν = was hungry (to hunger) ⟶ ZH: 饥饿 | EN: —
+16 αὐτὸς = he himself (he/she/it/self) ⟶ ZH: — | EN: himself
+17 καὶ = and ⟶ ZH: 和 | EN: and
+18 οἱ = those who (the/this/who) ⟶ ZH: 的人 | EN: those who
+19 μετ᾽ = with (with/after) ⟶ ZH: 跟从 | EN: with
+20 αὐτοῦ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+21 ὄντες; = being? (to be) ⟶ ZH: — | EN: —

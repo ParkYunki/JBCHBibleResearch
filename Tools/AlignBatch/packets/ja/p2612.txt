@@ -1,0 +1,207 @@
+## 43:2:15
+JA: そして縄で鞭を作り、羊も牛もすべて宮から追い出し、両替人の金をまき散らし、その台をひっくり返した。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ποιήσας = having made (to do/make) ⟶ ZH: 作了 | EN: having made
+3 φραγέλλιον = a whip (whip) ⟶ ZH: 一条鞭子 | EN: a whip
+4 ἐκ = of (out from) ⟶ ZH: 用 | EN: of
+5 σχοινίων = cords (rope) ⟶ ZH: 绳子 | EN: cords
+6 πάντας = all ⟶ ZH: 众人 | EN: all
+7 ἐξέβαλεν = He drove out (to expel) ⟶ ZH: 赶出 | EN: out
+8 ἐκ = from (out from) ⟶ ZH: — | EN: —
+9 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἱεροῦ = temple, (temple) ⟶ ZH: 殿 | EN: temple
+11 τά = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 τε = both (and/both) ⟶ ZH: — | EN: —
+13 πρόβατα = the sheep (sheep) ⟶ ZH: 羊 | EN: the sheep
+14 καὶ = and ⟶ ZH: — | EN: and
+15 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+16 βόας = oxen, (ox) ⟶ ZH: 牛 | EN: oxen
+17 καὶ = and ⟶ ZH: — | EN: and
+18 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+19 κολλυβιστῶν = money changers (moneychanger) ⟶ ZH: 兑换银钱之人的 | EN: —
+20 ἐξέχεεν = He poured out (to pour out) ⟶ ZH: 倒出 | EN: He poured out
+21 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+22 κέρμα = coin, (coin) ⟶ ZH: 钱币 | EN: coins
+23 καὶ = and ⟶ ZH: — | EN: and
+24 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+25 τραπέζας = tables (table) ⟶ ZH: 桌子 | EN: tables
+26 ἀνέτρεψεν = He overthrew, (to overturn) ⟶ ZH: 推翻 | EN: He overthrew
+
+## 43:2:16
+JA: そして鳩を売る者たちに言われた。「これらの物をここから運び出せ。私の父の家を商売の家にしてはならない。」
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 τοῖς = to those (the/this/who) ⟶ ZH: — | EN: to those
+3 τὰς = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 περιστερὰς = doves (dove) ⟶ ZH: 鸽子 | EN: doves
+5 πωλοῦσιν = selling (to sell) ⟶ ZH: 卖 | EN: selling
+6 εἶπεν· = He said; (to say) ⟶ ZH: 说 | EN: He said
+7 ἄρατε = do take (to take up) ⟶ ZH: 拿 | EN: Take
+8 ταῦτα = these things (this/he/she/it) ⟶ ZH: 这些东西 | EN: these things
+9 ἐντεῦθεν = from here, (from here) ⟶ ZH: 出去 | EN: from here
+10 μὴ = not ⟶ ZH: 不要 | EN: not
+11 ποιεῖτε = do make (to do/make) ⟶ ZH: 当作 | EN: make
+12 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+13 οἶκον = house ⟶ ZH: 殿 | EN: house
+14 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+15 πατρός = Father ⟶ ZH: 父的 | EN: Father
+16 μου = of Mine (I/we) ⟶ ZH: 我 | EN: —
+17 οἶκον = a house (house) ⟶ ZH: 地方 | EN: a house
+18 ἐμπορίου = of trade. (marketplace/trade) ⟶ ZH: 买卖的 | EN: —
+
+## 43:2:17
+JA: 弟子たちは、「あなたの家を思う熱心が私を食い尽くす」と書いてあるのを思い出した。
+1 ἐμνήσθησαν = Remembered (to remember) ⟶ ZH: 想起 | EN: remembered
+2 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: The
+4 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+5 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+6 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+7 γεγραμμένον = written (to write) ⟶ ZH: 记着 | EN: written
+8 ἐστίν· = it is: (to be) ⟶ ZH: — | EN: it is
+9 ὁ = The (the/this/who) ⟶ ZH: — | EN: —
+10 ζῆλος = zeal ⟶ ZH: 热心 | EN: zeal
+11 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+12 οἴκου = house ⟶ ZH: 殿的 | EN: house
+13 σου = of You (you) ⟶ ZH: 你的 | EN: —
+14 καταφάγεταί = will consume (to devour) ⟶ ZH: 吞灭 | EN: —
+15 με = Me. (I/we) ⟶ ZH: 我 | EN: Me
+
+## 43:2:18
+JA: そこでユダヤ人たちは答えて彼に言った。「こんなことをするからには、どんなしるしを私たちに見せるのか。」
+1 ἀπεκρίθησαν = Answered (to answer) ⟶ ZH: 回应 | EN: answered
+2 οὖν = therefore (therefore/then) ⟶ ZH: 于是 | EN: —
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 Ἰουδαῖοι = Jews (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+5 καὶ = and ⟶ ZH: — | EN: and
+6 εἶπαν = said (to say) ⟶ ZH: 说 | EN: said
+7 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+8 τί = What (which?) ⟶ ZH: 什么 | EN: What
+9 σημεῖον = sign ⟶ ZH: 神迹 | EN: sign
+10 δεικνύεις = show You (to show) ⟶ ZH: 显 | EN: show
+11 ἡμῖν = to us (I/we) ⟶ ZH: 我们 | EN: —
+12 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+13 ταῦτα = these things (this/he/she/it) ⟶ ZH: 这些事 | EN: these things
+14 ποιεῖς; = You do? (to do/make) ⟶ ZH: 做 | EN: You do
+
+## 43:2:19
+JA: イエスは答えて彼らに言われた。「この神殿を壊してみよ。三日でそれを建て直す。」
+1 Ἀπεκρίθη = Answered (to answer) ⟶ ZH: 回答 | EN: answered
+2 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 καὶ = and ⟶ ZH: — | EN: and
+5 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+7 λύσατε = do destroy (to loose) ⟶ ZH: 拆毁 | EN: Destroy
+8 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 ναὸν = temple ⟶ ZH: 殿 | EN: temple
+10 τοῦτον = this, (this/he/she/it) ⟶ ZH: 这 | EN: this
+11 καὶ = and ⟶ ZH: — | EN: and
+12 ἐν = in (in/on/among) ⟶ ZH: 内 | EN: in
+13 τρισὶν = three ⟶ ZH: 三 | EN: three
+14 ἡμέραις = days (day) ⟶ ZH: 天 | EN: days
+15 ἐγερῶ = I will raise up (to arise) ⟶ ZH: 建立起来 | EN: raise
+16 αὐτόν = it. (he/she/it/self) ⟶ ZH: 它 | EN: it
+
+## 43:2:20
+JA: そこでユダヤ人たちは言った。「この神殿は建てるのに四十六年かかった。それをあなたは三日で建て直すのか。」
+1 εἶπαν = Said (to say) ⟶ ZH: 说 | EN: said
+2 οὖν = therefore (therefore/then) ⟶ ZH: 就 | EN: therefore
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: The
+4 Ἰουδαῖοι· = Jews; (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+5 τεσσεράκοντα = For forty (forty) ⟶ ZH: 四十六 | EN: —
+6 καὶ = and ⟶ ZH: 四十六 | EN: and
+7 ἓξ = six ⟶ ZH: 四十六 | EN: —
+8 ἔτεσιν = years (year) ⟶ ZH: 年 | EN: years
+9 οἰκοδομήθη = was built (to build) ⟶ ZH: 造成 | EN: was built
+10 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 ναὸς = temple ⟶ ZH: 殿 | EN: temple
+12 οὗτος = this, (this/he/she/it) ⟶ ZH: 这 | EN: This
+13 καὶ = and ⟶ ZH: — | EN: —
+14 σὺ = You yourself (you) ⟶ ZH: — | EN: —
+15 ἐν = in (in/on/among) ⟶ ZH: 内 | EN: in
+16 τρισὶν = three ⟶ ZH: 三 | EN: three
+17 ἡμέραις = days (day) ⟶ ZH: 天 | EN: days
+18 ἐγερεῖς = will raise up (to arise) ⟶ ZH: 建立起来 | EN: raise
+19 αὐτόν; = it? (he/she/it/self) ⟶ ZH: 它 | EN: it
+
+## 43:2:21
+JA: しかしイエスは、ご自分の体という神殿について言われたのである。
+1 ἐκεῖνος = He (that) ⟶ ZH: 他 | EN: He
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ἔλεγεν = was speaking (to speak) ⟶ ZH: 说 | EN: spoke
+4 περὶ = concerning (about) ⟶ ZH: 指着 | EN: concerning
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ναοῦ = temple ⟶ ZH: 殿 | EN: temple
+7 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+8 σώματος = body ⟶ ZH: 身体的 | EN: body
+9 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 43:2:22
+JA: それで、彼が死人の中からよみがえられたとき、弟子たちは彼がこう言われたことを思い出し、聖書とイエスが言われた言葉とを信じた。
+1 ὅτε = When ⟶ ZH: 以后 | EN: when
+2 οὖν = therefore (therefore/then) ⟶ ZH: 所以 | EN: —
+3 ἠγέρθη = He was raised up (to arise) ⟶ ZH: 复活 | EN: raised
+4 ἐκ = out from ⟶ ZH: 从 | EN: out
+5 νεκρῶν = [the] dead, (dead) ⟶ ZH: 死人中 | EN: the dead
+6 ἐμνήσθησαν = remembered (to remember) ⟶ ZH: 想起 | EN: remembered
+7 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+8 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+9 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+10 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+11 τοῦτο = this (this/he/she/it) ⟶ ZH: 这话 | EN: this
+12 ἔλεγεν = He was saying (to speak) ⟶ ZH: 说过 | EN: said
+13 αὐτοῖς = to them (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἐπίστευσαν = they believed (to trust (in)) ⟶ ZH: 信了 | EN: they believed
+16 τῇ = in the (the/this/who) ⟶ ZH: — | EN: —
+17 γραφῇ = Scripture (a writing) ⟶ ZH: 圣经 | EN: —
+18 καὶ = and ⟶ ZH: 和 | EN: and
+19 τῷ = in the (the/this/who) ⟶ ZH: — | EN: —
+20 λόγῳ = word ⟶ ZH: 话 | EN: word
+21 ὃν = that (which) ⟶ ZH: 所 | EN: that
+22 εἶπεν = had spoken (to say) ⟶ ZH: 说 | EN: —
+23 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+24 Ἰησοῦς = Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+
+## 43:2:23
+JA: さて、過越の祭りの間、イエスがエルサレムにおられたとき、多くの人々が彼の行われたしるしを見て、その名を信じた。
+1 Ὡς = When (which/how) ⟶ ZH: 时候 | EN: —
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἦν = He was (to be) ⟶ ZH: 过 | EN: He was
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+5 τοῖς = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἱεροσολύμοις = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+7 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+8 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+9 πάσχα = Passover ⟶ ZH: 逾越节 | EN: Passover
+10 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+11 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+12 ἑορτῇ = Feast, (festival) ⟶ ZH: — | EN: —
+13 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+14 ἐπίστευσαν = believed (to trust (in)) ⟶ ZH: 信了 | EN: believed
+15 εἰς = in (toward) ⟶ ZH: — | EN: in
+16 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+17 ὄνομα = name ⟶ ZH: 名 | EN: Name
+18 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+19 θεωροῦντες = beholding (to see/experience) ⟶ ZH: 看见 | EN: beholding
+20 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+21 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+22 σημεῖα = signs (sign) ⟶ ZH: 神迹 | EN: signs
+23 ἃ = that (which) ⟶ ZH: 所 | EN: that
+24 ἐποίει = He was doing. (to do/make) ⟶ ZH: 行 | EN: He was doing
+
+## 43:2:24
+JA: しかしイエスご自身は、彼らに自分をお任せにならなかった。すべての人を知っておられたからであり、
+1 αὐτὸς = On His part (he/she/it/self) ⟶ ZH: 自己 | EN: —
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+6 ἐπίστευεν = was entrusting (to trust (in)) ⟶ ZH: 交托 | EN: —
+7 αὐτὸν = Him[self] (he/she/it/self) ⟶ ZH: 自己 | EN: Himself
+8 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+9 διὰ = because of (through/because of) ⟶ ZH: 因为 | EN: because of
+10 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 αὐτὸν = His (he/she/it/self) ⟶ ZH: 他 | EN: His
+12 γινώσκειν = knowing (to know) ⟶ ZH: 知道 | EN: knowing
+13 πάντας = all [men] (all) ⟶ ZH: 万人 | EN: men

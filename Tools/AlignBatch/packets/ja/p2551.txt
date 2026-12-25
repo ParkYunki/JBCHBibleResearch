@@ -1,0 +1,222 @@
+## 42:12:41
+JA: そこでペテロが言った。「主よ、この譬えは私たちのためにお話しなのですか。それともみんなのためですか。」
+1 Εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 αὐτῷ = to him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Πέτρος· = Peter; (Peter) ⟶ ZH: 彼得 | EN: Peter
+6 κύριε = Lord, (lord) ⟶ ZH: 主 | EN: Lord
+7 πρὸς = to (to/with) ⟶ ZH: 为 | EN: to
+8 ἡμᾶς = us (I/we) ⟶ ZH: 我们 | EN: us
+9 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 παραβολὴν = parable ⟶ ZH: 比喻 | EN: —
+11 ταύτην = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+12 λέγεις = speak You (to speak) ⟶ ZH: 说 | EN: speak
+13 ἢ = or (or/than) ⟶ ZH: 还是 | EN: or
+14 καὶ = also (and) ⟶ ZH: 也 | EN: also
+15 πρὸς = to (to/with) ⟶ ZH: 为 | EN: to
+16 πάντας; = all? (all) ⟶ ZH: 众人 | EN: all
+
+## 42:12:42
+JA: そこで主は言った。「主人が、時に応じて定めの食糧を僕たちに分け与えさせるために、彼らの上に立てる忠実で賢い管理人とは、いったいだれであろうか。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+5 κύριος· = Lord; (lord) ⟶ ZH: 主 | EN: LORD
+6 τίς = Who (which?) ⟶ ZH: 谁 | EN: Who
+7 ἄρα = then (therefore) ⟶ ZH: 那么 | EN: then
+8 ἐστὶν = is (to be) ⟶ ZH: 是 | EN: is
+9 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+10 πιστὸς = faithful ⟶ ZH: 忠心 | EN: faithful
+11 οἰκονόμος = manager ⟶ ZH: 管家 | EN: —
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 φρόνιμος = wise (thoughtful) ⟶ ZH: 有见识 | EN: —
+14 ὃν = whom (which) ⟶ ZH: 他 | EN: whom
+15 καταστήσει = will set (to appoint/conduct) ⟶ ZH: 派 | EN: will set
+16 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+17 κύριος = master (lord) ⟶ ZH: 主人 | EN: —
+18 ἐπὶ = over (upon/to/against) ⟶ ZH: 管理 | EN: over
+19 τῆς = the (the/this/who) ⟶ ZH: — | EN: —
+20 θεραπείας = care [of servants] (service) ⟶ ZH: 家仆 | EN: —
+21 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+22 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+23 διδόναι = to give [them] (to give) ⟶ ZH: 分 | EN: give
+24 ἐν = in (in/on/among) ⟶ ZH: 按 | EN: in
+25 καιρῷ = season (time/right time) ⟶ ZH: 时 | EN: season
+26 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+27 σιτομέτριον; = measure of food? (grain ration) ⟶ ZH: 粮 | EN: measure
+
+## 42:12:43
+JA: 主人が帰って来たとき、そのようにしているのを見られる僕は幸いである。
+1 μακάριος = Blessed [is] (blessed) ⟶ ZH: 有福 | EN: Blessed
+2 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+3 δοῦλος = servant (slave) ⟶ ZH: 仆人 | EN: servant
+4 ἐκεῖνος = that [one] (that) ⟶ ZH: 那 | EN: —
+5 ὃν = whom (which) ⟶ ZH: 他 | EN: whom
+6 ἐλθὼν = having come (to come/go) ⟶ ZH: 来到 | EN: having come
+7 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+8 κύριος = master (lord) ⟶ ZH: 主人 | EN: —
+9 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: — | EN: —
+10 εὑρήσει = will find (to find/meet) ⟶ ZH: 看见 | EN: will find
+11 ποιοῦντα = doing (to do/make) ⟶ ZH: 做 | EN: doing
+12 οὕτως = thus. (thus(-ly)) ⟶ ZH: 这样 | EN: —
+
+## 42:12:44
+JA: 真実をもってあなたがたに言う。主人は彼に自分の全財産を管理させるであろう。
+1 ἀληθῶς = Of a truth (truly) ⟶ ZH: 照实 | EN: —
+2 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+3 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+4 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+5 ἐπὶ = over (upon/to/against) ⟶ ZH: 管理 | EN: over
+6 πᾶσιν = all ⟶ ZH: 一切 | EN: all
+7 τοῖς = the (the/this/who) ⟶ ZH: — | EN: —
+8 ὑπάρχουσιν = possessions (to be) ⟶ ZH: 所有 | EN: —
+9 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+10 καταστήσει = he will set (to appoint/conduct) ⟶ ZH: 派 | EN: he will set
+11 αὐτόν = him. (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 42:12:45
+JA: しかしもしその僕が、『主人の帰りは遅れる』と心の中で思い、下男や下女を打ちたたき、食べたり飲んだりして酔い始めるなら、
+1 Ἐὰν = If ⟶ ZH: 若 | EN: if
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 εἴπῃ = shall say (to say) ⟶ ZH: 说 | EN: say
+4 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+5 δοῦλος = servant (slave) ⟶ ZH: 仆人 | EN: servant
+6 ἐκεῖνος = that [one] (that) ⟶ ZH: 那 | EN: —
+7 ἐν = in (in/on/among) ⟶ ZH: 里 | EN: in
+8 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+9 καρδίᾳ = heart ⟶ ZH: 心 | EN: heart
+10 αὐτοῦ· = of him; (he/she/it/self) ⟶ ZH: — | EN: —
+11 χρονίζει = Delays (to delay) ⟶ ZH: 迟延 | EN: delays
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+13 κύριός = master (lord) ⟶ ZH: 主人 | EN: —
+14 μου = of Me (I/we) ⟶ ZH: 我的 | EN: —
+15 ἔρχεσθαι = to come, (to come/go) ⟶ ZH: 来到 | EN: to come
+16 καὶ = and ⟶ ZH: — | EN: and
+17 ἄρξηται = shall begin (be first) ⟶ ZH: 动手 | EN: begin
+18 τύπτειν = to beat (to strike) ⟶ ZH: 打 | EN: to beat
+19 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+20 παῖδας = men-servants (child) ⟶ ZH: 男仆 | EN: —
+21 καὶ = and ⟶ ZH: 和 | EN: and
+22 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+23 παιδίσκας = maid-servants (maidservant) ⟶ ZH: 女仆 | EN: —
+24 ἐσθίειν = to eat ⟶ ZH: 吃 | EN: to eat
+25 τε = also (and/both) ⟶ ZH: — | EN: also
+26 καὶ = and ⟶ ZH: 并且 | EN: and
+27 πίνειν = to drink ⟶ ZH: 喝 | EN: to drink
+28 καὶ = and ⟶ ZH: — | EN: and
+29 μεθύσκεσθαι = to get drunk, (to get drunk) ⟶ ZH: 醉酒 | EN: —
+
+## 42:12:46
+JA: その僕の主人は、思いがけない日、気づかない時に帰って来て、彼を二つに切り裂き、不忠実な者たちと同じ目に遭わせるであろう。
+1 ἥξει = will come (to come/be present) ⟶ ZH: 来 | EN: will come
+2 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+3 κύριος = master (lord) ⟶ ZH: 主人 | EN: —
+4 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+5 δούλου = servant (slave) ⟶ ZH: 仆人的 | EN: servant
+6 ἐκείνου = that [one] (that) ⟶ ZH: 那 | EN: —
+7 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+8 ἡμέρᾳ = a day (day) ⟶ ZH: 日子 | EN: a day
+9 ᾗ = in which (which) ⟶ ZH: — | EN: —
+10 οὐ = not (no) ⟶ ZH: 不 | EN: not
+11 προσδοκᾷ = he does expect (to look for) ⟶ ZH: 想 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+14 ὥρᾳ = an hour (hour) ⟶ ZH: 时辰 | EN: an hour
+15 ᾗ = that (which) ⟶ ZH: — | EN: that
+16 οὐ = not (no) ⟶ ZH: 不 | EN: not
+17 γινώσκει = he knows (to know) ⟶ ZH: 知道 | EN: know
+18 καὶ = and ⟶ ZH: — | EN: and
+19 διχοτομήσει = he will cut in two (to cut in two) ⟶ ZH: 切成两半 | EN: cut
+20 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+21 καὶ = and ⟶ ZH: — | EN: and
+22 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+23 μέρος = place (part) ⟶ ZH: 下场 | EN: —
+24 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+25 μετὰ = with (with/after) ⟶ ZH: 和 | EN: with
+26 τῶν = the (the/this/who) ⟶ ZH: — | EN: —
+27 ἀπίστων = unbelievers (unbelieving) ⟶ ZH: 不信的人 | EN: —
+28 θήσει = will appoint. (to place) ⟶ ZH: 定 | EN: will appoint
+
+## 42:12:47
+JA: 主人の意志を知りながら、用意もせず、その意志に従って行いもしなかった僕は、多く打たれる。
+1 Ἐκεῖνος = That [very] (that) ⟶ ZH: 那 | EN: —
+2 δὲ = now (but/and) ⟶ ZH: 却 | EN: —
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 δοῦλος = servant (slave) ⟶ ZH: 仆人 | EN: servant
+5 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+6 γνοὺς = having known (to know) ⟶ ZH: 知道 | EN: having known
+7 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+8 θέλημα = will (will/desire) ⟶ ZH: 意思 | EN: will
+9 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+10 κυρίου = master (lord) ⟶ ZH: 主人的 | EN: —
+11 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: and
+13 μὴ = not ⟶ ZH: 不 | EN: not
+14 ἑτοιμάσας = having prepared (to make ready) ⟶ ZH: 预备 | EN: prepared
+15 ἢ = or (or/than) ⟶ ZH: 也 | EN: —
+16 ποιήσας = having done (to do/make) ⟶ ZH: 行 | EN: having
+17 πρὸς = according to (to/with) ⟶ ZH: 照 | EN: according to
+18 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+19 θέλημα = will (will/desire) ⟶ ZH: 意思 | EN: will
+20 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+21 δαρήσεται = will be beaten with (to beat up) ⟶ ZH: 责打 | EN: beaten
+22 πολλάς = many [blows]. (much) ⟶ ZH: 多 | EN: many
+
+## 42:12:48
+JA: しかし知らずに、打たれるに値することをした者は、少なく打たれる。多く与えられた者は皆、多く求められ、多く任された者は、さらに多く要求される。
+1 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 μὴ = not ⟶ ZH: 不 | EN: not
+4 γνοὺς = having known (to know) ⟶ ZH: 知道 | EN: having known
+5 ποιήσας = having done (to do/make) ⟶ ZH: 做了 | EN: having done
+6 δὲ = however (but/and) ⟶ ZH: — | EN: —
+7 ἄξια = [things] worthy (worthy) ⟶ ZH: 当 | EN: things worthy
+8 πληγῶν = of stripes (plague/blow/wound) ⟶ ZH: 责打 | EN: of stripes
+9 δαρήσεται = will be beaten with (to beat up) ⟶ ZH: 责打 | EN: will be beaten with
+10 ὀλίγας = few. (little/few) ⟶ ZH: 少 | EN: few
+11 παντὶ = Everyone (all) ⟶ ZH: 凡 | EN: everyone
+12 δὲ = now (but/and) ⟶ ZH: — | EN: —
+13 ᾧ = to whom (which) ⟶ ZH: 谁 | EN: to whom
+14 ἐδόθη = has been given (to give) ⟶ ZH: 给 | EN: given
+15 πολύ = much, (much) ⟶ ZH: 多 | EN: much
+16 πολὺ = much ⟶ ZH: 多 | EN: much
+17 ζητηθήσεται = will be required (to seek) ⟶ ZH: 要 | EN: will be required
+18 παρ᾽ = from (from with) ⟶ ZH: 向 | EN: from
+19 αὐτοῦ· = him; (he/she/it/self) ⟶ ZH: 谁 | EN: him
+20 καὶ = and ⟶ ZH: — | EN: and
+21 ᾧ = to whom (which) ⟶ ZH: 谁 | EN: to whom
+22 παρέθεντο = has been committed (to set before) ⟶ ZH: 托 | EN: committed
+23 πολύ = much, (much) ⟶ ZH: 多 | EN: much
+24 περισσότερον = more excessive (more-abundant) ⟶ ZH: 更多 | EN: more
+25 αἰτήσουσιν = will they ask of (to ask) ⟶ ZH: 要得 | EN: ask
+26 αὐτόν = him. (he/she/it/self) ⟶ ZH: 谁 | EN: him
+
+## 42:12:49
+JA: 私は地上に火を投じるために来た。その火がすでに燃えていたらと、どんなに願っていることか。
+1 Πῦρ = Fire ⟶ ZH: 火 | EN: fire
+2 ἦλθον = I came (to come/go) ⟶ ZH: 来 | EN: I came
+3 βαλεῖν = to cast (to throw) ⟶ ZH: 丢 | EN: to cast
+4 ἐπὶ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+5 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+6 γῆν = earth ⟶ ZH: 地 | EN: earth
+7 καὶ = and ⟶ ZH: — | EN: and
+8 τί = how (which?) ⟶ ZH: 多么 | EN: —
+9 θέλω = I wish (to will/desire) ⟶ ZH: 希望 | EN: I wish
+10 εἰ = if ⟶ ZH: — | EN: if
+11 ἤδη = already ⟶ ZH: 已经 | EN: already
+12 ἀνήφθη = it be kindled! (to kindle) ⟶ ZH: 着起来 | EN: kindled
+
+## 42:12:50
+JA: しかし私には受けなければならないバプテスマがある。それが成し遂げられるまで、私はどんなに苦しむことであろう。
+1 βάπτισμα = Baptism ⟶ ZH: 洗 | EN: —
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ἔχω = I have (to have/be) ⟶ ZH: 有 | EN: I have
+4 βαπτισθῆναι = to be baptized [with] (to baptize) ⟶ ZH: 受 | EN: —
+5 καὶ = and ⟶ ZH: — | EN: and
+6 πῶς = how (how?!) ⟶ ZH: 何等 | EN: how
+7 συνέχομαι = I am distressed (to hold/oppress) ⟶ ZH: 困苦 | EN: —
+8 ἕως = until ⟶ ZH: 以前 | EN: until
+9 ὅτου = while (who/which) ⟶ ZH: 在 | EN: —
+10 τελεσθῇ = it may be accomplished! (to finish) ⟶ ZH: 成就 | EN: it may be accomplished

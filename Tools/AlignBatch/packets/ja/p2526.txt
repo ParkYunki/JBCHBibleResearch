@@ -1,0 +1,229 @@
+## 42:8:5
+JA: 「種をまく者がその種をまきに出て行った。まいているうちに、ある種は道ばたに落ち、踏みつけられ、空の鳥がそれを食べてしまった。
+1 ἐξῆλθεν = Went out (to go out) ⟶ ZH: 出去 | EN: went
+2 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+3 σπείρων = sowing (to sow) ⟶ ZH: 撒种的 | EN: sow
+4 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 σπεῖραι = to sow ⟶ ZH: 撒 | EN: sowing
+6 τὸν = the (the/this/who) ⟶ ZH: — | EN: The
+7 σπόρον = seed ⟶ ZH: 种 | EN: seed
+8 αὐτοῦ· = of him; (he/she/it/self) ⟶ ZH: 他的 | EN: —
+9 καὶ = And ⟶ ZH: — | EN: and
+10 ἐν = in (in/on/among) ⟶ ZH: 时候 | EN: in
+11 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+12 σπείρειν = sowing (to sow) ⟶ ZH: 撒 | EN: —
+13 αὐτὸν = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+14 ὃ = some (which) ⟶ ZH: 有些 | EN: some
+15 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+16 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+17 παρὰ = along (from with) ⟶ ZH: 旁 | EN: —
+18 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+19 ὁδὸν = road ⟶ ZH: 路 | EN: —
+20 καὶ = and ⟶ ZH: — | EN: and
+21 κατεπατήθη = it was trampled upon, (to trample) ⟶ ZH: 践踏了 | EN: —
+22 καὶ = and ⟶ ZH: 又 | EN: and
+23 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+24 πετεινὰ = birds (bird) ⟶ ZH: 飞鸟 | EN: birds
+25 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+26 οὐρανοῦ = air (heaven) ⟶ ZH: 天空的 | EN: —
+27 κατέφαγεν = devoured (to devour) ⟶ ZH: 吃尽了 | EN: devoured
+28 αὐτό = it. (he/she/it/self) ⟶ ZH: 它 | EN: it
+
+## 42:8:6
+JA: また、ほかの種は岩の上に落ち、芽を出したが、水気がないので枯れてしまった。
+1 καὶ = However (and) ⟶ ZH: 又 | EN: —
+2 ἕτερον = other ⟶ ZH: 有些 | EN: other
+3 κατέπεσεν = fell (to fall down) ⟶ ZH: 落 | EN: fell
+4 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+5 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+6 πέτραν = rock, (rock) ⟶ ZH: 磐石 | EN: rock
+7 καὶ = and ⟶ ZH: — | EN: and
+8 φυὲν = having sprung up (to grow) ⟶ ZH: 出来 | EN: having sprung up
+9 ἐξηράνθη = it withered (to dry) ⟶ ZH: 枯干了 | EN: it withered
+10 διὰ = through (through/because of) ⟶ ZH: 因为 | EN: through
+11 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 μὴ = not ⟶ ZH: 没 | EN: —
+13 ἔχειν = having (to have/be) ⟶ ZH: 有 | EN: having
+14 ἰκμάδα = moisture. (moisture) ⟶ ZH: 湿气 | EN: moisture
+
+## 42:8:7
+JA: また、ほかの種はいばらの真ん中に落ち、いばらも一緒に伸びて、それをふさいでしまった。
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 ἕτερον = other ⟶ ZH: 有些 | EN: other
+3 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: —
+5 μέσῳ = [the] midst (midst) ⟶ ZH: 中间 | EN: —
+6 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+7 ἀκανθῶν = thorns, (a thorn) ⟶ ZH: 荆棘 | EN: thorns
+8 καὶ = and ⟶ ZH: — | EN: and
+9 συμφυεῖσαι = having sprung up with [it] (to grow with) ⟶ ZH: 一同长起来 | EN: having sprung up with it
+10 αἱ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ἄκανθαι = thorns (a thorn) ⟶ ZH: 荆棘 | EN: thorns
+12 ἀπέπνιξαν = choked (from + πνίγω=to choke) ⟶ ZH: 挤住了 | EN: choked
+13 αὐτό = it. (he/she/it/self) ⟶ ZH: 它 | EN: it
+
+## 42:8:8
+JA: また、ほかの種は良い地に落ち、芽を出して百倍の実を結んだ。」これらのことを言いながら、彼は叫んでいた。「聞く耳のある者は聞け。」
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 ἕτερον = other ⟶ ZH: 有些 | EN: other
+3 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+4 εἰς = upon (toward) ⟶ ZH: 里 | EN: —
+5 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+6 γῆν = soil (earth) ⟶ ZH: 土 | EN: —
+7 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 ἀγαθήν = good, (good-doer) ⟶ ZH: 好 | EN: good
+9 καὶ = and ⟶ ZH: — | EN: and
+10 φυὲν = having sprung up (to grow) ⟶ ZH: 长起来 | EN: having sprung up
+11 ἐποίησεν = it produced (to do/make) ⟶ ZH: 结出 | EN: —
+12 καρπὸν = fruit ⟶ ZH: 果实 | EN: fruit
+13 ἑκατονταπλασίονα = a hundredfold. (a hundred times) ⟶ ZH: 百倍 | EN: a hundredfold
+14 ταῦτα = These things (this/he/she/it) ⟶ ZH: 这些 | EN: these things
+15 λέγων = saying (to speak) ⟶ ZH: 说了 | EN: Saying
+16 ἐφώνει· = He was calling out; (to call) ⟶ ZH: 大声说 | EN: calling
+17 ὁ = The [one] (the/this/who) ⟶ ZH: — | EN: —
+18 ἔχων = having (to have/be) ⟶ ZH: 有 | EN: having
+19 ὦτα = ears (ear) ⟶ ZH: 耳 | EN: ears
+20 ἀκούειν = to hear ⟶ ZH: 可听 | EN: hear
+21 ἀκουέτω = he should hear. (to hear) ⟶ ZH: 应当听 | EN: —
+
+## 42:8:9
+JA: さて弟子たちは、この譬えはどういう意味かと彼に尋ねた。
+1 Ἐπηρώτων = Were asking (to question) ⟶ ZH: 问 | EN: were questioning
+2 δὲ = then (but/and) ⟶ ZH: — | EN: And
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: His disciples
+5 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: His disciples
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: His disciples
+7 λέγοντες· = saying: (to speak) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 τίς = What (which?) ⟶ ZH: 什么 | EN: What
+9 αὕτη = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+10 εἴη = would mean (to be) ⟶ ZH: 是 | EN: be
+11 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+12 παραβολή; = parable ⟶ ZH: 比喻 | EN: allegory
+
+## 42:8:10
+JA: そこで彼は言った。「あなたがたには神の国の奥義を知ることが許されているが、ほかの者たちには譬えで話される。それは彼らが見ていても見えず、聞いていても悟らないためである。
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 εἶπεν· = He said; (to say) ⟶ ZH: 说 | EN: He said
+4 ὑμῖν = To you (you) ⟶ ZH: 你们 | EN: To you
+5 δέδοται = it has been given (to give) ⟶ ZH: 赐给 | EN: it has been given
+6 γνῶναι = to know ⟶ ZH: 知道 | EN: to know
+7 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+8 μυστήρια = mysteries (mystery) ⟶ ZH: 奥秘 | EN: —
+9 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+10 βασιλείας = kingdom ⟶ ZH: 国 | EN: Kingdom
+11 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 θεοῦ = of God, (God) ⟶ ZH: 上帝 | EN: of God
+13 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: to the
+14 δὲ = however (but/and) ⟶ ZH: 至于 | EN: —
+15 λοιποῖς = rest (remaining) ⟶ ZH: 其余的人 | EN: rest
+16 ἐν = [it is] in (in/on/among) ⟶ ZH: 用 | EN: —
+17 παραβολαῖς = parables (parable) ⟶ ZH: 比喻 | EN: —
+18 ἵνα = so that (in order that/to) ⟶ ZH: 叫 | EN: —
+19 βλέποντες = Seeing (to see) ⟶ ZH: 看 | EN: seeing
+20 μὴ = not ⟶ ZH: 不 | EN: not
+21 βλέπωσιν = shall they see (to see) ⟶ ZH: 见 | EN: see
+22 καὶ = and ⟶ ZH: — | EN: and
+23 ἀκούοντες = hearing (to hear) ⟶ ZH: 听 | EN: hearing
+24 μὴ = not ⟶ ZH: 不 | EN: not
+25 συνιῶσιν = shall they understand.’ (to understand) ⟶ ZH: 明白 | EN: understand
+
+## 42:8:11
+JA: この譬えの意味はこうである。種は神の言葉である。
+1 ἔστιν = Is (to be) ⟶ ZH: 是 | EN: is
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 αὕτη = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+4 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+5 παραβολή· = parable: (parable) ⟶ ZH: 比喻 | EN: —
+6 ὁ = The (the/this/who) ⟶ ZH: — | EN: the
+7 σπόρος = seed ⟶ ZH: 种子 | EN: seed
+8 ἐστὶν = is (to be) ⟶ ZH: 就是 | EN: is
+9 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+10 λόγος = word ⟶ ZH: 道 | EN: word
+11 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 θεοῦ = of God. (God) ⟶ ZH: 上帝的 | EN: of God
+
+## 42:8:12
+JA: 道ばたのものとは、聞いた人たちのことである。後から悪魔が来て、彼らが信じて救われることのないように、彼らの心から御言葉を奪い去るのである。
+1 οἱ = Those (the/this/who) ⟶ ZH: 那些 | EN: those
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 παρὰ = along (from with) ⟶ ZH: 旁 | EN: —
+4 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+5 ὁδόν = road ⟶ ZH: 路 | EN: —
+6 εἰσιν = are (to be) ⟶ ZH: 就是 | EN: are
+7 οἱ = which [are] (the/this/who) ⟶ ZH: — | EN: —
+8 ἀκούσαντες = having heard, (to hear) ⟶ ZH: 听了 | EN: hearing
+9 εἶτα = then ⟶ ZH: 然后 | EN: then
+10 ἔρχεται = comes (to come/go) ⟶ ZH: 来 | EN: comes
+11 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+12 διάβολος = devil (devilish/the Devil) ⟶ ZH: 魔鬼 | EN: Devil
+13 καὶ = and ⟶ ZH: — | EN: and
+14 αἴρει = takes away (to take up) ⟶ ZH: 夺去 | EN: takes
+15 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+16 λόγον = word ⟶ ZH: 道 | EN: word
+17 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+18 τῆς = the (the/this/who) ⟶ ZH: — | EN: —
+19 καρδίας = heart ⟶ ZH: 心 | EN: heart
+20 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+21 ἵνα = that (in order that/to) ⟶ ZH: 免得 | EN: —
+22 μὴ = not ⟶ ZH: 免得 | EN: —
+23 πιστεύσαντες = having believed (to trust (in)) ⟶ ZH: 信了 | EN: having believed
+24 σωθῶσιν = they may be saved. (to save) ⟶ ZH: 得救 | EN: they may be saved
+
+## 42:8:13
+JA: 岩の上のものとは、聞くと喜んで御言葉を受け入れるが、根がないので、しばらくは信じても、試練の時には離れてしまう人たちのことである。
+1 οἱ = Those (the/this/who) ⟶ ZH: 那些 | EN: those
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+4 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+5 πέτρας = rock, (rock) ⟶ ZH: 磐石 | EN: rock
+6 οἳ = those who (which) ⟶ ZH: — | EN: —
+7 ὅταν = when (when(-ever)) ⟶ ZH: — | EN: when
+8 ἀκούσωσιν = they may hear (to hear) ⟶ ZH: 听了 | EN: they may hear
+9 μετὰ = with (with/after) ⟶ ZH: — | EN: with
+10 χαρᾶς = joy ⟶ ZH: 欢喜 | EN: joy
+11 δέχονται = receive (to receive) ⟶ ZH: 领受 | EN: receive
+12 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+13 λόγον· = word; (word) ⟶ ZH: 道 | EN: word
+14 καὶ = and ⟶ ZH: 但 | EN: and
+15 οὗτοι = these (this/he/she/it) ⟶ ZH: 他们 | EN: these
+16 ῥίζαν = a root (root) ⟶ ZH: 根 | EN: root
+17 οὐκ = not (no) ⟶ ZH: 没 | EN: —
+18 ἔχουσιν = have, (to have/be) ⟶ ZH: 有 | EN: have
+19 οἳ = who (which) ⟶ ZH: — | EN: who
+20 πρὸς = for (to/with) ⟶ ZH: — | EN: for
+21 καιρὸν = a time (time/right time) ⟶ ZH: 暂时 | EN: a time
+22 πιστεύουσιν = believe (to trust (in)) ⟶ ZH: 相信 | EN: believe
+23 καὶ = and ⟶ ZH: — | EN: and
+24 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+25 καιρῷ = time (time/right time) ⟶ ZH: 时候 | EN: time
+26 πειρασμοῦ = of testing (temptation/testing) ⟶ ZH: 试炼 | EN: —
+27 ἀφίστανται = fall away. (to leave) ⟶ ZH: 退后了 | EN: fall away
+
+## 42:8:14
+JA: いばらの中に落ちたものとは、聞いたが、歩んでいるうちに、生活の思い煩いや富や快楽にふさがれて、実が熟さない人たちのことである。
+1 τὸ = That (the/this/who) ⟶ ZH: 那 | EN: that
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 εἰς = into (toward) ⟶ ZH: 里 | EN: —
+4 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἀκάνθας = thorns (a thorn) ⟶ ZH: 荆棘 | EN: thorns
+6 πεσόν = having fallen, (to collapse) ⟶ ZH: 落 | EN: —
+7 οὗτοί = these (this/he/she/it) ⟶ ZH: — | EN: these
+8 εἰσιν = are (to be) ⟶ ZH: 就是 | EN: are
+9 οἱ = those (the/this/who) ⟶ ZH: — | EN: —
+10 ἀκούσαντες = having heard, (to hear) ⟶ ZH: 听了 | EN: heard
+11 καὶ = and ⟶ ZH: — | EN: and
+12 ὑπὸ = under (by/under) ⟶ ZH: 被 | EN: —
+13 μεριμνῶν = cares (concern) ⟶ ZH: 忧虑 | EN: —
+14 καὶ = and ⟶ ZH: — | EN: and
+15 πλούτου = riches ⟶ ZH: 钱财 | EN: riches
+16 καὶ = and ⟶ ZH: 和 | EN: and
+17 ἡδονῶν = pleasures (pleasure) ⟶ ZH: 享乐 | EN: pleasures
+18 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+19 βίου = of life (life) ⟶ ZH: 今生的 | EN: of life
+20 πορευόμενοι = moving along (to travel) ⟶ ZH: 走开 | EN: —
+21 συμπνίγονται = are choked (to choke) ⟶ ZH: 挤住了 | EN: are choked
+22 καὶ = and ⟶ ZH: — | EN: and
+23 οὐ = not (no) ⟶ ZH: 不 | EN: not
+24 τελεσφοροῦσιν = do mature. (to mature) ⟶ ZH: 成熟 | EN: —

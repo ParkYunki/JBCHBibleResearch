@@ -1,0 +1,203 @@
+## 41:9:2
+JA: そして六日の後、イエスはペテロとヤコブとヨハネを連れて、彼らだけを高い山に導き上る。そして彼らの前で姿が変わり、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 μετὰ = after (with/after) ⟶ ZH: 过了 | EN: after
+3 ἡμέρας = days (day) ⟶ ZH: 天 | EN: days
+4 ἓξ = six ⟶ ZH: 六 | EN: six
+5 παραλαμβάνει = takes along (to take) ⟶ ZH: 带着 | EN: takes
+6 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+8 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Πέτρον = Peter ⟶ ZH: 彼得 | EN: Peter
+10 καὶ = and ⟶ ZH: — | EN: and
+11 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Ἰάκωβον = James ⟶ ZH: 雅各 | EN: James
+13 καὶ = and ⟶ ZH: — | EN: and
+14 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+16 καὶ = and ⟶ ZH: — | EN: and
+17 ἀναφέρει = brings up (to carry up) ⟶ ZH: 领 | EN: brings
+18 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+19 εἰς = into (toward) ⟶ ZH: 上了 | EN: —
+20 ὄρος = a mountain (mountain) ⟶ ZH: 山 | EN: mountain
+21 ὑψηλὸν = high ⟶ ZH: 高 | EN: high
+22 κατ᾽ = apart (according to) ⟶ ZH: 私下 | EN: —
+23 ἰδίαν = [on their] own (one's own/private) ⟶ ZH: 私下 | EN: —
+24 μόνους = alone. (alone) ⟶ ZH: 单独 | EN: alone
+25 καὶ = And ⟶ ZH: 就 | EN: and
+26 μετεμορφώθη = He was transfigured (to transform) ⟶ ZH: 变了形像 | EN: He was transfigured
+27 ἔμπροσθεν = before ⟶ ZH: 面前 | EN: before
+28 αὐτῶν = them, (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 41:9:3
+JA: その衣は非常に白く輝き、地上のどんな布さらしもこれほど白くすることはできないほどであった。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+3 ἱμάτια = garments (clothing) ⟶ ZH: 衣服 | EN: garments
+4 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+5 ἐγένετο = was (to be) ⟶ ZH: — | EN: is
+6 στίλβοντα = shining (to dazzle) ⟶ ZH: 放光 | EN: —
+7 λευκὰ = white ⟶ ZH: 洁白 | EN: white
+8 λίαν = exceedingly (greatly) ⟶ ZH: 极其 | EN: exceedingly
+9 ὡς = as (which/how) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 χιών = snow ⟶ (직역에 없음: 짝 짓지 말 것)
+11 οἷα = such as ⟶ ZH: — | EN: —
+12 γναφεὺς = a launderer (one who bleaches) ⟶ ZH: 漂布 | EN: a launderer
+13 ἐπὶ = on (upon/to/against) ⟶ ZH: 上 | EN: on
+14 τῆς = the (the/this/who) ⟶ ZH: — | EN: —
+15 γῆς = earth ⟶ ZH: 地 | EN: earth
+16 οὐ = not (no) ⟶ ZH: 没有 | EN: not
+17 δύναται = is able (be able) ⟶ ZH: 能 | EN: able
+18 οὕτως = thus (thus(-ly)) ⟶ ZH: 那样 | EN: —
+19 λευκᾶναι = to whiten. (to bleach) ⟶ ZH: 漂得 | EN: to whiten
+
+## 41:9:4
+JA: そしてエリヤがモーセとともに彼らに現れ、イエスと語り合っていた。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ὤφθη = appeared (to see) ⟶ ZH: 显现 | EN: appeared
+3 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 向他们 | EN: to them
+4 Ἠλίας = Elijah ⟶ ZH: 以利亚 | EN: Elijah
+5 σὺν = with ⟶ ZH: 同 | EN: with
+6 Μωϋσεῖ = Moses, (Moses) ⟶ ZH: 摩西 | EN: Moses
+7 καὶ = and ⟶ ZH: — | EN: and
+8 ἦσαν = they were (to be) ⟶ ZH: 正 | EN: they were
+9 συλλαλοῦντες = talking with (to talk with) ⟶ ZH: 说话 | EN: talking with
+10 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Ἰησοῦ = Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+
+## 41:9:5
+JA: そしてペテロが答えてイエスに言う。「ラビ、私たちがここにいるのは良いことです。三つの幕屋を造りましょう。一つはあなたのため、一つはモーセのため、一つはエリヤのために。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Πέτρος = Peter ⟶ ZH: 彼得 | EN: Peter
+5 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+6 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Ἰησοῦ· = to Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: to Jesus
+8 ῥαββί = Rabbi, (Rabbi) ⟶ ZH: 拉比 | EN: Rabbi
+9 καλόν = good ⟶ ZH: 真好 | EN: good
+10 ἐστιν = it is (to be) ⟶ ZH: — | EN: it is
+11 ἡμᾶς = for us (I/we) ⟶ ZH: 我们 | EN: —
+12 ὧδε = here ⟶ ZH: 这里 | EN: here
+13 εἶναι = to be, (to be) ⟶ ZH: 在 | EN: to be
+14 καὶ = And ⟶ ZH: — | EN: and
+15 ποιήσωμεν = let us make (to do/make) ⟶ ZH: 搭 | EN: make
+16 τρεῖς = three ⟶ ZH: 三 | EN: three
+17 σκηνάς = tabernacles (tent) ⟶ ZH: 帐棚 | EN: —
+18 σοὶ = for You (you) ⟶ ZH: 为你 | EN: for You
+19 μίαν = one ⟶ ZH: 一 | EN: one
+20 καὶ = and ⟶ ZH: — | EN: and
+21 Μωϋσεῖ = for Moses (Moses) ⟶ ZH: 为摩西 | EN: for Moses
+22 μίαν = one ⟶ ZH: 一 | EN: one
+23 καὶ = and ⟶ ZH: — | EN: and
+24 Ἠλίᾳ = for Elijah (Elijah) ⟶ ZH: 为以利亚 | EN: for Elijah
+25 μίαν· = one; (one) ⟶ ZH: 一 | EN: one
+
+## 41:9:6
+JA: なぜなら、彼は何と答えるべきか分からなかったからである。彼らはひどく恐れていたのである。
+1 οὐ = Not (no) ⟶ ZH: 不 | EN: not
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ᾔδει = he knew (to perceive) ⟶ ZH: 知道 | EN: knowing
+4 τί = what (which?) ⟶ ZH: 什么 | EN: what
+5 ἀποκριθῇ = he may answer, (to answer) ⟶ ZH: 回答 | EN: —
+6 ἔκφοβοι = terrified ⟶ ZH: 惧怕 | EN: —
+7 γὰρ = for ⟶ ZH: 因为 | EN: for
+8 ἐγένοντο = they were. (to be) ⟶ ZH: — | EN: they were
+
+## 41:9:7
+JA: そして雲が起こって彼らを覆った。そして雲の中から声があった。「これは私の愛する子である。彼に聞け。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐγένετο = there came (to be) ⟶ ZH: 有 | EN: there came
+3 νεφέλη = a cloud (cloud) ⟶ ZH: 云 | EN: a cloud
+4 ἐπισκιάζουσα = overshadowing (to overshadow) ⟶ ZH: 遮盖 | EN: overshadowing
+5 αὐτοῖς = them, (he/she/it/self) ⟶ ZH: 他们 | EN: them
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ἐγένετο = there was (to be) ⟶ ZH: 有 | EN: there
+8 φωνὴ = a voice (voice/sound) ⟶ ZH: 声音 | EN: a voice
+9 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+10 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+11 νεφέλης = cloud ⟶ ZH: 云 | EN: cloud
+12 λέγουσα· = saying: (to speak) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 οὗτός = This (this/he/she/it) ⟶ ZH: 这 | EN: This
+14 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+16 υἱός = Son ⟶ ZH: 儿子 | EN: Son
+17 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+18 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: —
+19 ἀγαπητός· = beloved; (beloved) ⟶ ZH: 蒙爱的 | EN: Beloved
+20 ἀκούετε = do listen (to hear) ⟶ ZH: 听 | EN: —
+21 αὐτοῦ = to Him. (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 41:9:8
+JA: そして急いで見回すと、もはやだれも見えず、ただイエスだけが彼らとともにおられた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐξάπινα = suddenly ⟶ ZH: 忽然 | EN: suddenly
+3 περιβλεψάμενοι = having looked around (to look around) ⟶ ZH: 四面一看 | EN: having looked around
+4 οὐκέτι = no longer (no + ἔτι=still) ⟶ ZH: 不再 | EN: no
+5 οὐδένα = no [one] (none) ⟶ ZH: 一人 | EN: one
+6 εἶδον = they saw (to perceive) ⟶ ZH: 见 | EN: they saw
+7 ἀλλὰ = except (but) ⟶ ZH: — | EN: —
+8 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+10 μόνον = alone ⟶ ZH: 只 | EN: —
+11 μεθ᾽ = with (with/after) ⟶ ZH: 同 | EN: with
+12 ἑαυτῶν = themselves. (my/your/him-self) ⟶ ZH: 他们 | EN: themselves
+
+## 41:9:9
+JA: そして彼らが山から下りて来るとき、彼は、人の子が死者の中からよみがえる時までは、見たことをだれにも話さないようにと彼らに命じた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 καταβαινόντων = when are descending (to come/go down) ⟶ ZH: 下来的时候 | EN: when
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 αὐτῶν = they (he/she/it/self) ⟶ ZH: 他们 | EN: they
+5 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+6 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+7 ὄρους = mountain ⟶ ZH: 山 | EN: mountain
+8 διεστείλατο = He instructed (to give orders) ⟶ ZH: 嘱咐 | EN: —
+9 αὐτοῖς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+10 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+11 μηδενὶ = to no one (nothing) ⟶ ZH: 人 | EN: to no one
+12 ἃ = what (which) ⟶ ZH: 所 | EN: —
+13 εἶδον = they had seen (to perceive) ⟶ ZH: 看见 | EN: saw
+14 διηγήσωνται = they may tell (to relate fully) ⟶ ZH: 告诉 | EN: may
+15 εἰ = only (if) ⟶ ZH: — | EN: —
+16 μὴ = except (not) ⟶ ZH: 直到 | EN: except
+17 ὅταν = when (when(-ever)) ⟶ ZH: 直到 | EN: —
+18 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+19 υἱὸς = Son ⟶ ZH: 人子 | EN: Son
+20 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+21 ἀνθρώπου = of Man (a human) ⟶ ZH: 人子 | EN: of Man
+22 ἐκ = out from ⟶ ZH: 从 | EN: out
+23 νεκρῶν = [the] dead (dead) ⟶ ZH: 死人 | EN: the dead
+24 ἀναστῇ = he may rise. (to arise) ⟶ ZH: 复活 | EN: rise
+
+## 41:9:10
+JA: そこで彼らはこの言葉を心にとめ、死者の中からよみがえるとはどういうことかと互いに論じ合った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 τὸν = that (the/this/who) ⟶ ZH: 这 | EN: —
+3 λόγον = saying (word) ⟶ ZH: 话 | EN: —
+4 ἐκράτησαν = they kept (to grasp/seize) ⟶ ZH: 存在 | EN: they kept
+5 πρὸς = among (to/with) ⟶ ZH: 彼此 | EN: —
+6 ἑαυτοὺς = themselves (my/your/him-self) ⟶ ZH: 彼此 | EN: themselves
+7 συζητοῦντες = questioning (to debate) ⟶ ZH: 议论 | EN: questioning
+8 τί = what (which?) ⟶ ZH: 什么 | EN: what
+9 ἐστιν = it is (to be) ⟶ ZH: 是 | EN: —
+10 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 ἐκ = out from ⟶ ZH: 从 | EN: out
+12 νεκρῶν = the dead (dead) ⟶ ZH: 死人 | EN: the dead
+13 ἀναστῆναι = to rise. (to arise) ⟶ ZH: 复活 | EN: —
+
+## 41:9:11
+JA: そして彼らは彼に尋ねて言った。「なぜ律法学者たちは、まずエリヤが来なければならないと言うのですか。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐπηρώτων = they were asking (to question) ⟶ ZH: 问 | EN: —
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 λέγοντες· = saying: (to speak) ⟶ ZH: 说 | EN: saying
+5 ὅτι = that (that/since) ⟶ ZH: 为什么 | EN: that
+6 λέγουσιν = Say (to speak) ⟶ ZH: 说 | EN: say
+7 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+8 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+9 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+10 Ἠλίαν = Elijah ⟶ ZH: 以利亚 | EN: Elijah
+11 δεῖ = it behooves (be necessary) ⟶ ZH: 必须 | EN: —
+12 ἐλθεῖν = to come (to come/go) ⟶ ZH: 来 | EN: come
+13 πρῶτον; = first? (first) ⟶ ZH: 先 | EN: first

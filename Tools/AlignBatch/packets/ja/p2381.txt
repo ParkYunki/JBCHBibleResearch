@@ -1,0 +1,194 @@
+## 40:20:8
+JA: さて夕方になると、ぶどう園の主人は自分の管理人に言う。『労働者たちを呼んで、最後の者から始めて最初の者まで賃金を払ってやれ。』
+1 Ὀψίας = Evening ⟶ ZH: 晚上 | EN: evening
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 γενομένης = having arrived (to be) ⟶ ZH: 到了 | EN: having
+4 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+5 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+6 κύριος = master (lord) ⟶ ZH: 主人 | EN: —
+7 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+8 ἀμπελῶνος = vineyard ⟶ ZH: 葡萄园的 | EN: vineyard
+9 τῷ = to the (the/this/who) ⟶ ZH: — | EN: —
+10 ἐπιτρόπῳ = foreman (manager) ⟶ ZH: 管家 | EN: —
+11 αὐτοῦ· = of him; (he/she/it/self) ⟶ ZH: 他的 | EN: —
+12 κάλεσον = do call (to call) ⟶ ZH: 叫 | EN: Call
+13 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+14 ἐργάτας = workmen (worker) ⟶ ZH: 工人 | EN: workmen
+15 καὶ = and ⟶ ZH: — | EN: and
+16 ἀπόδος = do pay (to pay) ⟶ ZH: 给 | EN: pay
+17 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+18 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+19 μισθὸν = wages (wage) ⟶ ZH: 工钱 | EN: —
+20 ἀρξάμενος = having begun (be first) ⟶ ZH: 开始 | EN: having begun
+21 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+22 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+23 ἐσχάτων = last (last/least) ⟶ ZH: 最后 | EN: —
+24 ἕως = until ⟶ ZH: 直到 | EN: —
+25 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+26 πρώτων = first. (first) ⟶ ZH: 最先 | EN: first
+
+## 40:20:9
+JA: そして第十一時ごろの者たちが来て、それぞれ一デナリを受け取った。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐλθόντες = having come (to come/go) ⟶ ZH: 来了 | EN: having come
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 οἱ = those [hired] (the/this/who) ⟶ ZH: 人 | EN: —
+5 περὶ = about ⟶ ZH: 约 | EN: about
+6 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+7 ἑνδεκάτην = eleventh ⟶ ZH: 第十一 | EN: eleventh
+8 ὥραν = hour ⟶ ZH: 时 | EN: hour
+9 ἔλαβον = they received (to take) ⟶ ZH: 得了 | EN: received
+10 ἀνὰ = each ⟶ ZH: 各人 | EN: each
+11 δηνάριον = a denarius. (denarius) ⟶ ZH: 一个得拿利 | EN: a denarius
+
+## 40:20:10
+JA: そして最初の者たちが来て、もっと多く受け取るだろうと思った。しかし彼らもまたそれぞれ一デナリを受け取った。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐλθόντες = having come (to come/go) ⟶ ZH: 来了 | EN: having come
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 οἱ = the (the/this/who) ⟶ ZH: 最先的 | EN: the
+5 πρῶτοι = first ⟶ ZH: 最先的 | EN: first
+6 ἐνόμισαν = they thought (to think) ⟶ ZH: 以为 | EN: —
+7 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+8 πλεῖον = more (greater) ⟶ ZH: 多 | EN: more
+9 λήμψονται· = they will receive; (to take) ⟶ ZH: 得 | EN: they will receive
+10 καὶ = but (and) ⟶ ZH: 但 | EN: —
+11 ἔλαβον = they received (to take) ⟶ ZH: 得了 | EN: they received
+12 τὸ = those (the/this/who) ⟶ ZH: — | EN: —
+13 ἀνὰ = each ⟶ ZH: 各人 | EN: each
+14 δηνάριον = a denarius (denarius) ⟶ ZH: 一个得拿利 | EN: a denarius
+15 καὶ = also (and) ⟶ ZH: 也 | EN: also
+16 αὐτοί = themselves. (he/she/it/self) ⟶ ZH: 他们 | EN: —
+
+## 40:20:11
+JA: さて受け取ると、彼らは家の主人に向かって不平を言った。
+1 λαβόντες = Having received (to take) ⟶ ZH: 得了 | EN: having received
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐγόγγυζον = they were grumbling (to murmur) ⟶ ZH: 埋怨 | EN: —
+4 κατὰ = against (according to) ⟶ ZH: 埋怨 | EN: against
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 οἰκοδεσπότου = master of the house (householder) ⟶ ZH: 家主 | EN: —
+
+## 40:20:12
+JA: 言った。『この最後の者たちは一時間しか働かなかったのに、一日の重荷と焼けつく暑さを耐えた私たちと同じに扱った。』
+1 λέγοντες = saying (to speak) ⟶ ZH: 说 | EN: —
+2 ὅτι· = that: (that/since) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 οὗτοι = These (this/he/she/it) ⟶ ZH: 这些 | EN: These
+4 οἱ = the (the/this/who) ⟶ ZH: 最后的 | EN: the
+5 ἔσχατοι = last (last/least) ⟶ ZH: 最后的 | EN: last
+6 μίαν = one ⟶ ZH: 一 | EN: one
+7 ὥραν = hour ⟶ ZH: 小时 | EN: hour
+8 ἐποίησαν = worked, (to do/make) ⟶ ZH: 做了 | EN: worked
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἴσους = equal ⟶ ZH: 相等 | EN: equal
+11 ἡμῖν = to us (I/we) ⟶ ZH: 我们 | EN: to us
+12 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+13 ἐποίησας = you have made, (to do/make) ⟶ ZH: 使 | EN: made
+14 τοῖς = to [we] who (the/this/who) ⟶ ZH: 我们 | EN: —
+15 βαστάσασιν = having borne (to carry) ⟶ ZH: 担当 | EN: —
+16 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+17 βάρος = burden ⟶ ZH: 劳苦 | EN: burden
+18 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+19 ἡμέρας = day ⟶ ZH: 整天 | EN: —
+20 καὶ = and ⟶ ZH: 和 | EN: —
+21 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+22 καύσωνα = scorching heat. (heat) ⟶ ZH: 炎热 | EN: heat
+
+## 40:20:13
+JA: しかし彼は彼らの一人に答えて言った。『友よ、私はあなたに不正をしていない。あなたは私と一デナリの約束をしたではないか。
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+4 ἑνὶ = to one (one) ⟶ ZH: 一个人 | EN: to one
+5 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 其中的 | EN: of them
+6 εἶπεν· = he said; (to say) ⟶ ZH: 说 | EN: said
+7 ἑταῖρε = Friend, (friend) ⟶ ZH: 朋友 | EN: Friend
+8 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+9 ἀδικῶ = I do wrong (to harm) ⟶ ZH: 亏负 | EN: —
+10 σε· = you; (you) ⟶ ZH: 你 | EN: you
+11 οὐχὶ = Surely (not) ⟶ ZH: 不是 | EN: —
+12 δηναρίου = for a denarius (denarius) ⟶ ZH: 一个得拿利 | EN: for a denarius
+13 συνεφώνησάς = you did agree with (to agree with) ⟶ ZH: 讲定 | EN: agree
+14 μοι; = me? (I/we) ⟶ ZH: 和我 | EN: me
+
+## 40:20:14
+JA: あなたのものを取って行け。しかし私はこの最後の者にも、あなたと同じように与えたいのだ。
+1 ἆρον = do take (to take up) ⟶ ZH: 拿 | EN: Take
+2 τὸ = what [is] (the/this/who) ⟶ ZH: — | EN: —
+3 σὸν = yours (your) ⟶ ZH: 你的 | EN: yours
+4 καὶ = and ⟶ ZH: — | EN: and
+5 ὕπαγε = do go. (to go) ⟶ ZH: 走 | EN: go
+6 θέλω = I desire (to will/desire) ⟶ ZH: 愿意 | EN: —
+7 δὲ = now (but/and) ⟶ ZH: — | EN: —
+8 τούτῳ = to this (this/he/she/it) ⟶ ZH: 这 | EN: to this
+9 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 ἐσχάτῳ = last (last/least) ⟶ ZH: 最后的 | EN: last
+11 δοῦναι = to give ⟶ ZH: 给 | EN: to give
+12 ὡς = as (which/how) ⟶ ZH: 一样 | EN: as
+13 καὶ = also (and) ⟶ ZH: 和 | EN: also
+14 σοί· = to you; (you) ⟶ ZH: 你 | EN: to you
+
+## 40:20:15
+JA: あるいは、私のものを私がしたいようにすることは許されないのか。あるいは、私が気前がよいので、あなたの目が悪いのか。』
+1 ἢ = Or (or/than) ⟶ ZH: 难道 | EN: —
+2 οὐκ = surely (no) ⟶ ZH: 不可 | EN: is it not lawful
+3 ἔξεστίν = it is lawful (it is permitted) ⟶ ZH: 不可 | EN: is it not lawful
+4 μοι = for me (I/we) ⟶ ZH: 随我 | EN: to me
+5 ὃ = what (which) ⟶ ZH: 所 | EN: what
+6 θέλω = I want (to will/desire) ⟶ ZH: 愿意 | EN: I will
+7 ποιῆσαι = to do (to do/make) ⟶ ZH: 用 | EN: to do
+8 ἐν = with (in/on/among) ⟶ ZH: — | EN: in my own
+9 τοῖς = that which [is] (the/this/who) ⟶ ZH: 东西 | EN: in my own
+10 ἐμοῖς; = mine? (my) ⟶ ZH: 我的 | EN: in my own
+11 ἢ = Or (or/than) ⟶ ZH: 或者 | EN: —
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: your eye
+13 ὀφθαλμός = eye ⟶ ZH: 眼睛 | EN: your eye
+14 σου = of you (you) ⟶ ZH: 你的 | EN: your eye
+15 πονηρός = envious (evil/bad) ⟶ ZH: 嫉妒 | EN: evil
+16 ἐστιν = is (to be) ⟶ ZH: — | EN: Is
+17 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+18 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: I
+19 ἀγαθός = generous (good-doer) ⟶ ZH: 慷慨 | EN: good
+20 εἰμι; = am? (to be) ⟶ ZH: — | EN: am
+
+## 40:20:16
+JA: このように、最後の者が最初になり、最初の者が最後になる。」
+1 οὕτως = Thus (thus(-ly)) ⟶ ZH: 这样 | EN: —
+2 ἔσονται = will be (to be) ⟶ ZH: — | EN: will be
+3 οἱ = the (the/this/who) ⟶ ZH: 最后的 | EN: the
+4 ἔσχατοι = last (last/least) ⟶ ZH: 最后的 | EN: last
+5 πρῶτοι = first ⟶ ZH: 最先的 | EN: first
+6 καὶ = and ⟶ ZH: — | EN: and
+7 οἱ = the (the/this/who) ⟶ ZH: 最先的 | EN: the
+8 πρῶτοι = first ⟶ ZH: 最先的 | EN: first
+9 ἔσχατοι = last (last/least) ⟶ ZH: 最后的 | EN: last
+10 πολλοὶ = many (much) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 γὰρ = for ⟶ (직역에 없음: 짝 짓지 말 것)
+12 εἰσιν = are (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 κλητοί = called ⟶ (직역에 없음: 짝 짓지 말 것)
+14 ὀλίγοι = few (little/few) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 ἐκλεκτοί = chosen. (select) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 40:20:17
+JA: さてイエスはエルサレムに上ろうとして、十二人の弟子をひそかに連れて行き、道で彼らに言った。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 μέλλων = soon to be (to ensue) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἀναβαίνων = going up (to ascend) ⟶ ZH: 上 | EN: going up
+5 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+7 εἰς = to (toward) ⟶ ZH: — | EN: to
+8 Ἱεροσόλυμα = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+9 παρέλαβεν = He took (to take) ⟶ ZH: 带 | EN: took
+10 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+11 δώδεκα = twelve ⟶ ZH: 十二个 | EN: twelve
+12 μαθητὰς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+13 κατ᾽ = aside (according to) ⟶ ZH: 私下 | EN: —
+14 ἰδίαν = [on their] own (one's own/private) ⟶ ZH: 私下 | EN: —
+15 καὶ = and ⟶ ZH: — | EN: and
+16 ἐν = on (in/on/among) ⟶ ZH: 在 | EN: —
+17 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+18 ὁδῷ = way (road) ⟶ ZH: 路 | EN: way
+19 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+20 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them

@@ -1,0 +1,199 @@
+## 40:4:21
+JA: そしてそこから進んで、彼は別の二人の兄弟、ゼベダイの子ヤコブとその兄弟ヨハネが、父ゼベダイとともに舟の中で網を繕っているのを見た。そして彼らを呼んだ。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 προβὰς = having gone on (to advance) ⟶ ZH: 往前走 | EN: having
+3 ἐκεῖθεν = from there ⟶ ZH: 从那里 | EN: from there
+4 εἶδεν = He saw (to perceive) ⟶ ZH: 看见 | EN: He saw
+5 ἄλλους = others (another) ⟶ ZH: 另外 | EN: other
+6 δύο = two ⟶ ZH: 二 | EN: two
+7 ἀδελφούς = brothers, (brother) ⟶ ZH: 弟兄 | EN: brothers
+8 Ἰάκωβον = James ⟶ ZH: 雅各 | EN: James
+9 τὸν = the [son] (the/this/who) ⟶ ZH: 儿子 | EN: —
+10 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Ζεβεδαίου = of Zebedee (Zebedee) ⟶ ZH: 西庇太的 | EN: of Zebedee
+12 καὶ = and ⟶ ZH: 和 | EN: and
+13 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+14 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+15 ἀδελφὸν = brother ⟶ ZH: 兄弟 | EN: brother
+16 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+17 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+18 τῷ = the (the/this/who) ⟶ ZH: — | EN: —
+19 πλοίῳ = boat ⟶ ZH: 船 | EN: boat
+20 μετὰ = with (with/after) ⟶ ZH: 同 | EN: with
+21 Ζεβεδαίου = Zebedee ⟶ ZH: 西庇太 | EN: Zebedee
+22 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+23 πατρὸς = father ⟶ ZH: 父亲 | EN: father
+24 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+25 καταρτίζοντας = mending (to complete) ⟶ ZH: 补 | EN: —
+26 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+27 δίκτυα = nets (net) ⟶ ZH: 网 | EN: nets
+28 αὐτῶν = of them, (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+29 καὶ = and ⟶ ZH: 就 | EN: and
+30 ἐκάλεσεν = He called (to call) ⟶ ZH: 呼召 | EN: He called
+31 αὐτούς = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 40:4:22
+JA: そして彼らはすぐに舟と父を置いて、彼に従った。
+1 οἱ = <the> (the/this/who) ⟶ ZH: 他们 | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: and
+3 εὐθέως = immediately ⟶ ZH: 立刻 | EN: immediately
+4 ἀφέντες = having left (to release) ⟶ ZH: 舍了 | EN: having left
+5 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+6 πλοῖον = boat ⟶ ZH: 船 | EN: boat
+7 καὶ = and ⟶ ZH: 和 | EN: and
+8 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+9 πατέρα = father ⟶ ZH: 父亲 | EN: father
+10 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+11 ἠκολούθησαν = they followed (to follow) ⟶ ZH: 跟从了 | EN: followed
+12 αὐτῷ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 40:4:23
+JA: そして彼はガリラヤ全体を巡り、彼らの会堂で教え、御国の福音を宣べ伝え、民の中のあらゆる病とあらゆる患いをいやした。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 περιῆγεν = He was going (to take/go around) ⟶ ZH: 走遍 | EN: going
+3 ἐν = through (in/on/among) ⟶ ZH: — | EN: —
+4 ὅλῃ = all ⟶ ZH: 全 | EN: all
+5 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Γαλιλαίᾳ = Galilee ⟶ ZH: 加利利 | EN: Galilee
+7 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 διδάσκων = teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+10 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+11 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+12 συναγωγαῖς = synagogues (synagogue) ⟶ ZH: 会堂 | EN: synagogues
+13 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+14 καὶ = and ⟶ ZH: — | EN: and
+15 κηρύσσων = proclaiming (to preach) ⟶ ZH: 宣讲 | EN: proclaiming
+16 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+17 εὐαγγέλιον = gospel ⟶ ZH: 福音 | EN: —
+18 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+19 βασιλείας = kingdom ⟶ ZH: 天国的 | EN: kingdom
+20 καὶ = and ⟶ ZH: — | EN: and
+21 θεραπεύων = healing (to serve/heal) ⟶ ZH: 医治 | EN: healing
+22 πᾶσαν = every (all) ⟶ ZH: 各样 | EN: every
+23 νόσον = disease (illness) ⟶ ZH: 疾病 | EN: disease
+24 καὶ = and ⟶ ZH: 和 | EN: and
+25 πᾶσαν = every (all) ⟶ ZH: 各样 | EN: every
+26 μαλακίαν = sickness ⟶ ZH: 病症 | EN: sickness
+27 ἐν = among (in/on/among) ⟶ ZH: 中 | EN: among
+28 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+29 λαῷ = people. (a people) ⟶ ZH: 百姓 | EN: people
+
+## 40:4:24
+JA: そして彼のうわさはシリヤ全体に広まった。そして人々は、さまざまな病と苦痛にさいなまれているすべての病人、悪霊につかれた者、てんかんの者、中風の者を彼のもとに連れて来た。そして彼は彼らをいやした。
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 ἀπῆλθεν = went out (to go away) ⟶ ZH: 传遍了 | EN: went
+3 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἀκοὴ = news (hearing) ⟶ ZH: 名声 | EN: —
+5 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+6 εἰς = into (toward) ⟶ ZH: — | EN: —
+7 ὅλην = all ⟶ ZH: 全 | EN: all
+8 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Συρίαν· = Syria; (Syria) ⟶ ZH: 叙利亚 | EN: Syria
+10 καὶ = And ⟶ ZH: — | EN: and
+11 προσήνεγκαν = they brought (to bring to) ⟶ ZH: 带到 | EN: they brought
+12 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+13 πάντας = all ⟶ ZH: 一切 | EN: all
+14 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+15 κακῶς = sick (badly) ⟶ ZH: 患病的 | EN: —
+16 ἔχοντας = having (to have/be) ⟶ ZH: 患病的 | EN: having
+17 ποικίλαις = various ⟶ ZH: 各样 | EN: —
+18 νόσοις = diseases (illness) ⟶ ZH: 疾病 | EN: diseases
+19 καὶ = and ⟶ ZH: 和 | EN: and
+20 βασάνοις = by pains (torment) ⟶ ZH: 疼痛 | EN: —
+21 συνεχομένους = oppressing, (to hold/oppress) ⟶ ZH: 困的 | EN: oppressing
+22 καὶ = and ⟶ ZH: — | EN: and
+23 δαιμονιζομένους = those being demonised (be demonised) ⟶ ZH: 鬼附的 | EN: —
+24 καὶ = and ⟶ ZH: — | EN: and
+25 σεληνιαζομένους = those being epileptic (be epileptic) ⟶ ZH: 癫痫的 | EN: —
+26 καὶ = and ⟶ ZH: 和 | EN: —
+27 παραλυτικούς· = those paralytic; (paralytic) ⟶ ZH: 瘫痪的 | EN: —
+28 καὶ = and ⟶ ZH: — | EN: —
+29 ἐθεράπευσεν = He healed (to serve/heal) ⟶ ZH: 治好了 | EN: He healed
+30 αὐτούς = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 40:4:25
+JA: そしてガリラヤ、デカポリス、エルサレム、ユダヤ、ヨルダンの向こうから大勢の群衆が彼に従った。
+1 καὶ = And ⟶ ZH: 于是 | EN: And
+2 ἠκολούθησαν = followed (to follow) ⟶ ZH: 跟从 | EN: followed
+3 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 ὄχλοι = crowds (crowd) ⟶ ZH: 群众 | EN: —
+5 πολλοὶ = great (much) ⟶ ZH: 许多 | EN: —
+6 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+7 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Γαλιλαίας = Galilee ⟶ ZH: 加利利 | EN: Galilee
+9 καὶ = and ⟶ ZH: — | EN: and
+10 Δεκαπόλεως = [the] Decapolis (Decapolis) ⟶ ZH: 低加波利 | EN: Decapolis
+11 καὶ = and ⟶ ZH: — | EN: and
+12 Ἱεροσολύμων = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+13 καὶ = and ⟶ ZH: — | EN: and
+14 Ἰουδαίας = Judea ⟶ ZH: 犹太 | EN: Judea
+15 καὶ = and ⟶ ZH: 和 | EN: and
+16 πέραν = beyond (other side) ⟶ ZH: 外 | EN: beyond
+17 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+18 Ἰορδάνου = Jordan. (Jordan) ⟶ ZH: 约但河 | EN: Jordan
+
+## 40:5:1
+JA: さて群衆を見て、彼は山に登った。そして彼が座ると、彼の弟子たちが彼のもとに来た。
+1 Ἰδὼν = Having seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+4 ὄχλους = crowds (crowd) ⟶ ZH: 群众 | EN: —
+5 ἀνέβη = He went up (to ascend) ⟶ ZH: 上了 | EN: He went up
+6 εἰς = on (toward) ⟶ ZH: — | EN: —
+7 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ὄρος = mountain, (mountain) ⟶ ZH: 山 | EN: mountain
+9 καὶ = and ⟶ ZH: — | EN: and
+10 καθίσαντος = when was sitting down (to seat) ⟶ ZH: 坐下 | EN: down
+11 αὐτοῦ = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+12 προσῆλθαν = they came (to come near/agree) ⟶ ZH: 到 | EN: came
+13 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+14 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+15 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+16 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 40:5:2
+JA: そして彼は口を開いて、彼らに教えて言った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἀνοίξας = opening (to open) ⟶ ZH: 开 | EN: opened
+3 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+4 στόμα = mouth ⟶ ZH: 口 | EN: mouth
+5 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: — | EN: —
+6 ἐδίδασκεν = He was teaching (to teach) ⟶ ZH: 教导 | EN: He was teaching
+7 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+8 λέγων· = saying: (to speak) ⟶ ZH: 说 | EN: saying
+
+## 40:5:3
+JA: 「幸いである、霊において貧しい者たち。なぜなら、天の国は彼らのものだからである。
+1 Μακάριοι = Blessed [are] (blessed) ⟶ ZH: 有福了 | EN: Blessed
+2 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+3 πτωχοὶ = poor ⟶ ZH: 贫穷 | EN: poor
+4 τῷ = in the (the/this/who) ⟶ ZH: 里 | EN: —
+5 πνεύματι = spirit, (spirit/breath) ⟶ ZH: 灵 | EN: —
+6 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+7 αὐτῶν = theirs (he/she/it/self) ⟶ ZH: 他们的 | EN: theirs
+8 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+9 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+10 βασιλεία = kingdom ⟶ ZH: 国 | EN: kingdom
+11 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 οὐρανῶν = heavens. (heaven) ⟶ ZH: 天 | EN: heavens
+
+## 40:5:4
+JA: 幸いである、悲しむ者たち。なぜなら、彼ら自身が慰められるからである。
+1 Μακάριοι = Blessed [are] (blessed) ⟶ ZH: 有福了 | EN: Blessed
+2 οἱ = those (the/this/who) ⟶ ZH: — | EN: the mourning
+3 πενθοῦντες = mourning, (to mourn) ⟶ ZH: 哀恸 | EN: the mourning
+4 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: because
+5 αὐτοὶ = they themselves (he/she/it/self) ⟶ ZH: 他们 | EN: they
+6 παρακληθήσονται = will be comforted. (to plead/comfort) ⟶ ZH: 必得安慰 | EN: will be comforted
+
+## 40:5:5
+JA: 幸いである、柔和な者たち。なぜなら、彼ら自身が地を受け継ぐからである。
+1 Μακάριοι = Blessed [are] (blessed) ⟶ ZH: 有福了 | EN: Blessed
+2 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+3 πραεῖς = meek, (gentle) ⟶ ZH: 温柔 | EN: —
+4 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+5 αὐτοὶ = they themselves (he/she/it/self) ⟶ ZH: 他们 | EN: —
+6 κληρονομήσουσιν = will inherit (to inherit) ⟶ ZH: 必承受 | EN: will inherit
+7 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+8 γῆν = earth. (earth) ⟶ ZH: 地 | EN: —

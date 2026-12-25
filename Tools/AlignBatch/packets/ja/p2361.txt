@@ -1,0 +1,169 @@
+## 40:14:3
+JA: なぜならヘロデは、自分の兄弟ピリポの妻ヘロデヤのために、ヨハネを捕らえて縛り、牢に入れていたからである。
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 γὰρ = For ⟶ ZH: 原来 | EN: For
+3 Ἡρῴδης = Herod ⟶ ZH: 希律 | EN: Herod
+4 κρατήσας = having seized (to grasp/seize) ⟶ ZH: 拿住了 | EN: having
+5 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+7 ἔδησεν = he bound (to bind) ⟶ ZH: 捆绑 | EN: bound
+8 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+11 τῇ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 φυλακῇ = prison (prison/watch) ⟶ ZH: 监 | EN: prison
+13 ἀπέθετο = put [him] aside (to put aside) ⟶ ZH: 关 | EN: put
+14 διὰ = on account of (through/because of) ⟶ ZH: 为了 | EN: —
+15 Ἡρῳδιάδα = Herodias ⟶ ZH: 希罗底 | EN: Herodias
+16 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+17 γυναῖκα = wife (woman) ⟶ ZH: 妻子 | EN: wife
+18 Φιλίππου = of Philip (Philip) ⟶ ZH: 腓力的 | EN: —
+19 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+20 ἀδελφοῦ = brother ⟶ ZH: 兄弟 | EN: brother
+21 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 40:14:4
+JA: なぜならヨハネが彼に、『彼女を自分のものにするのはよくない』と言っていたからである。
+1 ἔλεγεν = Were saying (to speak) ⟶ ZH: 说 | EN: was saying
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰωάννης = John ⟶ ZH: 约翰 | EN: John
+5 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 他 | EN: to him
+6 οὐκ = Not (no) ⟶ ZH: 不 | EN: not
+7 ἔξεστίν = it is lawful (it is permitted) ⟶ ZH: 合法 | EN: lawful
+8 σοι = for you (you) ⟶ ZH: 你 | EN: —
+9 ἔχειν = to have (to have/be) ⟶ ZH: 娶 | EN: to have
+10 αὐτήν = her. (he/she/it/self) ⟶ ZH: 她 | EN: her
+
+## 40:14:5
+JA: そして彼はヨハネを殺そうと思ったが、群衆を恐れた。彼らがヨハネを預言者と見なしていたからである。
+1 καὶ = Although (and) ⟶ ZH: 却 | EN: —
+2 θέλων = wishing (to will/desire) ⟶ ZH: 想要 | EN: —
+3 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 ἀποκτεῖναι = to kill ⟶ ZH: 杀 | EN: to kill
+5 ἐφοβήθη = he feared (to fear) ⟶ ZH: 怕 | EN: he feared
+6 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+7 ὄχλον = multitude (crowd) ⟶ ZH: 群众 | EN: multitude
+8 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+9 ὡς = as (which/how) ⟶ ZH: 为 | EN: as
+10 προφήτην = a prophet (prophet) ⟶ ZH: 先知 | EN: a prophet
+11 αὐτὸν = him (he/she/it/self) ⟶ ZH: 约翰 | EN: him
+12 εἶχον = they were holding. (to have/be) ⟶ ZH: 以 | EN: they were holding
+
+## 40:14:6
+JA: さてヘロデの誕生日が来ると、ヘロデヤの娘が人々の中で踊り、ヘロデを喜ばせた。
+1 Γενεσίοις = [The] birthday (birthday) ⟶ ZH: 生日 | EN: the birthday
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 γενομένοις = having happened (to be) ⟶ ZH: 到了 | EN: —
+4 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἡρῴδου = of Herod (Herod) ⟶ ZH: 希律的 | EN: of Herod
+6 ὠρχήσατο = danced (to dance) ⟶ ZH: 跳舞 | EN: danced
+7 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+8 θυγάτηρ = daughter ⟶ ZH: 女儿 | EN: daughter
+9 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἡρῳδιάδος = of Herodias (Herodias) ⟶ ZH: 希罗底的 | EN: of Herodias
+11 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+12 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+13 μέσῳ = midst ⟶ ZH: 中间 | EN: midst
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἤρεσεν = pleased (to please) ⟶ ZH: 欢喜 | EN: pleased
+16 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 Ἡρῴδῃ· = Herod; (Herod) ⟶ ZH: 希律 | EN: Herod
+
+## 40:14:7
+JA: それで彼は、彼女が求めるものは何でも与えると誓って約束した。
+1 ὅθεν = whereupon (whence) ⟶ ZH: 因此 | EN: —
+2 μεθ᾽ = with (with/after) ⟶ ZH: 起誓 | EN: with
+3 ὅρκου = oath ⟶ ZH: 起誓 | EN: oath
+4 ὡμολόγησεν = he promised (to confess/profess) ⟶ ZH: 应许 | EN: —
+5 αὐτῇ = to her (he/she/it/self) ⟶ ZH: 她 | EN: —
+6 δοῦναι = to give ⟶ ZH: 给 | EN: to give
+7 ὃ = whatever (which) ⟶ ZH: 什么 | EN: whatever
+8 ἐὰν = if ⟶ ZH: 无论 | EN: —
+9 αἰτήσηται = she shall ask. (to ask) ⟶ ZH: 求 | EN: ask
+
+## 40:14:8
+JA: そして彼女は母にそそのかされて言う。「バプテスマのヨハネの首を盆に載せて、ここで私にください。」
+1 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 προβιβασθεῖσα = having been urged on (to prompt) ⟶ ZH: 怂恿 | EN: having
+4 ὑπὸ = by (by/under) ⟶ ZH: 被 | EN: by
+5 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+6 μητρὸς = mother ⟶ ZH: 母亲 | EN: mother
+7 αὐτῆς· = of her; (he/she/it/self) ⟶ ZH: 她 | EN: —
+8 δός = do give (to give) ⟶ ZH: 给 | EN: Give
+9 μοι = to me (I/we) ⟶ ZH: 我 | EN: —
+10 φησὶν = she says (to say) ⟶ ZH: 说 | EN: says
+11 ὧδε = here ⟶ ZH: 这里 | EN: here
+12 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+13 πίνακι = a platter (platter) ⟶ ZH: 盘子 | EN: —
+14 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+15 κεφαλὴν = head ⟶ ZH: 头 | EN: head
+16 Ἰωάννου = of John (John) ⟶ ZH: 约翰的 | EN: of John
+17 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+18 βαπτιστοῦ = Baptist. (one who baptizes) ⟶ ZH: 施洗的 | EN: —
+
+## 40:14:9
+JA: そして王は悲しんだが、誓いと同席していた者たちのために、それを与えるように命じた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 λυπηθεὶς = being grieved (to grieve) ⟶ ZH: 忧愁 | EN: grieved
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 βασιλεὺς = king ⟶ ZH: 王 | EN: king
+5 διὰ = on account of (through/because of) ⟶ ZH: 因 | EN: —
+6 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+8 ὅρκους = oaths (oath) ⟶ ZH: 誓 | EN: oaths
+9 καὶ = and ⟶ ZH: 和 | EN: and
+10 τοὺς = those (the/this/who) ⟶ ZH: 人 | EN: those
+11 συνανακειμένους = reclining with [him] (to dine with) ⟶ ZH: 同席 | EN: —
+12 ἐκέλευσεν = he commanded [it] (to order) ⟶ ZH: 吩咐 | EN: it
+13 δοθῆναι = to be given. (to give) ⟶ ZH: 给 | EN: to be given
+
+## 40:14:10
+JA: そして人を遣わして、牢の中でヨハネの首をはねた。
+1 καὶ = And ⟶ ZH: 于是 | EN: and
+2 πέμψας = he having sent (to send) ⟶ ZH: 打发 | EN: sent
+3 ἀπεκεφάλισεν = beheaded (to behead) ⟶ ZH: 斩了 | EN: beheaded
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+6 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+7 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+8 φυλακῇ = prison. (prison/watch) ⟶ ZH: 监 | EN: prison
+
+## 40:14:11
+JA: そして彼の首は盆に載せて運ばれ、少女に与えられた。そして彼女はそれを自分の母に持って行った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἠνέχθη = was brought (to bear/lead) ⟶ ZH: 拿来 | EN: was brought
+3 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+4 κεφαλὴ = head ⟶ ZH: 头 | EN: head
+5 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+6 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+7 πίνακι = a platter (platter) ⟶ ZH: 盘子 | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἐδόθη = was given (to give) ⟶ ZH: 给了 | EN: was given
+10 τῷ = to the (the/this/who) ⟶ ZH: 那 | EN: —
+11 κορασίῳ = girl, (girl) ⟶ ZH: 女孩 | EN: girl
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἤνεγκεν = she brought [it] (to bear/lead) ⟶ ZH: 拿去 | EN: it
+14 τῇ = to the (the/this/who) ⟶ ZH: 给 | EN: —
+15 μητρὶ = mother ⟶ ZH: 母亲 | EN: mother
+16 αὐτῆς = of her. (he/she/it/self) ⟶ ZH: 她 | EN: —
+
+## 40:14:12
+JA: そして彼の弟子たちが来て、遺体を引き取って葬り、行ってイエスに告げた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 προσελθόντες = having come (to come near/agree) ⟶ ZH: 来 | EN: having come
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+5 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 约翰的 | EN: —
+6 ἦραν = took (to take up) ⟶ ZH: 领去 | EN: took
+7 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+8 πτῶμα = body (corpse) ⟶ ZH: 尸体 | EN: body
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἔθαψαν = buried (to bury) ⟶ ZH: 埋葬了 | EN: buried
+11 αὐτόν = it, (he/she/it/self) ⟶ ZH: 他 | EN: it
+12 καὶ = and ⟶ ZH: 就 | EN: and
+13 ἐλθόντες = having come (to come/go) ⟶ ZH: 去 | EN: having come
+14 ἀπήγγειλαν = they told (to announce) ⟶ ZH: 告诉 | EN: they told
+15 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 Ἰησοῦ = Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus

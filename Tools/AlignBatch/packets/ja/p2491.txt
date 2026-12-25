@@ -1,0 +1,184 @@
+## 42:1:7
+JA: しかしエリサベツは不妊であったので、彼らには子がなく、二人ともすでに年老いていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 οὐκ = no ⟶ ZH: 没 | EN: no
+3 ἦν = there was (to be) ⟶ ZH: 有 | EN: —
+4 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+5 τέκνον = child, (child) ⟶ ZH: 孩子 | EN: child
+6 καθότι = inasmuch as (as/just as) ⟶ ZH: 因为 | EN: —
+7 ἦν = was (to be) ⟶ ZH: — | EN: was
+8 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Ἐλισάβετ = Elizabeth ⟶ ZH: 以利沙伯 | EN: Elizabeth
+10 στεῖρα = barren (infertility) ⟶ ZH: 不生育 | EN: barren
+11 καὶ = and ⟶ ZH: 又 | EN: and
+12 ἀμφότεροι = both ⟶ ZH: 两个人 | EN: both
+13 προβεβηκότες = having advanced (to advance) ⟶ ZH: 老迈了 | EN: advanced
+14 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+15 ταῖς = the (the/this/who) ⟶ ZH: — | EN: —
+16 ἡμέραις = years (day) ⟶ ZH: 年纪 | EN: —
+17 αὐτῶν = of them (he/she/it/self) ⟶ ZH: — | EN: —
+18 ἦσαν = were. (to be) ⟶ ZH: — | EN: were
+
+## 42:1:8
+JA: さて彼がその組の順番に当たって、神の前で祭司の務めを行っていたとき、
+1 Ἐγένετο = It came to pass (to be) ⟶ ZH: — | EN: it came to pass
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐν = in (in/on/among) ⟶ ZH: 时候 | EN: in
+4 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἱερατεύειν = priestly serving (to serve as priest) ⟶ ZH: 供祭司职分 | EN: —
+6 αὐτὸν = of him (he/she/it/self) ⟶ ZH: — | EN: —
+7 ἐν = in (in/on/among) ⟶ ZH: 按 | EN: in
+8 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+9 τάξει = order ⟶ ZH: 班次 | EN: order
+10 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+11 ἐφημερίας = division ⟶ ZH: 班次 | EN: division
+12 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+13 ἔναντι = before ⟶ ZH: 面前 | EN: before
+14 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 θεοῦ = God, (God) ⟶ ZH: 上帝 | EN: God
+
+## 42:1:9
+JA: 祭司職の慣例に従って、主の聖所に入って香をたく者としてくじに当たった。
+1 κατὰ = according to ⟶ ZH: 照 | EN: according to
+2 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+3 ἔθος = custom ⟶ ZH: 规矩 | EN: custom
+4 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+5 ἱερατείας = priesthood ⟶ ZH: 祭司职分的 | EN: priesthood
+6 ἔλαχεν = the lot picked [him as] (to choose by lot) ⟶ ZH: 抽签抽到 | EN: lot
+7 τοῦ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+8 θυμιᾶσαι = to burn incense ⟶ ZH: 烧香 | EN: incense
+9 εἰσελθὼν = entering (to enter) ⟶ ZH: 进 | EN: —
+10 εἰς = into (toward) ⟶ ZH: 进 | EN: into
+11 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+12 ναὸν = temple ⟶ ZH: 殿 | EN: temple
+13 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+14 κυρίου· = Lord; (lord) ⟶ ZH: 主的 | EN: LORD
+
+## 42:1:10
+JA: そして民の群衆はみな、香をたく時刻に外で祈っていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 πᾶν = all ⟶ ZH: 全体 | EN: all
+3 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+4 πλῆθος = multitude ⟶ ZH: 全体 | EN: multitude
+5 ἦν = were (to be) ⟶ ZH: — | EN: were
+6 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+7 λαοῦ = people (a people) ⟶ ZH: 百姓 | EN: people
+8 προσευχόμενον = praying (to pray) ⟶ ZH: 祷告 | EN: praying
+9 ἔξω = outside (out/outside(r)) ⟶ ZH: 外面 | EN: outside
+10 τῇ = at the (the/this/who) ⟶ ZH: — | EN: at the
+11 ὥρᾳ = hour ⟶ ZH: 时候 | EN: hour
+12 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+13 θυμιάματος = incense. (incense) ⟶ ZH: 烧香的 | EN: incense
+
+## 42:1:11
+JA: すると主の使いが彼に現れ、香壇の右に立った。
+1 Ὤφθη = Appeared (to see) ⟶ ZH: 显现 | EN: appeared
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+4 ἄγγελος = an angel (angel) ⟶ ZH: 使者 | EN: —
+5 κυρίου = of [the] Lord (lord) ⟶ ZH: 主的 | EN: of the LORD
+6 ἑστὼς = already standing (to stand) ⟶ ZH: 站 | EN: standing
+7 ἐκ = at (out from) ⟶ ZH: 在 | EN: —
+8 δεξιῶν = [the] right (right) ⟶ ZH: 右边 | EN: the right
+9 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+10 θυσιαστηρίου = altar ⟶ ZH: 坛的 | EN: altar
+11 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 θυμιάματος· = incense; (incense) ⟶ ZH: 香 | EN: incense
+
+## 42:1:12
+JA: ザカリヤはそれを見て心騒ぎ、恐れが彼を襲った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐταράχθη = was troubled (to trouble) ⟶ ZH: 惊慌 | EN: was troubled
+3 Ζαχαρίας = Zechariah ⟶ ZH: 撒迦利亚 | EN: —
+4 ἰδών = having seen [him], (to perceive) ⟶ ZH: 看见了 | EN: having
+5 καὶ = and ⟶ ZH: — | EN: and
+6 φόβος = fear ⟶ ZH: 惧怕 | EN: fear
+7 ἐπέπεσεν = fell (to fall/press upon) ⟶ ZH: 临 | EN: fell
+8 ἐπ᾽ = upon (upon/to/against) ⟶ ZH: 到 | EN: —
+9 αὐτόν = him. (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 42:1:13
+JA: しかし御使いは彼に言った。「ザカリヤよ、恐れるな。あなたの願いは聞かれた。あなたの妻エリサベツはあなたに男の子を産む。その名をヨハネと名づけよ。
+1 Εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+4 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+5 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἄγγελος· = angel; (angel) ⟶ ZH: 天使 | EN: —
+7 μὴ = Not ⟶ ZH: 不要 | EN: not
+8 φοβοῦ = do fear (to fear) ⟶ ZH: 害怕 | EN: fear
+9 Ζαχαρία· = Zechariah; (Zechariah) ⟶ ZH: 撒迦利亚 | EN: —
+10 διότι = because ⟶ ZH: 因为 | EN: —
+11 εἰσηκούσθη = has been heard (to listen to) ⟶ ZH: 被听见了 | EN: heard
+12 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+13 δέησίς = prayer (petition) ⟶ ZH: 祈祷 | EN: —
+14 σου = of you, (you) ⟶ ZH: 你的 | EN: —
+15 καὶ = and ⟶ ZH: — | EN: and
+16 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+17 γυνή = wife (woman) ⟶ ZH: 妻子 | EN: wife
+18 σου = of You (you) ⟶ ZH: 你的 | EN: —
+19 Ἐλισάβετ = Elizabeth ⟶ ZH: 以利沙伯 | EN: Elizabeth
+20 γεννήσει = will bear (to beget) ⟶ ZH: 生 | EN: will bear
+21 υἱόν = a son (son) ⟶ ZH: 儿子 | EN: a son
+22 σοι = to you, (you) ⟶ ZH: 给你 | EN: to you
+23 καὶ = and ⟶ ZH: — | EN: and
+24 καλέσεις = you will call (to call) ⟶ ZH: 叫 | EN: you will call
+25 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+26 ὄνομα = name ⟶ ZH: 名 | EN: name
+27 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 给他 | EN: —
+28 Ἰωάννην = John. (John) ⟶ ZH: 约翰 | EN: John
+
+## 42:1:14
+JA: 彼はあなたにとって喜びとなり楽しみとなる。また多くの人々も彼の誕生を喜ぶであろう。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἔσται = he will be (to be) ⟶ ZH: 有 | EN: —
+3 χαρά = joy ⟶ ZH: 喜乐 | EN: joy
+4 σοι = to you (you) ⟶ ZH: 你 | EN: to you
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 ἀγαλλίασις = gladness, (joy) ⟶ ZH: 欢欣 | EN: gladness
+7 καὶ = and ⟶ ZH: 也 | EN: and
+8 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+9 ἐπὶ = at (upon/to/against) ⟶ ZH: 因 | EN: at
+10 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+11 γενέσει = birth (origin) ⟶ ZH: 出生 | EN: birth
+12 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+13 χαρήσονται = will rejoice. (to rejoice) ⟶ ZH: 喜乐 | EN: will rejoice
+
+## 42:1:15
+JA: 彼は主の前に大いなる者となり、ぶどう酒も強い酒も決して飲まず、母の胎にいるときから聖霊に満たされる。
+1 ἔσται = He will be (to be) ⟶ ZH: 将要为 | EN: he will be
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 μέγας = great ⟶ ZH: 大 | EN: great
+4 ἐνώπιον = before ⟶ ZH: 面前 | EN: before
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 κυρίου = Lord, (lord) ⟶ ZH: 主 | EN: LORD
+7 καὶ = and ⟶ ZH: — | EN: and
+8 οἶνον = wine ⟶ ZH: 淡酒 | EN: wine
+9 καὶ = and ⟶ ZH: — | EN: and
+10 σίκερα = strong drink (alcoholic drink) ⟶ ZH: 浓酒 | EN: strong drink
+11 οὐ = certainly (no) ⟶ ZH: 不 | EN: —
+12 μὴ = not ⟶ ZH: 不 | EN: not
+13 πίῃ = shall he drink, (to drink) ⟶ ZH: 喝 | EN: drink
+14 καὶ = and ⟶ ZH: — | EN: and
+15 πνεύματος = [of the] Spirit (spirit/breath) ⟶ ZH: 灵 | EN: Spirit
+16 ἁγίου = Holy ⟶ ZH: 圣 | EN: Holy
+17 πλησθήσεται = he will be filled (to fill) ⟶ ZH: 充满了 | EN: —
+18 ἔτι = even (still) ⟶ ZH: 就 | EN: even
+19 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+20 κοιλίας = [the] womb (belly/womb/stomach) ⟶ ZH: 腹 | EN: womb
+21 μητρὸς = of [the] mother (mother) ⟶ ZH: 母 | EN: —
+22 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: — | EN: —
+
+## 42:1:16
+JA: そしてイスラエルの子らの多くを、彼らの神である主に立ち帰らせる。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 πολλοὺς = many (much) ⟶ ZH: 许多 | EN: many
+3 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+4 υἱῶν = sons (son) ⟶ ZH: 人 | EN: sons
+5 Ἰσραὴλ = of Israel (Israel) ⟶ ZH: 以色列 | EN: of Israel
+6 ἐπιστρέψει = he will turn (to turn) ⟶ ZH: 回转 | EN: he will turn
+7 ἐπὶ = to (upon/to/against) ⟶ ZH: 归于 | EN: to
+8 κύριον = [the] Lord (lord) ⟶ ZH: 主 | EN: the LORD
+9 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+10 θεὸν = God ⟶ ZH: 上帝 | EN: God
+11 αὐτῶν = of them, (he/she/it/self) ⟶ ZH: 他们的 | EN: —

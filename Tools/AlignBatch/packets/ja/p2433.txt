@@ -1,0 +1,208 @@
+## 41:3:32
+JA: そして群衆が彼の周りに座っていた。そして彼らは彼に言う。「見よ、あなたの母と兄弟たちと姉妹たちが外であなたを捜しています。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐκάθητο = was sitting (to sit) ⟶ ZH: 坐着 | EN: was sitting
+3 περὶ = around (about) ⟶ ZH: 周围 | EN: around
+4 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 ὄχλος = a crowd (crowd) ⟶ ZH: 一群人 | EN: —
+6 καὶ = And ⟶ ZH: — | EN: and
+7 λέγουσιν = they speak (to speak) ⟶ ZH: 说 | EN: —
+8 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+10 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: Behold
+11 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+12 μήτηρ = mother ⟶ ZH: 母亲 | EN: mother
+13 σου = of You (you) ⟶ ZH: 你 | EN: —
+14 καὶ = and ⟶ ZH: — | EN: and
+15 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+16 ἀδελφοί = brothers (brother) ⟶ ZH: 弟兄 | EN: brothers
+17 σου = of You (you) ⟶ ZH: 你 | EN: —
+18 καὶ = and ⟶ ZH: 和 | EN: —
+19 αἱ = the (the/this/who) ⟶ ZH: — | EN: —
+20 ἀδελφαί = sisters (sister) ⟶ ZH: 姊妹 | EN: —
+21 σου = of you (you) ⟶ ZH: 你 | EN: —
+22 ἔξω = outside (out/outside(r)) ⟶ ZH: 外边 | EN: outside
+23 ζητοῦσίν = are seeking (to seek) ⟶ ZH: 找 | EN: seek
+24 σε = You. (you) ⟶ ZH: 你 | EN: You
+
+## 41:3:33
+JA: そして彼は彼らに答えて言う。「私の母と兄弟たちとはだれか。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answered
+3 αὐτοῖς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+4 λέγει· = He says; (to speak) ⟶ ZH: 说 | EN: saying
+5 τίς = Who (which?) ⟶ ZH: 谁 | EN: Who
+6 ἐστιν = are (to be) ⟶ ZH: 是 | EN: is
+7 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+8 μήτηρ = mother ⟶ ZH: 母亲 | EN: mother
+9 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+10 καὶ = and ⟶ ZH: 和 | EN: —
+11 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+12 ἀδελφοί = brothers (brother) ⟶ ZH: 弟兄 | EN: brothers
+13 μου; = of Mine? (I/we) ⟶ ZH: 我的 | EN: —
+
+## 41:3:34
+JA: そして彼の周りに輪になって座っている者たちを見回して言う。「見よ、私の母、私の兄弟たちである。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 περιβλεψάμενος = having looked around on (to look around) ⟶ ZH: 四面看 | EN: around
+3 τοὺς = those who (the/this/who) ⟶ ZH: 那些 | EN: those
+4 περὶ = around (about) ⟶ ZH: 周围 | EN: around
+5 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+6 κύκλῳ = surrounding ⟶ ZH: 周围 | EN: —
+7 καθημένους = were sitting (to sit) ⟶ ZH: 坐着 | EN: sitting
+8 λέγει· = He says; (to speak) ⟶ ZH: 说 | EN: He says
+9 ἴδε = Behold (look!) ⟶ ZH: 看哪 | EN: Behold
+10 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+11 μήτηρ = mother ⟶ ZH: 母亲 | EN: mother
+12 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+13 καὶ = and ⟶ ZH: — | EN: and
+14 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+15 ἀδελφοί = brothers (brother) ⟶ ZH: 弟兄 | EN: brothers
+16 μου = of Mine! (I/we) ⟶ ZH: 我的 | EN: —
+
+## 41:3:35
+JA: なぜなら、神の意志を行う者はだれでも、その者が私の兄弟、姉妹、母だからである。」
+1 ὃς = Who[ever] (which) ⟶ ZH: 凡 | EN: whoever
+2 γὰρ = for ⟶ ZH: 因为 | EN: For
+3 ἂν = maybe (if) ⟶ ZH: — | EN: —
+4 ποιήσῃ = may do (to do/make) ⟶ ZH: 遵行 | EN: may do
+5 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+6 θέλημα = will (will/desire) ⟶ ZH: 旨意 | EN: will
+7 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 θεοῦ = of God, (God) ⟶ ZH: 上帝 | EN: of God
+9 οὗτος = he (this/he/she/it) ⟶ ZH: 就是 | EN: he
+10 ἀδελφός = brother ⟶ ZH: 弟兄 | EN: brother
+11 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἀδελφὴ = sister ⟶ ZH: 姊妹 | EN: sister
+14 μου = of Mine (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 καὶ = and ⟶ ZH: 和 | EN: and
+16 μήτηρ = mother ⟶ ZH: 母亲 | EN: mother
+17 ἐστίν = is. (to be) ⟶ ZH: 就是 | EN: is
+
+## 41:4:1
+JA: そして彼は再び湖のほとりで教え始めた。すると非常に大勢の群衆が彼のもとに集まって来たので、彼は舟に乗り込んで湖の上に座った。そして群衆はみな湖に沿って陸地にいた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 πάλιν = again ⟶ ZH: 又 | EN: again
+3 ἤρξατο = He began (be first) ⟶ ZH: 开始 | EN: He began
+4 διδάσκειν = to teach ⟶ ZH: 教导 | EN: to teach
+5 παρὰ = beside (from with) ⟶ ZH: 边 | EN: —
+6 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+7 θάλασσαν = sea. (sea) ⟶ ZH: 海 | EN: sea
+8 καὶ = And ⟶ ZH: — | EN: and
+9 συνάγεται = are gathered together (to assemble) ⟶ ZH: 聚集 | EN: gathered
+10 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+11 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+12 ὄχλος = a crowd (crowd) ⟶ ZH: 群众 | EN: —
+13 πλεῖστος = greatest (most) ⟶ ZH: 极多 | EN: —
+14 ὥστε = so that (so) ⟶ ZH: 以致 | EN: so that
+15 αὐτὸν = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+16 εἰς = into (toward) ⟶ ZH: — | EN: into
+17 πλοῖον = a boat (boat) ⟶ ZH: 船 | EN: boat
+18 ἐμβάντα = having climbed (to get into) ⟶ ZH: 上 | EN: having
+19 τὸ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 καθῆσθαι = sitting (to sit) ⟶ ZH: 坐 | EN: —
+21 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+22 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+23 θαλάσσῃ = sea, (sea) ⟶ ZH: 海 | EN: sea
+24 καὶ = and ⟶ ZH: — | EN: and
+25 πᾶς = all ⟶ ZH: 全 | EN: all
+26 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+27 ὄχλος = crowd ⟶ ZH: 群众 | EN: —
+28 πρὸς = close to (to/with) ⟶ ZH: 边 | EN: —
+29 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+30 θάλασσαν = sea ⟶ ZH: 海 | EN: sea
+31 ἐπὶ = on (upon/to/against) ⟶ ZH: 上 | EN: on
+32 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+33 γῆς = land (earth) ⟶ ZH: 岸 | EN: land
+34 ἦσαν = was. (to be) ⟶ ZH: 在 | EN: was
+
+## 41:4:2
+JA: そして彼は譬えで多くのことを彼らに教え、その教えの中で彼らに言っていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐδίδασκεν = He was teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+3 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+4 ἐν = in (in/on/among) ⟶ ZH: 用 | EN: in
+5 παραβολαῖς = parables (parable) ⟶ ZH: 比喻 | EN: —
+6 πολλὰ = many things (much) ⟶ ZH: 许多 | EN: many things
+7 καὶ = and ⟶ ZH: — | EN: and
+8 ἔλεγεν = He was saying (to speak) ⟶ ZH: 说 | EN: said
+9 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+10 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+11 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+12 διδαχῇ = teaching ⟶ ZH: 教导 | EN: —
+13 αὐτοῦ· = of Him; (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 41:4:3
+JA: 「聞け。見よ、種をまく者がまくために出て行った。
+1 Ἀκούετε = do listen! (to hear) ⟶ ZH: 听 | EN: Listen
+2 Ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: behold
+3 ἐξῆλθεν = went out (to go out) ⟶ ZH: 出去 | EN: went
+4 ὁ = the [one] (the/this/who) ⟶ ZH: 撒种的 | EN: —
+5 σπείρων = sowing (to sow) ⟶ ZH: 撒种的 | EN: sow
+6 τοῦ = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 σπεῖραι· = to sow; (to sow) ⟶ ZH: 撒种 | EN: —
+
+## 41:4:4
+JA: そしてまいているうちに、あるものは道ばたに落ちた。すると鳥が来て、それを食べてしまった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐγένετο = it came to pass (to be) ⟶ ZH: — | EN: it came to pass
+3 ἐν = while (in/on/among) ⟶ ZH: 时候 | EN: —
+4 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 σπείρειν = sowing, (to sow) ⟶ ZH: 撒 | EN: sowing
+6 ὃ = <the> (which) ⟶ ZH: — | EN: —
+7 μὲν = some (on one hand) ⟶ ZH: 有些 | EN: some
+8 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+9 παρὰ = along (from with) ⟶ ZH: 旁 | EN: —
+10 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+11 ὁδόν = road, (road) ⟶ ZH: 路 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἦλθεν = came (to come/go) ⟶ ZH: 来 | EN: came
+14 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+15 πετεινὰ = birds (bird) ⟶ ZH: 飞鸟 | EN: birds
+16 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+17 οὐρανοῦ = heaven ⟶ (직역에 없음: 짝 짓지 말 것)
+18 καὶ = and ⟶ ZH: — | EN: and
+19 κατέφαγεν = devoured (to devour) ⟶ ZH: 吃尽了 | EN: devoured
+20 αὐτό = it. (he/she/it/self) ⟶ ZH: — | EN: it
+
+## 41:4:5
+JA: またほかのものは土の多くない岩地に落ちた。そして土が深くないので、すぐに芽を出した。
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 ἄλλο = other (another) ⟶ ZH: 有些 | EN: other
+3 δὲ = however (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+5 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+7 πετρῶδες = rocky place (rocky) ⟶ ZH: 石头地 | EN: rocky
+8 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+9 ὅπου = where (where(-ever)) ⟶ ZH: 那里 | EN: where
+10 οὐκ = not (no) ⟶ ZH: 没有 | EN: not
+11 εἶχεν = it had (to have/be) ⟶ ZH: 没有 | EN: —
+12 γῆν = soil (earth) ⟶ ZH: 土 | EN: —
+13 πολλήν = much, (much) ⟶ ZH: 许多 | EN: much
+14 καὶ = and ⟶ ZH: — | EN: —
+15 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+16 ἐξανέτειλεν = it sprang up (to sprout up) ⟶ ZH: 发苗 | EN: sprang
+17 διὰ = because of (through/because of) ⟶ ZH: 因为 | EN: because of
+18 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+19 μὴ = not ⟶ ZH: 不 | EN: —
+20 ἔχειν = having (to have/be) ⟶ ZH: — | EN: having
+21 βάθος = depth ⟶ ZH: 深 | EN: depth
+22 γῆς = of soil. (earth) ⟶ ZH: 土 | EN: —
+
+## 41:4:6
+JA: そして日が昇ると焼けて、根がないので枯れてしまった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ὅτε = after (when) ⟶ ZH: — | EN: —
+3 ἀνέτειλεν = rose (to rise) ⟶ ZH: 出来 | EN: —
+4 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἥλιος = sun ⟶ ZH: 太阳 | EN: sun
+6 ἐκαυματίσθη = it was scorched (to scorch) ⟶ ZH: 晒焦了 | EN: it was scorched
+7 καὶ = and ⟶ ZH: — | EN: and
+8 διὰ = because of (through/because of) ⟶ ZH: 因为 | EN: because of
+9 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 μὴ = not ⟶ ZH: 没有 | EN: —
+11 ἔχειν = having (to have/be) ⟶ ZH: 没有 | EN: having
+12 ῥίζαν = root ⟶ ZH: 根 | EN: root
+13 ἐξηράνθη = it withered away. (to dry) ⟶ ZH: 枯干了 | EN: withered

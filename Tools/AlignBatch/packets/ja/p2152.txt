@@ -1,0 +1,165 @@
+## 26:40:33
+JA: その控え室、柱、玄関はこれらの寸法と同じで、それとその玄関には周りに窓があった。長さは五十キュビト、幅は二十五キュビトであった。
+1 וְתָאָיו = and chambers its (chamber) ⟶ ZH: 卫房 | EN: chambers
+2 וְאֵלָיו = and pillars its (pillar) ⟶ ZH: 柱子 | EN: its
+3 וְאֵלַמָּיו = and porches its ⟶ ZH: 廊子 | EN: its
+4 כַּמִּדּוֹת = [were] according to the measurements (measure) ⟶ ZH: 尺寸 | EN: measurements
+5 הָאֵלֶּה = <the> these (these) ⟶ ZH: 这些 | EN: these
+6 וְחַלּוֹנוֹת = and windows (window) ⟶ ZH: 窗 | EN: and windows
+7 לוֹ = [belonged] to it (him) ⟶ ZH: 门 | EN: —
+8 וּלְאֵלַמָּיו = and to porches its ⟶ ZH: 廊子 | EN: its
+9 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+10 סָבִיב = all around ⟶ ZH: — | EN: —
+11 אֹרֶךְ = [the] length (length) ⟶ ZH: 长 | EN: —
+12 חֲמִשִּׁים = [was] fifty (fifty) ⟶ ZH: 五十 | EN: —
+13 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+14 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: —
+15 חָמֵשׁ = [was] five (five) ⟶ ZH: 二十五 | EN: —
+16 וְעֶשְׂרִים = and twenty (twenty) ⟶ ZH: 二十五 | EN: —
+17 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:34
+JA: その玄関は外庭に面し、その柱にはこちら側とあちら側になつめやしの模様があり、その階段は八段であった。
+1 וְאֵלַמָּיו = and porches its (arches) ⟶ ZH: 廊子 | EN: its
+2 לֶחָצֵר = [were] to the courtyard (court) ⟶ ZH: 院 | EN: —
+3 הַחִיצוֹנָה = <the> outer (outer) ⟶ ZH: 外 | EN: outer
+4 וְתִמֹרִים = and palm trees (palm) ⟶ ZH: 棕树 | EN: —
+5 אֶל־ = [were] to ⟶ ZH: 上 | EN: —
+6 אֵלָיו = pillars its (pillar) ⟶ ZH: 柱 | EN: its
+7 מִפּוֹ = from here ⟶ ZH: 两边 | EN: —
+8 וּמִפּוֹ = and from here ⟶ ZH: 两边 | EN: —
+9 וּשְׁמֹנֶה = and [was] eight (eight) ⟶ ZH: 八 | EN: eight
+10 מַעֲלוֹת = steps (step) ⟶ ZH: 台阶 | EN: steps
+11 מַעֲלָיו = ascents its (ascent) ⟶ ZH: 上去 | EN: ascent
+
+## 26:40:35
+JA: 彼はわたしを北の門に連れて行き、測ると、これらの寸法と同じであった。
+1 וַיְבִיאֵנִי = and he brought me (to come (in)) ⟶ ZH: 带 | EN: And he brings me
+2 אֶל־ = into (to(wards)) ⟶ ZH: 到 | EN: into
+3 שַׁעַר = [the] gate of (gate) ⟶ ZH: 门 | EN: gate
+4 הַצָּפוֹן = the north (north) ⟶ ZH: 北 | EN: the north
+5 וּמָדַד = and he measured (to measure) ⟶ ZH: 量 | EN: measured
+6 כַּמִּדּוֹת = according to the measurements (measure) ⟶ ZH: 尺寸 | EN: measurements
+7 הָאֵלֶּה = <the> these (these) ⟶ ZH: 这些 | EN: these
+
+## 26:40:36
+JA: その控え室、柱、玄関があり、それには周りに窓があった。長さは五十キュビト、幅は二十五キュビトであった。
+1 תָּאָיו = chambers its (chamber) ⟶ ZH: 卫房 | EN: chambers, its
+2 אֵלָיו = pillars its (pillar) ⟶ ZH: 柱子 | EN: its
+3 וְאֵלַמָּיו = and porches its (arches) ⟶ ZH: 廊子 | EN: its
+4 וְחַלּוֹנוֹת = and windows (window) ⟶ ZH: 窗 | EN: and windows
+5 לוֹ = [belonged] to it (him) ⟶ ZH: — | EN: —
+6 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+7 סָבִיב = all around ⟶ ZH: — | EN: —
+8 אֹרֶךְ = [the] length (length) ⟶ ZH: 长 | EN: —
+9 חֲמִשִּׁים = [was] fifty (fifty) ⟶ ZH: 五十 | EN: —
+10 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+11 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: —
+12 חָמֵשׁ = [was] five (five) ⟶ ZH: 二十五 | EN: —
+13 וְעֶשְׂרִים = and twenty (twenty) ⟶ ZH: 二十五 | EN: —
+14 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:37
+JA: その柱は外庭に面し、その柱にはこちら側とあちら側になつめやしの模様があり、その階段は八段であった。
+1 וְאֵילָיו = and pillars its ⟶ ZH: 柱子 | EN: its
+2 לֶחָצֵר = [were] to the courtyard (court) ⟶ ZH: 院 | EN: —
+3 הַחִיצוֹנָה = <the> outer (outer) ⟶ ZH: 外 | EN: outer
+4 וְתִמֹרִים = and palm trees (palm) ⟶ ZH: 棕树 | EN: —
+5 אֶל־ = [were] to (to(wards)) ⟶ ZH: 上 | EN: —
+6 אֵילָיו = pillars its ⟶ ZH: 柱 | EN: its
+7 מִפּוֹ = from here ⟶ ZH: 两边 | EN: —
+8 וּמִפּוֹ = and from here ⟶ ZH: 两边 | EN: —
+9 וּשְׁמֹנֶה = and [was] eight (eight) ⟶ ZH: 八 | EN: eight
+10 מַעֲלוֹת = steps (step) ⟶ ZH: 台阶 | EN: steps
+11 מַעֲלָיו = ascents its (ascent) ⟶ ZH: 上去 | EN: ascent
+
+## 26:40:38
+JA: 門の柱のところに入口のある部屋があり、そこで人々は燔祭を洗った。
+1 וְלִשְׁכָּה = and a room (chamber) ⟶ ZH: 屋子 | EN: chamber
+2 וּפִתְחָהּ = and entrance its (entrance) ⟶ ZH: 和门口 | EN: its opening
+3 בְּאֵילִים = [was] at pillars (pillar) ⟶ ZH: 柱子 | EN: by the posts
+4 הַשְּׁעָרִים = the gates (gate) ⟶ ZH: 门 | EN: the gates
+5 שָׁם = there ⟶ ZH: 那里 | EN: there
+6 יָדִיחוּ = people rinse (to wash) ⟶ ZH: 冲洗 | EN: they purge
+7 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+8 הָעֹלָה = the burnt offering (burnt offering) ⟶ ZH: 燔祭牲 | EN: the burnt-offering
+
+## 26:40:39
+JA: 門の玄関には、こちら側に二つ、あちら側に二つの台があり、その上で燔祭と罪祭と愆祭をほふった。
+1 וּבְאֻלָם = and [were] in [the] porch of (porch) ⟶ ZH: 门廊 | EN: porch
+2 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门廊 | EN: the gate
+3 שְׁנַיִם = two ⟶ ZH: 两 | EN: two
+4 שֻׁלְחָנוֹת = tables ⟶ ZH: 桌子 | EN: tables
+5 מִפּוֹ = from here ⟶ ZH: 这边 | EN: —
+6 וּשְׁנַיִם = and two ⟶ ZH: 两 | EN: and two
+7 שֻׁלְחָנוֹת = tables ⟶ ZH: 桌子 | EN: tables
+8 מִפֹּה = from here ⟶ ZH: 那边 | EN: —
+9 לִשְׁחוֹט = to slaughter ⟶ ZH: 宰杀 | EN: to slaughter
+10 אֲלֵיהֶם = to them (to(wards)) ⟶ ZH: 其上 | EN: —
+11 הָעוֹלָה = the burnt offering (burnt offering) ⟶ ZH: 燔祭牲 | EN: —
+12 וְהַחַטָּאת = and the sin offering (sin) ⟶ ZH: 赎罪祭牲 | EN: —
+13 וְהָאָשָׁם = and the guilt offering (guilt (offering)) ⟶ ZH: 赎愆祭牲 | EN: —
+
+## 26:40:40
+JA: 北の門の入口に上る者の外側の脇に二つの台があり、門の玄関のもう一方の脇にも二つの台があった。
+1 וְאֶל־ = and [were] to ⟶ ZH: 在 | EN: —
+2 הַכָּתֵף = the side ⟶ ZH: 旁边 | EN: the side
+3 מִחוּצָה = from outside <towards> (outside) ⟶ ZH: 外面 | EN: —
+4 לָעוֹלֶה = for <the> [one who] goes up (to ascend) ⟶ ZH: 上到 | EN: up
+5 לְפֶתַח = to [the] entrance of (entrance) ⟶ ZH: 门口 | EN: —
+6 הַשַּׁעַר = the gate ⟶ ZH: 门口 | EN: the gate
+7 הַצָּפוֹנָה = <the> north -ward (north) ⟶ ZH: 北 | EN: north
+8 שְׁנַיִם = two ⟶ ZH: 两张 | EN: two
+9 שֻׁלְחָנוֹת = tables ⟶ ZH: 桌子 | EN: tables
+10 וְאֶל־ = and [were] to ⟶ ZH: — | EN: —
+11 הַכָּתֵף = the side ⟶ ZH: 另一边 | EN: side
+12 הָאַחֶרֶת = <the> other (another) ⟶ ZH: 另一边 | EN: other
+13 אֲשֶׁר = which ⟶ ZH: — | EN: —
+14 לְאֻלָם = [was] to [the] porch of (porch) ⟶ ZH: 门廊 | EN: porch
+15 הַשַּׁעַר = the gate ⟶ ZH: — | EN: gate
+16 שְׁנַיִם = two ⟶ ZH: 两张 | EN: two
+17 שֻׁלְחָנוֹת = tables ⟶ ZH: 桌子 | EN: tables
+
+## 26:40:41
+JA: 門の脇には、こちら側に四つ、あちら側に四つ、合わせて八つの台があり、その上で人々はほふった。
+1 אַרְבָּעָה = four ⟶ ZH: 四张 | EN: four
+2 שֻׁלְחָנוֹת = tables ⟶ ZH: 桌子 | EN: tables
+3 מִפֹּה = from here ⟶ ZH: 这边 | EN: —
+4 וְאַרְבָּעָה = and four ⟶ ZH: 四张 | EN: and four
+5 שֻׁלְחָנוֹת = tables ⟶ ZH: 桌子 | EN: tables
+6 מִפֹּה = from here ⟶ ZH: 那边 | EN: —
+7 לְכֶתֶף = [were] to [the] side of (shoulder) ⟶ ZH: 旁 | EN: side
+8 הַשָּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: the gate
+9 שְׁמוֹנָה = eight ⟶ ZH: 八张 | EN: eight
+10 שֻׁלְחָנוֹת = tables ⟶ ZH: 桌子 | EN: tables
+11 אֲלֵיהֶם = [which] to them (to(wards)) ⟶ ZH: 其上 | EN: —
+12 יִשְׁחָטוּ = people slaughter (to slaughter) ⟶ ZH: 宰杀 | EN: slaughter
+
+## 26:40:42
+JA: 燔祭のための四つの台は切り石で、長さ一キュビト半、幅一キュビト半、高さ一キュビトであった。その上に、燔祭といけにえをほふるのに用いる器具を置いた。
+1 וְאַרְבָּעָה = and four (four) ⟶ ZH: 四张 | EN: four
+2 שֻׁלְחָנוֹת = tables (table) ⟶ ZH: 桌子 | EN: tables
+3 לָעוֹלָה = for the burnt offering ⟶ ZH: 燔祭 | EN: for burnt-offering
+4 אַבְנֵי = [were] stones of (stone) ⟶ ZH: 石头 | EN: hewn stone
+5 גָזִית = hewn [stone] (cutting) ⟶ ZH: 凿过 | EN: hewn stone
+6 אֹרֶךְ = [the] length (length) ⟶ ZH: 长 | EN: length
+7 אַמָּה = [was] a cubit ⟶ ZH: 一肘 | EN: one cubit
+8 אַחַת = one ⟶ ZH: 一肘 | EN: one cubit
+9 וָחֵצִי = and a half ⟶ ZH: 半 | EN: and a half
+10 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: breadth
+11 אַמָּה = [was] a cubit ⟶ ZH: 一肘 | EN: one cubit
+12 אַחַת = one ⟶ ZH: 一肘 | EN: one cubit
+13 וָחֵצִי = and a half ⟶ ZH: 半 | EN: and a half
+14 וְגֹבַהּ = and [the] height (height) ⟶ ZH: 高 | EN: height
+15 אַמָּה = [was] a cubit ⟶ ZH: 一肘 | EN: one cubit
+16 אֶחָת = one ⟶ ZH: 一肘 | EN: one cubit
+17 אֲלֵיהֶם = to them (to(wards)) ⟶ ZH: 其上 | EN: on them
+18 וְיַנִּיחוּ = so people may set down (to rest) ⟶ ZH: 放 | EN: they place
+19 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+20 הַכֵּלִים = the equipment<s> (article|utensil) ⟶ ZH: 器具 | EN: instruments
+21 אֲשֶׁר = which ⟶ ZH: — | EN: which
+22 יִשְׁחֲטוּ = people slaughtered (to slaughter) ⟶ ZH: 宰杀 | EN: they slaughter
+23 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+24 הָעוֹלָה = the burnt offering ⟶ ZH: 燔祭 | EN: the burnt-offering
+25 בָּם = by them (them) ⟶ ZH: — | EN: —
+26 וְהַזָּבַח = and the sacrifice (sacrifice) ⟶ ZH: 祭物 | EN: the sacrifice

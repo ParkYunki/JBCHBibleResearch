@@ -1,0 +1,214 @@
+## 41:10:52
+JA: そしてイエスは彼に言った。「行け。あなたの信仰があなたを救った。」するとすぐに見えるようになり、道を進む彼に従って行った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 对他 | EN: to him
+7 ὕπαγε = do go, (to go) ⟶ ZH: 去 | EN: Go
+8 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+9 πίστις = faith ⟶ ZH: 信 | EN: faith
+10 σου = of you (you) ⟶ ZH: 你的 | EN: —
+11 σέσωκέν = has healed (to save) ⟶ ZH: 救了 | EN: —
+12 σε = you. (you) ⟶ ZH: 你 | EN: you
+13 καὶ = And ⟶ ZH: — | EN: and
+14 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+15 ἀνέβλεψεν = he received sight (to look up/see again) ⟶ ZH: 看见了 | EN: —
+16 καὶ = and ⟶ ZH: — | EN: and
+17 ἠκολούθει = he was following (to follow) ⟶ ZH: 跟随 | EN: following
+18 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+19 Ἰησοῦ = Jesus (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 ἐν = on (in/on/among) ⟶ ZH: 在 | EN: —
+21 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+22 ὁδῷ = way. (road) ⟶ ZH: 路上 | EN: way
+
+## 41:11:1
+JA: そして彼らがエルサレムに、オリブ山のふもとのベテパゲとベタニヤに近づいたとき、彼は弟子のうちの二人を遣わし、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ὅτε = when ⟶ ZH: — | EN: when
+3 ἐγγίζουσιν = they drew near (to come near) ⟶ ZH: 将近 | EN: near
+4 εἰς = to (toward) ⟶ ZH: — | EN: to
+5 Ἱεροσόλυμα = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+6 εἰς = to (toward) ⟶ ZH: 到了 | EN: to
+7 Βηθφαγὴ = Bethphage ⟶ ZH: 伯法其 | EN: Bethphage
+8 καὶ = and ⟶ ZH: 和 | EN: and
+9 Βηθανίαν = Bethany ⟶ ZH: 伯大尼 | EN: Bethany
+10 πρὸς = near (to/with) ⟶ ZH: 附近 | EN: —
+11 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+12 ὄρος = Mount (mountain) ⟶ ZH: 山 | EN: Mount
+13 τῶν = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 ἐλαιῶν = of Olives, (Olivet) ⟶ ZH: 橄榄 | EN: of Olives
+15 ἀποστέλλει = He sends (to send) ⟶ ZH: 打发 | EN: He sends
+16 δύο = two ⟶ ZH: 两个 | EN: two
+17 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+18 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+19 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: — | EN: —
+
+## 41:11:2
+JA: 彼らに言う。「向こうの村に行け。そしてそこに入るとすぐ、まだだれも乗ったことのない子ろばがつながれているのを見つける。それをほどいて連れて来なさい。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+3 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+4 ὑπάγετε = do go (to go) ⟶ ZH: — | EN: Go
+5 εἰς = into (toward) ⟶ ZH: 往 | EN: into
+6 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+7 κώμην = village ⟶ ZH: 村子 | EN: village
+8 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 κατέναντι = before ⟶ ZH: 对面 | EN: —
+10 ὑμῶν· = you; (you) ⟶ ZH: — | EN: you
+11 καὶ = and ⟶ ZH: — | EN: and
+12 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+13 εἰσπορευόμενοι = entering (to enter) ⟶ ZH: 进去 | EN: entering
+14 εἰς = into (toward) ⟶ ZH: 进去 | EN: into
+15 αὐτὴν = it (he/she/it/self) ⟶ ZH: — | EN: it
+16 εὑρήσετε = you will find (to find/meet) ⟶ ZH: 看见 | EN: you will find
+17 πῶλον = a colt (colt) ⟶ ZH: 驴驹 | EN: a colt
+18 δεδεμένον = tied (to bind) ⟶ ZH: 拴 | EN: tied
+19 ἐφ᾽ = upon (upon/to/against) ⟶ ZH: — | EN: —
+20 ὃν = which ⟶ ZH: — | EN: which
+21 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+22 οὔπω = not yet ⟶ ZH: 从来 | EN: —
+23 ἀνθρώπων = a person (a human) ⟶ ZH: 没有人 | EN: —
+24 ἐκάθισεν· = sat; (to seat) ⟶ ZH: 骑过 | EN: sat
+25 λύσατε = do untie (to loose) ⟶ ZH: 解开 | EN: —
+26 αὐτὸν = it (he/she/it/self) ⟶ ZH: 它 | EN: it
+27 καὶ = also (and) ⟶ ZH: — | EN: —
+28 φέρετε = do lead [it]. (to bear/lead) ⟶ ZH: 牵来 | EN: —
+
+## 41:11:3
+JA: そしてもしだれかが『なぜそんなことをするのか』と言ったら、『主がそれを必要としている。そしてすぐにそれをここに返してくださる』と言え。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐάν = if ⟶ ZH: 若 | EN: if
+3 τις = anyone (one) ⟶ ZH: 有人 | EN: anyone
+4 ὑμῖν = to you (you) ⟶ ZH: 对你们 | EN: to you
+5 εἴπῃ· = may say; (to say) ⟶ ZH: 说 | EN: may say
+6 τί = Why (which?) ⟶ ZH: 为什么 | EN: Why
+7 ποιεῖτε = are you doing (to do/make) ⟶ ZH: 做 | EN: —
+8 τοῦτο; = this?’ (this/he/she/it) ⟶ ZH: 这事 | EN: this
+9 εἴπατε = do say (to say) ⟶ ZH: 说 | EN: Say
+10 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+11 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+12 κύριος = Lord ⟶ ZH: 主 | EN: LORD
+13 αὐτοῦ = of it (he/she/it/self) ⟶ ZH: 它 | EN: of it
+14 χρείαν = need ⟶ ZH: 需要 | EN: need
+15 ἔχει = has, (to have/be) ⟶ ZH: 需要 | EN: has
+16 καὶ = and ⟶ ZH: — | EN: and
+17 εὐθὺς = soon (immediately) ⟶ ZH: 立刻 | EN: —
+18 αὐτὸν = it (he/she/it/self) ⟶ ZH: 它 | EN: it
+19 ἀποστέλλει = He sends (to send) ⟶ ZH: 送 | EN: send
+20 πάλιν = back (again) ⟶ ZH: 回 | EN: —
+21 ὧδε = here. (here) ⟶ ZH: 这里 | EN: here
+
+## 41:11:4
+JA: そして彼らは出かけて行って、通りに面した外の戸口に子ろばがつながれているのを見つけ、それをほどいた。
+1 καὶ = and ⟶ ZH: — | EN: And
+2 ἀπῆλθον = they departed (to go away) ⟶ ZH: 去了 | EN: —
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 καὶ = and ⟶ ZH: — | EN: and
+5 εὗρον = found (to find/meet) ⟶ ZH: 看见 | EN: found
+6 τὸν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 πῶλον = colt ⟶ ZH: 驴驹 | EN: colt
+8 δεδεμένον = tied (to bind) ⟶ ZH: 拴 | EN: tied
+9 πρὸς = at (to/with) ⟶ ZH: 在 | EN: at
+10 τὴν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 θύραν = door ⟶ ZH: 门 | EN: door
+12 ἔξω = outside (out/outside(r)) ⟶ ZH: 外 | EN: outside
+13 ἐπὶ = by (upon/to/against) ⟶ ZH: 上 | EN: by
+14 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+15 ἀμφόδου = street ⟶ ZH: 街 | EN: —
+16 καὶ = and ⟶ ZH: — | EN: and
+17 λύουσιν = they untied (to loose) ⟶ ZH: 解开 | EN: —
+18 αὐτόν = it. (he/she/it/self) ⟶ ZH: 它 | EN: it
+
+## 41:11:5
+JA: するとそこに立っていた人々のうちのある者たちが彼らに言っていた。「子ろばをほどいて何をするのか。」
+1 καί = And ⟶ ZH: — | EN: and
+2 τινες = some (one) ⟶ ZH: 几个 | EN: —
+3 τῶν = of those (the/this/who) ⟶ ZH: 人 | EN: of those
+4 ἐκεῖ = there ⟶ ZH: 那里 | EN: there
+5 ἑστηκότων = having stood (to stand) ⟶ ZH: 站着 | EN: standing
+6 ἔλεγον = they were saying (to speak) ⟶ ZH: 说 | EN: said
+7 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+8 τί = What (which?) ⟶ ZH: 什么 | EN: What
+9 ποιεῖτε = are you doing (to do/make) ⟶ ZH: 做 | EN: —
+10 λύοντες = untying (to loose) ⟶ ZH: 解开 | EN: —
+11 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+12 πῶλον; = colt? (colt) ⟶ ZH: 驴驹 | EN: colt
+
+## 41:11:6
+JA: そこで彼らはイエスが言われたとおりに彼らに言った。すると彼らは許した。
+1 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 εἶπαν = they spoke (to say) ⟶ ZH: 说 | EN: —
+4 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+5 καθὼς = even as (as/just as) ⟶ ZH: 照 | EN: —
+6 εἶπεν = had commanded (to say) ⟶ ZH: 吩咐 | EN: commanded
+7 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Ἰησοῦς = Jesus, (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἀφῆκαν = they allowed (to release) ⟶ ZH: 容许了 | EN: —
+11 αὐτούς = them. (he/she/it/self) ⟶ ZH: — | EN: them
+
+## 41:11:7
+JA: そして彼らは子ろばをイエスのところに連れて来て、自分たちの上着をその上に掛けた。そして彼はそれに乗った。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 φέρουσιν = they lead (to bear/lead) ⟶ ZH: 牵 | EN: —
+3 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+4 πῶλον = colt ⟶ ZH: 驴驹 | EN: colt
+5 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+6 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἐπιβάλλουσιν = they do cast (to put on/seize) ⟶ ZH: 搭 | EN: cast
+10 αὐτῷ = upon it (he/she/it/self) ⟶ ZH: 在上面 | EN: —
+11 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+12 ἱμάτια = cloaks (clothing) ⟶ ZH: 衣服 | EN: —
+13 αὐτῶν = of them, (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἐκάθισεν = He sat (to seat) ⟶ ZH: 骑 | EN: He sat
+16 ἐπ᾽ = on (upon/to/against) ⟶ ZH: 在上面 | EN: on
+17 αὐτόν = it. (he/she/it/self) ⟶ ZH: 在上面 | EN: it
+
+## 41:11:8
+JA: そして多くの者が自分たちの上着を道に敷き、ほかの者たちは野から枝葉を切って来た。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἱμάτια = cloaks (clothing) ⟶ ZH: 衣服 | EN: —
+6 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+7 ἔστρωσαν = spread (to spread) ⟶ ZH: 铺 | EN: spread
+8 εἰς = on (toward) ⟶ ZH: 在 | EN: —
+9 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+10 ὁδόν = road, (road) ⟶ ZH: 路 | EN: —
+11 ἄλλοι = others (another) ⟶ ZH: 也有人 | EN: others
+12 δὲ = then (but/and) ⟶ ZH: — | EN: —
+13 στιβάδας = branches (leafy branch) ⟶ ZH: 枝子 | EN: branches
+14 κόψαντες = cutting down (to cut/mourn) ⟶ ZH: 砍下 | EN: cutting down
+15 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+16 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+17 ἀγρῶν = fields (field) ⟶ ZH: 田间 | EN: —
+18 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+19 ἐστρώννυον = were spreading (to spread) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 εἰς = into (toward) ⟶ (직역에 없음: 짝 짓지 말 것)
+21 τὴν = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+22 ὁδόν = way. (road) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 41:11:9
+JA: そして前を行く者たちも後に従う者たちも叫んでいた。「ホサナ。主の名によって来る方に祝福があるように。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 οἱ = those (the/this/who) ⟶ ZH: 人 | EN: those
+3 προάγοντες = going before (to go/bring before) ⟶ ZH: 前行 | EN: going before
+4 καὶ = and ⟶ ZH: — | EN: and
+5 οἱ = those (the/this/who) ⟶ ZH: — | EN: those
+6 ἀκολουθοῦντες = following (to follow) ⟶ ZH: 后随 | EN: following
+7 ἔκραζον = were crying out (to cry) ⟶ ZH: 喊着 | EN: were crying out
+8 λέγοντες· = saying: (to speak) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 ὡσαννά = Hosanna! ⟶ ZH: 和散那 | EN: Hosanna
+10 εὐλογημένος = Blessed [is] (to praise/bless) ⟶ ZH: 受称颂 | EN: is
+11 ὁ = the [One] (the/this/who) ⟶ ZH: — | EN: —
+12 ἐρχόμενος = coming (to come/go) ⟶ ZH: 来 | EN: coming
+13 ἐν = in [the] (in/on/among) ⟶ ZH: 奉 | EN: in the
+14 ὀνόματι = name ⟶ ZH: 名 | EN: Name
+15 κυρίου = of [the] Lord! (lord) ⟶ ZH: 主 | EN: of the LORD

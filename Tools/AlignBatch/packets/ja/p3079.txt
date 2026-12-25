@@ -1,0 +1,269 @@
+## 66:5:1
+JA: また、わたしは、御座に座っておられる方の右の手に、巻物があるのを見た。その内側にも裏側にも字が書かれており、七つの封印で封じられていた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 εἶδον = I saw (to perceive) ⟶ ZH: 看见 | EN: I saw
+3 ἐπὶ = on (upon/to/against) ⟶ ZH: 中 | EN: on
+4 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+5 δεξιὰν = right hand (right) ⟶ ZH: 右手 | EN: right hand
+6 τοῦ = of the [One] (the/this/who) ⟶ ZH: 的 | EN: —
+7 καθημένου = sitting (to sit) ⟶ ZH: 坐 | EN: sitting
+8 ἐπὶ = upon (upon/to/against) ⟶ ZH: — | EN: —
+9 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+10 θρόνου = throne ⟶ ZH: 宝座 | EN: throne
+11 βιβλίον = a scroll (scroll) ⟶ ZH: 书卷 | EN: a scroll
+12 γεγραμμένον = written (to write) ⟶ ZH: 写着字 | EN: written
+13 ἔσωθεν = inside (inwardly) ⟶ ZH: 里 | EN: —
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ὄπισθεν = on [the] back, (after) ⟶ ZH: 外 | EN: on the back
+16 κατεσφραγισμένον = sealed (to seal) ⟶ ZH: 封严了 | EN: sealed
+17 σφραγῖσιν = with seals (seal) ⟶ ZH: 印 | EN: seals
+18 ἑπτά = seven. (seven) ⟶ ZH: 七 | EN: seven
+
+## 66:5:2
+JA: また、一人の力強い御使いが、「巻物を開き、その封印を解くのにふさわしい者はだれか」と大声で告げているのを見た。
+1 Καὶ = And ⟶ ZH: 又 | EN: and
+2 εἶδον = I saw (to perceive) ⟶ ZH: 看见 | EN: I saw
+3 ἄγγελον = an angel (angel) ⟶ ZH: 天使 | EN: —
+4 ἰσχυρὸν = strong ⟶ ZH: 大力的 | EN: strong
+5 κηρύσσοντα = proclaiming (to preach) ⟶ ZH: 宣告 | EN: —
+6 ἐν = in (in/on/among) ⟶ ZH: — | EN: —
+7 φωνῇ = a voice (voice/sound) ⟶ ZH: 声 | EN: voice
+8 μεγάλῃ· = loud; (great) ⟶ ZH: 大 | EN: —
+9 τίς = Who (which?) ⟶ ZH: 谁 | EN: Who
+10 ἐστιν = is (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 ἄξιος = worthy ⟶ ZH: 配 | EN: worthy
+12 ἀνοῖξαι = to open ⟶ ZH: 展开 | EN: to open
+13 τὸ = the (the/this/who) ⟶ ZH: 那 | EN: the
+14 βιβλίον = scroll ⟶ ZH: 书卷 | EN: scroll
+15 καὶ = and ⟶ ZH: — | EN: and
+16 λῦσαι = to break (to loose) ⟶ ZH: 揭开 | EN: —
+17 τὰς = the (the/this/who) ⟶ ZH: 那 | EN: —
+18 σφραγῖδας = seals (seal) ⟶ ZH: 印 | EN: seals
+19 αὐτοῦ; = of it? (he/she/it/self) ⟶ ZH: — | EN: —
+
+## 66:5:3
+JA: しかし、天にも地にも地の下にも、巻物を開くことのできる者、それを見ることのできる者は、だれもいなかった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 οὐδεὶς = no [one] (none) ⟶ ZH: 没有 | EN: no one
+3 ἐδύνατο = was able (be able) ⟶ ZH: 能 | EN: was able
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+5 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 οὐρανῷ = heaven ⟶ ZH: 天 | EN: Heaven
+7 ἄνω = above ⟶ (직역에 없음: 짝 짓지 말 것)
+8 οὐδὲ = nor (and not) ⟶ ZH: — | EN: nor
+9 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+10 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+11 γῆς = earth ⟶ ZH: 地 | EN: earth
+12 οὐδὲ = nor (and not) ⟶ ZH: — | EN: nor
+13 ὑποκάτω = under ⟶ ZH: 底下 | EN: under
+14 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+15 γῆς = earth ⟶ ZH: 地 | EN: earth
+16 ἀνοῖξαι = to open ⟶ ZH: 展开 | EN: to open
+17 τὸ = the (the/this/who) ⟶ ZH: 那 | EN: the
+18 βιβλίον = scroll ⟶ ZH: 书卷 | EN: scroll
+19 οὔτε = nor (neither) ⟶ ZH: — | EN: nor
+20 βλέπειν = to see ⟶ ZH: 观看 | EN: —
+21 αὐτό = it. (he/she/it/self) ⟶ ZH: — | EN: it
+
+## 66:5:4
+JA: 巻物を開くのにも、それを見るのにも、ふさわしい者がだれも見つからなかったので、わたしは激しく泣いていた。
+1 καὶ = And ⟶ ZH: 就 | EN: And
+2 ἐγὼ = I myself (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 ἔκλαιον = I was weeping (to weep) ⟶ ZH: 哭 | EN: I was weeping
+4 πολὺ = much ⟶ ZH: 大 | EN: much
+5 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+6 οὐδεὶς = no [one] (none) ⟶ ZH: 没有 | EN: no one
+7 ἄξιος = worthy ⟶ ZH: 配 | EN: worthy
+8 εὑρέθη = was found (to find/meet) ⟶ ZH: — | EN: was found
+9 ἀνοῖξαι = to open ⟶ ZH: 展开 | EN: to open
+10 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+11 ἀναγνῶναι = to read ⟶ (직역에 없음: 짝 짓지 말 것)
+12 τὸ = the (the/this/who) ⟶ ZH: 那 | EN: the
+13 βιβλίον = scroll ⟶ ZH: 书卷 | EN: scroll
+14 οὔτε = nor (neither) ⟶ ZH: — | EN: nor
+15 βλέπειν = to see ⟶ ZH: 观看 | EN: —
+16 αὐτό = it. (he/she/it/self) ⟶ ZH: — | EN: it
+
+## 66:5:5
+JA: すると、長老の一人がわたしに言った。「泣くな。見よ、ユダ族から出た獅子、ダビデの根が勝利を得たので、巻物とその七つの封印とを開くことができる。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 εἷς = one ⟶ ZH: 一位 | EN: one
+3 ἐκ = of (out from) ⟶ ZH: 中 | EN: of
+4 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+5 πρεσβυτέρων = elders (elder) ⟶ ZH: 长老 | EN: elders
+6 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+7 μοι· = to me; (I/we) ⟶ ZH: 对我 | EN: to me
+8 μὴ = Not ⟶ ZH: 不要 | EN: not
+9 κλαῖε = do weep. (to weep) ⟶ ZH: 哭 | EN: weep
+10 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: behold
+11 ἐνίκησεν = has overcome (to conquer) ⟶ ZH: 已得胜 | EN: has overcome
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 λέων = Lion ⟶ ZH: 狮子 | EN: Lion
+14 ὁ = who (the/this/who) ⟶ ZH: — | EN: —
+15 ὢν = is being (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 ἐκ = of (out from) ⟶ ZH: 中 | EN: of
+17 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+18 φυλῆς = tribe ⟶ ZH: 支派 | EN: tribe
+19 Ἰούδα = of Judah, (Judah/Judas/Jude) ⟶ ZH: 犹大 | EN: Judah
+20 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+21 ῥίζα = root ⟶ ZH: 根 | EN: root
+22 Δαυίδ = of David, (David) ⟶ ZH: 大卫的 | EN: of David
+23 ὁ = The [one] (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+24 ἀνοῖξαι = to open ⟶ ZH: 展开 | EN: to open
+25 τὸ = the (the/this/who) ⟶ ZH: 那 | EN: the
+26 βιβλίον = scroll ⟶ ZH: 书卷 | EN: scroll
+27 καὶ = and ⟶ ZH: — | EN: and
+28 λῦσαι = to untie (to loose) ⟶ (직역에 없음: 짝 짓지 말 것)
+29 τὰς = the (the/this/who) ⟶ ZH: 那 | EN: —
+30 ἑπτὰ = seven ⟶ ZH: 七 | EN: seven
+31 σφραγῖδας = seals (seal) ⟶ ZH: 印 | EN: seals
+32 αὐτοῦ = of it. (he/she/it/self) ⟶ ZH: — | EN: —
+
+## 66:5:6
+JA: また、わたしは、御座と四つの生き物の間、また長老たちの間に、屠られたような小羊が立っているのを見た。それには七つの角と七つの目があった。この目は、全地に遣わされた神の七つの霊である。
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 εἶδον = I saw (to perceive) ⟶ ZH: 看见 | EN: I saw
+3 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἰδού = behold (look!) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+6 μέσῳ = [the] midst (midst) ⟶ ZH: — | EN: the midst
+7 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+8 θρόνου = throne ⟶ ZH: 宝座 | EN: throne
+9 καὶ = and ⟶ ZH: 与 | EN: and
+10 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+11 τεσσάρων = four ⟶ ZH: 四 | EN: four
+12 ζῴων = living creatures (living thing) ⟶ ZH: 活物 | EN: living creatures
+13 καὶ = and ⟶ ZH: 并 | EN: and
+14 ἐν = in (in/on/among) ⟶ ZH: 之中 | EN: in
+15 μέσῳ = [the] midst (midst) ⟶ ZH: 之中 | EN: the midst
+16 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+17 πρεσβυτέρων = elders (elder) ⟶ ZH: 长老 | EN: elders
+18 ἀρνίον = a Lamb (lamb) ⟶ ZH: 羔羊 | EN: a Lamb
+19 ἑστηκὸς = standing (to stand) ⟶ ZH: 站立 | EN: standing
+20 ὡς = as (which/how) ⟶ ZH: 像是 | EN: as
+21 ἐσφαγμένον = slain (to slaughter) ⟶ ZH: 被杀过的 | EN: slain
+22 ἔχων = having (to have/be) ⟶ ZH: 有 | EN: having
+23 κέρατα = horns (horn) ⟶ ZH: 角 | EN: horns
+24 ἑπτὰ = seven ⟶ ZH: 七 | EN: seven
+25 καὶ = and ⟶ ZH: — | EN: and
+26 ὀφθαλμοὺς = eyes (eye) ⟶ ZH: 眼 | EN: eyes
+27 ἑπτὰ = seven ⟶ ZH: 七 | EN: seven
+28 οἵ = which ⟶ ZH: 就是 | EN: which
+29 εἰσιν = are (to be) ⟶ ZH: 就是 | EN: are
+30 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+31 ἑπτὰ = seven ⟶ ZH: 七 | EN: Seven
+32 πνεύματα = Spirits (spirit/breath) ⟶ ZH: 灵 | EN: Spirits
+33 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+34 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+35 τὰ = which (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+36 ἀπεσταλμένοι = sent out (to send) ⟶ ZH: 奉差遣 | EN: sent
+37 εἰς = into (toward) ⟶ ZH: 往 | EN: —
+38 πᾶσαν = all ⟶ ZH: 全 | EN: all
+39 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+40 γῆν = earth. (earth) ⟶ ZH: 地 | EN: earth
+
+## 66:5:7
+JA: 小羊は来て、御座に座っておられる方の右の手から受け取った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἦλθεν = He came (to come/go) ⟶ ZH: 前来 | EN: He came
+3 καὶ = and ⟶ ZH: — | EN: and
+4 εἴληφεν = He has taken (to take) ⟶ ZH: 拿了 | EN: took
+5 τὸ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 βιβλίον = scroll ⟶ (직역에 없음: 짝 짓지 말 것)
+7 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+8 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+9 δεξιᾶς = right hand (right) ⟶ ZH: 右手 | EN: right hand
+10 τοῦ = of the [One] (the/this/who) ⟶ ZH: 的 | EN: —
+11 καθημένου = sitting (to sit) ⟶ ZH: 坐 | EN: sitting
+12 ἐπὶ = on (upon/to/against) ⟶ ZH: — | EN: on
+13 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+14 θρόνου = throne. (throne) ⟶ ZH: 宝座 | EN: throne
+
+## 66:5:8
+JA: 小羊が巻物を受け取ったとき、四つの生き物と二十四人の長老たちは、小羊の前にひれ伏した。彼らはそれぞれ、竪琴と、香で満ちた金の鉢とを持っていた。この香は聖徒たちの祈りである。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ὅτε = when ⟶ ZH: 既 | EN: when
+3 ἔλαβεν = He had taken (to take) ⟶ ZH: 拿了 | EN: took
+4 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+5 βιβλίον = scroll, (scroll) ⟶ ZH: 书卷 | EN: scroll
+6 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+7 τέσσαρα = four ⟶ ZH: 四 | EN: four
+8 ζῷα = living creatures (living thing) ⟶ ZH: 活物 | EN: living creatures
+9 καὶ = and ⟶ ZH: 和 | EN: and
+10 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+11 εἴκοσι = twenty ⟶ ZH: 二十四 | EN: —
+12 τέσσαρες = four ⟶ ZH: 二十四 | EN: —
+13 πρεσβύτεροι = elders (elder) ⟶ ZH: 长老 | EN: elders
+14 ἔπεσαν = fell down (to collapse) ⟶ ZH: 俯伏 | EN: fell
+15 ἐνώπιον = before ⟶ ZH: 面前 | EN: before
+16 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+17 ἀρνίου = Lamb ⟶ ZH: 羔羊 | EN: Lamb
+18 ἔχοντες = having (to have/be) ⟶ ZH: 拿着 | EN: having
+19 ἕκαστος = each ⟶ ZH: 各 | EN: each
+20 κιθάραν = a harp (harp) ⟶ ZH: 琴 | EN: harps
+21 καὶ = and ⟶ ZH: 和 | EN: and
+22 φιάλας = bowls (bowl) ⟶ ZH: 碗 | EN: bowls
+23 χρυσᾶς = golden ⟶ ZH: 金 | EN: golden
+24 γεμούσας = being full (be full) ⟶ ZH: 盛满了 | EN: full
+25 θυμιαμάτων = of incenses (incense) ⟶ ZH: 香 | EN: of incenses
+26 αἵ = which ⟶ ZH: 这香 | EN: which
+27 εἰσιν = are (to be) ⟶ ZH: 就是 | EN: are
+28 αἱ = the (the/this/who) ⟶ ZH: — | EN: the
+29 προσευχαὶ = prayers (prayer) ⟶ ZH: 祈祷 | EN: prayers
+30 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+31 ἁγίων = saints. (holy) ⟶ ZH: 众圣徒的 | EN: —
+
+## 66:5:9
+JA: 彼らは新しい歌を歌って言った。「あなたは、巻物を受け取り、その封印を解くのにふさわしい方です。あなたは屠られ、その血によって、あらゆる部族、言語、民族、国民の中から、神のために人々を買い取り、
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ᾄδουσιν = they are singing (to sing) ⟶ ZH: 唱 | EN: sing
+3 ᾠδὴν = a song (song) ⟶ ZH: 歌 | EN: song
+4 καινὴν = new ⟶ ZH: 新 | EN: new
+5 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+6 ἄξιος = Worthy ⟶ ZH: 配 | EN: Worthy
+7 εἶ = are You (to be) ⟶ ZH: — | EN: are You
+8 λαβεῖν = to take ⟶ ZH: 拿 | EN: to take
+9 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+10 βιβλίον = scroll ⟶ ZH: 书卷 | EN: scroll
+11 καὶ = and ⟶ ZH: — | EN: and
+12 ἀνοῖξαι = to open ⟶ ZH: 揭开 | EN: to open
+13 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+14 σφραγῖδας = seals (seal) ⟶ ZH: 印 | EN: seals
+15 αὐτοῦ = of it, (he/she/it/self) ⟶ ZH: — | EN: —
+16 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+17 ἐσφάγης = You were slain (to slaughter) ⟶ ZH: 曾被杀 | EN: You were slain
+18 καὶ = and ⟶ ZH: — | EN: and
+19 ἠγόρασας = You purchased (to buy) ⟶ ZH: 买了 | EN: You purchased
+20 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+21 θεῷ = to God (God) ⟶ ZH: 上帝 | EN: to God
+22 ἡμᾶς = of us (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+23 ἐν = by (in/on/among) ⟶ ZH: 用 | EN: —
+24 τῷ = the (the/this/who) ⟶ ZH: — | EN: —
+25 αἵματί = blood ⟶ ZH: 血 | EN: blood
+26 σου = of You (you) ⟶ ZH: 自己的 | EN: —
+27 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+28 πάσης = every (all) ⟶ ZH: 各 | EN: every
+29 φυλῆς = tribe ⟶ ZH: 族 | EN: tribe
+30 καὶ = and ⟶ ZH: — | EN: and
+31 γλώσσης = tongue ⟶ ZH: 方 | EN: tongue
+32 καὶ = and ⟶ ZH: — | EN: and
+33 λαοῦ = people (a people) ⟶ ZH: 民 | EN: people
+34 καὶ = and ⟶ ZH: — | EN: and
+35 ἔθνους = nation (Gentile nation) ⟶ ZH: 国 | EN: nation
+
+## 66:5:10
+JA: 彼らを、わたしたちの神のために王国とし、祭司とされたからです。彼らは地上を治めるであろう。」
+1 καὶ = and ⟶ ZH: 又 | EN: and
+2 ἐποίησας = You have made (to do/make) ⟶ ZH: 叫 | EN: made
+3 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+4 τῷ = to the (the/this/who) ⟶ ZH: — | EN: —
+5 θεῷ = God ⟶ ZH: 上帝 | EN: God
+6 ἡμῶν = of us (I/we) ⟶ ZH: 我们的 | EN: —
+7 βασιλείαν = a kingdom (kingdom) ⟶ ZH: 国度 | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἱερεῖς = priests, (priest) ⟶ ZH: 祭司 | EN: priests
+10 καὶ = and ⟶ ZH: — | EN: and
+11 βασιλεύσουσιν = they will reign (to reign) ⟶ ZH: 执掌王权 | EN: they will reign
+12 ἐπὶ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+13 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+14 γῆς = earth. (earth) ⟶ ZH: 地 | EN: earth

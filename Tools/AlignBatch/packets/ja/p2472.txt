@@ -1,0 +1,210 @@
+## 41:12:37
+JA: ダビデ自身が彼を主と呼んでいる。それなら、どうして彼がダビデの子であろうか。」そして大勢の群衆は喜んで彼に耳を傾けていた。
+1 αὐτὸς = Himself (he/she/it/self) ⟶ ZH: 自己 | EN: himself
+2 οὖν = therefore (therefore/then) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 Δαυὶδ = David ⟶ ZH: 大卫 | EN: David
+4 λέγει = names (to speak) ⟶ ZH: 称 | EN: —
+5 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+6 κύριον = Lord, (lord) ⟶ ZH: 主 | EN: Lord
+7 καὶ = then (and) ⟶ ZH: 那么 | EN: —
+8 πόθεν = how (whence/how) ⟶ ZH: 怎么 | EN: —
+9 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 大卫的 | EN: —
+10 ἐστιν = is He (to be) ⟶ ZH: 是 | EN: is He
+11 υἱός; = son? (son) ⟶ ZH: 儿子 | EN: son
+12 καὶ = And ⟶ ZH: — | EN: And
+13 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+14 πολὺς = great (much) ⟶ ZH: 一大 | EN: great
+15 ὄχλος = crowd ⟶ ZH: 群人 | EN: —
+16 ἤκουεν = was listening (to hear) ⟶ ZH: 听 | EN: —
+17 αὐτοῦ = to Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+18 ἡδέως = gladly. (gladly) ⟶ ZH: 喜欢 | EN: gladly
+
+## 41:12:38
+JA: そして彼はその教えの中で言っていた。「律法学者たちに気をつけよ。彼らは長い衣を着て歩き回ること、市場でのあいさつ、
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 αὐτοῖς = to them (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+4 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+5 διδαχῇ = teaching ⟶ ZH: 教导 | EN: teaching
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+7 ἔλεγεν· = He was saying; (to speak) ⟶ ZH: 说 | EN: He was saying
+8 βλέπετε = do beware (to see) ⟶ ZH: 防备 | EN: Beware
+9 ἀπὸ = of (away from) ⟶ ZH: 防备 | EN: of
+10 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+11 γραμματέων = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+12 τῶν = who (the/this/who) ⟶ ZH: — | EN: who
+13 θελόντων = are desiring (to will/desire) ⟶ ZH: 喜欢 | EN: —
+14 ἐν = in (in/on/among) ⟶ ZH: 穿 | EN: in
+15 στολαῖς = robes (robe) ⟶ ZH: 长袍 | EN: robes
+16 περιπατεῖν = to walk about (to walk) ⟶ ZH: 走来走去 | EN: walk
+17 καὶ = and ⟶ ZH: — | EN: and
+18 ἀσπασμοὺς = greetings (salutation) ⟶ ZH: 问他们安 | EN: —
+19 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+20 ταῖς = the (the/this/who) ⟶ ZH: — | EN: —
+21 ἀγοραῖς = marketplaces (marketplace) ⟶ ZH: 市场 | EN: marketplaces
+
+## 41:12:39
+JA: 会堂の上席、宴会の上座を好み、
+1 καὶ = and ⟶ ZH: 又 | EN: and
+2 πρωτοκαθεδρίας = first seats (seat of honor) ⟶ ZH: 高位 | EN: first seats
+3 ἐν = in (in/on/among) ⟶ ZH: 里 | EN: in
+4 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+5 συναγωγαῖς = synagogues (synagogue) ⟶ ZH: 会堂 | EN: synagogues
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 πρωτοκλισίας = first places (place of honor) ⟶ ZH: 首座 | EN: first
+8 ἐν = at (in/on/among) ⟶ ZH: 上 | EN: at
+9 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+10 δείπνοις = feasts, (dinner) ⟶ ZH: 筵席 | EN: —
+
+## 41:12:40
+JA: やもめたちの家を食い尽くし、見せかけに長く祈る。こういう者たちは、いっそう厳しい裁きを受ける。」
+1 οἱ = those (the/this/who) ⟶ ZH: 他们 | EN: —
+2 κατεσθίοντες = devouring (to devour) ⟶ ZH: 侵吞 | EN: devouring
+3 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+4 οἰκίας = houses (home) ⟶ ZH: 家产 | EN: houses
+5 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+6 χηρῶν = widows (widow) ⟶ ZH: 寡妇的 | EN: widows
+7 καὶ = and ⟶ ZH: — | EN: and
+8 προφάσει = as a pretext (pretense) ⟶ ZH: 假意 | EN: —
+9 μακρὰ = at great length (long/distant) ⟶ ZH: 很长 | EN: —
+10 προσευχόμενοι = praying, (to pray) ⟶ ZH: 祷告 | EN: —
+11 οὗτοι = These (this/he/she/it) ⟶ ZH: 这些人 | EN: these
+12 λήμψονται = will receive (to take) ⟶ ZH: 受 | EN: will receive
+13 περισσότερον = more excessive (more-abundant) ⟶ ZH: 更重 | EN: more
+14 κρίμα = judgment. (judgment) ⟶ ZH: 刑罚 | EN: judgment
+
+## 41:12:41
+JA: そして彼は献金箱の向かいに座り、群衆が献金箱に金を投げ入れる様子を見ていた。そして多くの金持ちがたくさん投げ入れていた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 καθίσας = having sat down (to seat) ⟶ ZH: 坐下 | EN: having sat down
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 κατέναντι = opposite (before) ⟶ ZH: 对着 | EN: opposite
+6 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+7 γαζοφυλακίου = treasury ⟶ ZH: 银库 | EN: treasury
+8 ἐθεώρει = He was watching (to see/experience) ⟶ ZH: 看 | EN: —
+9 πῶς = how (how?!) ⟶ ZH: 怎样 | EN: how
+10 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ὄχλος = crowd ⟶ ZH: 群众 | EN: —
+12 βάλλει = cast (to throw) ⟶ ZH: 投 | EN: —
+13 χαλκὸν = money (copper/bronze/coin) ⟶ ZH: 钱 | EN: —
+14 εἰς = into (toward) ⟶ ZH: 入 | EN: into
+15 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+16 γαζοφυλάκιον = treasury. (treasury) ⟶ ZH: 库 | EN: treasury
+17 καὶ = and ⟶ ZH: — | EN: and
+18 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+19 πλούσιοι = rich ⟶ ZH: 财主 | EN: rich
+20 ἔβαλλον = were casting [in] (to throw) ⟶ ZH: 投了 | EN: —
+21 πολλά· = much; (much) ⟶ ZH: 很多 | EN: much
+
+## 41:12:42
+JA: そして一人の貧しいやもめが来て、レプタ二枚を投げ入れた。それは一コドラントである。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐλθοῦσα = having come (to come/go) ⟶ ZH: 来 | EN: having come
+3 μία = one ⟶ ZH: 一个 | EN: —
+4 χήρα = widow ⟶ ZH: 寡妇 | EN: widow
+5 πτωχὴ = poor ⟶ ZH: 穷 | EN: poor
+6 ἔβαλεν = she cast [in] (to throw) ⟶ ZH: 投了 | EN: —
+7 λεπτὰ = lepta (coin) ⟶ ZH: 勒普顿 | EN: —
+8 δύο = two ⟶ ZH: 两 | EN: two
+9 ὅ = which ⟶ ZH: 就是 | EN: which
+10 ἐστιν = is (to be) ⟶ ZH: 就是 | EN: are
+11 κοδράντης = a kodrantes. (penny) ⟶ ZH: 夸德兰 | EN: —
+
+## 41:12:43
+JA: そして彼は弟子たちを呼び寄せて彼らに言う。「アーメン、あなたがたに言う。この貧しいやもめは、献金箱に投げ入れているすべての人よりも多く投げ入れた。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 προσκαλεσάμενος = having called to [Him] (to call to/summon) ⟶ ZH: 叫了 | EN: called
+3 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+4 μαθητὰς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+5 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+6 εἶπεν = He says (to say) ⟶ ZH: 说 | EN: He says
+7 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+8 ἀμὴν = Amen ⟶ ZH: 阿们 | EN: —
+9 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+10 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+11 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+12 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 χήρα = widow ⟶ ZH: 寡妇 | EN: widow
+14 αὕτη = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+15 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 πτωχὴ = poor ⟶ ZH: 穷 | EN: poor
+17 πλεῖον = more (greater) ⟶ ZH: 更多 | EN: more
+18 πάντων = than all (all) ⟶ ZH: 比所有 | EN: than all
+19 ἔβαλεν = has cast [in] (to throw) ⟶ ZH: 投 | EN: —
+20 τῶν = of those (the/this/who) ⟶ ZH: 人 | EN: those
+21 βαλλόντων = casting (to throw) ⟶ ZH: 投 | EN: —
+22 εἰς = into (toward) ⟶ ZH: 入 | EN: into
+23 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+24 γαζοφυλάκιον· = treasury; (treasury) ⟶ ZH: 库 | EN: treasury
+
+## 41:12:44
+JA: なぜなら、みなはあり余る中から投げ入れたが、彼女は乏しい中から、持っているものすべて、生活費のすべてを投げ入れたからである。」
+1 πάντες = All ⟶ ZH: 都 | EN: all
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+4 τοῦ = that which (the/this/who) ⟶ ZH: — | EN: their abundance
+5 περισσεύοντος = is abounding (to abound/exceed) ⟶ ZH: 有余 | EN: their abundance
+6 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 自己的 | EN: their abundance
+7 ἔβαλον = cast [in], (to throw) ⟶ ZH: 投 | EN: put in
+8 αὕτη = she (this/he/she/it) ⟶ ZH: 她 | EN: she
+9 δὲ = however (but/and) ⟶ ZH: 但 | EN: but
+10 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+11 τῆς = the (the/this/who) ⟶ ZH: — | EN: her want
+12 ὑστερήσεως = poverty ⟶ ZH: 不足 | EN: her want
+13 αὐτῆς = of her (he/she/it/self) ⟶ ZH: 自己的 | EN: her want
+14 πάντα = all ⟶ ZH: 一切 | EN: all
+15 ὅσα = as much as (just as/how much) ⟶ ZH: 所有 | EN: that she had
+16 εἶχεν = she had (to have/be) ⟶ ZH: 所有 | EN: that she had
+17 ἔβαλεν = cast [in], (to throw) ⟶ ZH: 投 | EN: put in
+18 ὅλον = all ⟶ ZH: 全部 | EN: all
+19 τὸν = the (the/this/who) ⟶ ZH: — | EN: her living
+20 βίον = livelihood (life) ⟶ ZH: 养生之物 | EN: her living
+21 αὐτῆς = of her. (he/she/it/self) ⟶ ZH: 她 | EN: her living
+
+## 41:13:1
+JA: そして彼が宮から出て行くとき、弟子の一人が彼に言う。「先生、御覧ください。なんという石、なんという建物でしょう。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐκπορευομένου = when is going forth (to depart) ⟶ ZH: 出来 | EN: going
+3 αὐτοῦ = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+4 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἱεροῦ = temple ⟶ ZH: 圣殿 | EN: temple
+7 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+8 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+9 εἷς = one ⟶ ZH: 一个 | EN: one
+10 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+11 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+12 αὐτοῦ· = of Him; (he/she/it/self) ⟶ ZH: — | EN: —
+13 διδάσκαλε = Teacher, (teacher) ⟶ ZH: 老师 | EN: Teacher
+14 ἴδε = behold (look!) ⟶ ZH: 看哪 | EN: —
+15 ποταποὶ = what (of what kind?) ⟶ ZH: 何等的 | EN: What
+16 λίθοι = stones (stone) ⟶ ZH: 石头 | EN: stones
+17 καὶ = and ⟶ ZH: — | EN: And
+18 ποταπαὶ = what (of what kind?) ⟶ ZH: 何等的 | EN: what
+19 οἰκοδομαί = buildings! (building) ⟶ ZH: 建筑 | EN: buildings
+
+## 41:13:2
+JA: そしてイエスは彼に言った。「あなたはこれらの大きな建物を見ているのか。崩されずに石の上に残る石は、ここに一つもないであろう。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+3 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 ἀποκριθεὶς = answering (to answer) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 对他 | EN: to him
+7 βλέπεις = See you (to see) ⟶ ZH: 看见 | EN: See
+8 ταύτας = these (this/he/she/it) ⟶ ZH: 这些 | EN: these
+9 τὰς = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 μεγάλας = great ⟶ ZH: 大 | EN: great
+11 οἰκοδομάς; = buildings? (building) ⟶ ZH: 建筑 | EN: buildings
+12 οὐ = certainly (no) ⟶ ZH: 绝不 | EN: —
+13 μὴ = not ⟶ ZH: 绝不 | EN: not
+14 ἀφεθῇ = may be left (to release) ⟶ ZH: 留下 | EN: left
+15 ὧδε = here ⟶ ZH: 这里 | EN: —
+16 λίθος = stone ⟶ ZH: 石头 | EN: stone
+17 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+18 λίθον = stone ⟶ ZH: 石头 | EN: stone
+19 ὃς = which ⟶ ZH: — | EN: —
+20 οὐ = certainly (no) ⟶ ZH: 不 | EN: —
+21 μὴ = not ⟶ ZH: 不 | EN: not
+22 καταλυθῇ = may be thrown down. (to destroy/lodge) ⟶ ZH: 拆毁 | EN: thrown

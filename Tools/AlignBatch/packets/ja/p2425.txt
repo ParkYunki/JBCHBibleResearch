@@ -1,0 +1,191 @@
+## 41:1:25
+JA: そしてイエスは彼を叱って言った。「黙れ。この人から出て行け。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐπετίμησεν = rebuked (to rebuke) ⟶ ZH: 斥责 | EN: rebuked
+3 αὐτῷ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+6 λέγων· = saying: (to speak) ⟶ ZH: 说 | EN: saying
+7 φιμώθητι = do be silent (to muzzle) ⟶ ZH: 不要作声 | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἔξελθε = do come forth (to go out) ⟶ ZH: 出来 | EN: forth
+10 ἐξ = out of (out from) ⟶ ZH: 从 | EN: out of
+11 αὐτοῦ = him! (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 41:1:26
+JA: そして汚れた霊はその人をけいれんさせ、大声で叫んで、彼から出て行った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 σπαράξαν = having thrown into convulsions (to convulse) ⟶ ZH: 抽搐 | EN: having
+3 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+5 πνεῦμα = spirit (spirit/breath) ⟶ ZH: 灵 | EN: spirit
+6 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 ἀκάθαρτον = unclean ⟶ ZH: 污秽 | EN: unclean
+8 καὶ = and ⟶ ZH: — | EN: and
+9 φωνῆσαν = having shouted (to call) ⟶ ZH: 喊叫 | EN: having
+10 φωνῇ = in a voice (voice/sound) ⟶ ZH: 声 | EN: voice
+11 μεγάλῃ = loud (great) ⟶ ZH: 大 | EN: —
+12 ἐξῆλθεν = it came forth (to go out) ⟶ ZH: 出来了 | EN: forth
+13 ἐξ = out of (out from) ⟶ ZH: 从 | EN: out of
+14 αὐτοῦ = him. (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 41:1:27
+JA: そしてみな驚いて、互いに論じ合って言った。「これは何だ。権威ある新しい教えだ。汚れた霊にさえ命じると、彼らは従う。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐθαμβήθησαν = were astonished (to astonish) ⟶ ZH: 惊奇 | EN: —
+3 ἅπαντες = all ⟶ ZH: 众人 | EN: all
+4 ὥστε = so as (so) ⟶ ZH: 以致 | EN: so as
+5 συζητεῖν = to question (to debate) ⟶ ZH: 议论 | EN: —
+6 πρὸς = among (to/with) ⟶ ZH: 彼此 | EN: among
+7 ἑαυτοὺς = themselves (my/your/him-self) ⟶ ZH: 彼此 | EN: themselves
+8 λέγοντας· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+9 τί = What (which?) ⟶ ZH: 什么 | EN: What
+10 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+11 τοῦτο; = this? (this/he/she/it) ⟶ ZH: 这 | EN: this
+12 τίς = what (which?) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ἡ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+14 διδαχὴ = teaching ⟶ ZH: 教导 | EN: teaching
+15 ἡ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 καινὴ = new ⟶ ZH: 新 | EN: new
+17 αὕτη = this (this/he/she/it) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 ὅτι = that (that/since) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 κατ᾽ = With (according to) ⟶ ZH: 带着 | EN: with
+20 ἐξουσίαν· = authority; (authority) ⟶ ZH: 权柄 | EN: authority
+21 καὶ = even (and) ⟶ ZH: 连 | EN: —
+22 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: —
+23 πνεύμασιν = spirits (spirit/breath) ⟶ ZH: 灵 | EN: spirits
+24 τοῖς = <the> (the/this/who) ⟶ ZH: — | EN: —
+25 ἀκαθάρτοις = unclean ⟶ ZH: 污秽 | EN: unclean
+26 ἐπιτάσσει = He commands, (to command) ⟶ ZH: 吩咐 | EN: commands
+27 καὶ = and ⟶ ZH: — | EN: and
+28 ὑπακούουσιν = they obey (to obey) ⟶ ZH: 听从 | EN: they obey
+29 αὐτῷ = Him! (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 41:1:28
+JA: そして彼のうわさはすぐに、ガリラヤ周辺の全地方のいたる所に広まった。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐξῆλθεν = went out (to go out) ⟶ ZH: 传遍了 | EN: went
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἀκοὴ = news (hearing) ⟶ ZH: 名声 | EN: —
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: of Him
+7 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+8 πανταχοῦ = everywhere ⟶ ZH: 传遍了 | EN: —
+9 εἰς = into (toward) ⟶ ZH: — | EN: —
+10 ὅλην = all ⟶ ZH: 全 | EN: all
+11 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+12 περίχωρον = surrounding region ⟶ ZH: 四围 | EN: region
+13 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Γαλιλαίας = of Galilee. (Galilee) ⟶ ZH: 加利利 | EN: of Galilee
+
+## 41:1:29
+JA: そしてすぐに会堂を出て、ヤコブとヨハネを連れて、シモンとアンデレの家に入った。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 εὐθὺς = immediately ⟶ ZH: 一 | EN: immediately
+3 ἐκ = out of (out from) ⟶ ZH: 出 | EN: out of
+4 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+5 συναγωγῆς = synagogue ⟶ ZH: 会堂 | EN: synagogue
+6 ἐξελθόντες = they going out (to go out) ⟶ ZH: 出 | EN: —
+7 ἦλθον = they came (to come/go) ⟶ ZH: 进了 | EN: come
+8 εἰς = into (toward) ⟶ ZH: 进了 | EN: into
+9 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+10 οἰκίαν = house (home) ⟶ ZH: 家 | EN: house
+11 Σίμωνος = of Simon (Simon) ⟶ ZH: 西门 | EN: of Simon
+12 καὶ = and ⟶ ZH: 和 | EN: and
+13 Ἀνδρέου = Andrew ⟶ ZH: 安得烈 | EN: Andrew
+14 μετὰ = with (with/after) ⟶ ZH: 同着 | EN: with
+15 Ἰακώβου = James ⟶ ZH: 雅各 | EN: James
+16 καὶ = and ⟶ ZH: 和 | EN: and
+17 Ἰωάννου = John. (John) ⟶ ZH: 约翰 | EN: John
+
+## 41:1:30
+JA: さてシモンのしゅうとめが熱を出して寝ていた。そしてすぐに人々は彼女のことを彼に話す。
+1 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = and (but/and) ⟶ ZH: — | EN: and
+3 πενθερὰ = the mother-in-law (mother-in-law) ⟶ ZH: 岳母 | EN: the mother-in-law
+4 Σίμωνος = of Simon (Simon) ⟶ ZH: 西门的 | EN: of Simon
+5 κατέκειτο = was laying sick (to recline) ⟶ ZH: 躺着 | EN: —
+6 πυρέσσουσα = fevering, (be feverish) ⟶ ZH: 发热 | EN: fevered
+7 καὶ = And ⟶ ZH: — | EN: and
+8 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+9 λέγουσιν = they speak (to speak) ⟶ ZH: 告诉 | EN: —
+10 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+11 περὶ = about ⟶ ZH: 把 | EN: about
+12 αὐτῆς = her. (he/she/it/self) ⟶ ZH: 她 | EN: her
+
+## 41:1:31
+JA: そして彼は近づいて、彼女の手を取って起こした。すると熱は彼女から去り、彼女は彼らに仕え始めた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 προσελθὼν = having come to [her] (to come near/agree) ⟶ ZH: 前来 | EN: come
+3 ἤγειρεν = He raised up (to arise) ⟶ ZH: 扶 | EN: raised
+4 αὐτὴν = her (he/she/it/self) ⟶ ZH: 她 | EN: her
+5 κρατήσας = having taken hold (to grasp/seize) ⟶ ZH: 拉着 | EN: hold
+6 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+7 χειρός = hand ⟶ ZH: 手 | EN: hand
+8 αὐτῆς· = of her; (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 καὶ = And ⟶ ZH: — | EN: and
+10 ἀφῆκεν = left (to release) ⟶ ZH: 退了 | EN: left
+11 αὐτὴν = her (he/she/it/self) ⟶ ZH: — | EN: her
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 πυρετός = fever ⟶ ZH: 热 | EN: fever
+14 εὐθέως = immediately ⟶ (직역에 없음: 짝 짓지 말 것)
+15 καὶ = and ⟶ ZH: — | EN: and
+16 διηκόνει = she was ministering (to serve) ⟶ ZH: 服事 | EN: she was ministering
+17 αὐτοῖς = to them. (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+
+## 41:1:32
+JA: さて夕方になって日が沈むと、人々は病んでいる者や悪霊につかれた者をみな彼のもとに連れて来た。
+1 Ὀψίας = When evening (evening) ⟶ ZH: 傍晚 | EN: when
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 γενομένης = having come, (to be) ⟶ ZH: 到了 | EN: having come
+4 ὅτε = when ⟶ ZH: 时候 | EN: —
+5 ἔδυ = went down (to set) ⟶ ZH: 落 | EN: —
+6 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+7 ἥλιος = sun, (sun) ⟶ ZH: 日 | EN: sun
+8 ἔφερον = they were bringing (to bear/lead) ⟶ ZH: 带 | EN: brought
+9 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+10 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+11 πάντας = all ⟶ ZH: 一切 | EN: all
+12 τοὺς = those (the/this/who) ⟶ ZH: — | EN: —
+13 κακῶς = sick (badly) ⟶ ZH: 有病 | EN: —
+14 ἔχοντας = being (to have/be) ⟶ ZH: 有病 | EN: —
+15 καὶ = and ⟶ ZH: 和 | EN: and
+16 τοὺς = those (the/this/who) ⟶ ZH: — | EN: —
+17 δαιμονιζομένους· = being demonised; (be demonised) ⟶ ZH: 被鬼附 | EN: —
+
+## 41:1:33
+JA: そして町中の者が戸口に集まっていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἦν = was (to be) ⟶ ZH: — | EN: was
+3 ὅλη = all ⟶ ZH: 全 | EN: —
+4 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+5 πόλις = city ⟶ ZH: 城 | EN: city
+6 ἐπισυνηγμένη = gathered (to gather) ⟶ ZH: 聚集 | EN: gathered
+7 πρὸς = at (to/with) ⟶ ZH: 在 | EN: —
+8 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+9 θύραν = door. (door) ⟶ ZH: 门 | EN: door
+
+## 41:1:34
+JA: そして彼はさまざまな病気にかかっている多くの者をいやし、多くの悪霊を追い出した。そして悪霊どもが彼をキリストであると知っていたので、彼らに物を言わせなかった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐθεράπευσεν = He healed (to serve/heal) ⟶ ZH: 治好了 | EN: He healed
+3 πολλοὺς = many (much) ⟶ ZH: 许多 | EN: many
+4 κακῶς = sick (badly) ⟶ ZH: 害 | EN: —
+5 ἔχοντας = being (to have/be) ⟶ ZH: 害 | EN: —
+6 ποικίλαις = of various (various) ⟶ ZH: 各样 | EN: —
+7 νόσοις = diseases (illness) ⟶ ZH: 病 | EN: diseases
+8 καὶ = and ⟶ ZH: — | EN: and
+9 δαιμόνια = demons (demon) ⟶ ZH: 鬼 | EN: demons
+10 πολλὰ = many (much) ⟶ ZH: 许多 | EN: many
+11 ἐξέβαλεν = He cast out (to expel) ⟶ ZH: 赶出 | EN: cast
+12 καὶ = And ⟶ ZH: 又 | EN: and
+13 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+14 ἤφιεν = He was allowing (to release) ⟶ ZH: 许 | EN: —
+15 λαλεῖν = to speak ⟶ ZH: 说话 | EN: to speak
+16 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+17 δαιμόνια = demons (demon) ⟶ ZH: 鬼 | EN: demons
+18 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+19 ᾔδεισαν = they knew (to perceive) ⟶ ZH: 认识 | EN: they knew
+20 αὐτόν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+21 Χριστὸν = Christ ⟶ (직역에 없음: 짝 짓지 말 것)
+22 εἶναι = to be. (to be) ⟶ (직역에 없음: 짝 짓지 말 것)

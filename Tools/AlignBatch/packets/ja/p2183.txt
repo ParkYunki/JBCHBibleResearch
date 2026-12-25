@@ -1,0 +1,226 @@
+## 27:3:13
+JA: その時ネブカデネザルは激しく怒り、シャデラク、メシャク、アベデネゴを連れて来いと命じた。そこでこの人々は王の前に連れて来られた。
+1 בֵּאדַיִן = <in> then ⟶ ZH: 当时 | EN: Then
+2 נְבוּכַדְנֶצַּר = Nebuchadnezzar ⟶ ZH: 尼布甲尼撒 | EN: Nebuchadnezzar
+3 בִּרְגַז = in rage (rage) ⟶ ZH: 忿怒 | EN: —
+4 וַחֲמָה = and anger (rage) ⟶ ZH: 和烈怒 | EN: anger
+5 אֲמַר = he said (to say) ⟶ ZH: 吩咐 | EN: said
+6 לְהַיְתָיָה = to bring ⟶ ZH: 带来 | EN: to bring
+7 לְשַׁדְרַךְ = <obj.> Shadrach (Shadrach) ⟶ ZH: 沙得拉 | EN: Shadrach
+8 מֵישַׁךְ = Meshach ⟶ ZH: 米煞 | EN: Meshach
+9 וַעֲבֵד = and Abed- ⟶ ZH: 亚伯尼歌 | EN: —
+10 נְגוֹ = -nego ⟶ ZH: 亚伯尼歌 | EN: —
+11 בֵּאדַיִן = <in> then ⟶ ZH: 于是 | EN: Then
+12 גֻּבְרַיָּא = men the (man) ⟶ ZH: 人 | EN: men
+13 אִלֵּךְ = these ⟶ ZH: 这些 | EN: these
+14 הֵיתָיוּ = they were brought ⟶ ZH: 带到 | EN: brought
+15 קֳדָם = before ⟶ ZH: 面前 | EN: before
+16 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: king
+
+## 27:3:14
+JA: ネブカデネザルは彼らに答えて言った。「シャデラク、メシャク、アベデネゴよ、あなたがたがわたしの神々に仕えず、わたしが立てた金の像を拝まないのは、故意なのか。
+1 עָנֵה = [was] replying (to answer) ⟶ ZH: — | EN: —
+2 נְבֻכַדְנֶצַּר = Nebuchadnezzar ⟶ ZH: 尼布甲尼撒 | EN: Nebuchadnezzar
+3 וְאָמַר = and [was] saying (to say) ⟶ ZH: 说 | EN: said
+4 לְהוֹן = to them (them) ⟶ ZH: 对他们 | EN: to them
+5 הַצְדָּא = ¿ purpose (purpose) ⟶ ZH: 故意 | EN: —
+6 שַׁדְרַךְ = O Shadrach (Shadrach) ⟶ ZH: 沙得拉 | EN: O Shadrach
+7 מֵישַׁךְ = Meshach ⟶ ZH: 米煞 | EN: Meshach
+8 וַעֲבֵד = and Abed- ⟶ ZH: 亚伯尼歌 | EN: —
+9 נְגוֹ = -nego ⟶ ZH: 亚伯尼歌 | EN: —
+10 לֵאלָהַי = to gods my (god) ⟶ ZH: 我的神 | EN: gods
+11 לָא = not ⟶ ZH: 不 | EN: not
+12 אִיתֵיכוֹן = are you (there is) ⟶ ZH: — | EN: —
+13 פָּלְחִין = [are] paying reverence (to serve) ⟶ ZH: 事奉 | EN: —
+14 וּלְצֶלֶם = and to [the] image of (image) ⟶ ZH: 像 | EN: image
+15 דַּהֲבָא = <the> gold (gold) ⟶ ZH: 金 | EN: —
+16 דִּי = which (that) ⟶ ZH: 所 | EN: —
+17 הֲקֵימֶת = I have set up (to stand) ⟶ ZH: 立 | EN: up
+18 לָא = not ⟶ ZH: 不 | EN: not
+19 סָגְדִין = [you are] paying homage (to do homage) ⟶ ZH: 敬拜 | EN: —
+
+## 27:3:15
+JA: 今、もしあなたがたが、角笛、笛、琴、三角琴、竪琴、風笛、およびあらゆる楽器の音を聞くときに、ひれ伏してわたしが造った像を拝む用意があるなら、よい。しかしもし拝まないなら、ただちに燃える火の炉の中に投げ込まれる。どの神がわたしの手からあなたがたを救い出せようか。」
+1 כְּעַן = now ⟶ ZH: 现在 | EN: Now
+2 הֵן = if ⟶ ZH: 若 | EN: if
+3 אִיתֵיכוֹן = are you (there is) ⟶ ZH: 你们 | EN: —
+4 עֲתִידִין = ready ⟶ ZH: 准备好 | EN: ready
+5 דִּי = that ⟶ ZH: — | EN: that
+6 בְעִדָּנָא = at time the (time) ⟶ ZH: — | EN: time
+7 דִּי־ = which ⟶ ZH: — | EN: —
+8 תִשְׁמְעוּן = you will hear (to hear) ⟶ ZH: 听见 | EN: hear
+9 קָל = [the] sound of (voice) ⟶ ZH: 声音 | EN: —
+10 קַרְנָא = horn the (horn) ⟶ ZH: 角 | EN: horn, the
+11 מַשְׁרוֹקִיתָא = flute the (flute) ⟶ ZH: 笛 | EN: flute, the
+12 קַתְרוֹס = zither (lyre) ⟶ ZH: 琵琶 | EN: —
+13 שַׂבְּכָא = trigon ⟶ ZH: 三角琴 | EN: —
+14 פְּסַנְתֵּרִין = harp (psaltery) ⟶ ZH: 竖琴 | EN: harp
+15 וְסוּמְפֹּנְיָה = and pipe (bagpipe) ⟶ ZH: 风笛 | EN: —
+16 וְכֹל = and all (all) ⟶ ZH: 和各样 | EN: and all
+17 זְנֵי = <the> kinds of (kind) ⟶ ZH: 和各样 | EN: kinds
+18 זְמָרָא = <the> music (music) ⟶ ZH: 乐器 | EN: music
+19 תִּפְּלוּן = you will fall down (to fall) ⟶ ZH: 俯伏 | EN: fall
+20 וְתִסְגְּדוּן = so you may pay homage ⟶ ZH: 敬拜 | EN: pay
+21 לְצַלְמָא = to image the (image) ⟶ ZH: 像 | EN: image
+22 דִי־ = which ⟶ ZH: 所 | EN: —
+23 עַבְדֵת = I have made (to make) ⟶ ZH: 造 | EN: I have made
+24 וְהֵן = and if ⟶ ZH: 若 | EN: —
+25 לָא = not ⟶ ZH: 不 | EN: not
+26 תִסְגְּדוּן = you will pay homage ⟶ ZH: 敬拜 | EN: —
+27 בַּהּ־ = at it (her) ⟶ ZH: — | EN: —
+28 שַׁעֲתָה = moment the (moment) ⟶ ZH: 立时 | EN: —
+29 תִתְרְמוֹן = you will be thrown (to cast) ⟶ ZH: 扔 | EN: —
+30 לְגוֹא־ = to [the] midst of (midst) ⟶ ZH: 中 | EN: midst
+31 אַתּוּן = [the] furnace of (furnace) ⟶ ZH: 窑 | EN: furnace
+32 נוּרָא = fire the (fire) ⟶ ZH: 火 | EN: —
+33 יָקִדְתָּא = <the> burning (to burn) ⟶ ZH: 烈 | EN: burning
+34 וּמַן־ = and who? (who?) ⟶ ZH: 哪 | EN: —
+35 הוּא = he (he;_she;_it) ⟶ ZH: — | EN: —
+36 אֱלָהּ = [is the] god (god) ⟶ ZH: 神 | EN: God
+37 דֵּי = who ⟶ ZH: — | EN: who
+38 יְשֵׁיזְבִנְכוֹן = he will deliver you (to rescue) ⟶ ZH: 救 | EN: delivers
+39 מִן־ = from ⟶ ZH: 脱离 | EN: —
+40 יְדָי = hands my (hand) ⟶ ZH: 我的手 | EN: hands
+
+## 27:3:16
+JA: シャデラク、メシャク、アベデネゴはネブカデネザル王に答えて言った。「このことについて、わたしたちはあなたにお答えする必要はありません。
+1 עֲנוֹ = they replied (to answer) ⟶ ZH: 回答 | EN: —
+2 שַׁדְרַךְ = Shadrach ⟶ ZH: 沙得拉 | EN: Shadrach
+3 מֵישַׁךְ = Meshach ⟶ ZH: 米煞 | EN: Meshach
+4 וַעֲבֵד = and Abed- ⟶ ZH: 亚伯尼歌 | EN: —
+5 נְגוֹ = -nego ⟶ ZH: 亚伯尼歌 | EN: —
+6 וְאָמְרִין = and [they were] saying (to say) ⟶ ZH: 说 | EN: saying
+7 לְמַלְכָּא = to king the (king) ⟶ ZH: 王 | EN: King
+8 נְבוּכַדְנֶצַּר = Nebuchadnezzar ⟶ ZH: 尼布甲尼撒 | EN: Nebuchadnezzar
+9 לָא־ = not ⟶ ZH: 不 | EN: —
+10 חַשְׁחִין = [are] needing (to need) ⟶ ZH: 必 | EN: need
+11 אֲנַחְנָה = we ⟶ ZH: 我们 | EN: We
+12 עַל־ = concerning (since) ⟶ ZH: 这件 | EN: concerning
+13 דְּנָה = this ⟶ ZH: 这件 | EN: this
+14 פִּתְגָם = affair (edict) ⟶ ZH: 事 | EN: —
+15 לַהֲתָבוּתָךְ = to send back to you (to return) ⟶ ZH: 回答 | EN: —
+
+## 27:3:17
+JA: もしわたしたちの仕える神がわたしたちを燃える火の炉から救い出すことがおできになるなら、王よ、あなたの手からも救い出されます。
+1 הֵן = if (look!) ⟶ ZH: 如果 | EN: —
+2 אִיתַי = there (there is) ⟶ ZH: 是 | EN: —
+3 אֱלָהַנָא = [is] God our (god) ⟶ ZH: 上帝 | EN: God
+4 דִּי־ = whom (that) ⟶ ZH: 所 | EN: whom
+5 אֲנַחְנָא = we ⟶ ZH: 我们 | EN: we
+6 פָלְחִין = [are] paying reverence (to serve) ⟶ ZH: 事奉 | EN: —
+7 יָכִל = [is] being able (be able) ⟶ ZH: 能 | EN: able
+8 לְשֵׁיזָבוּתַנָא = to deliver us ⟶ ZH: 救出来 | EN: to deliver us
+9 מִן־ = from ⟶ ZH: 从 | EN: from
+10 אַתּוּן = [the] furnace of (furnace) ⟶ ZH: 窑 | EN: furnace
+11 נוּרָא = fire the (fire) ⟶ ZH: 火 | EN: —
+12 יָקִדְתָּא = <the> burning (to burn) ⟶ ZH: 烈 | EN: burning
+13 וּמִן־ = and from ⟶ ZH: 脱离 | EN: and from
+14 יְדָךְ = hand your (hand) ⟶ ZH: 你的手 | EN: hand
+15 מַלְכָּא = king O (king) ⟶ ZH: 王 | EN: king
+16 יְשֵׁיזִב = he will deliver ⟶ ZH: 必救 | EN: delivers
+
+## 27:3:18
+JA: しかし、たとえそうでなくても、王よ、ご承知ください。わたしたちはあなたの神々に仕えず、あなたが立てられた金の像を拝みません。」
+1 וְהֵן = and if (look!) ⟶ ZH: 即或 | EN: —
+2 לָא = not ⟶ ZH: 不 | EN: not
+3 יְדִיעַ = known (to know) ⟶ ZH: 知道 | EN: known
+4 לֶהֱוֵא־ = let it be (to be) ⟶ ZH: 当 | EN: —
+5 לָךְ = to you (you) ⟶ ZH: 你 | EN: to you
+6 מַלְכָּא = king O (king) ⟶ ZH: 王 | EN: king
+7 דִּי = that ⟶ ZH: — | EN: that
+8 לֵאלָהָךְ = to god your (god) ⟶ ZH: 你的神 | EN: gods
+9 לָא־ = not ⟶ ZH: 不 | EN: not
+10 אִיתַנָא = are we (there is) ⟶ ZH: 我们 | EN: —
+11 פָלְחִין = paying reverence (to serve) ⟶ ZH: 事奉 | EN: —
+12 וּלְצֶלֶם = and to [the] image of (image) ⟶ ZH: 像 | EN: image
+13 דַּהֲבָא = <the> gold (gold) ⟶ ZH: 金 | EN: —
+14 דִּי = which ⟶ ZH: 所 | EN: —
+15 הֲקֵימְתָּ = you have set up (to stand) ⟶ ZH: 立 | EN: up
+16 לָא = not ⟶ ZH: 不 | EN: —
+17 נִסְגֻּד ס = we will pay homage (to do homage) ⟶ ZH: 敬拜 | EN: —
+
+## 27:3:19
+JA: その時ネブカデネザルは怒りに満たされ、シャデラク、メシャク、アベデネゴに対して顔色を変えた。彼は答えて、炉をいつも熱するより七倍熱くせよと命じた。
+1 בֵּאדַיִן = <in> then (then) ⟶ ZH: 当时 | EN: Then
+2 נְבוּכַדְנֶצַּר = Nebuchadnezzar ⟶ ZH: 尼布甲尼撒 | EN: Nebuchadnezzar
+3 הִתְמְלִי = he was filled (to fill) ⟶ ZH: 满怀 | EN: —
+4 חֱמָא = anger (rage) ⟶ ZH: 怒气 | EN: —
+5 וּצְלֵם = and [the] image of (image) ⟶ ZH: 脸色 | EN: —
+6 אַנְפּוֹהִי = face his (face) ⟶ ZH: 脸色 | EN: face
+7 אֶשְׁתַּנִּי = it was changed (to change) ⟶ ZH: 变了 | EN: changed
+8 עַל־ = against ⟶ ZH: 向 | EN: —
+9 שַׁדְרַךְ = Shadrach ⟶ ZH: 沙得拉 | EN: Shadrach
+10 מֵישַׁךְ = Meshach ⟶ ZH: 米煞 | EN: Meshach
+11 וַעֲבֵד = and Abed- ⟶ ZH: 亚伯尼歌 | EN: —
+12 נְגוֹ = -nego ⟶ ZH: 亚伯尼歌 | EN: —
+13 עָנֵה = [he was] replying (to answer) ⟶ ZH: — | EN: —
+14 וְאָמַר = and [he was] saying (to say) ⟶ ZH: 吩咐 | EN: said
+15 לְמֵזֵא = to heat ⟶ ZH: 烧热 | EN: to heat
+16 לְאַתּוּנָא = <obj.> furnace the (furnace) ⟶ ZH: 窑 | EN: furnace
+17 חַד־ = one ⟶ ZH: — | EN: —
+18 שִׁבְעָה = seven ⟶ ZH: 七 | EN: seven
+19 עַל = over ⟶ ZH: 比 | EN: —
+20 דִּי = that ⟶ ZH: 的 | EN: that
+21 חֲזֵה = [was] proper (to see) ⟶ ZH: 平常 | EN: —
+22 לְמֵזְיֵהּ = to heat it ⟶ ZH: 烧热 | EN: heated
+
+## 27:3:20
+JA: また彼の軍隊の中の力ある勇士たちに、シャデラク、メシャク、アベデネゴを縛って、燃える火の炉に投げ込めと命じた。
+1 וּלְגֻבְרִין = and to men (man) ⟶ ZH: 几个 | EN: men
+2 גִּבָּרֵי־ = mighty men of (mighty) ⟶ ZH: 勇士 | EN: mighty
+3 חַיִל = power ⟶ ZH: 能力 | EN: —
+4 דִּי = who (that) ⟶ ZH: — | EN: who
+5 בְחַיְלֵהּ = [were] in army his ⟶ ZH: 他军中 | EN: —
+6 אֲמַר = he said (to say) ⟶ ZH: 吩咐 | EN: said
+7 לְכַפָּתָה = to bind ⟶ ZH: 捆起来 | EN: to bind
+8 לְשַׁדְרַךְ = <obj.> Shadrach (Shadrach) ⟶ ZH: 沙得拉 | EN: Shadrach
+9 מֵישַׁךְ = Meshach ⟶ ZH: 米煞 | EN: Meshach
+10 וַעֲבֵד = and Abed- ⟶ ZH: 亚伯尼歌 | EN: —
+11 נְגוֹ = -nego ⟶ ZH: 亚伯尼歌 | EN: —
+12 לְמִרְמֵא = to throw (to cast) ⟶ ZH: 扔 | EN: —
+13 לְאַתּוּן = to [the] furnace of (furnace) ⟶ ZH: 窑 | EN: furnace
+14 נוּרָא = fire the (fire) ⟶ ZH: 火 | EN: —
+15 יָקִדְתָּא = <the> burning (to burn) ⟶ ZH: 烈 | EN: burning
+
+## 27:3:21
+JA: そこでこの人々は、上着、ズボン、帽子、その他の衣服を着たまま縛られて、燃える火の炉の中に投げ込まれた。
+1 בֵּאדַיִן = <in> then (then) ⟶ ZH: 于是 | EN: Then
+2 גֻּבְרַיָּא = men the (man) ⟶ ZH: 人 | EN: men
+3 אִלֵּךְ = these ⟶ ZH: 这些 | EN: these
+4 כְּפִתוּ = they were bound (to bind) ⟶ ZH: 捆起来 | EN: bound
+5 בְּסַרְבָּלֵיהוֹן = in mantles their (mantle) ⟶ ZH: 他们的外衣 | EN: —
+6 פַּטְּשֵׁיהוֹן = trousers their (legging) ⟶ ZH: 裤子 | EN: —
+7 וְכַרְבְּלָתְהוֹן = and caps their (helmet) ⟶ ZH: 帽子 | EN: —
+8 וּלְבֻשֵׁיהוֹן = and clothes their (garment) ⟶ ZH: 和别的衣服 | EN: clothing
+9 וּרְמִיו = and they were thrown (to cast) ⟶ ZH: 扔 | EN: —
+10 לְגוֹא־ = to [the] midst of (midst) ⟶ ZH: 中 | EN: midst
+11 אַתּוּן = [the] furnace of (furnace) ⟶ ZH: 窑 | EN: furnace
+12 נוּרָא = fire the (fire) ⟶ ZH: 火 | EN: —
+13 יָקִדְתָּא = <the> burning (to burn) ⟶ ZH: 烈 | EN: burning
+
+## 27:3:22
+JA: 王の命令が厳しく、炉は非常に熱くされていたので、シャデラク、メシャク、アベデネゴを運び上げた人々を、その火の炎が殺した。
+1 כָּל־ = as to (to) ⟶ ZH: — | EN: —
+2 קֳבֵל = because (before) ⟶ ZH: 因为 | EN: because
+3 דְּנָה = this ⟶ ZH: — | EN: —
+4 מִן־ = from ⟶ ZH: — | EN: —
+5 דִּי = that ⟶ ZH: — | EN: that
+6 מִלַּת = [the] word of (word) ⟶ ZH: 命令 | EN: the word of
+7 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: king
+8 מַחְצְפָה = being harsh (to to be hasty) ⟶ ZH: 严厉 | EN: —
+9 וְאַתּוּנָא = and furnace the (furnace) ⟶ ZH: 窑 | EN: furnace
+10 אֵזֵה = [was] heated (to heat) ⟶ ZH: 烧得极热 | EN: heated
+11 יַתִּירָא = exceedingly (preeminent) ⟶ ZH: 烧得极热 | EN: exceedingly
+12 גֻּבְרַיָּא = men the (man) ⟶ ZH: 人 | EN: men
+13 אִלֵּךְ = these ⟶ ZH: 那些 | EN: —
+14 דִּי = who ⟶ ZH: 的 | EN: who
+15 הַסִּקוּ = they took up (to take up) ⟶ ZH: 抬 | EN: taken
+16 לְשַׁדְרַךְ = <obj.> Shadrach (Shadrach) ⟶ ZH: 沙得拉 | EN: Shadrach
+17 מֵישַׁךְ = Meshach ⟶ ZH: 米煞 | EN: Meshach
+18 וַעֲבֵד = and Abed- ⟶ ZH: 亚伯尼歌 | EN: —
+19 נְגוֹ = -nego ⟶ ZH: 亚伯尼歌 | EN: —
+20 קַטִּל = it killed (to slay) ⟶ ZH: 烧死 | EN: killed
+21 הִמּוֹן = them (they) ⟶ ZH: — | EN: them
+22 שְׁבִיבָא = flame the (flame) ⟶ ZH: 焰 | EN: —
+23 דִּי = of ⟶ ZH: — | EN: of
+24 נוּרָא = fire the (fire) ⟶ ZH: 火 | EN: fire

@@ -1,0 +1,204 @@
+## 10:12:15
+JA: ナタンは自分の家に帰った。エホバは、ウリヤの妻がダビデに産んだ子を打たれたので、その子は病気になった。
+1 וַיֵּלֶךְ = and he went (to go) ⟶ ZH: 去了 | EN: goes
+2 נָתָן = Nathan ⟶ ZH: 拿单 | EN: Nathan
+3 אֶל־ = to (to(wards)) ⟶ ZH: 回 | EN: to
+4 בֵּיתוֹ = house his (house) ⟶ ZH: 家 | EN: house
+5 וַיִּגֹּף = and he struck (to strike) ⟶ ZH: 击打 | EN: —
+6 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+7 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+8 הַיֶּלֶד = the child (youth) ⟶ ZH: 孩子 | EN: —
+9 אֲשֶׁר = whom (which) ⟶ ZH: 所 | EN: whom
+10 יָלְדָה = she had borne (to beget) ⟶ ZH: 生 | EN: borne
+11 אֵשֶׁת־ = [the] wife of (woman) ⟶ ZH: 妻子 | EN: the wife of
+12 אוּרִיָּה = Uriah ⟶ ZH: 乌利亚 | EN: Uriah
+13 לְדָוִד = to David (David) ⟶ ZH: 给大卫 | EN: to David
+14 וַיֵּאָנַשׁ = and he was sick (be incurable) ⟶ ZH: 病了 | EN: —
+
+## 10:19:9
+JA: イスラエルの全部族の間で、民はみな言い争って言った。「王は私たちを敵の手から救い出し、ペリシテ人の手から救い出してくださった。しかし今、アブサロムのためにこの地から逃げて行かれた。
+1 וַיְהִי = and it was (to be) ⟶ ZH: — | EN: —
+2 כָל־ = all ⟶ ZH: 百姓 | EN: all
+3 הָעָם = the people (people) ⟶ ZH: 百姓 | EN: the people
+4 נָדוֹן = quarrelling (to judge) ⟶ ZH: 争论 | EN: —
+5 בְּכָל־ = in all (all) ⟶ ZH: 众支派 | EN: all
+6 שִׁבְטֵי = [the] tribes of (tribe) ⟶ ZH: 众支派 | EN: the tribes of
+7 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+8 לֵאמֹר = <to> saying (to say) ⟶ ZH: 说 | EN: —
+9 הַמֶּלֶךְ = the king (king) ⟶ ZH: 王 | EN: The king
+10 הִצִּילָנוּ = he delivered us (to rescue) ⟶ ZH: 救 | EN: delivered
+11 מִכַּף = from [the] hand of (palm) ⟶ ZH: 手 | EN: hand
+12 אֹיְבֵינוּ = enemies our (enemy) ⟶ ZH: 仇敌的 | EN: enemies
+13 וְהוּא = and he (he;_she;_it) ⟶ ZH: — | EN: —
+14 מִלְּטָנוּ = he rescued us (to escape) ⟶ ZH: 救 | EN: —
+15 מִכַּף = from [the] hand of (palm) ⟶ ZH: 手 | EN: hand
+16 פְּלִשְׁתִּים = [the] Philistines (Philistine) ⟶ ZH: 非利士人的 | EN: the Philistines
+17 וְעַתָּה = and now (now) ⟶ ZH: 现在 | EN: and now
+18 בָּרַח = he has fled (to flee) ⟶ ZH: 逃离了 | EN: he has fled
+19 מִן־ = from ⟶ ZH: — | EN: —
+20 הָאָרֶץ = the land (land) ⟶ ZH: 地 | EN: the land
+21 מֵעַל = from with (upon) ⟶ ZH: 因 | EN: —
+22 אַבְשָׁלוֹם = Absalom ⟶ ZH: 押沙龙 | EN: Absalom
+
+## 10:19:25
+JA: 彼がエルサレムから王を迎えに来たとき、王は彼に言った。「メピボセテ、なぜ私と一緒に来なかったのか。」
+1 וַיְהִי = and it was (to be) ⟶ ZH: — | EN: —
+2 כִּי־ = that (for) ⟶ ZH: — | EN: that
+3 בָא = he came (to come (in)) ⟶ ZH: 来到 | EN: come
+4 יְרוּשָׁלִַם = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+5 לִקְרַאת = to meet (to encounter) ⟶ ZH: 迎接 | EN: to meet
+6 הַמֶּלֶךְ = the king (king) ⟶ ZH: 王 | EN: the king
+7 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: says
+8 לוֹ = to <the> him (him) ⟶ ZH: 对他 | EN: —
+9 הַמֶּלֶךְ = the king (king) ⟶ ZH: 王 | EN: the king
+10 לָמָּה = <to> why? (what?) ⟶ ZH: 为什么 | EN: Why
+11 לֹא־ = not ⟶ ZH: 没有 | EN: not
+12 הָלַכְתָּ = did you go (to go) ⟶ ZH: 去 | EN: go
+13 עִמִּי = with me (with) ⟶ ZH: 与我 | EN: with me
+14 מְפִיבֹשֶׁת = O Mephibosheth (Mephibosheth) ⟶ ZH: 米非波设 | EN: Mephibosheth
+
+## 11:3:17
+JA: 一人の女が言った。「わが主よ、お聞きください。私とこの女とは同じ家に住んでおります。私はこの女と一緒に家にいるときに子を産みました。
+1 וַתֹּאמֶר = and she said (to say) ⟶ ZH: 说 | EN: says
+2 הָאִשָּׁה = the woman ⟶ ZH: 妇人 | EN: woman
+3 הָאַחַת = <the> one ⟶ ZH: 一个 | EN: one
+4 בִּי = pardon me (please) ⟶ ZH: 请 | EN: —
+5 אֲדֹנִי = O lord my (lord) ⟶ ZH: 我主 | EN: lord
+6 אֲנִי = I ⟶ ZH: 我 | EN: I
+7 וְהָאִשָּׁה = and the woman ⟶ ZH: 和这妇人 | EN: woman
+8 הַזֹּאת = <the> this (this) ⟶ ZH: 和这妇人 | EN: this
+9 יֹשְׁבֹת = [are] dwelling (to dwell) ⟶ ZH: 同住 | EN: are dwelling
+10 בְּבַיִת = in a house ⟶ ZH: 房子 | EN: house
+11 אֶחָד = one ⟶ ZH: 一个 | EN: —
+12 וָאֵלֵד = and I gave birth (to beget) ⟶ ZH: 生了 | EN: —
+13 עִמָּהּ = with her (with) ⟶ ZH: 她 | EN: with her
+14 בַּבָּיִת = in the house ⟶ ZH: 在房子里 | EN: in the house
+
+## 11:5:9
+JA: 私の家来たちがそれをレバノンから海に運び下ろします。私はそれをいかだに組んで、あなたが指定される場所まで海路で送り、そこでそれを解きましょう。あなたはそれを受け取ってください。そしてあなたは、私の家に食料を供給して、私の望みをかなえてください。」
+1 עֲבָדַי = servants my (servant;_slave) ⟶ ZH: 我的仆人 | EN: servants
+2 יֹרִדוּ = they will bring [them] down (to go down) ⟶ ZH: 运下 | EN: bring
+3 מִן־ = from ⟶ ZH: 从 | EN: from
+4 הַלְּבָנוֹן = <the> Lebanon (Lebanon) ⟶ ZH: 利巴嫩 | EN: Lebanon
+5 יָמָּה = [the] sea towards (sea) ⟶ ZH: 到海里 | EN: sea
+6 וַאֲנִי = and I (I) ⟶ ZH: 我 | EN: and I
+7 אֲשִׂימֵם = I will make them (to set) ⟶ ZH: 扎成 | EN: make
+8 דֹּבְרוֹת = rafts (raft) ⟶ ZH: 筏子 | EN: —
+9 בַּיָּם = on the sea (sea) ⟶ ZH: 海上 | EN: sea
+10 עַד־ = to (till) ⟶ ZH: 到 | EN: to
+11 הַמָּקוֹם = the place (standing place) ⟶ ZH: 地方 | EN: the place
+12 אֲשֶׁר־ = which ⟶ ZH: 所 | EN: —
+13 תִּשְׁלַח = you will send (to send) ⟶ ZH: 指定 | EN: send
+14 אֵלַי = to me (to(wards)) ⟶ ZH: — | EN: to me
+15 וְנִפַּצְתִּים = and I will break up them (to shatter) ⟶ ZH: 拆开 | EN: up
+16 שָׁם = there ⟶ ZH: 那里 | EN: there
+17 וְאַתָּה = and you (you(m.s.)) ⟶ ZH: 你 | EN: and you
+18 תִשָּׂא = you will carry [them] away (to lift) ⟶ ZH: 收取 | EN: —
+19 וְאַתָּה = and you (you(m.s.)) ⟶ ZH: 你 | EN: and you
+20 תַּעֲשֶׂה = you will do (to make) ⟶ ZH: 成全 | EN: —
+21 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+22 חֶפְצִי = desire my (pleasure) ⟶ ZH: 我的心愿 | EN: desire
+23 לָתֵת = by giving (to give) ⟶ ZH: 供给 | EN: —
+24 לֶחֶם = [the] food of (food) ⟶ ZH: 食物 | EN: food
+25 בֵּיתִי = household my (house) ⟶ ZH: 我家 | EN: —
+
+## 11:6:15
+JA: 彼は宮の内壁を、宮の床から天井の梁まで杉の板で張り、内側を木で覆い、宮の床をもみの板で張った。
+1 וַיִּבֶן = and he built (to build) ⟶ ZH: 建 | EN: and he builds
+2 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+3 קִירוֹת = [the] walls of ⟶ ZH: 墙 | EN: the walls of
+4 הַבַּיִת = the house ⟶ ZH: 殿 | EN: the house
+5 מִבַּיְתָה = from inside <towards> ⟶ ZH: 里面 | EN: inside
+6 בְּצַלְעוֹת = with boards of ⟶ ZH: 板 | EN: —
+7 אֲרָזִים = cedar<s> (cedar) ⟶ ZH: 香柏木 | EN: —
+8 מִקַּרְקַע = from [the] floor of ⟶ ZH: 地板 | EN: from the floor of
+9 הַבַּיִת = the house ⟶ ZH: 殿 | EN: the house
+10 עַד־ = to (till) ⟶ ZH: 直到 | EN: to
+11 קִירוֹת = [the] walls of ⟶ ZH: 墙 | EN: the walls of
+12 הַסִּפֻּן = the ceiling (ceiling) ⟶ ZH: 天花板 | EN: the ceiling
+13 צִפָּה = he overlaid ⟶ ZH: 包着 | EN: overlaid
+14 עֵץ = wood (tree) ⟶ ZH: 木头 | EN: wood
+15 מִבָּיִת = from inside ⟶ ZH: 里面 | EN: —
+16 וַיְצַף = and he overlaid ⟶ ZH: 铺 | EN: —
+17 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+18 קַרְקַע = [the] floor of ⟶ ZH: 地 | EN: the floor of
+19 הַבַּיִת = the house ⟶ ZH: 殿 | EN: the house
+20 בְּצַלְעוֹת = with boards of ⟶ ZH: 板 | EN: —
+21 בְּרוֹשִׁים = cypresses (cypress) ⟶ ZH: 松木 | EN: —
+
+## 11:8:11
+JA: 祭司たちは、その雲のために立って仕えることができなかった。エホバの栄光がエホバの宮に満ちたからである。
+1 וְלֹא־ = and not (not) ⟶ ZH: 不 | EN: —
+2 יָכְלוּ = they were able (be able) ⟶ ZH: 能 | EN: able
+3 הַכֹּהֲנִים = the priests (priest) ⟶ ZH: 祭司 | EN: the priests
+4 לַעֲמֹד = to stand ⟶ ZH: 站立 | EN: to stand
+5 לְשָׁרֵת = to serve (to minister) ⟶ ZH: 供职 | EN: —
+6 מִפְּנֵי = <from> because of (face) ⟶ ZH: 因为 | EN: because
+7 הֶעָנָן = the cloud (cloud) ⟶ ZH: 云 | EN: the cloud
+8 כִּי־ = for ⟶ ZH: 因为 | EN: for
+9 מָלֵא = it filled (to fill) ⟶ ZH: 充满了 | EN: filled
+10 כְבוֹד־ = [the] glory of (glory) ⟶ ZH: 荣光 | EN: the glory of
+11 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+12 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+13 בֵּית = [the] house of (house) ⟶ ZH: 殿 | EN: the house of
+14 יְהוָה פ = Yahweh ⟶ ZH: 耶和华 | EN: —
+
+## 11:8:40
+JA: そうして彼らが、あなたが私たちの先祖に与えられた地の上で生きている間、いつもあなたを恐れるようにしてください。
+1 לְמַעַן = so that (because) ⟶ ZH: 使 | EN: so that
+2 יִרָאוּךָ = they may fear you (to fear) ⟶ ZH: 敬畏 | EN: fear
+3 כָּל־ = all ⟶ ZH: 一切 | EN: all
+4 הַיָּמִים = the days (day;_when) ⟶ ZH: 日子 | EN: the days
+5 אֲשֶׁר־ = which ⟶ ZH: — | EN: —
+6 הֵם = they (they(masc.)) ⟶ ZH: 他们 | EN: they
+7 חַיִּים = [will be] alive (alive) ⟶ ZH: 存活 | EN: —
+8 עַל־ = on (upon) ⟶ ZH: 上 | EN: on
+9 פְּנֵי = [the] surface of (face) ⟶ ZH: — | EN: —
+10 הָאֲדָמָה = the ground (land) ⟶ ZH: 地 | EN: the ground
+11 אֲשֶׁר = which ⟶ ZH: — | EN: —
+12 נָתַתָּה = you gave (to give) ⟶ ZH: 赐给 | EN: given
+13 לַאֲבֹתֵינוּ = to ancestors our (father) ⟶ ZH: 列祖 | EN: —
+
+## 11:13:23
+JA: 神の人がパンを食べ、水を飲んだ後、預言者は自分が連れ戻した預言者のために、ろばに鞍をつけた。
+1 וַיְהִי = and it was (to be) ⟶ ZH: — | EN: —
+2 אַחֲרֵי = after ⟶ ZH: 以后 | EN: after
+3 אָכְלוֹ = ate he (to eat) ⟶ ZH: 吃了 | EN: —
+4 לֶחֶם = bread (food) ⟶ ZH: 饭 | EN: bread
+5 וְאַחֲרֵי = and after ⟶ ZH: 以后 | EN: and after
+6 שְׁתוֹתוֹ = drank he (to drink) ⟶ ZH: 喝了 | EN: —
+7 וַיַּחֲבָשׁ־ = and he saddled (to saddle|tie) ⟶ ZH: 备 | EN: saddles
+8 לוֹ = for him (him) ⟶ ZH: — | EN: for him
+9 הַחֲמוֹר = the donkey (donkey) ⟶ ZH: 驴 | EN: the donkey
+10 לַנָּבִיא = for the prophet (prophet) ⟶ ZH: 先知 | EN: for the prophet
+11 אֲשֶׁר = whom (which) ⟶ ZH: 所 | EN: whom
+12 הֱשִׁיבוֹ = he had brought back him (to return) ⟶ ZH: 带回来 | EN: brought
+
+## 11:15:22
+JA: アサ王はユダ全体に布告を出し、一人も免除しなかった。彼らはバアシャが築いていたラマの石と木材を運び去り、アサ王はそれでベニヤミンのゲバとミツパを築いた。
+1 וְהַמֶּלֶךְ = and the king ⟶ ZH: 王 | EN: King
+2 אָסָא = Asa ⟶ ZH: 亚撒 | EN: Asa
+3 הִשְׁמִיעַ = he made proclamation to (to hear) ⟶ ZH: 召集 | EN: —
+4 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+5 כָּל־ = all ⟶ ZH: 众人 | EN: all
+6 יְהוּדָה = Judah ⟶ ZH: 犹大 | EN: —
+7 אֵין = there not (nothing) ⟶ ZH: 无 | EN: —
+8 נָקִי = [was] an exempt [person] (innocent) ⟶ ZH: 免除 | EN: —
+9 וַיִּשְׂאוּ = and they carried off (to lift) ⟶ ZH: 运走了 | EN: —
+10 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+11 אַבְנֵי = [the] stones of (stone) ⟶ ZH: 石头 | EN: the stones of
+12 הָרָמָה = <the> Ramah (Ramah) ⟶ ZH: 拉玛 | EN: Ramah
+13 וְאֶת־ = and <obj.> ⟶ ZH: — | EN: and
+14 עֵצֶיהָ = wood<s> its (tree) ⟶ ZH: 木头 | EN: its
+15 אֲשֶׁר = which ⟶ ZH: — | EN: —
+16 בָּנָה = he had built ⟶ ZH: 修筑 | EN: built
+17 בַּעְשָׁא = Baasha ⟶ ZH: 巴沙 | EN: Baasha
+18 וַיִּבֶן = and he built ⟶ ZH: 修筑 | EN: builds
+19 בָּם = with them (them) ⟶ ZH: 用这些 | EN: with them
+20 הַמֶּלֶךְ = the king ⟶ ZH: 王 | EN: King
+21 אָסָא = Asa ⟶ ZH: 亚撒 | EN: Asa
+22 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+23 גֶּבַע = Geba ⟶ ZH: 迦巴 | EN: Geba
+24 בִּנְיָמִן = of Benjamin (Benjamin) ⟶ ZH: 便雅悯 | EN: of Benjamin
+25 וְאֶת־ = and <obj.> ⟶ ZH: — | EN: and
+26 הַמִּצְפָּה = <the> Mizpah (Mizpah) ⟶ ZH: 米斯巴 | EN: Mizpah

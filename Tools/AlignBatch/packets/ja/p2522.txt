@@ -1,0 +1,211 @@
+## 42:7:15
+JA: すると死人は起き上がって座り、話し始めた。そして彼はその若者を母親に渡した。
+1 καὶ = And ⟶ ZH: 就 | EN: and
+2 ἀνεκάθισεν = sat up (to sit up) ⟶ ZH: 坐起来 | EN: sat up
+3 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+4 νεκρὸς = dead [man] (dead) ⟶ ZH: 死人 | EN: dead
+5 καὶ = and ⟶ ZH: — | EN: and
+6 ἤρξατο = began (be first) ⟶ ZH: 开始 | EN: began
+7 λαλεῖν = to speak. (to speak) ⟶ ZH: 说话 | EN: to speak
+8 καὶ = and ⟶ ZH: 便 | EN: and
+9 ἔδωκεν = He gave (to give) ⟶ ZH: 交给 | EN: He gave
+10 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+11 τῇ = to the (the/this/who) ⟶ ZH: — | EN: —
+12 μητρὶ = mother ⟶ ZH: 母亲 | EN: mother
+13 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 42:7:16
+JA: すると皆は恐れに捕らえられ、神をあがめて言った。「大預言者が私たちの間に起こった」、また「神はその民を顧みてくださった」と。
+1 ἔλαβεν = Seized (to take) ⟶ ZH: 惧怕 | EN: —
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 φόβος = fear ⟶ ZH: 惧怕 | EN: fear
+4 πάντας = all, (all) ⟶ ZH: 众人 | EN: all
+5 καὶ = and ⟶ ZH: — | EN: and
+6 ἐδόξαζον = they were glorifying (to glorify) ⟶ ZH: 荣耀 | EN: they were glorifying
+7 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 θεὸν = God ⟶ ZH: 上帝 | EN: God
+9 λέγοντες = saying (to speak) ⟶ ZH: 说 | EN: saying
+10 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+11 προφήτης = A prophet (prophet) ⟶ ZH: 先知 | EN: prophet
+12 μέγας = great ⟶ ZH: 大 | EN: great
+13 ἠγέρθη = was raised up (to arise) ⟶ ZH: 兴起来了 | EN: —
+14 ἐν = among (in/on/among) ⟶ ZH: 在 | EN: among
+15 ἡμῖν = us! (I/we) ⟶ ZH: 我们 | EN: us
+16 καὶ = and ⟶ ZH: 又 | EN: and
+17 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+18 ἐπεσκέψατο = Has visited (to visit/care for) ⟶ ZH: 眷顾了 | EN: —
+19 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 θεὸς = God ⟶ ZH: 上帝 | EN: God
+21 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+22 λαὸν = people (a people) ⟶ ZH: 百姓 | EN: people
+23 αὐτοῦ = of Him! (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:7:17
+JA: そして彼についてのこのうわさは、ユダヤ全土と周辺の全地域に広まった。
+1 καὶ = And ⟶ ZH: 就 | EN: And
+2 ἐξῆλθεν = went out (to go out) ⟶ ZH: 传遍了 | EN: went
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 λόγος = report (word) ⟶ ZH: 风声 | EN: —
+5 οὗτος = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+6 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+7 ὅλῃ = all ⟶ ZH: 全 | EN: all
+8 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Ἰουδαίᾳ = Judea ⟶ ZH: 犹太 | EN: Judea
+10 περὶ = concerning (about) ⟶ ZH: — | EN: —
+11 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+12 καὶ = and ⟶ ZH: 和 | EN: and
+13 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+14 πάσῃ = in all (all) ⟶ ZH: 全 | EN: all
+15 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+16 περιχώρῳ = surrounding region. (surrounding region) ⟶ ZH: 周围 | EN: region
+
+## 42:7:18
+JA: さてヨハネの弟子たちは、これらのことをすべて彼に知らせた。そこでヨハネは弟子たちのうちの二人を呼び寄せて、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἀπήγγειλαν = brought word (to announce) ⟶ ZH: 告诉了 | EN: —
+3 Ἰωάννῃ = to John (John) ⟶ ZH: 约翰 | EN: John
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+5 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+6 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 约翰的 | EN: —
+7 περὶ = concerning (about) ⟶ ZH: — | EN: —
+8 πάντων = all ⟶ ZH: 一切 | EN: all
+9 τούτων = these things. (this/he/she/it) ⟶ ZH: 这 | EN: these things
+
+## 42:7:19
+JA: 主のもとに遣わし、言わせた。「来たるべき方はあなたですか。それとも、ほかの方を待つべきでしょうか。」
+1 καὶ = [19] And (and)
+2 προσκαλεσάμενος = having called near (to call to/summon)
+3 δύο = two
+4 τινὰς = certain (one)
+5 τῶν = the (the/this/who)
+6 μαθητῶν = disciples (disciple)
+7 αὐτοῦ = of him (he/she/it/self)
+8 ὁ = <the> (the/this/who)
+9 Ἰωάννης = John
+10 ἔπεμψεν = sent [them] (to send)
+11 πρὸς = to (to/with)
+12 τὸν = the (the/this/who)
+13 κύριον = Lord
+14 λέγων· = saying; (to speak)
+15 σὺ = You yourself (you)
+16 εἶ = are (to be)
+17 ὁ = the (the/this/who)
+18 ἐρχόμενος = coming [One], (to come/go)
+19 ἢ = or (or/than)
+20 ἄλλον = another
+21 προσδοκῶμεν; = are we to look for? (to look for)
+
+## 42:7:20
+JA: 彼らは彼のところに来て言った。「バプテスマのヨハネが私たちをあなたのもとに遣わして、『来たるべき方はあなたですか。それとも、ほかの方を待つべきでしょうか』と言わせました。」
+1 Παραγενόμενοι = Having come (to come) ⟶ ZH: 来到 | EN: having come
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 πρὸς = to (to/with) ⟶ ZH: 那里 | EN: to
+4 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 耶稣 | EN: Him
+5 οἱ = the (the/this/who) ⟶ ZH: 那 | EN: the
+6 ἄνδρες = men (man) ⟶ ZH: 人 | EN: men
+7 εἶπαν· = said; (to say) ⟶ ZH: 说 | EN: said
+8 Ἰωάννης = John ⟶ ZH: 约翰 | EN: John
+9 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+10 βαπτιστὴς = Baptist (one who baptizes) ⟶ ZH: 施洗的 | EN: —
+11 ἀπέστειλεν = has sent (to send) ⟶ ZH: 打发 | EN: sent
+12 ἡμᾶς = us (I/we) ⟶ ZH: 我们 | EN: us
+13 πρὸς = to (to/with) ⟶ ZH: — | EN: to
+14 σὲ = you ⟶ ZH: 你 | EN: You
+15 λέγων· = saying; (to speak) ⟶ ZH: 问 | EN: saying
+16 σὺ = You yourself (you) ⟶ ZH: 你 | EN: —
+17 εἶ = are (to be) ⟶ ZH: 是 | EN: is
+18 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: —
+19 ἐρχόμενος = coming [One], (to come/go) ⟶ ZH: 要来 | EN: coming
+20 ἢ = or (or/than) ⟶ ZH: 还是 | EN: or
+21 ἄλλον = another ⟶ ZH: 别的 | EN: another
+22 προσδοκῶμεν; = are we to look for? (to look for) ⟶ ZH: 等候 | EN: look
+
+## 42:7:21
+JA: ちょうどその時、彼は病気や苦しみや悪霊に悩む多くの人々をいやし、また多くの盲人を見えるようにしていた。
+1 ἐν = At (in/on/among) ⟶ ZH: 在 | EN: —
+2 ἐκείνῃ = that very (that) ⟶ ZH: 那时 | EN: —
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 ὥρᾳ = hour ⟶ ZH: 那时 | EN: hour
+6 ἐθεράπευσεν = He healed (to serve/heal) ⟶ ZH: 治好了 | EN: —
+7 πολλοὺς = many (much) ⟶ ZH: 许多 | EN: many
+8 ἀπὸ = of (away from) ⟶ ZH: 患 | EN: —
+9 νόσων = diseases (illness) ⟶ ZH: 疾病 | EN: diseases
+10 καὶ = and ⟶ ZH: — | EN: and
+11 μαστίγων = afflictions (whip) ⟶ ZH: 灾患 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: and
+13 πνευμάτων = spirits (spirit/breath) ⟶ ZH: 恶灵 | EN: spirits
+14 πονηρῶν = evil (evil/bad) ⟶ ZH: 恶灵 | EN: evil
+15 καὶ = and ⟶ ZH: 又 | EN: and
+16 τυφλοῖς = to blind (blind) ⟶ ZH: 瞎子 | EN: blind
+17 πολλοῖς = many (much) ⟶ ZH: 许多 | EN: many
+18 ἐχαρίσατο = He granted (to give grace) ⟶ ZH: 开恩 | EN: He granted
+19 τὸ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 βλέπειν = to see. (to see) ⟶ ZH: 看见 | EN: —
+
+## 42:7:22
+JA: そして答えて彼らに言った。「行って、見たり聞いたりしたことをヨハネに報告せよ。盲人は見え、足の不自由な者は歩き、らい病人は清められ、耳の聞こえない者は聞こえ、死人は生き返らされ、貧しい者は福音を聞かされている。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+7 πορευθέντες = Having gone (to travel) ⟶ ZH: 去 | EN: Having gone
+8 ἀπαγγείλατε = do relate (to announce) ⟶ ZH: 告诉 | EN: —
+9 Ἰωάννῃ = to John (John) ⟶ ZH: 约翰 | EN: to John
+10 ἃ = what (which) ⟶ ZH: 所 | EN: what
+11 εἴδετε = you have seen (to perceive) ⟶ ZH: 看见 | EN: saw
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἠκούσατε· = heard: (to hear) ⟶ ZH: 听见 | EN: heard
+14 ὅτι = that (that/since) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 τυφλοὶ = Blind ⟶ ZH: 瞎子 | EN: blind
+16 ἀναβλέπουσιν = receive sight, (to look up/see again) ⟶ ZH: 看见 | EN: —
+17 χωλοὶ = lame ⟶ ZH: 瘸子 | EN: lame
+18 περιπατοῦσιν = walk, (to walk) ⟶ ZH: 行走 | EN: walk
+19 λεπροὶ = lepers (leprous) ⟶ ZH: 长大麻风的 | EN: lepers
+20 καθαρίζονται = are cleansed, (to clean) ⟶ ZH: 洁净 | EN: are cleansed
+21 καὶ = and ⟶ ZH: — | EN: —
+22 κωφοὶ = deaf (deaf/mute) ⟶ ZH: 聋子 | EN: deaf
+23 ἀκούουσιν = hear, (to hear) ⟶ ZH: 听见 | EN: hear
+24 νεκροὶ = dead ⟶ ZH: 死人 | EN: dead
+25 ἐγείρονται = are raised, (to arise) ⟶ ZH: 复活 | EN: are raised
+26 πτωχοὶ = poor ⟶ ZH: 穷人 | EN: poor
+27 εὐαγγελίζονται = are evangelised, (to speak good news) ⟶ ZH: 福音 | EN: —
+
+## 42:7:23
+JA: そして私につまずかない者は幸いである。」
+1 καὶ = And ⟶ ZH: 就 | EN: and
+2 μακάριός = blessed ⟶ ZH: 有福了 | EN: blessed
+3 ἐστιν = is (to be) ⟶ ZH: 有福了 | EN: is
+4 ὃς = who (which) ⟶ ZH: 凡 | EN: —
+5 ἐὰν = might (if) ⟶ ZH: — | EN: —
+6 μὴ = not ⟶ ZH: 不 | EN: not
+7 σκανδαλισθῇ = shall be offended (to cause to stumble) ⟶ ZH: 跌倒 | EN: —
+8 ἐν = in (in/on/among) ⟶ ZH: 因 | EN: in
+9 ἐμοί = Me myself. (I/we) ⟶ ZH: 我 | EN: —
+
+## 42:7:24
+JA: ヨハネの使いが去ってから、彼はヨハネについて群衆に語り始めた。「あなたがたは何を見に荒野に出て来たのか。風に揺れる葦か。
+1 Ἀπελθόντων = When were departing (to go away) ⟶ ZH: 走了 | EN: —
+2 δὲ = then (but/and) ⟶ ZH: 就 | EN: —
+3 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἀγγέλων = messengers (angel) ⟶ ZH: 使者 | EN: messengers
+5 Ἰωάννου = of John (John) ⟶ ZH: 约翰的 | EN: of John
+6 ἤρξατο = He began (be first) ⟶ ZH: 开始 | EN: He began
+7 λέγειν = to speak ⟶ ZH: 讲论 | EN: —
+8 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+9 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+10 ὄχλους = crowds (crowd) ⟶ ZH: 群众 | EN: —
+11 περὶ = concerning (about) ⟶ ZH: — | EN: concerning
+12 Ἰωάννου· = John: (John) ⟶ ZH: 约翰 | EN: John
+13 τί = What (which?) ⟶ ZH: 什么 | EN: What
+14 ἐξήλθατε = did you go out (to go out) ⟶ ZH: 出到 | EN: gone
+15 εἰς = into (toward) ⟶ ZH: 出到 | EN: into
+16 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+17 ἔρημον = wilderness (deserted) ⟶ ZH: 旷野 | EN: wilderness
+18 θεάσασθαι; = to see? (to look at) ⟶ ZH: 看 | EN: —
+19 κάλαμον = A reed (reed/stick/pen) ⟶ ZH: 芦苇 | EN: A reed
+20 ὑπὸ = by (by/under) ⟶ ZH: 被 | EN: by
+21 ἀνέμου = [the] wind (wind) ⟶ ZH: 风 | EN: the wind
+22 σαλευόμενον; = shaken? (to shake) ⟶ ZH: 吹动 | EN: shaken

@@ -1,0 +1,177 @@
+## 40:13:1
+JA: その日、イエスは家から出て、湖のほとりに座っていた。
+1 Ἐν = In (in/on/among) ⟶ ZH: — | EN: in
+2 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἡμέρᾳ = day ⟶ ZH: 一天 | EN: day
+5 ἐκείνῃ = that ⟶ ZH: 那 | EN: that
+6 ἐξελθὼν = having gone forth (to go out) ⟶ ZH: 出来 | EN: having gone forth
+7 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+9 ἀπὸ = from (away from) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 τῆς = [from] the (the/this/who) ⟶ ZH: — | EN: —
+11 οἰκίας = house (home) ⟶ ZH: 房子 | EN: house
+12 ἐκάθητο = was sitting (to sit) ⟶ ZH: 坐 | EN: was sitting
+13 παρὰ = by (from with) ⟶ ZH: 边 | EN: by
+14 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+15 θάλασσαν = sea. (sea) ⟶ ZH: 海 | EN: sea
+
+## 40:13:2
+JA: すると大勢の群衆が彼のもとに集まって来たので、彼は舟に乗って座った。そして群衆はみな岸に立っていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 συνήχθησαν = were gathered together (to assemble) ⟶ ZH: 聚集 | EN: together
+3 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+4 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 ὄχλοι = crowds (crowd) ⟶ ZH: 群众 | EN: —
+6 πολλοὶ = great (much) ⟶ ZH: 许多 | EN: —
+7 ὥστε = so that (so) ⟶ ZH: 以致 | EN: so that
+8 αὐτὸν = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+9 εἰς = into (toward) ⟶ ZH: 上 | EN: into
+10 τὸ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 πλοῖον = a boat (boat) ⟶ ZH: 船 | EN: boat
+12 ἐμβάντα = having climbed into (to get into) ⟶ ZH: 上 | EN: having
+13 καθῆσθαι = to sit down, (to sit) ⟶ ZH: 坐下 | EN: down
+14 καὶ = and ⟶ ZH: — | EN: and
+15 πᾶς = all ⟶ ZH: 全 | EN: all
+16 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+17 ὄχλος = crowd ⟶ ZH: 群众 | EN: —
+18 ἐπὶ = on (upon/to/against) ⟶ ZH: 上 | EN: on
+19 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+20 αἰγιαλὸν = shore ⟶ ZH: 岸 | EN: —
+21 εἱστήκει = had stood. (to stand) ⟶ ZH: 站 | EN: stood
+
+## 40:13:3
+JA: そして彼は譬えで多くのことを彼らに語って言った。「見よ、種をまく者がまくために出て行った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐλάλησεν = He spoke (to speak) ⟶ ZH: 讲了 | EN: He spoke
+3 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+4 πολλὰ = many things (much) ⟶ ZH: 许多事 | EN: many things
+5 ἐν = in (in/on/among) ⟶ ZH: 用 | EN: in
+6 παραβολαῖς = parables (parable) ⟶ ZH: 比喻 | EN: —
+7 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+8 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: Behold
+9 ἐξῆλθεν = went out (to go out) ⟶ ZH: 出去 | EN: went
+10 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+11 σπείρων = sowing (to sow) ⟶ ZH: 撒种 | EN: sow
+12 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 σπείρειν = to sow. (to sow) ⟶ ZH: 撒种 | EN: —
+
+## 40:13:4
+JA: そして彼がまいているとき、あるものは道ばたに落ちた。すると鳥が来て、それを食べてしまった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐν = in (in/on/among) ⟶ ZH: 时候 | EN: in
+3 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+4 σπείρειν = sowing (to sow) ⟶ ZH: 撒 | EN: sowing
+5 αὐτὸν = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+6 ἃ = some (which) ⟶ ZH: 有些 | EN: some
+7 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+8 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+9 παρὰ = along (from with) ⟶ ZH: 旁 | EN: —
+10 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+11 ὁδόν = road, (road) ⟶ ZH: 路 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἐλθόντα = having come (to come/go) ⟶ ZH: 来 | EN: having come
+14 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+15 πετεινὰ = birds (bird) ⟶ ZH: 飞鸟 | EN: birds
+16 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+17 κατέφαγεν = devoured (to devour) ⟶ ZH: 吃尽了 | EN: devoured
+18 αὐτά = them. (he/she/it/self) ⟶ ZH: 它们 | EN: them
+
+## 40:13:5
+JA: ほかのものは土の多くない岩地に落ちた。そして土が深くないので、すぐに芽を出した。
+1 ἄλλα = Other (another) ⟶ ZH: 有些 | EN: others
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+4 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+5 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+6 πετρώδη = rocky places (rocky) ⟶ ZH: 石头地 | EN: rocky places
+7 ὅπου = where (where(-ever)) ⟶ ZH: 那里 | EN: where
+8 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+9 εἶχεν = it was having (to have/be) ⟶ ZH: — | EN: having
+10 γῆν = soil (earth) ⟶ ZH: 土 | EN: —
+11 πολλήν = much, (much) ⟶ ZH: 多 | EN: much
+12 καὶ = and ⟶ ZH: — | EN: and
+13 εὐθέως = immediately ⟶ ZH: 立刻 | EN: immediately
+14 ἐξανέτειλεν = it sprang up (to sprout up) ⟶ ZH: 发苗 | EN: sprang
+15 διὰ = through (through/because of) ⟶ ZH: 因为 | EN: through
+16 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 μὴ = not ⟶ ZH: 不 | EN: —
+18 ἔχειν = having (to have/be) ⟶ ZH: — | EN: —
+19 βάθος = depth ⟶ ZH: 深 | EN: depth
+20 γῆς = of soil. (earth) ⟶ ZH: 土 | EN: —
+
+## 40:13:6
+JA: しかし日が昇ると焼けて、根がないので枯れてしまった。
+1 ἡλίου = when [the] sun (sun) ⟶ ZH: 太阳 | EN: sun
+2 δὲ = now (but/and) ⟶ ZH: 但 | EN: —
+3 ἀνατείλαντος = having risen (to rise) ⟶ ZH: 出来 | EN: having risen
+4 ἐκαυματίσθη = they were scorched, (to scorch) ⟶ ZH: 晒焦了 | EN: they were scorched
+5 καὶ = and ⟶ ZH: — | EN: and
+6 διὰ = through (through/because of) ⟶ ZH: 因为 | EN: through
+7 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+8 μὴ = not ⟶ ZH: 没有 | EN: —
+9 ἔχειν = having (to have/be) ⟶ ZH: 没有 | EN: having
+10 ῥίζαν = root ⟶ ZH: 根 | EN: root
+11 ἐξηράνθη = were dried up. (to dry) ⟶ ZH: 枯干了 | EN: —
+
+## 40:13:7
+JA: ほかのものはいばらの上に落ちた。するといばらが伸びて、それをふさいでしまった。
+1 ἄλλα = Other (another) ⟶ ZH: 有些 | EN: others
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+4 ἐπὶ = upon (upon/to/against) ⟶ ZH: 里 | EN: —
+5 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἀκάνθας = thorns, (a thorn) ⟶ ZH: 荆棘 | EN: thorns
+7 καὶ = and ⟶ ZH: — | EN: and
+8 ἀνέβησαν = grew up (to ascend) ⟶ ZH: 长起来 | EN: up
+9 αἱ = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἄκανθαι = thorns (a thorn) ⟶ ZH: 荆棘 | EN: thorns
+11 καὶ = and ⟶ ZH: — | EN: and
+12 ἔπνιξαν = choked (to choke) ⟶ ZH: 挤住了 | EN: choked
+13 αὐτά = them. (he/she/it/self) ⟶ ZH: 它们 | EN: them
+
+## 40:13:8
+JA: ほかのものは良い地に落ちて実を結んだ。あるものは百倍、あるものは六十倍、あるものは三十倍。
+1 ἄλλα = Other (another) ⟶ ZH: 有些 | EN: others
+2 δὲ = now (but/and) ⟶ ZH: 又 | EN: —
+3 ἔπεσεν = fell (to collapse) ⟶ ZH: 落 | EN: fell
+4 ἐπὶ = upon (upon/to/against) ⟶ ZH: 里 | EN: —
+5 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+6 γῆν = soil (earth) ⟶ ZH: 土 | EN: —
+7 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 καλὴν = good ⟶ ZH: 好 | EN: good
+9 καὶ = and ⟶ ZH: 就 | EN: and
+10 ἐδίδου = were yielding (to give) ⟶ ZH: 结 | EN: —
+11 καρπόν = fruit, (fruit) ⟶ ZH: 果实 | EN: fruit
+12 ὃ = some (which) ⟶ ZH: 有 | EN: some
+13 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+14 ἑκατόν = a hundredfold, (hundred) ⟶ ZH: 一百倍 | EN: a hundredfold
+15 ὃ = some (which) ⟶ ZH: 有 | EN: some
+16 δὲ = however (but/and) ⟶ ZH: — | EN: —
+17 ἑξήκοντα = sixty, (sixty) ⟶ ZH: 六十倍 | EN: sixty
+18 ὃ = some (which) ⟶ ZH: 有 | EN: some
+19 δὲ = however (but/and) ⟶ ZH: — | EN: —
+20 τριάκοντα = thirty. (thirty) ⟶ ZH: 三十倍 | EN: thirty
+
+## 40:13:9
+JA: 耳のある者は聞け。」
+1 ὁ = The [one] (the/this/who) ⟶ ZH: — | EN: —
+2 ἔχων = having (to have/be) ⟶ ZH: 有 | EN: having
+3 ὦτα = ears (ear) ⟶ ZH: 耳 | EN: ears
+4 ἀκούειν = to hear ⟶ (직역에 없음: 짝 짓지 말 것)
+5 ἀκουέτω = he should hear. (to hear) ⟶ ZH: 应当听 | EN: —
+
+## 40:13:10
+JA: そして弟子たちが近づいて彼に言った。「なぜ彼らに譬えで話されるのですか。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 προσελθόντες = having come (to come near/agree) ⟶ ZH: 前来 | EN: having come
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+5 εἶπαν = said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+7 διὰ = Because of (through/because of) ⟶ ZH: 为什么 | EN: —
+8 τί = why (which?) ⟶ ZH: 为什么 | EN: Why
+9 ἐν = in (in/on/among) ⟶ ZH: 用 | EN: in
+10 παραβολαῖς = parables (parable) ⟶ ZH: 比喻 | EN: —
+11 λαλεῖς = speak You (to speak) ⟶ ZH: 讲话 | EN: speak
+12 αὐτοῖς; = to them? (he/she/it/self) ⟶ ZH: 对他们 | EN: to them

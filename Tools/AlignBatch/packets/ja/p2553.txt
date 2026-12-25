@@ -1,0 +1,209 @@
+## 42:13:2
+JA: そこで彼は答えて彼らに言った。「これらのガリラヤ人が、このような災難に遭ったから、ほかのすべてのガリラヤ人よりも罪深い者だったと思うのか。
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+7 δοκεῖτε = Think you (to think) ⟶ ZH: 以为 | EN: think
+8 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+9 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Γαλιλαῖοι = Galileans (Galilean) ⟶ ZH: 加利利人 | EN: Galileans
+11 οὗτοι = these (this/he/she/it) ⟶ ZH: 这些 | EN: these
+12 ἁμαρτωλοὶ = sinners (sinful) ⟶ ZH: 有罪 | EN: sinners
+13 παρὰ = beyond (from with) ⟶ ZH: 比 | EN: beyond
+14 πάντας = all ⟶ ZH: 所有 | EN: all
+15 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+16 Γαλιλαίους = Galileans (Galilean) ⟶ ZH: 加利利人 | EN: Galileans
+17 ἐγένοντο = were (to be) ⟶ ZH: — | EN: —
+18 ὅτι = because (that/since) ⟶ ZH: 所以 | EN: because
+19 ταῦτα = these things (this/he/she/it) ⟶ ZH: 这样 | EN: things
+20 πεπόνθασιν; = they have suffered? (to suffer) ⟶ ZH: 受 | EN: they have suffered
+
+## 42:13:3
+JA: そうではない。あなたがたに言う。あなたがたも悔い改めなければ、皆同じように滅びるであろう。
+1 οὐχί = No, (not) ⟶ ZH: 不是 | EN: —
+2 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: say
+3 ὑμῖν = to you, (you) ⟶ ZH: 你们 | EN: to you
+4 ἀλλ᾽ = but ⟶ ZH: 但 | EN: but
+5 ἐὰν = only (if) ⟶ ZH: 若 | EN: —
+6 μὴ = unless (not) ⟶ ZH: 不 | EN: —
+7 μετανοῆτε = you shall repent, (to repent) ⟶ ZH: 悔改 | EN: —
+8 πάντες = all ⟶ ZH: 都 | EN: all
+9 ὁμοίως = likewise (similarly) ⟶ ZH: 同样 | EN: —
+10 ἀπολεῖσθε = you will perish. (to destroy) ⟶ ZH: 灭亡 | EN: perish
+
+## 42:13:4
+JA: またシロアムの塔が倒れて死んだあの十八人は、エルサレムに住んでいるほかのすべての人々よりも、罪の負い目のある者だったと思うのか。
+1 Ἢ = Or (or/than) ⟶ ZH: 或者 | EN: Or
+2 ἐκεῖνοι = those (that) ⟶ ZH: 那 | EN: those
+3 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 δεκαοκτὼ = eighteen (ten + ὀκτώ=eight) ⟶ ZH: 十八 | EN: eighteen
+5 ἐφ᾽ = on (upon/to/against) ⟶ ZH: — | EN: on
+6 οὓς = whom (which) ⟶ ZH: — | EN: whom
+7 ἔπεσεν = fell (to collapse) ⟶ ZH: 倒塌 | EN: fell
+8 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+9 πύργος = tower ⟶ ZH: 楼 | EN: tower
+10 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+11 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Σιλωὰμ = Siloam ⟶ ZH: 西罗亚 | EN: Siloam
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἀπέκτεινεν = killed (to kill) ⟶ ZH: 压死 | EN: killed
+15 αὐτούς = them, (he/she/it/self) ⟶ ZH: — | EN: them
+16 δοκεῖτε = think you (to think) ⟶ ZH: 以为 | EN: think
+17 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+18 αὐτοὶ = these (he/she/it/self) ⟶ ZH: 他们 | EN: these
+19 ὀφειλέται = debtors (debtor) ⟶ ZH: 欠债 | EN: debtors
+20 ἐγένοντο = were (to be) ⟶ ZH: 是 | EN: are
+21 παρὰ = beyond (from with) ⟶ ZH: 比 | EN: beyond
+22 πάντας = all ⟶ ZH: 所有 | EN: all
+23 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+24 ἀνθρώπους = men (a human) ⟶ ZH: 人 | EN: men
+25 τοὺς = who (the/this/who) ⟶ ZH: — | EN: who
+26 κατοικοῦντας = are dwelling (to dwell) ⟶ ZH: 住 | EN: dwelling
+27 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+28 Ἰερουσαλήμ; = in Jerusalem? (Jerusalem) ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+
+## 42:13:5
+JA: そうではない。あなたがたに言う。あなたがたも悔い改めなければ、皆同じように滅びるであろう。」
+1 οὐχί = No, (not) ⟶ ZH: 不是 | EN: —
+2 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: say
+3 ὑμῖν = to you, (you) ⟶ ZH: 你们 | EN: to you
+4 ἀλλ᾽ = but ⟶ ZH: 但 | EN: but
+5 ἐὰν = only (if) ⟶ ZH: 若 | EN: —
+6 μὴ = unless (not) ⟶ ZH: 不 | EN: —
+7 μετανοῆτε = you shall repent, (to repent) ⟶ ZH: 悔改 | EN: —
+8 πάντες = all ⟶ ZH: 都 | EN: all
+9 ὡσαύτως = likewise ⟶ ZH: 同样 | EN: —
+10 ἀπολεῖσθε = you will perish. (to destroy) ⟶ ZH: 灭亡 | EN: you will perish
+
+## 42:13:6
+JA: そして彼はこの譬えを語った。「ある人が自分のぶどう園にいちじくの木を植えておいた。そして実を探しに来たが、見つからなかった。
+1 Ἔλεγεν = He was speaking (to speak) ⟶ ZH: 讲 | EN: spoke
+2 δὲ = then (but/and) ⟶ ZH: 于是 | EN: —
+3 ταύτην = this (this/he/she/it) ⟶ ZH: 这个 | EN: this
+4 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 παραβολήν· = parable: (parable) ⟶ ZH: 比喻 | EN: —
+6 συκῆν = A fig tree (fig tree) ⟶ ZH: 无花果树 | EN: a fig tree
+7 εἶχέν = had (to have/be) ⟶ ZH: 有 | EN: had
+8 τις = a certain [man] (one) ⟶ ZH: 一个人 | EN: certain
+9 πεφυτευμένην = planted (to plant) ⟶ ZH: 栽 | EN: planted
+10 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+11 τῷ = the (the/this/who) ⟶ ZH: — | EN: —
+12 ἀμπελῶνι = vineyard ⟶ ZH: 葡萄园 | EN: vineyard
+13 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἦλθεν = he came (to come/go) ⟶ ZH: 来 | EN: he came
+16 ζητῶν = seeking (to seek) ⟶ ZH: 找 | EN: seeking
+17 καρπὸν = fruit ⟶ ZH: 果子 | EN: fruit
+18 ἐν = on (in/on/among) ⟶ ZH: 在 | EN: —
+19 αὐτῇ = it (he/she/it/self) ⟶ ZH: 树 | EN: it
+20 καὶ = and ⟶ ZH: 却 | EN: and
+21 οὐχ = not (no) ⟶ ZH: 不 | EN: not
+22 εὗρεν = did find [any]. (to find/meet) ⟶ ZH: 找 | EN: find
+
+## 42:13:7
+JA: そこで園丁に言った。『見よ、三年もの間、私はこのいちじくの木に実を探しに来たが、見つからない。だから切り倒せ。なぜ土地まで無駄にふさいでおくのか。』
+1 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: he said
+2 δὲ = then (but/and) ⟶ ZH: 就 | EN: —
+3 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+4 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἀμπελουργόν· = vinedresser; (a vine-worker) ⟶ ZH: 管园的 | EN: vinedresser
+6 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: Behold
+7 τρία = three ⟶ ZH: 三 | EN: three
+8 ἔτη = years (year) ⟶ ZH: 年 | EN: years
+9 ἀφ᾽ = throughout (away from) ⟶ ZH: — | EN: —
+10 οὗ = these (which) ⟶ ZH: 这 | EN: —
+11 ἔρχομαι = I come (to come/go) ⟶ ZH: 来 | EN: I come
+12 ζητῶν = seeking (to seek) ⟶ ZH: 找 | EN: seeking
+13 καρπὸν = fruit ⟶ ZH: 果子 | EN: fruit
+14 ἐν = on (in/on/among) ⟶ ZH: 在 | EN: —
+15 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 συκῇ = fig tree ⟶ ZH: 无花果树 | EN: fig tree
+17 ταύτῃ = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+18 καὶ = and ⟶ ZH: 却 | EN: and
+19 οὐχ = not (no) ⟶ ZH: 不 | EN: not
+20 εὑρίσκω· = do find [any]; (to find/meet) ⟶ ZH: 找 | EN: find
+21 ἔκκοψον = do cut down (to cut off) ⟶ ZH: 砍了 | EN: cut
+22 οὖν = therefore (therefore/then) ⟶ ZH: 所以 | EN: —
+23 αὐτήν· = it; (he/she/it/self) ⟶ ZH: 它 | EN: it
+24 ἱνατί = so why (in order that/to + τίς=which?) ⟶ ZH: 何必 | EN: why
+25 καὶ = even (and) ⟶ ZH: — | EN: —
+26 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+27 γῆν = ground (earth) ⟶ ZH: 地土 | EN: ground
+28 καταργεῖ; = should it use up? (to abate) ⟶ ZH: 占 | EN: —
+
+## 42:13:8
+JA: すると園丁は答えて言う。『ご主人様、今年もこのままにしておいてください。その周りを掘って肥やしをやってみますから。
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+4 λέγει = he says (to speak) ⟶ ZH: 说 | EN: says
+5 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 他 | EN: to him
+6 κύριε = Sir, (lord) ⟶ ZH: 主人 | EN: —
+7 ἄφες = do leave (to release) ⟶ ZH: 留着 | EN: —
+8 αὐτὴν = it (he/she/it/self) ⟶ ZH: 它 | EN: it
+9 καὶ = also (and) ⟶ ZH: 也 | EN: also
+10 τοῦτο = this (this/he/she/it) ⟶ ZH: 今 | EN: this
+11 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+12 ἔτος = year, (year) ⟶ ZH: 年 | EN: year
+13 ἕως = until ⟶ ZH: 等 | EN: until
+14 ὅτου = when (who/which) ⟶ ZH: — | EN: —
+15 σκάψω = I may dig (to dig) ⟶ ZH: 掘土 | EN: I may dig
+16 περὶ = around (about) ⟶ ZH: 周围 | EN: around
+17 αὐτὴν = it (he/she/it/self) ⟶ ZH: — | EN: it
+18 καὶ = and ⟶ ZH: — | EN: and
+19 βάλω = may put [in] (to throw) ⟶ ZH: 加上 | EN: —
+20 κόπρια· = manure; (manure) ⟶ ZH: 粪 | EN: —
+
+## 42:13:9
+JA: そうすれば、来年は実を結ぶかもしれません。もしそれでもだめなら、切り倒してください。』」
+1 κἂν = and perhaps (and/even if) ⟶ ZH: 若 | EN: and if
+2 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+3 ποιήσῃ = it shall bear (to do/make) ⟶ ZH: 结 | EN: may bear
+4 καρπὸν = fruit ⟶ ZH: 果子 | EN: fruit
+5 εἰς = in (toward) ⟶ ZH: 以后 | EN: thereafter
+6 τὸ = the [time] (the/this/who) ⟶ ZH: — | EN: thereafter
+7 μέλλον = soon happening. (to ensue) ⟶ ZH: 以后 | EN: thereafter
+8 εἰ = lest (if) ⟶ ZH: 不然 | EN: if
+9 δὲ = however (but/and) ⟶ ZH: — | EN: and
+10 μή = except (not) ⟶ ZH: 不然 | EN: not
+11 γε = yet (indeed) ⟶ ZH: — | EN: so
+12 ἐκκόψεις = you will cut down (to cut off) ⟶ ZH: 砍了 | EN: you will cut it off
+13 αὐτήν = it. (he/she/it/self) ⟶ ZH: 它 | EN: you will cut it off
+
+## 42:13:10
+JA: さて安息日に、彼はある会堂で教えておられた。
+1 Ἦν = He was (to be) ⟶ ZH: — | EN: He was
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 διδάσκων = teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+5 μιᾷ = one ⟶ ZH: 一 | EN: one
+6 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+7 συναγωγῶν = synagogues (synagogue) ⟶ ZH: 会堂 | EN: synagogues
+8 ἐν = on (in/on/among) ⟶ ZH: — | EN: on
+9 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+10 σάββασιν = Sabbaths. (Sabbath) ⟶ ZH: 安息日 | EN: Sabbath
+
+## 42:13:11
+JA: すると見よ、十八年もの間、病の霊につかれている女がいた。彼女は腰が曲がって、どうしても伸ばすことができなかった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἰδοὺ = behold (look!) ⟶ ZH: 看哪 | EN: behold
+3 γυνὴ = a woman (woman) ⟶ ZH: 女人 | EN: a woman
+4 ἦν = was (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 πνεῦμα = a spirit (spirit/breath) ⟶ ZH: 灵 | EN: a spirit
+6 ἔχουσα = having (to have/be) ⟶ ZH: 有 | EN: having
+7 ἀσθενείας = of infirmity (weakness) ⟶ ZH: 病弱 | EN: —
+8 ἔτη = years (year) ⟶ ZH: 年 | EN: years
+9 δεκαοκτὼ = eighteen (ten + ὀκτώ=eight) ⟶ ZH: 十八 | EN: eighteen
+10 καὶ = And ⟶ ZH: — | EN: and
+11 ἦν = she was (to be) ⟶ ZH: — | EN: she was
+12 συγκύπτουσα = bent over (to bend) ⟶ ZH: 弯 | EN: bent
+13 καὶ = and ⟶ ZH: — | EN: and
+14 μὴ = not ⟶ ZH: 不起来 | EN: not
+15 δυναμένη = able (be able) ⟶ ZH: 不起来 | EN: able
+16 ἀνακύψαι = to lift up herself (to straighten up) ⟶ ZH: 直 | EN: —
+17 εἰς = to (toward) ⟶ ZH: — | EN: to
+18 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+19 παντελές = full. (completely) ⟶ ZH: 完全 | EN: —

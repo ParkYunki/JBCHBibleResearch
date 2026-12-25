@@ -1,0 +1,210 @@
+## 42:8:45
+JA: そこでイエスは言った。「私に触ったのはだれか。」皆が否定したので、ペテロが言った。「先生、群衆があなたを取り囲んで押し迫っているのです。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 τίς = Who [is] (which?) ⟶ ZH: 谁 | EN: is
+6 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+7 ἁψάμενός = having touched (to kindle) ⟶ ZH: 摸 | EN: touched
+8 μου; = Me? (I/we) ⟶ ZH: 我 | EN: Me
+9 ἀρνουμένων = When is denying [it] (to deny) ⟶ ZH: 不承认 | EN: denying
+10 δὲ = however (but/and) ⟶ ZH: — | EN: —
+11 πάντων = everyone (all) ⟶ ZH: 众人 | EN: —
+12 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+13 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Πέτρος = Peter ⟶ ZH: 彼得 | EN: Peter
+15 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+16 οἱ = those (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+17 μετ᾽ = with (with/after) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 αὐτοῦ· = him: (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 ἐπιστάτα = Master, (master) ⟶ ZH: 老师 | EN: Master
+20 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+21 ὄχλοι = people (crowd) ⟶ ZH: 群众 | EN: —
+22 συνέχουσίν = surround (to hold/oppress) ⟶ ZH: 拥挤 | EN: —
+23 σε = You ⟶ ZH: 你 | EN: You
+24 καὶ = and ⟶ ZH: — | EN: and
+25 ἀποθλίβουσιν = press in (to crowd up to) ⟶ ZH: 紧压着 | EN: press
+26 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+27 λέγεις = say (to speak) ⟶ (직역에 없음: 짝 짓지 말 것)
+28 τίς = which (which?) ⟶ (직역에 없음: 짝 짓지 말 것)
+29 ὁ = one (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+30 ἁψάμενός = having touched (to kindle) ⟶ (직역에 없음: 짝 짓지 말 것)
+31 μου = me. (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:8:46
+JA: しかしイエスは言った。「だれかが私に触った。私から力が出て行ったのを知っている。」
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = But (but/and) ⟶ ZH: — | EN: —
+3 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 εἶπεν· = said; (to say) ⟶ ZH: 说 | EN: said
+5 ἥψατό = Touched (to kindle) ⟶ ZH: 摸了 | EN: touched
+6 μού = Me (I/we) ⟶ ZH: 我 | EN: Me
+7 τις· = someone; (one) ⟶ ZH: 有人 | EN: Someone
+8 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+9 γὰρ = for ⟶ ZH: 因为 | EN: for
+10 ἔγνων = know (to know) ⟶ ZH: 知道 | EN: knew
+11 δύναμιν = power ⟶ ZH: 能力 | EN: power
+12 ἐξεληλυθυῖαν = having left (to go out) ⟶ ZH: 出去了 | EN: having
+13 ἀπ᾽ = from (away from) ⟶ ZH: 从 | EN: from
+14 ἐμοῦ = Me. (I/we) ⟶ ZH: 我 | EN: Me
+
+## 42:8:47
+JA: 女は隠れきれないと知って、震えながら進み出て彼の前にひれ伏し、彼に触った理由と、たちまちいやされた次第とを、すべての民の前で話した。
+1 ἰδοῦσα = Having seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἡ = the (the/this/who) ⟶ ZH: 那 | EN: the
+4 γυνὴ = woman ⟶ ZH: 女人 | EN: woman
+5 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+6 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+7 ἔλαθεν = she was hid, (be hidden) ⟶ ZH: 隐藏 | EN: hid
+8 τρέμουσα = trembling (to tremble) ⟶ ZH: 战战兢兢 | EN: trembling
+9 ἦλθεν = she came (to come/go) ⟶ ZH: 来 | EN: came
+10 καὶ = and ⟶ ZH: — | EN: and
+11 προσπεσοῦσα = having fallen down (to fall/beat) ⟶ ZH: 俯伏 | EN: fallen
+12 αὐτῷ = before Him, (he/she/it/self) ⟶ ZH: 他 | EN: before Him
+13 δι᾽ = for (through/because of) ⟶ ZH: 为什么 | EN: for
+14 ἣν = what (which) ⟶ ZH: 为什么 | EN: what
+15 αἰτίαν = cause (cause/charge) ⟶ ZH: 为什么 | EN: cause
+16 ἥψατο = she touched (to kindle) ⟶ ZH: 摸 | EN: she touched
+17 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+18 ἀπήγγειλεν = she declared (to announce) ⟶ ZH: 说出来 | EN: declared
+19 αὐτῷ = to him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 ἐνώπιον = before ⟶ ZH: 当着 | EN: before
+21 παντὸς = all ⟶ ZH: 全体 | EN: all
+22 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+23 λαοῦ = people (a people) ⟶ ZH: 百姓 | EN: people
+24 καὶ = and ⟶ ZH: — | EN: and
+25 ὡς = how (which/how) ⟶ ZH: 怎样 | EN: how
+26 ἰάθη = she was healed (to heal) ⟶ ZH: 医治 | EN: she was healed
+27 παραχρῆμα = immediately. (instantly) ⟶ ZH: 立刻 | EN: —
+
+## 42:8:48
+JA: そこで彼は彼女に言った。「娘よ、あなたの信仰があなたを救った。安心して行きなさい。」
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: and
+3 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+4 αὐτῇ· = to her; (he/she/it/self) ⟶ ZH: 她 | EN: to her
+5 θάρσει = Take courage (take heart) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 θυγάτηρ = daughter, (daughter) ⟶ ZH: 女儿 | EN: daughter
+7 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+8 πίστις = faith ⟶ ZH: 信 | EN: faith
+9 σου = of you (you) ⟶ ZH: 你的 | EN: —
+10 σέσωκέν = has healed (to save) ⟶ ZH: 救了 | EN: —
+11 σε· = you; (you) ⟶ ZH: 你 | EN: you
+12 πορεύου = do go (to travel) ⟶ ZH: 去 | EN: —
+13 εἰς = in (toward) ⟶ ZH: — | EN: —
+14 εἰρήνην = peace. (peace) ⟶ ZH: 平安 | EN: peace
+
+## 42:8:49
+JA: 彼がまだ話しているうちに、会堂の長の家から人が来て言う。「お嬢さんは亡くなりました。もう先生を煩わすことはありません。」
+1 Ἔτι = Still ⟶ ZH: 还 | EN: —
+2 αὐτοῦ = when he (he/she/it/self) ⟶ ZH: 他 | EN: —
+3 λαλοῦντος = is speaking (to speak) ⟶ ZH: 说话 | EN: speaking
+4 ἔρχεταί = comes (to come/go) ⟶ ZH: 来 | EN: comes
+5 τις = one ⟶ ZH: 有人 | EN: one
+6 παρὰ = from (from with) ⟶ ZH: 从 | EN: from
+7 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἀρχισυναγώγου = synagogue ruler (synagogue leader) ⟶ ZH: 会堂主管 | EN: —
+9 λέγων = saying (to speak) ⟶ ZH: 说 | EN: saying
+10 αὐτῷ = to him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+12 τέθνηκεν = Has died (to die/be dead) ⟶ ZH: 死了 | EN: has died
+13 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+14 θυγάτηρ = daughter ⟶ ZH: 女儿 | EN: daughter
+15 σου· = of You; (you) ⟶ ZH: 你的 | EN: —
+16 μηκέτι = no longer (never again) ⟶ ZH: 不要再 | EN: —
+17 σκύλλε = do trouble (to trouble) ⟶ ZH: 劳动 | EN: —
+18 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+19 διδάσκαλον = Teacher. (teacher) ⟶ ZH: 老师 | EN: Teacher
+
+## 42:8:50
+JA: しかしイエスはこれを聞いて、彼に答えた。「恐れるな。ただ信じなさい。そうすれば娘は救われる。」
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = But (but/and) ⟶ ZH: — | EN: —
+3 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 ἀκούσας = having heard (to hear) ⟶ ZH: 听见了 | EN: having heard
+5 ἀπεκρίθη = He answered (to answer) ⟶ ZH: 回答 | EN: answered
+6 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: —
+7 λέγων· = saying; (to speak) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 μὴ = Not ⟶ ZH: 不要 | EN: not
+9 φοβοῦ· = do fear; (to fear) ⟶ ZH: 怕 | EN: —
+10 μόνον = only (alone) ⟶ ZH: 只要 | EN: only
+11 πίστευσον = do believe, (to trust (in)) ⟶ ZH: 信 | EN: believe
+12 καὶ = and ⟶ ZH: — | EN: and
+13 σωθήσεται = she will be saved. (to save) ⟶ ZH: 得救 | EN: she will be saved
+
+## 42:8:51
+JA: 彼は家に入ると、ペテロ、ヨハネ、ヤコブ、それに子どもの父と母のほかは、だれも一緒に入ることを許さなかった。
+1 ἐλθὼν = having entered (to come/go) ⟶ ZH: 到了 | EN: having
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 εἰς = into (toward) ⟶ ZH: 到了 | EN: into
+4 τὴν = the (the/this/who) ⟶ ZH: 那 | EN: the
+5 οἰκίαν = house (home) ⟶ ZH: 家 | EN: house
+6 οὐκ = not (no) ⟶ ZH: 不 | EN: —
+7 ἀφῆκεν = He did allow (to release) ⟶ ZH: 许 | EN: —
+8 εἰσελθεῖν = to go in (to enter) ⟶ ZH: 进去 | EN: to go in
+9 τινα = anyone (one) ⟶ ZH: 任何人 | EN: —
+10 σὺν = with ⟶ ZH: 同 | EN: —
+11 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+12 εἰ = only (if) ⟶ ZH: 除了 | EN: —
+13 μὴ = except (not) ⟶ ZH: 除了 | EN: except
+14 Πέτρον = Peter ⟶ ZH: 彼得 | EN: Peter
+15 καὶ = and ⟶ ZH: — | EN: and
+16 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+17 καὶ = and ⟶ ZH: — | EN: and
+18 Ἰάκωβον = James, (James) ⟶ ZH: 雅各 | EN: James
+19 καὶ = and ⟶ ZH: 和 | EN: and
+20 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+21 πατέρα = father ⟶ ZH: 父母 | EN: father
+22 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+23 παιδὸς = child ⟶ ZH: 孩子的 | EN: child
+24 καὶ = and ⟶ ZH: — | EN: and
+25 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+26 μητέρα = mother. (mother) ⟶ ZH: 父母 | EN: mother
+
+## 42:8:52
+JA: 人々は皆、彼女のために泣き悲しんでいた。しかし彼は言った。「泣くな。死んだのではない。眠っているのである。」
+1 ἔκλαιον = They were weeping (to weep) ⟶ ZH: 在哭 | EN: weeping
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 πάντες = all ⟶ ZH: 众人都 | EN: all
+4 καὶ = and ⟶ ZH: — | EN: and
+5 ἐκόπτοντο = they were mourning for (to cut/mourn) ⟶ ZH: 捶胸 | EN: —
+6 αὐτήν = her. (he/she/it/self) ⟶ ZH: 她 | EN: her
+7 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 δὲ = But (but/and) ⟶ ZH: — | EN: but
+9 εἶπεν· = He said; (to say) ⟶ ZH: 说 | EN: He said
+10 μὴ = Not ⟶ ZH: 不要 | EN: not
+11 κλαίετε· = do weep; (to weep) ⟶ ZH: 哭 | EN: weep
+12 οὐ = not (no) ⟶ ZH: 不 | EN: not
+13 γὰρ = for ⟶ ZH: 因为 | EN: for
+14 ἀπέθανεν = she is dead (to die) ⟶ ZH: 死了 | EN: —
+15 ἀλλὰ = but ⟶ ZH: 而是 | EN: —
+16 καθεύδει = sleeps. (to sleep) ⟶ ZH: 睡着了 | EN: sleeps
+
+## 42:8:53
+JA: 人々は彼女が死んだことを知っていたので、彼をあざ笑った。
+1 καὶ = And ⟶ ZH: 就 | EN: and
+2 κατεγέλων = they were laughing (to mock) ⟶ ZH: 嗤笑 | EN: —
+3 αὐτοῦ = at Him, (he/she/it/self) ⟶ ZH: 他 | EN: —
+4 εἰδότες = knowing (to perceive) ⟶ ZH: 知道 | EN: knowing
+5 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+6 ἀπέθανεν = she was dead. (to die) ⟶ ZH: 死了 | EN: —
+
+## 42:8:54
+JA: しかし彼は彼女の手を取り、呼びかけて言った。「子よ、起きなさい。」
+1 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐκβαλὼν = having taken out (to expel) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἔξω = outside (out/outside(r)) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 πάντας = all ⟶ (직역에 없음: 짝 짓지 말 것)
+6 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+7 κρατήσας = having taken hold (to grasp/seize) ⟶ ZH: 拉着 | EN: hold
+8 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+9 χειρὸς = hand ⟶ ZH: 手 | EN: hand
+10 αὐτῆς = of her (he/she/it/self) ⟶ ZH: 她的 | EN: of her
+11 ἐφώνησεν = called out (to call) ⟶ ZH: 呼叫 | EN: called
+12 λέγων· = saying: (to speak) ⟶ ZH: 说 | EN: saying
+13 ἡ = O (the/this/who) ⟶ ZH: — | EN: —
+14 παῖς = Child, (child) ⟶ ZH: 孩子 | EN: Child
+15 ἔγειρε = do arise. (to arise) ⟶ ZH: 起来 | EN: arise

@@ -1,0 +1,140 @@
+## 4:9:9
+FIL: At nagsalita si Yahweh kay Moises, na nagsasabi:
+1 וַיְדַבֵּר = and he spoke (to speak) ⟶ EN: speaks | ES: habló
+2 יְהוָה = Yahweh (LORD) ⟶ EN: — | ES: Jehová
+3 אֶל־ = to (to(wards)) ⟶ EN: to | ES: a
+4 מֹשֶׁה = Moses ⟶ EN: Moses | ES: Moisés
+5 לֵּאמֹר = <to> saying (to say) ⟶ EN: — | ES: diciendo
+
+## 4:14:23
+FIL: ay tiyak na hindi makakakita ng lupaing isinumpa ko sa kanilang mga ninuno; at ang lahat ng humamak sa akin ay hindi makakakita nito.
+1 אִם־ = if ⟶ EN: — | ES: No
+2 יִרְאוּ = they will see ⟶ EN: see | ES: verán
+3 אֶת־ = <obj.> ([Obj.]) ⟶ EN: — | ES: —
+4 הָאָרֶץ = the land (land) ⟶ EN: the land | ES: la tierra
+5 אֲשֶׁר = which ⟶ EN: which | ES: que
+6 נִשְׁבַּעְתִּי = I swore (to swear) ⟶ EN: — | ES: juré
+7 לַאֲבֹתָם = to ancestors their (father) ⟶ EN: — | ES: sus padres
+8 וְכָל־ = and all (all) ⟶ EN: — | ES: y ninguno de los que me despreciaron
+9 מְנַאֲצַי = [those who] have spurned me (to spurn) ⟶ EN: those | ES: y ninguno de los que me despreciaron
+10 לֹא = not ⟶ EN: not | ES: —
+11 יִרְאוּהָ = they will see it ⟶ EN: see | ES: la verá
+
+## 4:16:20
+FIL: At nagsalita si Yahweh kay Moises at kay Aaron, na nagsasabi:
+1 וַיְדַבֵּר = and he spoke (to speak) ⟶ EN: speaks | ES: Y habló
+2 יְהוָה = Yahweh (LORD) ⟶ EN: — | ES: Jehová
+3 אֶל־ = to ⟶ EN: to | ES: a
+4 מֹשֶׁה = Moses ⟶ EN: Moses | ES: Moisés
+5 וְאֶל־ = and to ⟶ EN: and to | ES: y a
+6 אַהֲרֹן = Aaron ⟶ EN: Aaron | ES: Aarón
+7 לֵאמֹר = <to> saying (to say) ⟶ EN: — | ES: diciendo
+
+## 4:21:13
+FIL: Mula roon ay umalis sila at nagkampo sa kabilang ibayo ng Arnon, na nasa ilang na lumalabas mula sa hangganan ng mga Amoreo; sapagkat ang Arnon ang hangganan ng Moab, sa pagitan ng Moab at ng mga Amoreo.
+1 מִשָּׁם = from there (there) ⟶ EN: From there | ES: De allí
+2 נָסָעוּ = they set out (to set out) ⟶ EN: out | ES: partieron
+3 וַיַּחֲנוּ = and they encamped (to camp) ⟶ EN: encamp | ES: y acamparon
+4 מֵעֵבֶר = from [the] other side of (side) ⟶ EN: — | ES: al otro lado de
+5 אַרְנוֹן = Arnon ⟶ EN: Arnon | ES: Arnón
+6 אֲשֶׁר = which ⟶ EN: which | ES: que
+7 בַּמִּדְבָּר = [is] in the wilderness (wilderness) ⟶ EN: wilderness | ES: en el desierto
+8 הַיֹּצֵא = which goes out (to come out) ⟶ EN: — | ES: que sale
+9 מִגְּבוּל = from [the] border of ⟶ EN: border | ES: de la frontera
+10 הָאֱמֹרִי = the Amorite[s] ⟶ EN: — | ES: del amorreo
+11 כִּי = that (for) ⟶ EN: — | ES: porque
+12 אַרְנוֹן = Arnon ⟶ EN: Arnon | ES: Arnón
+13 גְּבוּל = [is] [the] border of ⟶ EN: of | ES: frontera de
+14 מוֹאָב = Moab ⟶ EN: Moab | ES: Moab
+15 בֵּין = between ⟶ EN: between | ES: entre
+16 מוֹאָב = Moab ⟶ EN: Moab | ES: Moab
+17 וּבֵין = and between ⟶ EN: — | ES: y
+18 הָאֱמֹרִי = the Amorite[s] ⟶ EN: — | ES: el amorreo
+
+## 4:23:4
+FIL: At sinalubong ng Diyos si Balaam, at sinabi niya sa kaniya: ‘Inayos ko ang pitong altar, at naghandog ako ng isang batang toro at isang lalaking tupa sa bawat altar.’
+1 וַיִּקָּר = and he met (to meet) ⟶ EN: — | ES: Y se encontró
+2 אֱלֹהִים = God ⟶ EN: God | ES: Dios
+3 אֶל־ = <to> ⟶ EN: — | ES: con
+4 בִּלְעָם = Balaam ⟶ EN: Balaam | ES: Balaam
+5 וַיֹּאמֶר = and he said (to say) ⟶ EN: and he says | ES: y le dijo
+6 אֵלָיו = to him ⟶ EN: to Him | ES: y le dijo
+7 אֶת־ = <obj.> ([Obj.]) ⟶ EN: — | ES: —
+8 שִׁבְעַת = [the] seven (seven) ⟶ EN: the seven | ES: Los siete
+9 הַמִּזְבְּחֹת = the altars ⟶ EN: the altar | ES: altares
+10 עָרַכְתִּי = I have arranged (to arrange) ⟶ EN: I have arranged | ES: he dispuesto
+11 וָאַעַל = and I have offered up (to ascend) ⟶ EN: offer | ES: y he ofrecido
+12 פָּר = a young bull (bullock) ⟶ EN: — | ES: becerro
+13 וָאַיִל = and a ram (ram) ⟶ EN: and a ram | ES: y carnero
+14 בַּמִּזְבֵּחַ = on the altar ⟶ EN: altars | ES: sobre el altar
+
+## 4:29:38
+FIL: at isang lalaking kambing na handog para sa kasalanan, bukod sa palagiang handog na susunugin at sa handog na butil nito at sa inuming handog nito.
+1 וּשְׂעִיר = and a male goat of (he-goat) ⟶ EN: goat | ES: y un macho cabrío
+2 חַטָּאת = a sin offering (sin) ⟶ EN: — | ES: ofrenda por el pecado
+3 אֶחָד = one ⟶ EN: one | ES: uno
+4 מִלְּבַד = <from> <to> besides (alone) ⟶ EN: — | ES: además del
+5 עֹלַת = [the] burnt offering of (burnt offering) ⟶ EN: — | ES: holocausto
+6 הַתָּמִיד = <the> continuity (continuity) ⟶ EN: — | ES: continuo
+7 וּמִנְחָתָהּ = and grain offering its (offering) ⟶ EN: its | ES: y su ofrenda de grano
+8 וְנִסְכָּהּ = and drink offering its (drink offering) ⟶ EN: its | ES: y su libación
+
+## 4:33:14
+FIL: At umalis sila mula sa Alus at nagkampo sa Refidim; at walang tubig doon na maiinom ng bayan.
+1 וַיִּסְעוּ = and they set out (to set out) ⟶ EN: — | ES: Y partieron
+2 מֵאָלוּשׁ = from Alush (Alush) ⟶ EN: from Alush | ES: de Alús
+3 וַיַּחֲנוּ = and they encamped (to camp) ⟶ EN: encamp | ES: y acamparon
+4 בִּרְפִידִם = at Rephidim (Rephidim) ⟶ EN: Rephidim | ES: en Refidim
+5 וְלֹא־ = and not (not) ⟶ EN: — | ES: y allí no había
+6 הָיָה = it belonged (to be) ⟶ EN: — | ES: y allí no había
+7 שָׁם = there ⟶ EN: there | ES: y allí no había
+8 מַיִם = water ⟶ EN: water | ES: agua
+9 לָעָם = to the people (people) ⟶ EN: people | ES: para que el pueblo
+10 לִשְׁתּוֹת = to drink ⟶ EN: to drink | ES: bebiera
+
+## 5:1:31
+FIL: at sa ilang, kung saan nakita mo na binuhat ka ni Yahweh na iyong Diyos gaya ng pagbuhat ng isang tao sa kaniyang anak, sa buong daan na inyong nilakaran hanggang sa dumating kayo sa lugar na ito.
+1 וּבַמִּדְבָּר = and in the wilderness (wilderness) ⟶ EN: and in the wilderness | ES: y en el desierto
+2 אֲשֶׁר = where ⟶ EN: where | ES: donde
+3 רָאִיתָ = you saw (to see) ⟶ EN: seen | ES: viste
+4 אֲשֶׁר = that ⟶ EN: that | ES: que
+5 נְשָׂאֲךָ = he carried you ⟶ EN: carried | ES: te llevó
+6 יְהוָה = Yahweh (LORD) ⟶ EN: — | ES: Jehová
+7 אֱלֹהֶיךָ = God your (God) ⟶ EN: God | ES: tu Dios
+8 כַּאֲשֶׁר = just as ⟶ EN: — | ES: como
+9 יִשָּׂא־ = he carries ⟶ EN: carries | ES: lleva
+10 אִישׁ = anyone (man) ⟶ EN: — | ES: un hombre
+11 אֶת־ = <obj.> ([Obj.]) ⟶ EN: — | ES: —
+12 בְּנוֹ = child his (son) ⟶ EN: — | ES: su hijo
+13 בְּכָל־ = on all (all) ⟶ EN: all | ES: en todo
+14 הַדֶּרֶךְ = the journey (way) ⟶ EN: — | ES: el camino
+15 אֲשֶׁר = which ⟶ EN: which | ES: que
+16 הֲלַכְתֶּם = you walked (to go) ⟶ EN: — | ES: anduvisteis
+17 עַד־ = until ⟶ EN: until | ES: hasta
+18 בֹּאֲכֶם = came you (to come (in)) ⟶ EN: — | ES: llegar
+19 עַד־ = to ⟶ EN: to | ES: a
+20 הַמָּקוֹם = the place (standing place) ⟶ EN: place | ES: este lugar
+21 הַזֶּה = <the> this (this) ⟶ EN: this | ES: este lugar
+
+## 5:19:7
+FIL: Kaya iniuutos ko sa iyo, na nagsasabi: Magbubukod ka para sa iyo ng tatlong lungsod.
+1 עַל־ = there- (upon) ⟶ EN: — | ES: Por eso
+2 כֵּן = -fore (so) ⟶ EN: — | ES: Por eso
+3 אָנֹכִי = I ⟶ EN: I | ES: yo
+4 מְצַוְּךָ = [am] commanding you (to command) ⟶ EN: am commanding you | ES: te mando
+5 לֵאמֹר = <to> saying (to say) ⟶ EN: — | ES: diciendo
+6 שָׁלֹשׁ = three ⟶ EN: three | ES: tres ciudades
+7 עָרִים = cities (city) ⟶ EN: cities | ES: tres ciudades
+8 תַּבְדִּיל = you will set apart (to separate) ⟶ EN: — | ES: Separarás
+9 לָךְ ס = for <the> yourself (you) ⟶ EN: yourself | ES: para ti
+
+## 5:19:16
+FIL: Kung tumayo ang isang saksi ng karahasan laban sa isang tao upang magpatotoo laban sa kaniya ng paghihimagsik,
+1 כִּי־ = that (for) ⟶ EN: When | ES: Si
+2 יָקוּם = he will stand (to arise) ⟶ EN: rises | ES: se levanta
+3 עֵד־ = a witness of (witness) ⟶ EN: witness | ES: un testigo
+4 חָמָס = injustice (violence) ⟶ EN: violent | ES: de injusticia
+5 בְּאִישׁ = in anyone (man) ⟶ EN: against a man | ES: contra un hombre
+6 לַעֲנוֹת = to testify (to answer) ⟶ EN: to testify | ES: para testificar
+7 בּוֹ = against <the> him (him) ⟶ EN: against him | ES: contra él
+8 סָרָה = rebellion (revolt) ⟶ EN: apostasy | ES: rebelión

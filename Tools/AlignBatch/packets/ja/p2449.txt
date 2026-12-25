@@ -1,0 +1,196 @@
+## 41:7:17
+JA: そして彼が群衆を離れて家に入ると、弟子たちがその譬えについて彼に尋ねた。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ὅτε = when ⟶ ZH: — | EN: when
+3 εἰσῆλθεν = He went (to enter) ⟶ ZH: 进了 | EN: —
+4 εἰς = into (toward) ⟶ ZH: 进了 | EN: into
+5 οἶκον = [the] house (house) ⟶ ZH: 屋子 | EN: house
+6 ἀπὸ = from (away from) ⟶ ZH: 离开 | EN: from
+7 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ὄχλου = crowd, (crowd) ⟶ ZH: 群众 | EN: —
+9 ἐπηρώτων = were asking (to question) ⟶ ZH: 问 | EN: —
+10 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+11 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+12 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+13 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+14 περὶ = concerning (about) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 τὴν = the (the/this/who) ⟶ ZH: 这 | EN: —
+16 παραβολήν = parable. (parable) ⟶ ZH: 比喻 | EN: —
+
+## 41:7:18
+JA: そして彼は彼らに言う。「あなたがたもそんなに悟りがないのか。外から人に入るものはすべて人を汚すことができないことが分からないのか。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 λέγει = He says (to speak) ⟶ ZH: 说 | EN: He says
+3 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+4 οὕτως = Thus (thus(-ly)) ⟶ ZH: 这样 | EN: —
+5 καὶ = also (and) ⟶ ZH: 也 | EN: also
+6 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+7 ἀσύνετοί = without understanding (senseless) ⟶ ZH: 不明白 | EN: without understanding
+8 ἐστε; = are? (to be) ⟶ ZH: 是 | EN: are
+9 οὐ = Surely (no) ⟶ ZH: 不 | EN: —
+10 νοεῖτε = you understand (to understand) ⟶ ZH: 明白 | EN: —
+11 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+12 πᾶν = everything (all) ⟶ ZH: 凡 | EN: —
+13 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 ἔξωθεν = outside ⟶ ZH: 外面 | EN: outside
+15 εἰσπορευόμενον = entering (to enter) ⟶ ZH: 进到 | EN: entering
+16 εἰς = into (toward) ⟶ ZH: 里面 | EN: into
+17 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+18 ἄνθρωπον = man (a human) ⟶ ZH: 人 | EN: man
+19 οὐ = not (no) ⟶ ZH: 不 | EN: not
+20 δύναται = is able (be able) ⟶ ZH: 能 | EN: is able
+21 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+22 κοινῶσαι; = to defile? (to profane) ⟶ ZH: 污秽 | EN: to defile
+
+## 41:7:19
+JA: それは心に入らないで腹に入り、便所に出されるからである。」こうしてすべての食物をきよいものとした。
+1 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: Because
+2 οὐκ = not (no) ⟶ ZH: 不是 | EN: not
+3 εἰσπορεύεται = it enters (to enter) ⟶ ZH: 进入 | EN: enter
+4 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+5 εἰς = into (toward) ⟶ ZH: 进入 | EN: into
+6 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+7 καρδίαν = heart ⟶ ZH: 心 | EN: heart
+8 ἀλλ᾽ = but ⟶ ZH: 而是 | EN: but
+9 εἰς = into (toward) ⟶ ZH: 进入 | EN: into
+10 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+11 κοιλίαν = belly (belly/womb/stomach) ⟶ ZH: 肚腹 | EN: belly
+12 καὶ = and ⟶ ZH: 又 | EN: and
+13 εἰς = into (toward) ⟶ ZH: 到 | EN: into
+14 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+15 ἀφεδρῶνα = sewer (latrine) ⟶ ZH: 茅厕 | EN: —
+16 ἐκπορεύεται = goes out, (to depart) ⟶ ZH: 排 | EN: goes out
+17 καθαρίζων = purifying (to clean) ⟶ ZH: 洁净 | EN: purifying
+18 πάντα = all ⟶ ZH: 各样 | EN: all
+19 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+20 βρώματα = food. (food) ⟶ ZH: 食物 | EN: —
+
+## 41:7:20
+JA: そして彼は言っていた。「人から出て来るもの、それが人を汚すのである。
+1 ἔλεγεν = He was saying (to speak) ⟶ ZH: 说 | EN: said
+2 δὲ = now (but/and) ⟶ ZH: 又 | EN: —
+3 ὅτι = that (that/since) ⟶ ZH: — | EN: That
+4 τὸ = That (the/this/who) ⟶ ZH: — | EN: that
+5 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out
+6 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+7 ἀνθρώπου = man (a human) ⟶ ZH: 人 | EN: man
+8 ἐκπορευόμενον = going forth, (to depart) ⟶ ZH: 出来 | EN: —
+9 ἐκεῖνο = that [is what] (that) ⟶ ZH: 那 | EN: —
+10 κοινοῖ = defiles (to profane) ⟶ ZH: 污秽 | EN: defiles
+11 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+12 ἄνθρωπον = man. (a human) ⟶ ZH: 人 | EN: man
+
+## 41:7:21
+JA: なぜなら、内から、人の心から、悪い考えが出て来るからである。不品行、盗み、殺人、
+1 ἔσωθεν = Within (inwardly) ⟶ ZH: 里面 | EN: within
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+4 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+5 καρδίας = heart ⟶ ZH: 心 | EN: heart
+6 τῶν = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 ἀνθρώπων = of men (a human) ⟶ ZH: 人 | EN: of men
+8 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 διαλογισμοὶ = thoughts (reasoning) ⟶ ZH: 念 | EN: —
+10 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 κακοὶ = evil (evil/harm) ⟶ ZH: 恶 | EN: evil
+12 ἐκπορεύονται = go forth (to depart) ⟶ ZH: 发出 | EN: forth
+13 πορνεῖαι = sexual immorality (sexual sin) ⟶ ZH: 淫乱 | EN: —
+14 κλοπαί = thefts (theft) ⟶ ZH: 偷盗 | EN: —
+15 φόνοι = murders, (murder) ⟶ ZH: 凶杀 | EN: murders
+
+## 41:7:22
+JA: 姦淫、貪欲、悪意、欺き、好色、悪い目、冒涜、高慢、愚かさ。
+1 μοιχεῖαι = adulteries (adultery) ⟶ ZH: 奸淫 | EN: —
+2 πλεονεξίαι = covetous desires, (greediness) ⟶ ZH: 贪婪 | EN: covetous desires
+3 πονηρίαι = wickednesses, (evil) ⟶ ZH: 邪恶 | EN: —
+4 δόλος = deceit, (deceit) ⟶ ZH: 诡诈 | EN: deceit
+5 ἀσέλγεια = sensuality, (debauchery) ⟶ ZH: 放荡 | EN: —
+6 ὀφθαλμὸς = an eye (eye) ⟶ ZH: 眼 | EN: eye
+7 πονηρός = evil, (evil/bad) ⟶ ZH: 恶 | EN: evil
+8 βλασφημία = slander, (blasphemy) ⟶ ZH: 毁谤 | EN: slander
+9 ὑπερηφανία = pride, (pride) ⟶ ZH: 骄傲 | EN: pride
+10 ἀφροσύνη· = foolishness; (foolishness) ⟶ ZH: 狂妄 | EN: foolishness
+
+## 41:7:23
+JA: これらの悪はすべて内から出て来て、人を汚すのである。」
+1 πάντα = All ⟶ ZH: 一切 | EN: all
+2 ταῦτα = these (this/he/she/it) ⟶ ZH: 这 | EN: these
+3 τὰ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 πονηρὰ = evils (evil/bad) ⟶ ZH: 恶 | EN: evils
+5 ἔσωθεν = from within (inwardly) ⟶ ZH: 里面 | EN: from within
+6 ἐκπορεύεται = go forth (to depart) ⟶ ZH: 出来 | EN: forth
+7 καὶ = and ⟶ ZH: 并且 | EN: and
+8 κοινοῖ = it defiles (to profane) ⟶ ZH: 污秽 | EN: —
+9 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἄνθρωπον = man. (a human) ⟶ ZH: 人 | EN: man
+
+## 41:7:24
+JA: そして彼はそこから立ち上がって、ツロの地方へ去って行った。そしてある家に入って、だれにも知られたくないと思ったが、隠れていることはできなかった。
+1 Καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 Ἐκεῖθεν = From there ⟶ ZH: 从那里 | EN: from there
+3 δὲ = also (but/and) ⟶ ZH: — | EN: —
+4 ἀναστὰς = having risen up (to arise) ⟶ ZH: 起身 | EN: risen
+5 ἀπῆλθεν = He went away (to go away) ⟶ ZH: 去 | EN: He went away
+6 εἰς = into (toward) ⟶ ZH: 往 | EN: into
+7 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ὅρια = region ⟶ ZH: 境内 | EN: —
+9 Τύρου = of Tyre (Tyre) ⟶ ZH: 推罗 | EN: of Tyre
+10 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+11 Σιδῶνος = Sidon. (Sidon) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 καὶ = And ⟶ ZH: — | EN: and
+13 εἰσελθὼν = having entered (to enter) ⟶ ZH: 进了 | EN: having entered
+14 εἰς = into (toward) ⟶ ZH: — | EN: —
+15 τὴν = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 οἰκίαν = a house (home) ⟶ ZH: 家 | EN: house
+17 οὐδένα = no [one] (none) ⟶ ZH: 不 | EN: —
+18 ἤθελεν = He was wishing (to will/desire) ⟶ ZH: 愿意 | EN: wished
+19 γνῶναι = to know [it] (to know) ⟶ ZH: 知道 | EN: know
+20 καὶ = and ⟶ ZH: 却 | EN: and
+21 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+22 ἠδυνήθη = He was able (be able) ⟶ ZH: 住 | EN: able
+23 λαθεῖν = to be hidden. (be hidden) ⟶ ZH: 隐藏 | EN: —
+
+## 41:7:25
+JA: しかしすぐに、汚れた霊につかれた幼い娘を持つ女が、彼のことを聞いて、やって来てその足もとにひれ伏した。
+1 ἀλλ᾽ = But ⟶ ZH: — | EN: —
+2 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: —
+3 ἀκούσασα = having heard (to hear) ⟶ ZH: 听见 | EN: having heard
+4 γὰρ = for ⟶ (직역에 없음: 짝 짓지 말 것)
+5 γυνὴ = a woman (woman) ⟶ ZH: 妇人 | EN: a woman
+6 περὶ = about ⟶ ZH: 事 | EN: about
+7 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+8 ἧς = of whom (which) ⟶ ZH: — | EN: —
+9 εἶχεν = had (to have/be) ⟶ ZH: 附着 | EN: had
+10 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+11 θυγάτριον = little daughter ⟶ ZH: 小女儿 | EN: little daughter
+12 αὐτῆς = of her (he/she/it/self) ⟶ ZH: 她的 | EN: —
+13 πνεῦμα = spirit (spirit/breath) ⟶ ZH: 灵 | EN: spirit
+14 ἀκάθαρτον = unclean, (unclean) ⟶ ZH: 污秽 | EN: unclean
+15 ἐλθοῦσα = having come (to come/go) ⟶ ZH: 来 | EN: having come
+16 προσέπεσεν = she fell (to fall/beat) ⟶ ZH: 俯伏 | EN: fell
+17 πρὸς = at (to/with) ⟶ ZH: 在 | EN: at
+18 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+19 πόδας = feet (foot) ⟶ ZH: 脚 | EN: feet
+20 αὐτοῦ· = of Him; (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 41:7:26
+JA: さてその女はギリシャ人で、スロ・フェニキヤの生まれであった。そして自分の娘から悪霊を追い出してくださるようにと彼に願った。
+1 ἡ = <the> (the/this/who) ⟶ ZH: 这 | EN: —
+2 δὲ = Now (but/and) ⟶ ZH: — | EN: —
+3 γυνὴ = the woman (woman) ⟶ ZH: 妇人 | EN: the woman
+4 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+5 Ἑλληνὶς = Gentile (Greek woman) ⟶ ZH: 希腊人 | EN: —
+6 Συροφοινίκισσα = Syrophoenician ⟶ ZH: 叙利非尼基 | EN: —
+7 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 γένει = by race, (family) ⟶ ZH: 族 | EN: —
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἠρώτα = was asking (to ask) ⟶ ZH: 求 | EN: was asking
+11 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+12 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+13 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+14 δαιμόνιον = demon ⟶ ZH: 鬼 | EN: demon
+15 ἐκβάλῃ = He may cast forth (to expel) ⟶ ZH: 赶出去 | EN: He may cast forth
+16 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+17 τῆς = the (the/this/who) ⟶ ZH: — | EN: —
+18 θυγατρὸς = daughter ⟶ ZH: 女儿 | EN: daughter
+19 αὐτῆς = of her. (he/she/it/self) ⟶ ZH: 她 | EN: —

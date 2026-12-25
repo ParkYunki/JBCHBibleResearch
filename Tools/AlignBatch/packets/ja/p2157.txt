@@ -1,0 +1,184 @@
+## 26:42:8
+JA: 外庭に属する部屋の長さは五十キュビトであったが、見よ、本殿の前のものは百キュビトであった。
+1 כִּי־ = for ⟶ ZH: 因为 | EN: for
+2 אֹרֶךְ = [the] length of (length) ⟶ ZH: 长 | EN: the length of
+3 הַלְּשָׁכוֹת = the rooms (chamber) ⟶ ZH: 屋子 | EN: —
+4 אֲשֶׁר = which ⟶ ZH: — | EN: —
+5 לֶחָצֵר = [belonged] to the courtyard (court) ⟶ ZH: 外院 | EN: —
+6 הַחִצוֹנָה = <the> outer (outer) ⟶ ZH: 外院 | EN: outer
+7 חֲמִשִּׁים = [was] fifty (fifty) ⟶ ZH: 五十 | EN: fifty
+8 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+9 וְהִנֵּה = and there! (behold) ⟶ ZH: 看哪 | EN: —
+10 עַל־ = on (upon) ⟶ ZH: 在 | EN: on
+11 פְּנֵי = [the] face of (face) ⟶ ZH: 前面 | EN: —
+12 הַהֵיכָל = the temple (temple) ⟶ ZH: 殿 | EN: —
+13 מֵאָה = a hundred (hundred) ⟶ ZH: 一百 | EN: hundred
+14 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+
+## 26:42:9
+JA: これらの部屋の下には、外庭から入る人のために東から入る入口があった。
+1 וּמִתַּחַת = and [was] from under (underneath) ⟶ ZH: 下面 | EN: under
+2 הַלְּשָׁכוֹת = the rooms (chamber) ⟶ ZH: 屋子 | EN: these chambers
+3 הָאֵלֶּה = <the> these (these) ⟶ ZH: 这些 | EN: these chambers
+4 הַמֵּבִיא = the [one] bringing ⟶ ZH: 进入 | EN: the entrance
+5 מֵהַקָּדִים = from the east (east) ⟶ ZH: 东边 | EN: from the east
+6 בְּבֹאוֹ = when comes he ⟶ ZH: 进到 | EN: one’s going
+7 לָהֵנָּה = to them (them) ⟶ ZH: 那里 | EN: into them
+8 מֵהֶחָצֵר = from the courtyard (court) ⟶ ZH: 外院 | EN: from the outer court
+9 הַחִצֹנָה = <the> outer (outer) ⟶ ZH: 外院 | EN: from the outer court
+
+## 26:42:10
+JA: 東の方の庭の壁の幅の所に、区切られた所の前、建物の前に部屋があった。
+1 בְּרֹחַב = in [the] breadth of (width) ⟶ ZH: 宽处 | EN: In the breadth
+2 גֶּדֶר = [the] wall of (wall) ⟶ ZH: 墙 | EN: the wall
+3 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院 | EN: the court
+4 דֶּרֶךְ = [the] direction of (way) ⟶ ZH: 往 | EN: eastward
+5 הַקָּדִים = the east (east) ⟶ ZH: 东 | EN: eastward
+6 אֶל־ = [were] to ⟶ ZH: 对着 | EN: to the front
+7 פְּנֵי = [the] face of ⟶ ZH: 对着 | EN: to the front
+8 הַגִּזְרָה = the separate place (cutting|separation) ⟶ ZH: 空地 | EN: the separate place
+9 וְאֶל־ = and to ⟶ ZH: 和 | EN: to the front
+10 פְּנֵי = [the] face of ⟶ ZH: — | EN: to the front
+11 הַבִּנְיָן = the structure (building) ⟶ ZH: 建筑 | EN: the building
+12 לְשָׁכוֹת = rooms (chamber) ⟶ ZH: 屋子 | EN: chambers
+
+## 26:42:11
+JA: その前には道があり、北の方の部屋と同じ姿で、長さも幅も同じであり、そのすべての出口も設計も入口も同じであった。
+1 וְדֶרֶךְ = and a way ⟶ ZH: 通道 | EN: way
+2 לִפְנֵיהֶם = [was] <to> before them (face) ⟶ ZH: 前面 | EN: before
+3 כְּמַרְאֵה = like [the] appearance of (appearance) ⟶ ZH: 形状 | EN: appearance
+4 הַלְּשָׁכוֹת = the rooms (chamber) ⟶ ZH: 屋子 | EN: —
+5 אֲשֶׁר = which ⟶ ZH: — | EN: —
+6 דֶּרֶךְ = [were] [the] direction of ⟶ ZH: 朝 | EN: —
+7 הַצָּפוֹן = the north (north) ⟶ ZH: 北 | EN: —
+8 כְּאָרְכָּן = like length their (length) ⟶ ZH: 长度 | EN: length
+9 כֵּן = [was] so (so) ⟶ ZH: 一样 | EN: so
+10 רָחְבָּן = breadth their (width) ⟶ ZH: 宽度 | EN: breadth
+11 וְכֹל = and all (all) ⟶ ZH: 一切 | EN: and all
+12 מוֹצָאֵיהֶן = exits their (exit) ⟶ ZH: 出口 | EN: —
+13 וּכְמִשְׁפְּטֵיהֶן = and like plans their (justice) ⟶ ZH: 样式 | EN: —
+14 וּכְפִתְחֵיהֶן = and like entrances their (entrance) ⟶ ZH: 门口 | EN: —
+
+## 26:42:12
+JA: 南の方の部屋の入口と同じように、道の初めに入口があった。それは東の方の、ふさわしい壁の前の道で、人がそこに入る所であった。
+1 וּכְפִתְחֵי = and like [the] entrances of ⟶ ZH: 门口 | EN: according to the openings
+2 הַלְּשָׁכוֹת = the rooms (chamber) ⟶ ZH: 屋子 | EN: the chambers
+3 אֲשֶׁר = which ⟶ ZH: — | EN: that
+4 דֶּרֶךְ = [were] [the] direction of ⟶ ZH: 朝 | EN: southward
+5 הַדָּרוֹם = the south (south) ⟶ ZH: 南 | EN: southward
+6 פֶּתַח = an entrance ⟶ ZH: 门口 | EN: an opening
+7 בְּרֹאשׁ = [was] at [the] head of (head) ⟶ ZH: 起头 | EN: at the head
+8 דָּרֶךְ = a way ⟶ ZH: 通道 | EN: the way
+9 דֶּרֶךְ = a way ⟶ ZH: 通道 | EN: the way
+10 בִּפְנֵי = in front of (face) ⟶ ZH: 前面 | EN: in the front
+11 הַגְּדֶרֶת = the wall (wall) ⟶ ZH: 墙 | EN: the wall
+12 הֲגִינָה = corresponding (suitable) ⟶ ZH: — | EN: directly
+13 דֶּרֶךְ = [the] direction of ⟶ ZH: 往 | EN: eastward
+14 הַקָּדִים = the east (east) ⟶ ZH: 东 | EN: eastward
+15 בְּבוֹאָן = when come [to] them (to come (in)) ⟶ ZH: 进入 | EN: in entering them
+
+## 26:42:13
+JA: 彼はわたしに言った。「区切られた所の前にある北の部屋と南の部屋は聖なる部屋で、エホバに近づく祭司たちがそこで最も聖なる物を食べる。そこに彼らは最も聖なる物、素祭、罪祭、愆祭を置く。その場所は聖だからである。
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: And he says
+2 אֵלַי = to me ⟶ ZH: 对我 | EN: to me
+3 לִשְׁכוֹת = [the] rooms of ⟶ ZH: 屋 | EN: —
+4 הַצָּפוֹן = the north (north) ⟶ ZH: 北 | EN: The north
+5 לִשְׁכוֹת = [the] rooms of ⟶ ZH: 屋 | EN: —
+6 הַדָּרוֹם = the south (south) ⟶ ZH: 南 | EN: the south
+7 אֲשֶׁר = which ⟶ ZH: — | EN: —
+8 אֶל־ = [are] to ⟶ ZH: 对着 | EN: —
+9 פְּנֵי = [the] face of (face) ⟶ ZH: 对着 | EN: —
+10 הַגִּזְרָה = the separate place (cutting|separation) ⟶ ZH: 空地 | EN: the separate place
+11 הֵנָּה = they (they(fem.)) ⟶ ZH: 都是 | EN: they
+12 לִשְׁכוֹת = [are] [the] rooms of ⟶ ZH: 屋 | EN: —
+13 הַקֹּדֶשׁ = <the> holiness ⟶ ZH: 圣 | EN: —
+14 אֲשֶׁר = where ⟶ ZH: — | EN: where
+15 יֹאכְלוּ־ = they will eat (to eat) ⟶ ZH: 吃 | EN: eat
+16 שָׁם = there ⟶ ZH: 那里 | EN: there
+17 הַכֹּהֲנִים = the priests (priest) ⟶ ZH: 祭司 | EN: the priests
+18 אֲשֶׁר־ = who ⟶ ZH: — | EN: who
+19 קְרוֹבִים = [are] near (near) ⟶ ZH: 亲近 | EN: near
+20 לַיהוָה = to Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+21 קָדְשֵׁי = [the] holy things of ⟶ ZH: 至圣之物 | EN: things
+22 הַקֳּדָשִׁים = the holy things ⟶ ZH: 至圣之物 | EN: things
+23 שָׁם = there ⟶ ZH: 那里 | EN: —
+24 יַנִּיחוּ = they will set down (to rest) ⟶ ZH: 放 | EN: —
+25 קָדְשֵׁי = [the] holy things of ⟶ ZH: 至圣之物 | EN: holy
+26 הַקֳּדָשִׁים = the holy things ⟶ ZH: 至圣之物 | EN: holy
+27 וְהַמִּנְחָה = and the grain offering (offering) ⟶ ZH: 素祭 | EN: —
+28 וְהַחַטָּאת = and the sin offering (sin) ⟶ ZH: 赎罪祭 | EN: —
+29 וְהָאָשָׁם = and the guilt offering (guilt (offering)) ⟶ ZH: 赎愆祭 | EN: —
+30 כִּי = for ⟶ ZH: 因为 | EN: for
+31 הַמָּקוֹם = the place (standing place) ⟶ ZH: 地方 | EN: the place
+32 קָדֹשׁ = [is] holy (holy) ⟶ ZH: 圣 | EN: holy
+
+## 26:42:14
+JA: 祭司たちが入ったなら、聖所から外庭に出て行かず、仕えるときに着た衣服をそこに置く。それは聖なるものだからである。彼らは別の衣服を着て、民の所に近づく。」
+1 בְּבֹאָם = when go they (to come (in)) ⟶ ZH: 进去 | EN: —
+2 הַכֹּהֲנִים = the priests (priest) ⟶ ZH: 祭司 | EN: the priests
+3 וְלֹא־ = and not (not) ⟶ ZH: 不可 | EN: —
+4 יֵצְאוּ = they will go out (to come out) ⟶ ZH: 出 | EN: out
+5 מֵהַקֹּדֶשׁ = from the holy place ⟶ ZH: 圣所 | EN: place
+6 אֶל־ = into ⟶ ZH: 到 | EN: —
+7 הֶחָצֵר = the courtyard (court) ⟶ ZH: 外院 | EN: —
+8 הַחִיצוֹנָה = <the> outer (outer) ⟶ ZH: 外院 | EN: outer
+9 וְשָׁם = and there (there) ⟶ ZH: 那里 | EN: and there
+10 יַנִּיחוּ = they will set down (to rest) ⟶ ZH: 放下 | EN: —
+11 בִגְדֵיהֶם = clothes their ⟶ ZH: 衣服 | EN: —
+12 אֲשֶׁר־ = which ⟶ ZH: 所 | EN: which
+13 יְשָׁרְתוּ = they will serve (to minister) ⟶ ZH: 供职 | EN: —
+14 בָהֶן = in them (them) ⟶ ZH: — | EN: —
+15 כִּי־ = for ⟶ ZH: 因为 | EN: for
+16 קֹדֶשׁ = [are] a holy thing ⟶ ZH: 圣 | EN: holy
+17 הֵנָּה = they (they(fem.)) ⟶ ZH: 这 | EN: they
+18 וְלָבְשׁוּ = and they will put on (to clothe) ⟶ ZH: 穿上 | EN: put
+19 בְּגָדִים = clothes ⟶ ZH: 衣服 | EN: —
+20 אֲחֵרִים = other (another) ⟶ ZH: 别 | EN: other
+21 וְקָרְבוּ = and they will draw near (to present) ⟶ ZH: 靠近 | EN: near
+22 אֶל־ = to ⟶ ZH: 属 | EN: to
+23 אֲשֶׁר = [that] which ⟶ ZH: 地方 | EN: that which
+24 לָעָם = [is] for the people (people) ⟶ ZH: 百姓 | EN: people
+
+## 26:42:15
+JA: 彼は内側の宮の測量を終えると、東に面する門の道からわたしを連れ出し、その周りを測った。
+1 וְכִלָּה = and he had completed (to end) ⟶ ZH: 量完了 | EN: —
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 מִדּוֹת = [the] measurements of (measure) ⟶ ZH: — | EN: the measurements of
+4 הַבַּיִת = the house (house) ⟶ ZH: 殿 | EN: house
+5 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+6 וְהוֹצִיאַנִי = and he brought out me (to come out) ⟶ ZH: 带我 | EN: brought
+7 דֶּרֶךְ = [the] way of ⟶ ZH: 从 | EN: the way of
+8 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: the gate
+9 אֲשֶׁר = which ⟶ ZH: — | EN: —
+10 פָּנָיו = face its (face) ⟶ ZH: 朝 | EN: —
+11 דֶּרֶךְ = [was] [the] direction of ⟶ ZH: 朝 | EN: —
+12 הַקָּדִים = the east (east) ⟶ ZH: 东 | EN: —
+13 וּמְדָדוֹ = and he measured it (to measure) ⟶ ZH: 量 | EN: measured
+14 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+15 סָבִיב = all around ⟶ ZH: 四围 | EN: —
+
+## 26:42:16
+JA: 彼は測り竿で東側を測った。測り竿で五百竿で、周りを測った。
+1 מָדַד = he measured (to measure) ⟶ ZH: 量 | EN: measured
+2 רוּחַ = [the] side of (spirit) ⟶ ZH: 面 | EN: side
+3 הַקָּדִים = the east (east) ⟶ ZH: 东 | EN: the east
+4 בִּקְנֵה = with [the] reed of ⟶ ZH: 竿 | EN: reeds
+5 הַמִּדָּה = <the> measurement ⟶ ZH: 量度 | EN: —
+6 חֲמֵשׁ־ = five ⟶ ZH: 五百 | EN: five
+7 מֵאוֹת = hundred<s> (hundred) ⟶ ZH: 五百 | EN: —
+8 קָנִים = reeds ⟶ ZH: 竿 | EN: —
+9 בִּקְנֵה = by [the] reed of ⟶ ZH: 竿 | EN: —
+10 הַמִּדָּה = <the> measurement ⟶ ZH: 量度 | EN: —
+11 סָבִיב = all around (around) ⟶ ZH: 四围 | EN: all around
+
+## 26:42:17
+JA: 北側を測ると、測り竿で五百竿で、周りを測った。
+1 מָדַד = he measured (to measure) ⟶ ZH: 量 | EN: measured
+2 רוּחַ = [the] side of (spirit) ⟶ ZH: 面 | EN: side
+3 הַצָּפוֹן = the north (north) ⟶ ZH: 北 | EN: the north
+4 חֲמֵשׁ־ = five ⟶ ZH: 五百 | EN: five
+5 מֵאוֹת = hundred<s> (hundred) ⟶ ZH: 五百 | EN: —
+6 קָנִים = reeds ⟶ ZH: 竿 | EN: reeds
+7 בִּקְנֵה = by [the] reed of ⟶ ZH: 竿 | EN: reed
+8 הַמִּדָּה = <the> measurement (measure) ⟶ ZH: 量度 | EN: —
+9 סָבִיב = all around (around) ⟶ ZH: 四围 | EN: all around

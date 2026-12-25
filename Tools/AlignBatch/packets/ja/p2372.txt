@@ -1,0 +1,200 @@
+## 40:17:10
+JA: そして弟子たちは彼に問うて言った。「それでは、なぜ律法学者たちはまずエリヤが来なければならないと言うのですか。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐπηρώτησαν = asked (to question) ⟶ ZH: 问 | EN: —
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+5 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+6 αὐτοῦ = of him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+8 τί = Why (which?) ⟶ ZH: 为什么 | EN: Why
+9 οὖν = then (therefore/then) ⟶ ZH: 那么 | EN: then
+10 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+11 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+12 λέγουσιν = say (to speak) ⟶ ZH: 说 | EN: say
+13 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+14 Ἠλίαν = Elijah ⟶ ZH: 以利亚 | EN: Elijah
+15 δεῖ = it behooves (be necessary) ⟶ ZH: 必须 | EN: —
+16 ἐλθεῖν = to come (to come/go) ⟶ ZH: 来 | EN: come
+17 πρῶτον; = first? (first) ⟶ ZH: 先 | EN: first
+
+## 40:17:11
+JA: そこで彼は答えて言った。「確かにエリヤが来て、すべてを元どおりにする。
+1 Ὁ = <the> (the/this/who) ⟶ ZH: 他 | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+5 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτοῖς· = to them: (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 Ἠλίας = Elijah ⟶ ZH: 以利亚 | EN: Elijah
+8 μὲν = indeed (on one hand) ⟶ ZH: 固然 | EN: indeed
+9 ἔρχεται = comes (to come/go) ⟶ ZH: 来 | EN: come
+10 πρῶτον = first ⟶ (직역에 없음: 짝 짓지 말 것)
+11 καὶ = and ⟶ ZH: 并 | EN: and
+12 ἀποκαταστήσει = will restore (to restore) ⟶ ZH: 复兴 | EN: will restore
+13 πάντα· = all things; (all) ⟶ ZH: 万事 | EN: all things
+
+## 40:17:12
+JA: しかし、あなたがたに言う。エリヤはすでに来たのだ。そして人々は彼を認めず、彼に好き勝手なことをした。このように人の子も彼らから苦しみを受けようとしている。」
+1 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+4 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+5 Ἠλίας = Elijah ⟶ ZH: 以利亚 | EN: Elijah
+6 ἤδη = already ⟶ ZH: 已经 | EN: already
+7 ἦλθεν = is come, (to come/go) ⟶ ZH: 来了 | EN: came
+8 καὶ = and ⟶ ZH: 却 | EN: and
+9 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+10 ἐπέγνωσαν = they knew (to come to know) ⟶ ZH: 认识 | EN: know
+11 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+12 ἀλλ᾽ = but ⟶ ZH: 竟 | EN: but
+13 ἐποίησαν = did (to do/make) ⟶ ZH: 待 | EN: did
+14 ἐν = to (in/on/among) ⟶ ZH: — | EN: to
+15 αὐτῷ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+16 ὅσα = as much as (just as/how much) ⟶ ZH: 随意 | EN: —
+17 ἠθέλησαν· = they desired; (to will/desire) ⟶ ZH: 随意 | EN: —
+18 οὕτως = Thus (thus(-ly)) ⟶ ZH: 这样 | EN: —
+19 καὶ = also (and) ⟶ ZH: 也 | EN: also
+20 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+21 υἱὸς = Son ⟶ ZH: 人子 | EN: Son
+22 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+23 ἀνθρώπου = of Man (a human) ⟶ ZH: 人子 | EN: of Man
+24 μέλλει = is about (to ensue) ⟶ ZH: 将要 | EN: is about
+25 πάσχειν = to suffer ⟶ ZH: 受 | EN: suffer
+26 ὑπ᾽ = from (by/under) ⟶ ZH: — | EN: —
+27 αὐτῶν = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 40:17:13
+JA: そのとき弟子たちは、彼がバプテスマのヨハネのことを自分たちに言ったのだと悟った。
+1 τότε = Then ⟶ ZH: 这才 | EN: Then
+2 συνῆκαν = understood (to understand) ⟶ ZH: 明白 | EN: understood
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+5 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+6 περὶ = concerning (about) ⟶ ZH: 指着 | EN: concerning
+7 Ἰωάννου = John ⟶ ZH: 约翰 | EN: John
+8 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+9 βαπτιστοῦ = Baptist (one who baptizes) ⟶ ZH: 施洗的 | EN: —
+10 εἶπεν = He spoke (to say) ⟶ ZH: 所说的 | EN: He spoke
+11 αὐτοῖς = to them. (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+
+## 40:17:14
+JA: そして彼らが群衆のところに来ると、一人の人が彼のもとに来て、彼にひざまずき、
+1 Καὶ = And
+2 ἐλθόντων = when were coming (to come/go)
+3 αὐτῶν = they (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 πρὸς = to (to/with)
+5 τὸν = the (the/this/who)
+6 ὄχλον = crowd
+7 προσῆλθεν = came (to come near/agree)
+8 αὐτῷ = to Him (he/she/it/self)
+9 ἄνθρωπος = a man (a human)
+10 γονυπετῶν = kneeling down (to kneel)
+11 αὐτὸν = [to] Him (he/she/it/self)
+12 καὶ = and
+13 λέγων· = saying; (to speak)
+
+## 40:17:15
+JA: 言った。「主よ、私の息子を憐れんでください。てんかんでひどく苦しんでいます。なぜなら、たびたび火の中に、たびたび水の中に倒れるのです。
+1 κύριε = [15] Lord, (lord) ⟶ ZH: 主 | EN: Lord
+2 ἐλέησόν = do have mercy on (to have mercy) ⟶ ZH: 可怜 | EN: —
+3 μου = my (I/we) ⟶ ZH: 我的 | EN: my
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 υἱόν = son, (son) ⟶ ZH: 儿子 | EN: son
+6 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: for
+7 σεληνιάζεται = he is epileptic (be epileptic) ⟶ ZH: 患癫痫 | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 κακῶς = miserably (badly) ⟶ ZH: 很重 | EN: miserably
+10 πάσχει· = suffers; (to suffer) ⟶ ZH: 受苦 | EN: suffers
+11 πολλάκις = often ⟶ ZH: 常常 | EN: often
+12 γὰρ = for ⟶ ZH: — | EN: for
+13 πίπτει = he falls (to collapse) ⟶ ZH: 跌 | EN: falls
+14 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+15 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+16 πῦρ = fire ⟶ ZH: 火 | EN: fire
+17 καὶ = and ⟶ ZH: — | EN: and
+18 πολλάκις = often ⟶ ZH: 常常 | EN: often
+19 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+20 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+21 ὕδωρ = water. (water) ⟶ ZH: 水 | EN: water
+
+## 40:17:16
+JA: そして私は彼をあなたの弟子たちのところに連れて来ましたが、彼らは彼をいやすことができませんでした。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 προσήνεγκα = I brought (to bring to) ⟶ ZH: 带 | EN: I brought
+3 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: —
+5 μαθηταῖς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+6 σου = of You, (you) ⟶ ZH: 你的 | EN: —
+7 καὶ = and ⟶ ZH: 却 | EN: and
+8 οὐκ = not (no) ⟶ ZH: 不能 | EN: not
+9 ἠδυνήθησαν = they were able (be able) ⟶ ZH: 不能 | EN: able
+10 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+11 θεραπεῦσαι = to heal. (to serve/heal) ⟶ ZH: 医治 | EN: to heal
+
+## 40:17:17
+JA: するとイエスは答えて言った。「ああ、不信仰な曲がった時代よ。いつまで私はあなたがたとともにいようか。いつまであなたがたに耐えようか。彼をここに私のところに連れて来なさい。」
+1 Ἀποκριθεὶς = Answering (to answer) ⟶ ZH: 回答 | EN: answering
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 εἶπεν· = said; (to say) ⟶ ZH: 说 | EN: said
+6 ὦ = O (oh!) ⟶ ZH: 唉 | EN: O
+7 γενεὰ = generation ⟶ ZH: 世代 | EN: generation
+8 ἄπιστος = unbelieving ⟶ ZH: 不信 | EN: —
+9 καὶ = and ⟶ ZH: 又 | EN: and
+10 διεστραμμένη = perverted, (to pervert) ⟶ ZH: 悖谬 | EN: —
+11 ἕως = until ⟶ ZH: 要到 | EN: until
+12 πότε = when (when?) ⟶ ZH: 几时 | EN: when
+13 μεθ᾽ = with (with/after) ⟶ ZH: 和 | EN: with
+14 ὑμῶν = you ⟶ ZH: 你们 | EN: you
+15 ἔσομαι; = will I be? (to be) ⟶ ZH: 在一起 | EN: will I be
+16 ἕως = Until ⟶ ZH: 要到 | EN: Until
+17 πότε = when (when?) ⟶ ZH: 几时 | EN: when
+18 ἀνέξομαι = will I bear with (to endure) ⟶ ZH: 忍耐 | EN: bear
+19 ὑμῶν; = you? (you) ⟶ ZH: 你们 | EN: you
+20 φέρετέ = do bring (to bear/lead) ⟶ ZH: 带 | EN: Bring
+21 μοι = to Me (I/we) ⟶ ZH: 我 | EN: to Me
+22 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+23 ὧδε = here. (here) ⟶ ZH: 这里 | EN: here
+
+## 40:17:18
+JA: そしてイエスが彼を叱ると、悪霊は彼から出て行った。そして子はその時からいやされた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐπετίμησεν = rebuked (to rebuke) ⟶ ZH: 斥责 | EN: rebuked
+3 αὐτῷ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰησοῦς = Jesus, (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+6 καὶ = and ⟶ ZH: 就 | EN: and
+7 ἐξῆλθεν = went out (to go out) ⟶ ZH: 出来 | EN: went out
+8 ἀπ᾽ = from (away from) ⟶ ZH: 从 | EN: from
+9 αὐτοῦ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+10 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+11 δαιμόνιον = demon, (demon) ⟶ ZH: 鬼 | EN: demon
+12 καὶ = and ⟶ ZH: 就 | EN: and
+13 ἐθεραπεύθη = was healed (to serve/heal) ⟶ ZH: 痊愈了 | EN: was healed
+14 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+15 παῖς = boy (child) ⟶ ZH: 孩子 | EN: boy
+16 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: —
+17 τῆς = the (the/this/who) ⟶ ZH: — | EN: —
+18 ὥρας = hour ⟶ ZH: 那时 | EN: hour
+19 ἐκείνης = that. (that) ⟶ ZH: 那时 | EN: that
+
+## 40:17:19
+JA: そのとき弟子たちがひそかにイエスのもとに来て言った。「なぜ私たちはそれを追い出すことができなかったのですか。」
+1 Τότε = Then ⟶ ZH: 那时 | EN: Then
+2 προσελθόντες = having come (to come near/agree) ⟶ ZH: 前来 | EN: having come
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+5 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰησοῦ = to Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: to Jesus
+7 κατ᾽ = in (according to) ⟶ ZH: 私下 | EN: —
+8 ἰδίαν = private (one's own/private) ⟶ ZH: 私下 | EN: —
+9 εἶπον· = they said; (to say) ⟶ ZH: 说 | EN: said
+10 διὰ = Because of (through/because of) ⟶ ZH: 为什么 | EN: —
+11 τί = why (which?) ⟶ ZH: 为什么 | EN: Why
+12 ἡμεῖς = we ourselves (I/we) ⟶ ZH: 我们 | EN: —
+13 οὐκ = not (no) ⟶ ZH: 不能 | EN: not
+14 ἠδυνήθημεν = were able (be able) ⟶ ZH: 不能 | EN: able
+15 ἐκβαλεῖν = to cast out (to expel) ⟶ ZH: 赶出去 | EN: cast
+16 αὐτό; = it? (he/she/it/self) ⟶ ZH: 它 | EN: —

@@ -1,0 +1,236 @@
+## 42:5:3
+JA: そこで彼はその舟の一つ、シモンの舟に乗り、陸から少し漕ぎ出すように彼に頼んだ。そして座って、舟から群衆を教えていた。
+1 ἐμβὰς = Having climbed (to get into) ⟶ ZH: 上了 | EN: having
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 εἰς = into (toward) ⟶ ZH: — | EN: into
+4 ἓν = one ⟶ ZH: 一只 | EN: one
+5 τῶν = of the (the/this/who) ⟶ ZH: 其中 | EN: of the
+6 πλοίων = boats (boat) ⟶ ZH: 船 | EN: boats
+7 ὃ = which ⟶ ZH: — | EN: —
+8 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+9 τοῦ = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 Σίμωνος = Simon’s, (Simon) ⟶ ZH: 西门的 | EN: Simon’s
+11 ἠρώτησεν = He asked (to ask) ⟶ ZH: 请 | EN: He asked
+12 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+13 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+14 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+15 γῆς = land (earth) ⟶ ZH: 岸边 | EN: land
+16 ἐπαναγαγεῖν = to put off (to put up/back/off) ⟶ ZH: 撑开 | EN: put
+17 ὀλίγον = a little. (little/few) ⟶ ZH: 稍微 | EN: a little
+18 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+19 καθίσας = Having sat down (to seat) ⟶ ZH: 坐下 | EN: having sat down
+20 δὲ = then (but/and) ⟶ ZH: — | EN: —
+21 ἐκ = from (out from) ⟶ ZH: 从 | EN: —
+22 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+23 πλοίου = boat ⟶ ZH: 船上 | EN: boat
+24 ἐδίδασκεν = He was teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+25 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+26 ὄχλους = crowds. (crowd) ⟶ ZH: 群众 | EN: —
+
+## 42:5:4
+JA: 話し終えると、彼はシモンに言った。「沖へ漕ぎ出し、網を下ろして漁をしなさい。」
+1 Ὡς = When (which/how) ⟶ ZH: — | EN: when
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐπαύσατο = He left off (to cease) ⟶ ZH: 完了 | EN: He left off
+4 λαλῶν = speaking (to speak) ⟶ ZH: 讲 | EN: speaking
+5 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+6 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+7 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Σίμωνα· = Simon; (Simon) ⟶ ZH: 西门 | EN: Simon
+9 ἐπανάγαγε = do put off (to put up/back/off) ⟶ ZH: 开 | EN: Put
+10 εἰς = into (toward) ⟶ ZH: 到 | EN: into
+11 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+12 βάθος = deep (depth) ⟶ ZH: 水深 | EN: deep
+13 καὶ = and ⟶ ZH: — | EN: and
+14 χαλάσατε = do lower (to lower) ⟶ ZH: 下 | EN: —
+15 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+16 δίκτυα = nets (net) ⟶ ZH: 网 | EN: nets
+17 ὑμῶν = of you (you) ⟶ ZH: 你们的 | EN: —
+18 εἰς = for (toward) ⟶ ZH: — | EN: for
+19 ἄγραν = a catch. (catch) ⟶ ZH: 打鱼 | EN: a catch
+
+## 42:5:5
+JA: するとシモンは答えて言った。「先生、私たちは夜通し働きましたが、何も取れませんでした。しかしあなたの言葉に従って網を下ろしましょう。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Σίμων = Simon ⟶ ZH: 西门 | EN: Simon
+5 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτῷ· = to him: (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 ἐπιστάτα = Master, (master) ⟶ ZH: 老师 | EN: Master
+8 δι᾽ = through (through/because of) ⟶ ZH: — | EN: through
+9 ὅλης = whole (all) ⟶ ZH: 整 | EN: whole
+10 τῆς = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 νυκτὸς = night ⟶ ZH: 夜 | EN: night
+12 κοπιάσαντες = having toiled (to labor) ⟶ ZH: 劳苦 | EN: having
+13 οὐδὲν = no [thing] (none) ⟶ ZH: 什么也没有 | EN: —
+14 ἐλάβομεν = have we taken, (to take) ⟶ ZH: 打着 | EN: taken
+15 ἐπὶ = at (upon/to/against) ⟶ ZH: 依从 | EN: at
+16 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+17 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+18 ῥήματί = declaration ⟶ ZH: 话 | EN: —
+19 σου = of You (you) ⟶ ZH: 你的 | EN: —
+20 χαλάσω = I will let down (to lower) ⟶ ZH: 下 | EN: I will let down
+21 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+22 δίκτυα = nets. (net) ⟶ ZH: 网 | EN: net
+
+## 42:5:6
+JA: そしてそのとおりにすると、おびただしい魚の群れを囲み、彼らの網は破れそうになった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 τοῦτο = this (this/he/she/it) ⟶ ZH: 照着 | EN: this
+3 ποιήσαντες = having done (to do/make) ⟶ ZH: 做了 | EN: having done
+4 συνέκλεισαν = they enclosed (to confine) ⟶ ZH: 圈住 | EN: they enclosed
+5 πλῆθος = a multitude (multitude) ⟶ ZH: 许多 | EN: multitude
+6 ἰχθύων = of fishes (fish) ⟶ ZH: 鱼 | EN: of fishes
+7 πολύ· = great; (much) ⟶ ZH: 许多 | EN: great
+8 διερρήσσετο = were breaking (to tear) ⟶ ZH: 快要破裂了 | EN: was breaking
+9 δὲ = now (but/and) ⟶ ZH: — | EN: —
+10 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+11 δίκτυα = nets (net) ⟶ ZH: 网 | EN: net
+12 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+
+## 42:5:7
+JA: そこで彼らはもう一そうの舟にいる仲間たちに、来て助けてくれるよう合図した。彼らは来て、両方の舟を満たしたので、舟は沈みそうになった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 κατένευσαν = they beckoned (to signal) ⟶ ZH: 招呼 | EN: they beckoned
+3 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: to the
+4 μετόχοις = partners (partaker) ⟶ ZH: 同伴 | EN: partners
+5 τοῖς = to the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+7 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἑτέρῳ = other ⟶ ZH: 另一只 | EN: other
+9 πλοίῳ = boat ⟶ ZH: 船上 | EN: boat
+10 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 ἐλθόντας = having come (to come/go) ⟶ ZH: 来 | EN: having come
+12 συλλαβέσθαι = to help (to seize/conceive/help) ⟶ ZH: 帮助 | EN: to help
+13 αὐτοῖς = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἦλθον = they came (to come/go) ⟶ ZH: 来 | EN: they came
+16 καὶ = and ⟶ ZH: — | EN: and
+17 ἔπλησαν = filled (to fill) ⟶ ZH: 装满了 | EN: filled
+18 ἀμφότερα = both ⟶ ZH: 两只 | EN: both
+19 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+20 πλοῖα = boats (boat) ⟶ ZH: 船 | EN: boats
+21 ὥστε = so that (so) ⟶ ZH: 以致 | EN: so that
+22 βυθίζεσθαι = [were] sinking (to sink) ⟶ ZH: 快要沉下去 | EN: were sinking
+23 αὐτά = they. (he/she/it/self) ⟶ ZH: 船 | EN: they
+
+## 42:5:8
+JA: シモン・ペテロはこれを見て、イエスのひざもとにひれ伏して言った。「私から離れてください。私は罪深い人間です、主よ。」
+1 Ἰδὼν = Having seen (to perceive) ⟶ ZH: 看见了 | EN: having seen
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 Σίμων = Simon ⟶ ZH: 西门 | EN: Simon
+4 Πέτρος = Peter ⟶ ZH: 彼得 | EN: Peter
+5 προσέπεσεν = fell at (to fall/beat) ⟶ ZH: 俯伏 | EN: fell
+6 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+7 γόνασιν = knees (a knee) ⟶ ZH: 膝 | EN: knees
+8 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 Ἰησοῦ = of Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: of Jesus
+10 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+11 ἔξελθε = do depart (to go out) ⟶ ZH: 离开 | EN: Depart
+12 ἀπ᾽ = from (away from) ⟶ ZH: — | EN: from
+13 ἐμοῦ = me, (I/we) ⟶ ZH: 我 | EN: me
+14 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+15 ἀνὴρ = a man (man) ⟶ ZH: 人 | EN: man
+16 ἁμαρτωλός = sinful ⟶ ZH: 罪 | EN: sinful
+17 εἰμι = am I, (to be) ⟶ ZH: 是 | EN: —
+18 κύριε = Lord. (lord) ⟶ ZH: 主啊 | EN: Lord
+
+## 42:5:9
+JA: 彼と一緒にいた者たちも皆、自分たちが取った魚のおびただしさに驚いたからである。
+1 θάμβος = Amazement ⟶ ZH: 惊讶 | EN: —
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 περιέσχεν = laid hold (to contain) ⟶ ZH: 惊讶 | EN: —
+4 αὐτὸν = on him (he/she/it/self) ⟶ ZH: 他 | EN: —
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 πάντας = on all (all) ⟶ ZH: 一切 | EN: all
+7 τοὺς = those (the/this/who) ⟶ ZH: 人 | EN: those
+8 σὺν = with ⟶ ZH: 同 | EN: with
+9 αὐτῷ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+10 ἐπὶ = at (upon/to/against) ⟶ ZH: 因 | EN: at
+11 τῇ = the (the/this/who) ⟶ ZH: 这 | EN: the
+12 ἄγρᾳ = catch ⟶ ZH: 一网 | EN: catch
+13 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+14 ἰχθύων = fish ⟶ ZH: 鱼 | EN: fishes
+15 ὧν = which ⟶ ZH: — | EN: —
+16 συνέλαβον = they had taken, (to seize/conceive/help) ⟶ ZH: 所打 | EN: took
+
+## 42:5:10
+JA: シモンの仲間であったゼベダイの子ヤコブとヨハネも同様であった。するとイエスはシモンに言った。「恐れるな。今から後、あなたは人間をとるようになる。」
+1 ὁμοίως = likewise (similarly) ⟶ ZH: 这样 | EN: —
+2 δὲ = now (but/and) ⟶ ZH: — | EN: now
+3 καὶ = also (and) ⟶ ZH: 也 | EN: also
+4 Ἰάκωβον = James ⟶ ZH: 雅各 | EN: James
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+7 υἱοὺς = [the] sons (son) ⟶ ZH: 儿子 | EN: sons
+8 Ζεβεδαίου = of Zebedee, (Zebedee) ⟶ ZH: 西庇太的 | EN: of Zebedee
+9 οἳ = who (which) ⟶ ZH: — | EN: who
+10 ἦσαν = were (to be) ⟶ ZH: 是 | EN: were
+11 κοινωνοὶ = partners (participant) ⟶ ZH: 伙伴 | EN: partners
+12 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 Σίμωνι = with Simon. (Simon) ⟶ ZH: 西门 | EN: with Simon
+14 καὶ = And ⟶ ZH: — | EN: and
+15 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+16 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+17 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 Σίμωνα = Simon ⟶ ZH: 西门 | EN: Simon
+19 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+21 μὴ = Not ⟶ ZH: 不要 | EN: not
+22 φοβοῦ· = do fear; (to fear) ⟶ ZH: 怕 | EN: fear
+23 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+24 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+25 νῦν = now on (now) ⟶ ZH: 今 | EN: —
+26 ἀνθρώπους = men (a human) ⟶ ZH: 人 | EN: men
+27 ἔσῃ = you will be (to be) ⟶ ZH: 要 | EN: you will be
+28 ζωγρῶν = catching. (to capture alive) ⟶ ZH: 得 | EN: catching
+
+## 42:5:11
+JA: そして彼らは舟を陸に着けると、すべてを捨てて彼に従った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 καταγαγόντες = having brought (to bring down) ⟶ ZH: 拢了 | EN: having brought
+3 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+4 πλοῖα = boats (boat) ⟶ ZH: 船 | EN: boats
+5 ἐπὶ = to (upon/to/against) ⟶ ZH: — | EN: —
+6 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+7 γῆν = land, (earth) ⟶ ZH: 岸 | EN: land
+8 ἀφέντες = having left (to release) ⟶ ZH: 撇下 | EN: having left
+9 πάντα = all [things] (all) ⟶ ZH: 一切 | EN: all
+10 ἠκολούθησαν = they followed (to follow) ⟶ ZH: 跟从了 | EN: followed
+11 αὐτῷ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:5:12
+JA: さて彼がある町にいたとき、見よ、全身らい病の人がいた。彼はイエスを見て顔を伏せ、彼に願って言った。「主よ、お望みなら、私を清くすることがおできになります。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐγένετο = it came to pass (to be) ⟶ ZH: — | EN: it came to pass
+3 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+4 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 εἶναι = being (to be) ⟶ ZH: — | EN: being
+6 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+7 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+8 μιᾷ = one ⟶ ZH: 一座 | EN: one
+9 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+10 πόλεων = cities (city) ⟶ ZH: 城里 | EN: cities
+11 καὶ = that (and) ⟶ ZH: — | EN: that
+12 ἰδοὺ = behold (look!) ⟶ ZH: 看哪 | EN: behold
+13 ἀνὴρ = a man (man) ⟶ ZH: 一个人 | EN: a man
+14 πλήρης = full ⟶ ZH: 满 | EN: full
+15 λέπρας· = of leprosy; (leprosy) ⟶ ZH: 大麻风 | EN: of leprosy
+16 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+17 ἰδὼν = having seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+18 δὲ = then (but/and) ⟶ ZH: — | EN: —
+19 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 Ἰησοῦν = Jesus, (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+21 πεσὼν = having fallen (to collapse) ⟶ ZH: 俯伏 | EN: having fallen
+22 ἐπὶ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+23 πρόσωπον = [his] face (face) ⟶ ZH: 地 | EN: face
+24 ἐδεήθη = begged (to pray) ⟶ ZH: 求 | EN: —
+25 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+26 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+27 κύριε = Lord, (lord) ⟶ ZH: 主啊 | EN: Lord
+28 ἐὰν = if ⟶ ZH: 若 | EN: if
+29 θέλῃς = You shall be willing, (to will/desire) ⟶ ZH: 愿意 | EN: —
+30 δύνασαί = You are able (be able) ⟶ ZH: 能 | EN: You are able
+31 με = me (I/we) ⟶ ZH: 我 | EN: me
+32 καθαρίσαι = to cleanse. (to clean) ⟶ ZH: 洁净 | EN: to cleanse

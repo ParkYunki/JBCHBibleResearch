@@ -1,0 +1,219 @@
+## 44:4:8
+JA: そのとき、ペテロは聖霊に満たされて、彼らに言った。「民の指導者たち、また長老たち、
+1 Τότε = Then ⟶ ZH: 那时 | EN: Then
+2 Πέτρος = Peter ⟶ ZH: 彼得 | EN: Peter
+3 πλησθεὶς = having been filled (to fill) ⟶ ZH: 充满 | EN: having been filled
+4 πνεύματος = with [the] Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+5 ἁγίου = Holy ⟶ ZH: 圣灵 | EN: Holy
+6 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+7 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+8 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+9 ἄρχοντες = Rulers (ruler) ⟶ ZH: 官长 | EN: Rulers
+10 τοῦ = of the (the/this/who) ⟶ ZH: 民间的 | EN: of the
+11 λαοῦ = people (a people) ⟶ ZH: 民间的 | EN: people
+12 καὶ = and ⟶ ZH: 和 | EN: and
+13 πρεσβύτεροι = elders (elder) ⟶ ZH: 长老 | EN: elders
+14 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 Ἰσραήλ = of Israel (Israel) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 44:4:9
+JA: 私たちが今日、病人に対してした良い行いについて、この人がどのようにして救われたかについて取り調べを受けているのでしたら、
+1 εἰ = if ⟶ ZH: 倘若 | EN: if
+2 ἡμεῖς = we ourselves (I/we) ⟶ ZH: 我们 | EN: —
+3 σήμερον = this day (today) ⟶ ZH: 今日 | EN: —
+4 ἀνακρινόμεθα = are being examined (to investigate) ⟶ ZH: 查问 | EN: examined
+5 ἐπὶ = as to (upon/to/against) ⟶ ZH: 因为 | EN: —
+6 εὐεργεσίᾳ = a good work (good deed) ⟶ ZH: 善事 | EN: good
+7 ἀνθρώπου = [to the] man (a human) ⟶ ZH: 残疾人 | EN: man
+8 ἀσθενοῦς = ailing, (weak) ⟶ ZH: 残疾人 | EN: ailing
+9 ἐν = by (in/on/among) ⟶ ZH: — | EN: by
+10 τίνι = what [means] (which?) ⟶ ZH: 怎样 | EN: —
+11 οὗτος = he (this/he/she/it) ⟶ ZH: 他 | EN: he
+12 σέσωται = has been healed, (to save) ⟶ ZH: 得了痊愈 | EN: —
+
+## 44:4:10
+JA: あなたがた一同も、イスラエルの民全体も、知っていただきたい。この人が健やかになってあなたがたの前に立っているのは、あなたがたが十字架につけ、神が死人の中からよみがえらせたナザレ人イエス・キリストの名によるのです。
+1 γνωστὸν = known (acquainted with) ⟶ ZH: 知道 | EN: known
+2 ἔστω = it should be (to be) ⟶ ZH: 当 | EN: —
+3 πᾶσιν = to all (all) ⟶ ZH: 众人 | EN: to all
+4 ὑμῖν = you ⟶ ZH: 你们 | EN: you
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 παντὶ = to all (all) ⟶ ZH: 全体 | EN: to all
+7 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+8 λαῷ = people (a people) ⟶ ZH: 百姓 | EN: people
+9 Ἰσραὴλ = of Israel (Israel) ⟶ ZH: 以色列 | EN: of Israel
+10 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+11 ἐν = in (in/on/among) ⟶ ZH: 因 | EN: in
+12 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+13 ὀνόματι = name ⟶ ZH: 名 | EN: Name
+14 Ἰησοῦ = of Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: of Jesus
+15 Χριστοῦ = Christ ⟶ ZH: 基督的 | EN: Christ
+16 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 Ναζωραίου = of Nazareth (Nazarene) ⟶ ZH: 拿撒勒人 | EN: of Nazareth
+18 ὃν = whom (which) ⟶ ZH: 所 | EN: whom
+19 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+20 ἐσταυρώσατε = crucified, (to crucify) ⟶ ZH: 钉十字架 | EN: crucified
+21 ὃν = whom (which) ⟶ ZH: 他 | EN: whom
+22 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+23 θεὸς = God ⟶ ZH: 上帝 | EN: God
+24 ἤγειρεν = raised (to arise) ⟶ ZH: 复活 | EN: raised
+25 ἐκ = out from ⟶ ZH: 从 | EN: out
+26 νεκρῶν = [the] dead, (dead) ⟶ ZH: 死人 | EN: the dead
+27 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+28 τούτῳ = Him (this/he/she/it) ⟶ ZH: — | EN: Him
+29 οὗτος = this [man] (this/he/she/it) ⟶ ZH: 这人 | EN: this
+30 παρέστηκεν = has stood (to stand by) ⟶ ZH: 站 | EN: stood
+31 ἐνώπιον = before ⟶ ZH: 面前 | EN: before
+32 ὑμῶν = you ⟶ ZH: 你们 | EN: you
+33 ὑγιής = sound. (healthy) ⟶ ZH: 健壮地 | EN: —
+
+## 44:4:11
+JA: この方こそ、『あなたがた家を建てる者たちに捨てられたが、隅の親石となった石』です。
+1 οὗτός = This (this/he/she/it) ⟶ ZH: 他 | EN: This
+2 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 λίθος = stone ⟶ ZH: 石头 | EN: stone
+5 ὁ = which (the/this/who) ⟶ ZH: 所 | EN: —
+6 ἐξουθενηθεὶς = having been rejected (to reject) ⟶ ZH: 轻视 | EN: —
+7 ὑφ᾽ = by (by/under) ⟶ ZH: 被 | EN: by
+8 ὑμῶν = you ⟶ ZH: 你们 | EN: —
+9 τῶν = the (the/this/who) ⟶ ZH: — | EN: —
+10 οἰκοδόμων = builders, (builder) ⟶ ZH: 匠人 | EN: builders
+11 ὁ = which (the/this/who) ⟶ ZH: — | EN: —
+12 γενόμενος = has become (to be) ⟶ ZH: 成了 | EN: —
+13 εἰς = into (toward) ⟶ ZH: — | EN: —
+14 κεφαλὴν = head ⟶ ZH: 头块石头 | EN: head
+15 γωνίας = of [the] corner.’ (corner) ⟶ ZH: 房角的 | EN: corner
+
+## 44:4:12
+JA: この方以外には、だれによっても救いはありません。私たちが救われるべき名は、天の下でこの名のほかに、人々に与えられていないからです。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 οὐκ = not (no) ⟶ ZH: 无 | EN: not
+3 ἔστιν = there is (to be) ⟶ ZH: 无 | EN: there is
+4 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+5 ἄλλῳ = other (another) ⟶ ZH: 别 | EN: other
+6 οὐδενὶ = no [one] (none) ⟶ ZH: 无 | EN: no
+7 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+8 σωτηρία· = salvation; (salvation) ⟶ ZH: 拯救 | EN: salvation
+9 οὐδὲ = not (and not) ⟶ ZH: 没有 | EN: —
+10 γὰρ = for ⟶ ZH: 因为 | EN: for
+11 ὄνομά = name ⟶ ZH: 名 | EN: name
+12 ἐστιν = is there (to be) ⟶ ZH: 没有 | EN: there
+13 ἕτερον = another (other) ⟶ ZH: 别的 | EN: —
+14 ὑπὸ = under (by/under) ⟶ ZH: 在天下 | EN: under
+15 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 οὐρανὸν = heaven ⟶ ZH: 在天下 | EN: Heaven
+17 τὸ = which (the/this/who) ⟶ ZH: — | EN: which
+18 δεδομένον = given (to give) ⟶ ZH: 赐下 | EN: given
+19 ἐν = among (in/on/among) ⟶ ZH: 人间 | EN: among
+20 ἀνθρώποις = men (a human) ⟶ ZH: 人间 | EN: men
+21 ἐν = by (in/on/among) ⟶ ZH: 靠着 | EN: —
+22 ᾧ = which ⟶ ZH: 靠着 | EN: —
+23 δεῖ = it behooves (be necessary) ⟶ ZH: 可以 | EN: —
+24 σωθῆναι = to be saved (to save) ⟶ ZH: 得救 | EN: to be saved
+25 ἡμᾶς = us. (I/we) ⟶ ZH: 我们 | EN: us
+
+## 44:4:13
+JA: 彼らはペテロとヨハネの大胆さを見、また二人が無学な普通の人であることを知って驚いた。そして、二人がイエスと共にいた者であることが分かった。
+1 Θεωροῦντες = Seeing (to see/experience) ⟶ ZH: 看见 | EN: —
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+4 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Πέτρου = of Peter (Peter) ⟶ ZH: 彼得 | EN: of Peter
+6 παρρησίαν = boldness ⟶ ZH: 胆量 | EN: —
+7 καὶ = and ⟶ ZH: 和 | EN: and
+8 Ἰωάννου = of John (John) ⟶ ZH: 约翰的 | EN: John
+9 καὶ = and ⟶ ZH: 又 | EN: and
+10 καταλαβόμενοι = having grasped (to grasp) ⟶ ZH: 看出 | EN: having
+11 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+12 ἄνθρωποι = men (a human) ⟶ ZH: 平民 | EN: men
+13 ἀγράμματοί = unschooled ⟶ ZH: 没有学问 | EN: —
+14 εἰσιν = they are (to be) ⟶ ZH: 是 | EN: they were
+15 καὶ = and ⟶ ZH: — | EN: and
+16 ἰδιῶται = ordinary, (unlearned) ⟶ ZH: 平民 | EN: —
+17 ἐθαύμαζον = they were astonished, (to marvel) ⟶ ZH: 希奇 | EN: —
+18 ἐπεγίνωσκόν = They were recognizing (to come to know) ⟶ ZH: 认出 | EN: —
+19 τε = then (and/both) ⟶ ZH: 并 | EN: —
+20 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+21 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+22 σὺν = with ⟶ ZH: 跟过 | EN: with
+23 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+24 Ἰησοῦ = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+25 ἦσαν = they were being, (to be) ⟶ ZH: 是 | EN: —
+
+## 44:4:14
+JA: しかも、いやされた人が二人と一緒に立っているのを見ては、何も言い返す言葉がなかった。
+1 τόν = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 τε = And (and/both) ⟶ ZH: 又 | EN: and
+3 ἄνθρωπον = the man (a human) ⟶ ZH: 人 | EN: the man
+4 βλέποντες = beholding (to see) ⟶ ZH: 看见 | EN: —
+5 σὺν = with ⟶ ZH: 一同 | EN: with
+6 αὐτοῖς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+7 ἑστῶτα = already standing (to stand) ⟶ ZH: 站着 | EN: standing
+8 τὸν = who (the/this/who) ⟶ ZH: 那 | EN: who
+9 τεθεραπευμένον = healed, (to serve/heal) ⟶ ZH: 治好 | EN: healed
+10 οὐδὲν = no [thing] (none) ⟶ ZH: 无 | EN: —
+11 εἶχον = they had (to have/be) ⟶ ZH: 可 | EN: they had
+12 ἀντειπεῖν = to contradict. (to contradict) ⟶ ZH: 驳 | EN: —
+
+## 44:4:15
+JA: そこで二人に議会から出て行くように命じて、互いに協議して、
+1 Κελεύσαντες = Having commanded (to order) ⟶ ZH: 吩咐 | EN: having commanded
+2 δὲ = however (but/and) ⟶ ZH: 于是 | EN: —
+3 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+4 ἔξω = outside (out/outside(r)) ⟶ ZH: 从 | EN: —
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 συνεδρίου = Council ⟶ ZH: 议会 | EN: —
+7 ἀπελθεῖν = to go, (to go away) ⟶ ZH: 出去 | EN: to go
+8 συνέβαλλον = they were confering (to ponder/confer) ⟶ ZH: 商议 | EN: —
+9 πρὸς = with (to/with) ⟶ ZH: — | EN: with
+10 ἀλλήλους = one another ⟶ ZH: 彼此 | EN: one another
+
+## 44:4:16
+JA: 言った。「あの人たちをどうしたらよいだろう。彼らによって著しいしるしが行われたことは、エルサレムに住むすべての人に明らかであり、私たちもそれを否定することはできない。
+1 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+2 τί = What (which?) ⟶ ZH: 怎样 | EN: What
+3 ποιήσωμεν = shall we do (to do/make) ⟶ ZH: 处置 | EN: —
+4 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: —
+5 ἀνθρώποις = men (a human) ⟶ ZH: 人 | EN: men
+6 τούτοις; = these? (this/he/she/it) ⟶ ZH: 这些 | EN: these
+7 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+8 μὲν = truly (on one hand) ⟶ ZH: 确实 | EN: —
+9 γὰρ = for ⟶ ZH: — | EN: —
+10 γνωστὸν = a noteworthy (acquainted with) ⟶ ZH: 明显 | EN: —
+11 σημεῖον = sign ⟶ ZH: 神迹 | EN: sign
+12 γέγονεν = has come to pass (to be) ⟶ ZH: 行了 | EN: —
+13 δι᾽ = through (through/because of) ⟶ ZH: — | EN: through
+14 αὐτῶν = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+15 πᾶσιν = to all (all) ⟶ ZH: 凡 | EN: to all
+16 τοῖς = those (the/this/who) ⟶ ZH: 人 | EN: those
+17 κατοικοῦσιν = inhabiting (to dwell) ⟶ ZH: 住 | EN: —
+18 Ἰερουσαλὴμ = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+19 φανερόν = [is] evident, (manifest) ⟶ ZH: 知道 | EN: —
+20 καὶ = and ⟶ ZH: 也 | EN: and
+21 οὐ = not (no) ⟶ ZH: 不 | EN: not
+22 δυνάμεθα = we are able (be able) ⟶ ZH: 能 | EN: able
+23 ἀρνεῖσθαι· = to deny [it]; (to deny) ⟶ ZH: 否认 | EN: it
+
+## 44:4:17
+JA: しかし、これ以上民の間に広まらないように、今後この名によってだれにも話さないよう、彼らを脅しておこう。」
+1 ἀλλ᾽ = But ⟶ ZH: 但 | EN: but
+2 ἵνα = that (in order that/to) ⟶ ZH: 为免 | EN: that
+3 μὴ = not ⟶ ZH: 为免 | EN: —
+4 ἐπὶ = on (upon/to/against) ⟶ ZH: 越发 | EN: —
+5 πλεῖον = further (greater) ⟶ ZH: 越发 | EN: further
+6 διανεμηθῇ = it may spread (to spread) ⟶ ZH: 传扬 | EN: it may spread
+7 εἰς = among (toward) ⟶ ZH: 在 | EN: —
+8 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+9 λαόν = people, (a people) ⟶ ZH: 民间 | EN: people
+10 ἀπειλῇ = threats (threat) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 ἀπειλησώμεθα = let us warn (to threaten) ⟶ ZH: 恐吓 | EN: let
+12 αὐτοῖς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+13 μηκέτι = no longer (never again) ⟶ ZH: 不再 | EN: no longer
+14 λαλεῖν = to speak ⟶ ZH: 讲论 | EN: speak
+15 ἐπὶ = in (upon/to/against) ⟶ ZH: 奉 | EN: in
+16 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 ὀνόματι = name ⟶ ZH: 名 | EN: Name
+18 τούτῳ = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+19 μηδενὶ = to no (nothing) ⟶ ZH: 任何人 | EN: no
+20 ἀνθρώπων = man. (a human) ⟶ ZH: 任何人 | EN: man

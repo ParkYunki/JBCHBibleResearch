@@ -1,0 +1,193 @@
+## 58:9:16
+JA: 遺言には、遺言者の死の証明が必要である。
+1 ὅπου = Where (where(-ever)) ⟶ ZH: 凡 | EN: where
+2 γὰρ = for ⟶ ZH: — | EN: for
+3 διαθήκη = [there is] a will, (covenant) ⟶ ZH: 遗命 | EN: —
+4 θάνατον = [the] death (death) ⟶ ZH: 死了 | EN: the death
+5 ἀνάγκη = [it is] necessary (necessity) ⟶ ZH: 必须 | EN: necessary
+6 φέρεσθαι = to establish (to bear/lead) ⟶ ZH: 证明 | EN: to establish
+7 τοῦ = of the [one] (the/this/who) ⟶ ZH: 人 | EN: one
+8 διαθεμένου· = having made [it]; (to make a covenant) ⟶ ZH: 留遗命 | EN: it
+
+## 58:9:17
+JA: 遺言は人の死によって効力を生じるのであって、遺言者が生きている間は効力がない。
+1 διαθήκη = A will (covenant) ⟶ ZH: 遗命 | EN: —
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ἐπὶ = after (upon/to/against) ⟶ ZH: — | EN: —
+4 νεκροῖς = death (dead) ⟶ ZH: 死了 | EN: death
+5 βεβαία = [is] affirmed, (firm) ⟶ ZH: 有效力 | EN: is affirmed
+6 ἐπεὶ = since ⟶ ZH: — | EN: since
+7 μήποτε = otherwise (lest + πότε=when) ⟶ ZH: 不 | EN: —
+8 ἰσχύει = it is in force (be strong) ⟶ ZH: 生效 | EN: force
+9 ὅτε = when ⟶ ZH: 若 | EN: when
+10 ζῇ = is living (to live) ⟶ ZH: 尚在 | EN: lives
+11 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: one
+12 διαθέμενος = having made [it]. (to make a covenant) ⟶ ZH: 留遗命 | EN: it
+
+## 58:9:18
+JA: だから、最初の契約も、血なしに成立したのではない。
+1 ὅθεν = wherefore (whence) ⟶ ZH: 所以 | EN: —
+2 οὐδὲ = neither (and not) ⟶ ZH: 也不 | EN: —
+3 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+4 πρώτη = first ⟶ ZH: 前约 | EN: first
+5 χωρὶς = apart from (without) ⟶ ZH: 不用 | EN: apart from
+6 αἵματος = blood ⟶ ZH: 血 | EN: blood
+7 ἐγκεκαίνισται = has been inaugurated. (to inaugurate) ⟶ ZH: 立 | EN: —
+
+## 58:9:19
+JA: モーセが律法に従って、すべての戒めを民全体に告げたとき、子牛とやぎの血を取り、水と緋色の羊毛とヒソプとともに、契約の書自体にも民全体にも振りかけ、
+1 λαληθείσης = When was being spoken (to speak) ⟶ ZH: 传 | EN: spoken
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 πάσης = every (all) ⟶ ZH: 各样 | EN: every
+4 ἐντολῆς = commandment ⟶ ZH: 诫命 | EN: —
+5 κατὰ = according to ⟶ ZH: 照着 | EN: according to
+6 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+7 νόμον = law ⟶ ZH: 律法 | EN: law
+8 ὑπὸ = under (by/under) ⟶ ZH: — | EN: —
+9 Μωϋσέως = Moses ⟶ ZH: 摩西 | EN: Moses
+10 παντὶ = to all (all) ⟶ ZH: 众 | EN: to all
+11 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+12 λαῷ = people, (a people) ⟶ ZH: 百姓 | EN: people
+13 λαβὼν = having taken (to take) ⟶ ZH: 拿 | EN: having taken
+14 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+15 αἷμα = blood ⟶ ZH: 血 | EN: blood
+16 τῶν = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 μόσχων = of calves (calf) ⟶ ZH: 牛犊 | EN: calves
+18 καὶ = and ⟶ ZH: — | EN: and
+19 τῶν = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 τράγων = of goats (he-goat) ⟶ ZH: 山羊 | EN: goats
+21 μετὰ = with (with/after) ⟶ ZH: 和 | EN: with
+22 ὕδατος = water ⟶ ZH: 水 | EN: water
+23 καὶ = and ⟶ ZH: — | EN: and
+24 ἐρίου = wool ⟶ ZH: 羊毛 | EN: wool
+25 κοκκίνου = scarlet ⟶ ZH: 朱红色 | EN: scarlet
+26 καὶ = and ⟶ ZH: 和 | EN: and
+27 ὑσσώπου = hyssop, (hyssop) ⟶ ZH: 牛膝草 | EN: hyssop
+28 αὐτό = itself (he/she/it/self) ⟶ ZH: — | EN: itself
+29 τε = both (and/both) ⟶ ZH: — | EN: both
+30 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+31 βιβλίον = book (scroll) ⟶ ZH: 书 | EN: —
+32 καὶ = and ⟶ ZH: 又 | EN: and
+33 πάντα = all ⟶ ZH: 众 | EN: all
+34 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+35 λαὸν = people (a people) ⟶ ZH: 百姓 | EN: people
+36 ἐρράντισεν = he sprinkled (to sprinkle) ⟶ ZH: 洒 | EN: he sprinkled
+
+## 58:9:20
+JA: 「これは、神があなたがたに命じられた契約の血である」と言った。
+1 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+2 τοῦτο = This [is] (this/he/she/it) ⟶ ZH: 这 | EN: is
+3 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+4 αἷμα = blood ⟶ ZH: 血 | EN: blood
+5 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+6 διαθήκης = covenant ⟶ ZH: 约 | EN: covenant
+7 ἧς = which ⟶ ZH: 所 | EN: —
+8 ἐνετείλατο = commanded (to order) ⟶ ZH: 吩咐 | EN: —
+9 πρὸς = unto (to/with) ⟶ ZH: 向 | EN: —
+10 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+11 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 θεός· = God; (God) ⟶ ZH: 上帝 | EN: God
+
+## 58:9:21
+JA: また同じように、幕屋と礼拝のためのすべての器具にも血を振りかけた。
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+3 σκηνὴν = tabernacle (tent) ⟶ ZH: 帐幕 | EN: —
+4 δὲ = then (but/and) ⟶ ZH: — | EN: —
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 πάντα = all ⟶ ZH: 各样 | EN: all
+7 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+8 σκεύη = vessels (vessel) ⟶ ZH: 器皿 | EN: vessels
+9 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+10 λειτουργίας = ministry ⟶ ZH: 事奉 | EN: —
+11 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 αἵματι = with blood (blood) ⟶ ZH: 血 | EN: with blood
+13 ὁμοίως = likewise (similarly) ⟶ ZH: 照样 | EN: —
+14 ἐρράντισεν = he sprinkled. (to sprinkle) ⟶ ZH: 洒 | EN: he sprinkled
+
+## 58:9:22
+JA: こうして律法によれば、ほとんどすべてのものが血によって清められるのであり、血を流すことなしには赦しはない。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 σχεδὸν = almost (nearly) ⟶ ZH: 差不多 | EN: almost
+3 ἐν = with (in/on/among) ⟶ ZH: 用 | EN: with
+4 αἵματι = blood ⟶ ZH: 血 | EN: blood
+5 πάντα = all things (all) ⟶ ZH: 凡物 | EN: all things
+6 καθαρίζεται = are purified (to clean) ⟶ ZH: 洁净 | EN: are purified
+7 κατὰ = according to ⟶ ZH: 按着 | EN: according to
+8 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+9 νόμον = law ⟶ ZH: 律法 | EN: Law
+10 καὶ = and ⟶ ZH: — | EN: and
+11 χωρὶς = apart from (without) ⟶ ZH: 若不 | EN: apart from
+12 αἱματεκχυσίας = blood-shedding (bloodshed) ⟶ ZH: 流血 | EN: blood-shedding
+13 οὐ = not (no) ⟶ ZH: 没有 | EN: not
+14 γίνεται = there is (to be) ⟶ ZH: 没有 | EN: —
+15 ἄφεσις = forgiveness. (forgiveness) ⟶ ZH: 赦免 | EN: forgiveness
+
+## 58:9:23
+JA: このように、天にあるものの写しは、これらのものによって清められる必要があるが、天にあるもの自体は、これらにまさるいけにえによって清められなければならない。
+1 Ἀνάγκη = [It was] necessary (necessity) ⟶ ZH: 必须 | EN: necessary
+2 οὖν = then [for] (therefore/then) ⟶ ZH: — | EN: —
+3 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+4 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+5 ὑποδείγματα = representations (example) ⟶ ZH: 样式 | EN: —
+6 τῶν = of the [things] (the/this/who) ⟶ ZH: — | EN: of the things
+7 ἐν = in (in/on/among) ⟶ ZH: 上 | EN: in
+8 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+9 οὐρανοῖς = heavens (heaven) ⟶ ZH: 天 | EN: heavens
+10 τούτοις = with these (this/he/she/it) ⟶ ZH: 这些 | EN: with these
+11 καθαρίζεσθαι = to be purified (to clean) ⟶ ZH: 洁净 | EN: to be purified
+12 αὐτὰ = themselves (he/she/it/self) ⟶ ZH: 本物 | EN: themselves
+13 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+14 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+15 ἐπουράνια = heavenly things (heavenly) ⟶ ZH: 天上 | EN: heavenly things
+16 κρείττοσιν = with better (greater) ⟶ ZH: 更美 | EN: with better
+17 θυσίαις = sacrifices (sacrifice) ⟶ ZH: 祭物 | EN: sacrifices
+18 παρὰ = than (from with) ⟶ ZH: — | EN: than
+19 ταύτας = these. (this/he/she/it) ⟶ ZH: — | EN: these
+
+## 58:9:24
+JA: キリストは、真の聖所の写しにすぎない、人の手で造られた聖所に入られたのではなく、天そのものに入り、今、私たちのために神の御前に現れてくださったのである。
+1 οὐ = Not (no) ⟶ ZH: 不 | EN: not
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 εἰς = into (toward) ⟶ ZH: — | EN: into
+4 χειροποίητα = made by hands (hand-made) ⟶ ZH: 人手所造 | EN: made
+5 εἰσῆλθεν = has entered (to enter) ⟶ ZH: 进了 | EN: enter
+6 ἅγια = Holy [Places] (holy) ⟶ ZH: 圣所 | EN: holy places
+7 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 Χριστός = Christ, (Christ) ⟶ ZH: 基督 | EN: Christ
+9 ἀντίτυπα = copies (representation) ⟶ ZH: 影像 | EN: —
+10 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+11 ἀληθινῶν = true [ones], (true) ⟶ ZH: 真圣所 | EN: —
+12 ἀλλ᾽ = but ⟶ ZH: 乃是 | EN: —
+13 εἰς = into (toward) ⟶ ZH: 进了 | EN: into
+14 αὐτὸν = itself (he/she/it/self) ⟶ ZH: 本身 | EN: itself
+15 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 οὐρανόν = heaven, (heaven) ⟶ ZH: 天 | EN: Heaven
+17 νῦν = now ⟶ ZH: 如今 | EN: now
+18 ἐμφανισθῆναι = to appear (to show) ⟶ ZH: 显 | EN: —
+19 τῷ = in the (the/this/who) ⟶ ZH: 在 | EN: in the
+20 προσώπῳ = presence (face) ⟶ ZH: 面前 | EN: presence
+21 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+22 θεοῦ = of God (God) ⟶ ZH: 上帝 | EN: of God
+23 ὑπὲρ = for (above/for) ⟶ ZH: 为 | EN: for
+24 ἡμῶν· = us; (I/we) ⟶ ZH: 我们 | EN: us
+
+## 58:9:25
+JA: それは、大祭司が年ごとに他の物の血を携えて聖所に入るように、何度もご自身をささげるためではない。
+1 οὐδ᾽ = nor (and not) ⟶ ZH: 也不 | EN: nor
+2 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+3 πολλάκις = repeatedly (often) ⟶ ZH: 多次 | EN: —
+4 προσφέρῃ = He may offer (to bring to) ⟶ ZH: 献上 | EN: He may offer
+5 ἑαυτόν = Himself, (my/your/him-self) ⟶ ZH: 自己 | EN: Himself
+6 ὥσπερ = just as ⟶ ZH: 像 | EN: —
+7 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+8 ἀρχιερεὺς = high priest (high-priest) ⟶ ZH: 大祭司 | EN: priest
+9 εἰσέρχεται = enters (to enter) ⟶ ZH: 进入 | EN: enters
+10 εἰς = into (toward) ⟶ ZH: 进入 | EN: into
+11 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+12 ἅγια = Holy [Places] (holy) ⟶ ZH: 圣所 | EN: holy places
+13 κατ᾽ = every (according to) ⟶ ZH: 每 | EN: every
+14 ἐνιαυτὸν = year ⟶ ZH: 年 | EN: year
+15 ἐν = with (in/on/among) ⟶ ZH: 带着 | EN: with
+16 αἵματι = [the] blood (blood) ⟶ ZH: 血 | EN: blood
+17 ἀλλοτρίῳ· = of another; (another’s) ⟶ ZH: 别的 | EN: —

@@ -1,0 +1,216 @@
+## 44:5:41
+JA: 使徒たちは、御名のために辱められるに値する者とされたことを喜びながら、議会から出て行った。
+1 Οἱ = They (the/this/who) ⟶ ZH: 他们 | EN: they
+2 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+3 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: —
+4 ἐπορεύοντο = were departing (to travel) ⟶ ZH: 离开 | EN: departed
+5 χαίροντες = rejoicing (to rejoice) ⟶ ZH: 欢喜 | EN: rejoicing
+6 ἀπὸ = from (away from) ⟶ ZH: — | EN: from
+7 προσώπου = [the] presence (face) ⟶ ZH: — | EN: the presence
+8 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 συνεδρίου = Council, (council) ⟶ ZH: 议会 | EN: —
+10 ὅτι = that (that/since) ⟶ ZH: 因为 | EN: that
+11 κατηξιώθησαν = they had been counted worthy (to consider worthy) ⟶ ZH: 被算是配 | EN: worthy
+12 ὑπὲρ = for (above/for) ⟶ ZH: 为 | EN: for
+13 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+14 ὀνόματος = Name ⟶ ZH: 名 | EN: Name
+15 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 αὐτοῦ = of him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+17 ἀτιμασθῆναι· = to suffer dishonor; (to dishonor) ⟶ ZH: 受辱 | EN: to suffer dishonor
+
+## 44:5:42
+JA: そして毎日、宮でも家々でも、絶えず教え、イエスがキリストであることを宣べ伝えていた。
+1 πᾶσάν = Every (all) ⟶ ZH: 每日 | EN: every
+2 τε = then (and/both) ⟶ ZH: — | EN: —
+3 ἡμέραν = day ⟶ ZH: 每日 | EN: day
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+5 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἱερῷ = temple ⟶ ZH: 殿 | EN: temple
+7 καὶ = and ⟶ ZH: — | EN: and
+8 κατ᾽ = in (according to) ⟶ ZH: 在 | EN: in
+9 οἶκον = house ⟶ ZH: 家 | EN: house
+10 οὐκ = not (no) ⟶ ZH: 不住地 | EN: not
+11 ἐπαύοντο = they were ceasing (to cease) ⟶ ZH: 不住地 | EN: ceasing
+12 διδάσκοντες = teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+13 καὶ = and ⟶ ZH: — | EN: and
+14 εὐαγγελιζόμενοι = evangelising [that] (to speak good news) ⟶ ZH: 传 | EN: —
+15 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+16 χριστὸν = Christ ⟶ ZH: 基督 | EN: Christ
+17 Ἰησοῦν = [is] Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: —
+
+## 44:6:1
+JA: そのころ、弟子の数が増えてきたので、ギリシア語を話すユダヤ人たちから、ヘブル語を話すユダヤ人たちに対して苦情が出た。日々の配給で、自分たちのやもめたちがなおざりにされていたからである。
+1 Ἐν = In (in/on/among) ⟶ ZH: 在 | EN: in
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ταῖς = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 ἡμέραις = days (day) ⟶ ZH: 日子 | EN: days
+5 ταύταις = these (this/he/she/it) ⟶ ZH: 那些 | EN: these
+6 πληθυνόντων = when are multiplying (to multiply) ⟶ ZH: 增多 | EN: multiplying
+7 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+8 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+9 ἐγένετο = there arose (to be) ⟶ ZH: 有 | EN: there
+10 γογγυσμὸς = a grumbling (murmuring) ⟶ ZH: 发怨言 | EN: —
+11 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 Ἑλληνιστῶν = Hellenists (Hellenist) ⟶ ZH: 说希腊话的犹太人 | EN: Hellenists
+13 πρὸς = against (to/with) ⟶ ZH: 向 | EN: —
+14 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+15 Ἑβραίους = Hebrews, (a Hebrew) ⟶ ZH: 希伯来人 | EN: Hebrews
+16 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+17 παρεθεωροῦντο = were being overlooked (to neglect) ⟶ ZH: 忽略了 | EN: were being overlooked
+18 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+19 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+20 διακονίᾳ = distribution (service) ⟶ ZH: 供给 | EN: —
+21 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+22 καθημερινῇ = daily ⟶ ZH: 每日 | EN: daily
+23 αἱ = the (the/this/who) ⟶ ZH: — | EN: —
+24 χῆραι = widows (widow) ⟶ ZH: 寡妇 | EN: widows
+25 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+
+## 44:6:2
+JA: そこで十二人は弟子たち全員を呼び集めて言った。「私たちが神の言葉をおろそかにして、食卓に仕えるのは好ましくない。
+1 προσκαλεσάμενοι = Having called near (to call to/summon) ⟶ ZH: 叫了 | EN: having called near
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 δώδεκα = Twelve ⟶ ZH: 十二使徒 | EN: Twelve
+5 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+6 πλῆθος = multitude ⟶ ZH: 众 | EN: multitude
+7 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+8 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+9 εἶπαν· = they said; (to say) ⟶ ZH: 说 | EN: said
+10 οὐκ = Not (no) ⟶ ZH: 不 | EN: not
+11 ἀρεστόν = desirable (pleasing) ⟶ ZH: 合宜的 | EN: —
+12 ἐστιν = it is [for] (to be) ⟶ ZH: 是 | EN: —
+13 ἡμᾶς = us (I/we) ⟶ ZH: 我们 | EN: —
+14 καταλείψαντας = having neglected (to leave behind) ⟶ ZH: 撇下 | EN: having
+15 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+16 λόγον = word ⟶ ZH: 道 | EN: word
+17 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+19 διακονεῖν = to attend (to serve) ⟶ ZH: 管理 | EN: —
+20 τραπέζαις = at tables. (table) ⟶ ZH: 饭食 | EN: at tables
+
+## 44:6:3
+JA: そこで兄弟たち、あなたがたの中から、御霊と知恵とに満ちた評判の良い人を七人選びなさい。その人たちにこの仕事を任せよう。
+1 ἐπισκέψασθε = do select (to visit/care for) ⟶ ZH: 选出 | EN: —
+2 δέ = therefore, (but/and) ⟶ ZH: 所以 | EN: therefore
+3 ἀδελφοί = brothers, (brother) ⟶ ZH: 弟兄们 | EN: brothers
+4 ἄνδρας = men (man) ⟶ ZH: 人 | EN: men
+5 ἐξ = out from ⟶ ZH: 从 | EN: out
+6 ὑμῶν = yourselves (you) ⟶ ZH: 你们 | EN: —
+7 μαρτυρουμένους = being well attested (to testify) ⟶ ZH: 有好名声 | EN: well
+8 ἑπτὰ = seven ⟶ ZH: 七个 | EN: seven
+9 πλήρεις = full ⟶ ZH: 充满 | EN: full
+10 πνεύματος = of [the] Spirit (spirit/breath) ⟶ ZH: 灵 | EN: Spirit
+11 ἁγίου = Holy ⟶ (직역에 없음: 짝 짓지 말 것)
+12 καὶ = and ⟶ ZH: 和 | EN: and
+13 σοφίας = wisdom ⟶ ZH: 智慧 | EN: wisdom
+14 οὓς = whom (which) ⟶ ZH: — | EN: whom
+15 καταστήσομεν = we will appoint (to appoint/conduct) ⟶ ZH: 派 | EN: —
+16 ἐπὶ = over (upon/to/against) ⟶ ZH: 管理 | EN: over
+17 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 χρείας = task (need) ⟶ ZH: 事 | EN: —
+19 ταύτης· = this; (this/he/she/it) ⟶ ZH: 这 | EN: this
+
+## 44:6:4
+JA: 私たちは、祈りと御言葉の奉仕に専念することにする。」
+1 ἡμεῖς = We ourselves (I/we) ⟶ ZH: 我们 | EN: ourselves
+2 δὲ = now (but/and) ⟶ ZH: 但 | EN: —
+3 τῇ = in the (the/this/who) ⟶ ZH: — | EN: —
+4 προσευχῇ = prayer ⟶ ZH: 祈祷 | EN: prayer
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 τῇ = in the (the/this/who) ⟶ ZH: — | EN: —
+7 διακονίᾳ = ministry (service) ⟶ ZH: 职事 | EN: ministry
+8 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 λόγου = word ⟶ ZH: 传道的 | EN: word
+10 προσκαρτερήσομεν = will steadfastly continue. (to continue in/with) ⟶ ZH: 专心 | EN: —
+
+## 44:6:5
+JA: この提案は全員の賛成するところとなり、信仰と聖霊に満ちた人ステパノ、それにピリポ、プロコロ、ニカノル、テモン、パルメナ、アンテオケの改宗者ニコラオを選んで、
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἤρεσεν = pleased (to please) ⟶ ZH: 喜悦 | EN: pleasing
+3 ὁ = the (the/this/who) ⟶ ZH: 这 | EN: the
+4 λόγος = statement (word) ⟶ ZH: 话 | EN: —
+5 ἐνώπιον = before ⟶ ZH: — | EN: before
+6 παντὸς = all ⟶ ZH: 全体 | EN: all
+7 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+8 πλήθους = multitude, (multitude) ⟶ ZH: 会众 | EN: multitude
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἐξελέξαντο = they chose (to select) ⟶ ZH: 拣选了 | EN: they chose
+11 Στέφανον = Stephen, (Stephen) ⟶ ZH: 司提反 | EN: Stephen
+12 ἄνδρα = a man (man) ⟶ ZH: 人 | EN: a man
+13 πλήρης = full ⟶ ZH: 满有 | EN: full
+14 πίστεως = of faith (faith) ⟶ ZH: 信心 | EN: of faith
+15 καὶ = and ⟶ ZH: 和 | EN: and
+16 πνεύματος = [of the] Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+17 ἁγίου = holy, (holy) ⟶ ZH: 圣灵 | EN: Holy
+18 καὶ = and ⟶ ZH: — | EN: and
+19 Φίλιππον = Philip ⟶ ZH: 腓利 | EN: Philip
+20 καὶ = and ⟶ ZH: — | EN: and
+21 Πρόχορον = Prochorus (Procorus) ⟶ ZH: 伯罗哥罗 | EN: Prochorus
+22 καὶ = and ⟶ ZH: — | EN: and
+23 Νικάνορα = Nicanor ⟶ ZH: 尼迦挪 | EN: Nicanor
+24 καὶ = and ⟶ ZH: — | EN: and
+25 Τίμωνα = Timon ⟶ ZH: 提门 | EN: Timon
+26 καὶ = and ⟶ ZH: — | EN: and
+27 Παρμενᾶν = Parmenas ⟶ ZH: 巴米拿 | EN: Parmenas
+28 καὶ = and ⟶ ZH: 并 | EN: and
+29 Νικόλαον = Nicolas ⟶ ZH: 尼哥拉 | EN: —
+30 προσήλυτον = a convert (proselyte) ⟶ ZH: 进犹太教的 | EN: —
+31 Ἀντιοχέα = of Antioch, (Antiochian) ⟶ ZH: 安提阿人 | EN: of Antioch
+
+## 44:6:6
+JA: 使徒たちの前に立たせた。使徒たちは祈って、彼らの上に手を置いた。
+1 οὓς = whom (which) ⟶ ZH: 他们 | EN: whom
+2 ἔστησαν = they set (to stand) ⟶ ZH: 站 | EN: they set
+3 ἐνώπιον = before ⟶ ZH: 面前 | EN: before
+4 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἀποστόλων = apostles, (apostle) ⟶ ZH: 使徒 | EN: apostles
+6 καὶ = and ⟶ ZH: 就 | EN: and
+7 προσευξάμενοι = having prayed (to pray) ⟶ ZH: 祷告了 | EN: having prayed
+8 ἐπέθηκαν = they laid (to put/lay on) ⟶ ZH: 按手 | EN: laid
+9 αὐτοῖς = on them (he/she/it/self) ⟶ ZH: 他们 | EN: on them
+10 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+11 χεῖρας = hands. (hand) ⟶ ZH: 按手 | EN: hands
+
+## 44:6:7
+JA: こうして神の言葉はますます広まり、エルサレムで弟子の数が非常に増えていった。また祭司たちも大勢、信仰に従うようになった。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+3 λόγος = word ⟶ ZH: 道 | EN: word
+4 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+6 ηὔξανεν = was increasing, (to grow) ⟶ ZH: 兴旺起来 | EN: increased
+7 καὶ = and ⟶ ZH: — | EN: and
+8 ἐπληθύνετο = was multiplied (to multiply) ⟶ ZH: 增加 | EN: multiplied
+9 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἀριθμὸς = number ⟶ ZH: 数目 | EN: number
+11 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒的 | EN: disciples
+13 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+14 Ἰερουσαλὴμ = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+15 σφόδρα = exceedingly, (very) ⟶ ZH: 大大 | EN: exceedingly
+16 πολύς = a great (much) ⟶ ZH: 一大群 | EN: a great
+17 τε = then (and/both) ⟶ ZH: — | EN: —
+18 ὄχλος = multitude (crowd) ⟶ ZH: 一大群 | EN: multitude
+19 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+20 ἱερέων = priests (priest) ⟶ ZH: 祭司 | EN: priests
+21 ὑπήκουον = were becoming obedient (to obey) ⟶ ZH: 信从了 | EN: obedient
+22 τῇ = to the (the/this/who) ⟶ ZH: 这 | EN: to the
+23 πίστει = faith. (faith) ⟶ ZH: 道 | EN: faith
+
+## 44:6:8
+JA: さて、ステパノは恵みと力に満ち、民の中で大いなる不思議としるしを行っていた。
+1 Στέφανος = Stephen ⟶ ZH: 司提反 | EN: Stephen
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 πλήρης = full ⟶ ZH: 满有 | EN: full
+4 χάριτος = of grace (grace) ⟶ ZH: 恩典 | EN: —
+5 καὶ = and ⟶ ZH: 和 | EN: and
+6 δυνάμεως = power ⟶ ZH: 能力 | EN: power
+7 ἐποίει = was performing (to do/make) ⟶ ZH: 行了 | EN: —
+8 τέρατα = wonders ⟶ ZH: 奇事 | EN: wonders
+9 καὶ = and ⟶ ZH: 和 | EN: and
+10 σημεῖα = signs (sign) ⟶ ZH: 神迹 | EN: signs
+11 μεγάλα = great ⟶ ZH: 大 | EN: great
+12 ἐν = among (in/on/among) ⟶ ZH: 在 | EN: among
+13 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+14 λαῷ = people. (a people) ⟶ ZH: 百姓 | EN: people

@@ -1,0 +1,45 @@
+{
+ "cond": "JA-retry2",
+ "lang": "ja",
+ "label": "JA",
+ "select": "all",
+ "max_tokens": 3,
+ "max_share": 2,
+ "per": 10,
+ "no_flags": false,
+ "allow_skip": false,
+ "paths": {
+  "original": "src/OriginalText_cur.sqlite",
+  "literal": "src_ja/Literal_ja.sqlite",
+  "refs": "results/ja_retry2_refs.txt",
+  "flags": "src/edition_flags_v2.json",
+  "hold": "it_pilot/hold_refs.txt",
+  "hints": [
+   "ZH=src_ja/Literal_zh.sqlite",
+   "EN=src_ja/Literal_en.sqlite"
+  ]
+ },
+ "asked": 21,
+ "made": 21,
+ "skipped": [],
+ "packets": 3,
+ "hold_in_refs": 0,
+ "word_stats": {
+  "ZH": 296,
+  "EN": 255,
+  "EN 없음": 105,
+  "ZH 없음": 64,
+  "제외": 11
+ },
+ "md5": {
+  "original": "8a9098975c2da37ad788c2395a49ed84",
+  "literal": "802edcafbf338f4497d9dcef6819671b",
+  "refs": "5ec5bcd45015e82768fd723c85de3ad9",
+  "flags": "f24e99a3ede58437dbfeffb4622a1d1c",
+  "hold": "87d9ce455cf8b4c92504fabe641aaa3e",
+  "tool": "069039172a8a2072dbbd7e1e3f1b3c0d",
+  "alignlib": "e74dfe4c30e83317da2303350abfe734",
+  "hint_ZH": "20c1a738731fffb6523d550d05b7dc66",
+  "hint_EN": "be6d859c273e4e2520a9a6a20b78aa04"
+ }
+}

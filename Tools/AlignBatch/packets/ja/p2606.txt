@@ -1,0 +1,178 @@
+## 43:1:6
+JA: 神から遣わされた一人の人が現れた。その名はヨハネであった。
+1 Ἐγένετο = There came (to be) ⟶ ZH: 有 | EN: There came
+2 ἄνθρωπος = a man (a human) ⟶ ZH: 一个人 | EN: —
+3 ἀπεσταλμένος = sent (to send) ⟶ ZH: 差来 | EN: sent
+4 παρὰ = from (from with) ⟶ ZH: 从 | EN: from
+5 θεοῦ = God, (God) ⟶ ZH: 上帝 | EN: —
+6 ὄνομα = [the] name (name) ⟶ ZH: 名叫 | EN: name
+7 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: — | EN: —
+8 Ἰωάννης = [was] John. (John) ⟶ ZH: 约翰 | EN: John
+
+## 43:1:7
+JA: この人は証しのために来た。光について証しをし、すべての人が彼によって信じるためである。
+1 οὗτος = He (this/he/she/it) ⟶ ZH: 这人 | EN: he
+2 ἦλθεν = came (to come/go) ⟶ ZH: 来 | EN: came
+3 εἰς = as (toward) ⟶ ZH: 为 | EN: —
+4 μαρτυρίαν = a witness (testimony) ⟶ ZH: 见证 | EN: —
+5 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+6 μαρτυρήσῃ = he may testify (to testify) ⟶ ZH: 见证 | EN: testify
+7 περὶ = concerning (about) ⟶ ZH: 为 | EN: —
+8 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+9 φωτός = Light, (light) ⟶ ZH: 光 | EN: Light
+10 ἵνα = that (in order that/to) ⟶ ZH: 叫 | EN: that
+11 πάντες = all ⟶ ZH: 众人 | EN: all
+12 πιστεύσωσιν = may believe (to trust (in)) ⟶ ZH: 信 | EN: believe
+13 δι᾽ = through (through/because of) ⟶ ZH: 因 | EN: through
+14 αὐτοῦ = him. (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 43:1:8
+JA: 彼は光ではなく、光について証しをするために来たのである。
+1 οὐκ = Not (no) ⟶ ZH: 不 | EN: not
+2 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+3 ἐκεῖνος = He (that) ⟶ ZH: 他 | EN: he
+4 τὸ = the (the/this/who) ⟶ ZH: 那 | EN: the
+5 φῶς = Light, (light) ⟶ ZH: 光 | EN: Light
+6 ἀλλ᾽ = but ⟶ ZH: 而 | EN: —
+7 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+8 μαρτυρήσῃ = he may witness (to testify) ⟶ ZH: 作见证 | EN: —
+9 περὶ = concerning (about) ⟶ ZH: 为 | EN: —
+10 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+11 φωτός = Light. (light) ⟶ ZH: 光 | EN: Light
+
+## 43:1:9
+JA: すべての人を照らすまことの光が、世に来ようとしていた。
+1 ἦν = Was (to be) ⟶ ZH: 是 | EN: was
+2 τὸ = the (the/this/who) ⟶ ZH: 那 | EN: the
+3 φῶς = Light ⟶ ZH: 光 | EN: Light
+4 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 ἀληθινὸν = true ⟶ ZH: 真 | EN: true
+6 ὃ = who (which) ⟶ ZH: — | EN: —
+7 φωτίζει = enlightens (to illuminate) ⟶ ZH: 照亮 | EN: enlightens
+8 πάντα = every (all) ⟶ ZH: 每 | EN: every
+9 ἄνθρωπον = man (a human) ⟶ ZH: 人 | EN: man
+10 ἐρχόμενον = coming (to come/go) ⟶ ZH: 来 | EN: coming
+11 εἰς = into (toward) ⟶ ZH: 到 | EN: into
+12 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+13 κόσμον = world. (world) ⟶ ZH: 世界 | EN: world
+
+## 43:1:10
+JA: 彼は世にいた。世は彼によって成ったが、世は彼を知らなかった。
+1 ἐν = In (in/on/among) ⟶ ZH: 在 | EN: in
+2 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+3 κόσμῳ = world ⟶ ZH: 世界 | EN: world
+4 ἦν = He was, (to be) ⟶ ZH: 在 | EN: He was
+5 καὶ = and ⟶ ZH: 也 | EN: and
+6 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+7 κόσμος = world ⟶ ZH: 世界 | EN: world
+8 δι᾽ = through (through/because of) ⟶ ZH: 藉着 | EN: through
+9 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+10 ἐγένετο = came into being, (to be) ⟶ ZH: 有 | EN: —
+11 καὶ = and ⟶ ZH: 却 | EN: and
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 κόσμος = world ⟶ ZH: 世界 | EN: world
+14 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+15 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+16 ἔγνω = knew. (to know) ⟶ ZH: 认识 | EN: know
+
+## 43:1:11
+JA: 彼は自分のところに来たが、彼の民は彼を受け入れなかった。
+1 εἰς = To (toward) ⟶ ZH: 到 | EN: to
+2 τὰ = <the> (the/this/who) ⟶ ZH: — | EN: —
+3 ἴδια = [His] own (one's own/private) ⟶ ZH: 自己的地方 | EN: own
+4 ἦλθεν = He came, (to come/go) ⟶ ZH: 来 | EN: He came
+5 καὶ = and ⟶ ZH: 却 | EN: and
+6 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 ἴδιοι = [His] own (one's own/private) ⟶ ZH: 自己的人 | EN: own
+8 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+9 οὐ = not (no) ⟶ ZH: 不 | EN: not
+10 παρέλαβον = received. (to take) ⟶ ZH: 接待 | EN: —
+
+## 43:1:12
+JA: しかし彼を受け入れた者、すなわちその名を信じる者には、神の子となる権威を与えた。
+1 ὅσοι = As many as (just as/how much) ⟶ ZH: 但凡 | EN: as many as
+2 δὲ = however (but/and) ⟶ ZH: — | EN: —
+3 ἔλαβον = received (to take) ⟶ ZH: 接待 | EN: received
+4 αὐτόν = Him, (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 ἔδωκεν = He gave (to give) ⟶ ZH: 赐 | EN: He gave
+6 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+7 ἐξουσίαν = authority ⟶ ZH: 权柄 | EN: authority
+8 τέκνα = children (child) ⟶ ZH: 儿女 | EN: —
+9 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: —
+10 γενέσθαι = to be, (to be) ⟶ ZH: 作 | EN: —
+11 τοῖς = to those (the/this/who) ⟶ ZH: — | EN: those
+12 πιστεύουσιν = believing (to trust (in)) ⟶ ZH: 信 | EN: believing
+13 εἰς = in (toward) ⟶ ZH: — | EN: in
+14 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+15 ὄνομα = name ⟶ ZH: 名 | EN: Name
+16 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 43:1:13
+JA: この人々は、血によらず、肉の意志によらず、人の意志によらず、神によって生まれたのである。
+1 οἳ = who (which) ⟶ ZH: 这等人 | EN: who
+2 οὐκ = not [born] (no) ⟶ ZH: 不 | EN: —
+3 ἐξ = of (out from) ⟶ ZH: 从 | EN: of
+4 αἱμάτων = blood ⟶ ZH: 血 | EN: blood
+5 οὐδὲ = nor [born] (and not) ⟶ ZH: 不 | EN: nor
+6 ἐκ = of (out from) ⟶ ZH: 从 | EN: of
+7 θελήματος = will (will/desire) ⟶ ZH: 意愿 | EN: will
+8 σαρκὸς = of flesh (flesh) ⟶ ZH: 肉体的 | EN: of flesh
+9 οὐδὲ = nor [born] (and not) ⟶ ZH: 不 | EN: nor
+10 ἐκ = of (out from) ⟶ ZH: 从 | EN: of
+11 θελήματος = will (will/desire) ⟶ ZH: 意愿 | EN: will
+12 ἀνδρὸς = of man (man) ⟶ ZH: 人的 | EN: of man
+13 ἀλλ᾽ = but ⟶ ZH: 而 | EN: but
+14 ἐκ = of (out from) ⟶ ZH: 从 | EN: of
+15 θεοῦ = God ⟶ ZH: 上帝 | EN: God
+16 ἐγεννήθησαν = were born. (to beget) ⟶ ZH: 生 | EN: —
+
+## 43:1:14
+JA: そして言葉は肉となって、私たちの間に宿った。私たちはその栄光を見た。それは父から来た独り子としての栄光であって、恵みと真理とに満ちていた。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+3 λόγος = Word ⟶ ZH: 道 | EN: Word
+4 σὰρξ = flesh ⟶ ZH: 肉身 | EN: flesh
+5 ἐγένετο = became (to be) ⟶ ZH: 成了 | EN: became
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ἐσκήνωσεν = He dwelt (to dwell) ⟶ ZH: 住 | EN: dwelt
+8 ἐν = among (in/on/among) ⟶ ZH: 在 | EN: among
+9 ἡμῖν = us, (I/we) ⟶ ZH: 我们 | EN: us
+10 καὶ = and ⟶ ZH: 也 | EN: and
+11 ἐθεασάμεθα = we beheld (to look at) ⟶ ZH: 见过 | EN: we beheld
+12 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+13 δόξαν = glory ⟶ ZH: 荣耀 | EN: glory
+14 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他的 | EN: —
+15 δόξαν = a glory (glory) ⟶ ZH: 荣耀 | EN: glory
+16 ὡς = as (which/how) ⟶ ZH: 正是 | EN: as
+17 μονογενοῦς = of an only begotten (unique) ⟶ ZH: 独生子的 | EN: begotten
+18 παρὰ = from (from with) ⟶ ZH: 从 | EN: —
+19 πατρός = [the] Father, (father) ⟶ ZH: 父 | EN: Father
+20 πλήρης = full ⟶ ZH: 充充满满 | EN: full
+21 χάριτος = of grace (grace) ⟶ ZH: 恩典 | EN: of grace
+22 καὶ = and ⟶ ZH: — | EN: and
+23 ἀληθείας = truth. (truth) ⟶ ZH: 真理 | EN: truth
+
+## 43:1:15
+JA: ヨハネは彼について証しをし、叫んで言った。「『私の後から来る方は、私よりまさっている。私より先におられたからである』と私が言ったのは、この方のことである。」
+1 Ἰωάννης = John ⟶ ZH: 约翰 | EN: John
+2 μαρτυρεῖ = witnesses (to testify) ⟶ ZH: 作见证 | EN: —
+3 περὶ = concerning (about) ⟶ ZH: 为 | EN: concerning
+4 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 καὶ = and ⟶ ZH: — | EN: and
+6 κέκραγεν = he has cried out (to cry) ⟶ ZH: 喊着 | EN: cried
+7 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+8 οὗτος = This (this/he/she/it) ⟶ ZH: 这 | EN: This
+9 ἦν = was He (to be) ⟶ ZH: 就是 | EN: was He
+10 ὃν = of whom (which) ⟶ ZH: 那一位 | EN: of whom
+11 εἶπον· = I was saying; (to say) ⟶ ZH: 说 | EN: said
+12 ὁ = The [One] (the/this/who) ⟶ ZH: 那 | EN: —
+13 ὀπίσω = after ⟶ ZH: 以后 | EN: after
+14 μου = me (I/we) ⟶ ZH: 我 | EN: me
+15 ἐρχόμενος = coming (to come/go) ⟶ ZH: 来 | EN: coming
+16 ἔμπροσθέν = precedence (before) ⟶ ZH: 以前 | EN: —
+17 μου = over me (I/we) ⟶ ZH: 我 | EN: —
+18 γέγονεν = has, (to be) ⟶ ZH: 反居 | EN: has
+19 ὅτι = because (that/since) ⟶ ZH: 因 | EN: —
+20 πρῶτός = before (first) ⟶ ZH: 以前 | EN: before
+21 μου = me (I/we) ⟶ ZH: 我 | EN: me
+22 ἦν = He was.’ (to be) ⟶ ZH: 本来在 | EN: He was

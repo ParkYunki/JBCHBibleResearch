@@ -1,0 +1,221 @@
+## 40:23:22
+JA: また天にかけて誓う者は、神の御座とその上に座っている方にかけて誓うのである。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+3 ὀμόσας = having sworn (to swear) ⟶ ZH: 起誓 | EN: —
+4 ἐν = by (in/on/among) ⟶ ZH: 指着 | EN: by
+5 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 οὐρανῷ = heaven ⟶ ZH: 天 | EN: Heaven
+7 ὀμνύει = swears (to swear) ⟶ ZH: 起誓 | EN: swears
+8 ἐν = by (in/on/among) ⟶ ZH: 指着 | EN: by
+9 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+10 θρόνῳ = throne ⟶ ZH: 宝座 | EN: throne
+11 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+13 καὶ = and ⟶ ZH: 和 | EN: and
+14 ἐν = by (in/on/among) ⟶ ZH: — | EN: by
+15 τῷ = the [One] (the/this/who) ⟶ ZH: 那 | EN: —
+16 καθημένῳ = sitting (to sit) ⟶ ZH: 坐在 | EN: sitting
+17 ἐπάνω = upon (above) ⟶ ZH: 上面 | EN: —
+18 αὐτοῦ = it. (he/she/it/self) ⟶ ZH: — | EN: it
+
+## 40:23:23
+JA: わざわいだ、偽善者である律法学者とパリサイ人たち。なぜなら、あなたがたははっか、いのんど、クミンの十分の一を納めて、律法のより重要なこと、すなわち公正と憐れみと忠実をおろそかにしているからである。これこそ行うべきであった。そしてあれもおろそかにしてはならない。
+1 Οὐαὶ = Woe (woe!) ⟶ ZH: 有祸了 | EN: Woe
+2 ὑμῖν = to you, (you) ⟶ ZH: 你们 | EN: to you
+3 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+4 καὶ = and ⟶ ZH: 和 | EN: and
+5 Φαρισαῖοι = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+6 ὑποκριταί = hypocrites! (hypocrite) ⟶ ZH: 假冒为善 | EN: hypocrites
+7 ὅτι = For (that/since) ⟶ ZH: 因为 | EN: —
+8 ἀποδεκατοῦτε = you pay tithes of (to tithe) ⟶ ZH: 献上十分之一 | EN: —
+9 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 ἡδύοσμον = mint ⟶ ZH: 薄荷 | EN: mint
+11 καὶ = and ⟶ ZH: — | EN: and
+12 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 ἄνηθον = dill ⟶ ZH: 茴香 | EN: dill
+14 καὶ = and ⟶ ZH: — | EN: and
+15 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 κύμινον = cumin ⟶ ZH: 芹菜 | EN: cumin
+17 καὶ = and ⟶ ZH: — | EN: and
+18 ἀφήκατε = you have neglected (to release) ⟶ ZH: 撇下了 | EN: neglected
+19 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+20 βαρύτερα = weightier [matters] (weighty) ⟶ ZH: 更重要 | EN: weightier
+21 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+22 νόμου = law, (law) ⟶ ZH: 律法 | EN: —
+23 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+24 κρίσιν = justice (judgment) ⟶ ZH: 公义 | EN: —
+25 καὶ = and ⟶ ZH: — | EN: and
+26 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+27 ἔλεος = mercy ⟶ ZH: 怜悯 | EN: —
+28 καὶ = and ⟶ ZH: 和 | EN: and
+29 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+30 πίστιν· = faithfulness; (faith) ⟶ ZH: 信实 | EN: —
+31 ταῦτα = These (this/he/she/it) ⟶ ZH: 这些 | EN: these
+32 δὲ = now (but/and) ⟶ ZH: — | EN: —
+33 ἔδει = it was necessary (be necessary) ⟶ ZH: 当 | EN: it was necessary
+34 ποιῆσαι = to do (to do/make) ⟶ ZH: 行 | EN: to do
+35 κἀκεῖνα = those (and that one) ⟶ ZH: 那些 | EN: those
+36 μὴ = not ⟶ ZH: 不可 | EN: not
+37 ἀφιέναι = to be leaving aside. (to release) ⟶ ZH: 撇下 | EN: —
+
+## 40:23:24
+JA: 盲目の案内人たち。ぶよはこし出すが、らくだは飲み込んでいる。
+1 ὁδηγοὶ = Guides (guide/leader) ⟶ ZH: 领路 | EN: guides
+2 τυφλοί = blind! (blind) ⟶ ZH: 瞎眼 | EN: Blind
+3 οἱ = you who [are] (the/this/who) ⟶ ZH: — | EN: —
+4 διϋλίζοντες = straining out (to strain out) ⟶ ZH: 滤出 | EN: straining out
+5 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+6 κώνωπα = gnat, (gnat) ⟶ ZH: 蠓虫 | EN: gnat
+7 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+8 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+9 κάμηλον = camel ⟶ ZH: 骆驼 | EN: camel
+10 καταπίνοντες = swallowing! (to swallow) ⟶ ZH: 吞下 | EN: swallowing
+
+## 40:23:25
+JA: わざわいだ、偽善者である律法学者とパリサイ人たち。なぜなら、あなたがたは杯と皿の外側はきよめるが、内側は強欲と放縦で満ちているからである。
+1 Οὐαὶ = Woe (woe!) ⟶ ZH: 有祸了 | EN: Woe
+2 ὑμῖν = to you, (you) ⟶ ZH: 你们 | EN: to you
+3 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+4 καὶ = and ⟶ ZH: 和 | EN: and
+5 Φαρισαῖοι = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+6 ὑποκριταί = hypocrites! (hypocrite) ⟶ ZH: 假冒为善 | EN: hypocrites
+7 ὅτι = For (that/since) ⟶ ZH: 因为 | EN: —
+8 καθαρίζετε = you cleanse (to clean) ⟶ ZH: 洗净 | EN: —
+9 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἔξωθεν = outside ⟶ ZH: 外面 | EN: outside
+11 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 ποτηρίου = cup ⟶ ZH: 杯 | EN: cup
+13 καὶ = and ⟶ ZH: — | EN: and
+14 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+15 παροψίδος = dish, (dish) ⟶ ZH: 盘的 | EN: —
+16 ἔσωθεν = inwardly ⟶ ZH: 里面 | EN: —
+17 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+18 γέμουσιν = they are full (be full) ⟶ ZH: 装满了 | EN: they are full
+19 ἐξ = of (out from) ⟶ ZH: — | EN: of
+20 ἁρπαγῆς = greed (plunder) ⟶ ZH: 勒索 | EN: —
+21 καὶ = and ⟶ ZH: 和 | EN: and
+22 ἀκρασίας = self-indulgence. (self-indulgence) ⟶ ZH: 放纵 | EN: self-indulgence
+
+## 40:23:26
+JA: 盲目のパリサイ人よ。まず杯の内側をきよめよ。そうすればその外側もきよくなる。
+1 Φαρισαῖε = Pharisee ⟶ ZH: 法利赛人 | EN: Pharisee
+2 τυφλέ = blind! (blind) ⟶ ZH: 瞎眼 | EN: Blind
+3 καθάρισον = do cleanse (to clean) ⟶ ZH: 洗净 | EN: cleanse
+4 πρῶτον = first ⟶ ZH: 先 | EN: First
+5 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἐντὸς = inside ⟶ ZH: 里面 | EN: inside
+7 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+8 ποτηρίου = cup ⟶ ZH: 杯的 | EN: cup
+9 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+10 τῆς = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 παροψίδος = dish ⟶ (직역에 없음: 짝 짓지 말 것)
+12 ἵνα = that (in order that/to) ⟶ ZH: 好使 | EN: that
+13 γένηται = may become (to be) ⟶ ZH: — | EN: become
+14 καὶ = also (and) ⟶ ZH: 也 | EN: also
+15 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+16 ἐκτὸς = outside (outside/except) ⟶ ZH: 外面 | EN: outside
+17 αὐτοῦ = of it (he/she/it/self) ⟶ ZH: 它的 | EN: —
+18 καθαρόν = clean. (clean) ⟶ ZH: 干净了 | EN: clean
+
+## 40:23:27
+JA: わざわいだ、偽善者である律法学者とパリサイ人たち。なぜなら、あなたがたは白く塗った墓に似ているからである。外側は美しく見えるが、内側は死者の骨とあらゆる汚れで満ちている。
+1 Οὐαὶ = Woe (woe!) ⟶ ZH: 有祸了 | EN: Woe
+2 ὑμῖν = to you, (you) ⟶ ZH: 你们 | EN: to you
+3 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+4 καὶ = and ⟶ ZH: 和 | EN: and
+5 Φαρισαῖοι = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+6 ὑποκριταί = hypocrites! (hypocrite) ⟶ ZH: 假冒为善 | EN: hypocrites
+7 ὅτι = For (that/since) ⟶ ZH: 因为 | EN: —
+8 παρομοιάζετε = you resemble (to resemble) ⟶ ZH: 好像 | EN: —
+9 τάφοις = tombs (grave) ⟶ ZH: 坟墓 | EN: —
+10 κεκονιαμένοις = whitewashed (to whitewash) ⟶ ZH: 粉饰 | EN: whitewashed
+11 οἵτινες = which (who/which) ⟶ ZH: — | EN: which
+12 ἔξωθεν = outside ⟶ ZH: 外面 | EN: —
+13 μὲν = indeed (on one hand) ⟶ ZH: 固然 | EN: indeed
+14 φαίνονται = appear (to shine/appear) ⟶ ZH: 显得 | EN: appear
+15 ὡραῖοι = beautiful, (beautiful/timely) ⟶ ZH: 好看 | EN: beautiful
+16 ἔσωθεν = Inside (inwardly) ⟶ ZH: 里面 | EN: —
+17 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+18 γέμουσιν = they are full (be full) ⟶ ZH: 装满了 | EN: full
+19 ὀστέων = of bones (bone) ⟶ ZH: 骨头 | EN: of bones
+20 νεκρῶν = of [the] dead (dead) ⟶ ZH: 死人的 | EN: dead
+21 καὶ = and ⟶ ZH: 和 | EN: and
+22 πάσης = of all (all) ⟶ ZH: 一切的 | EN: of all
+23 ἀκαθαρσίας = impurity. (impurity) ⟶ ZH: 污秽 | EN: —
+
+## 40:23:28
+JA: 同じように、あなたがたも外側は人々に正しく見えるが、内側は偽善と不法で満ちている。
+1 οὕτως = Thus (thus(-ly)) ⟶ ZH: 这样 | EN: —
+2 καὶ = also (and) ⟶ ZH: 也 | EN: also
+3 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+4 ἔξωθεν = outside ⟶ ZH: 外面 | EN: —
+5 μὲν = indeed (on one hand) ⟶ ZH: 固然 | EN: indeed
+6 φαίνεσθε = appear (to shine/appear) ⟶ ZH: 显出 | EN: appear
+7 τοῖς = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 ἀνθρώποις = to men (a human) ⟶ ZH: 人 | EN: to men
+9 δίκαιοι = righteous, (just) ⟶ ZH: 公义 | EN: righteous
+10 ἔσωθεν = inwardly ⟶ ZH: 里面 | EN: —
+11 δέ = however (but/and) ⟶ ZH: 却 | EN: —
+12 ἐστε = you are (to be) ⟶ ZH: 装满了 | EN: you are
+13 μεστοὶ = full ⟶ ZH: 装满了 | EN: full
+14 ὑποκρίσεως = of hypocrisy (hypocrisy) ⟶ ZH: 假冒为善 | EN: of hypocrisy
+15 καὶ = and ⟶ ZH: 和 | EN: and
+16 ἀνομίας = lawlessness. (lawlessness) ⟶ ZH: 不法 | EN: lawlessness
+
+## 40:23:29
+JA: わざわいだ、偽善者である律法学者とパリサイ人たち。なぜなら、あなたがたは預言者たちの墓を建て、義人たちの記念碑を飾り、
+1 Οὐαὶ = Woe (woe!) ⟶ ZH: 有祸了 | EN: Woe
+2 ὑμῖν = to you, (you) ⟶ ZH: 你们 | EN: to you
+3 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+4 καὶ = and ⟶ ZH: 和 | EN: and
+5 Φαρισαῖοι = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+6 ὑποκριταί = hypocrites! (hypocrite) ⟶ ZH: 假冒为善 | EN: hypocrites
+7 ὅτι = For (that/since) ⟶ ZH: 因为 | EN: —
+8 οἰκοδομεῖτε = you build (to build) ⟶ ZH: 建造 | EN: you build
+9 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+10 τάφους = tombs (grave) ⟶ ZH: 坟 | EN: tombs
+11 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 προφητῶν = prophets (prophet) ⟶ ZH: 先知的 | EN: prophets
+13 καὶ = and ⟶ ZH: — | EN: and
+14 κοσμεῖτε = adorn (to arrange) ⟶ ZH: 修饰 | EN: adorn
+15 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+16 μνημεῖα = monuments (grave) ⟶ ZH: 墓 | EN: —
+17 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+18 δικαίων = righteous (just) ⟶ ZH: 义人的 | EN: righteous
+
+## 40:23:30
+JA: 言うからである。『もし私たちが先祖の時代にいたなら、預言者たちの血を流すことに彼らと共にあずかることはなかったであろう。』
+1 καὶ = and ⟶ ZH: 并且 | EN: and
+2 λέγετε· = you say; (to speak) ⟶ ZH: 说 | EN: say
+3 εἰ = If ⟶ ZH: 若是 | EN: If
+4 ἤμεθα = we were (to be) ⟶ ZH: — | EN: —
+5 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+6 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+7 ἡμέραις = days (day) ⟶ ZH: 日子 | EN: days
+8 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 πατέρων = fathers (father) ⟶ ZH: 祖宗的 | EN: fathers
+10 ἡμῶν = of us, (I/we) ⟶ ZH: 我们 | EN: —
+11 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+12 ἂν = then would (if) ⟶ ZH: 会 | EN: would
+13 ἤμεθα = we were ourselves being (to be) ⟶ ZH: — | EN: —
+14 αὐτῶν = with them (he/she/it/self) ⟶ ZH: 和他们 | EN: with them
+15 κοινωνοὶ = partakers (participant) ⟶ ZH: 一同有分 | EN: partakers
+16 ἐν = in (in/on/among) ⟶ ZH: 于 | EN: in
+17 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+18 αἵματι = blood ⟶ ZH: 血 | EN: blood
+19 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+20 προφητῶν = prophets, (prophet) ⟶ ZH: 先知的 | EN: prophets
+
+## 40:23:31
+JA: こうしてあなたがたは、自分が預言者たちを殺した者たちの子らであることを自ら証ししている。
+1 ὥστε = Thus (so) ⟶ ZH: 这样 | EN: —
+2 μαρτυρεῖτε = you bear witness (to testify) ⟶ ZH: 作见证 | EN: —
+3 ἑαυτοῖς = to yourselves (my/your/him-self) ⟶ ZH: 自己 | EN: to yourselves
+4 ὅτι = that (that/since) ⟶ ZH: 证明 | EN: that
+5 υἱοί = sons (son) ⟶ ZH: 儿子 | EN: sons
+6 ἐστε = you are (to be) ⟶ ZH: 是 | EN: you are
+7 τῶν = of those (the/this/who) ⟶ ZH: 那些 | EN: —
+8 φονευσάντων = having murdered (to murder) ⟶ ZH: 杀害 | EN: murdered
+9 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+10 προφήτας· = prophets; (prophet) ⟶ ZH: 先知 | EN: prophets

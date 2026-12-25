@@ -1,0 +1,223 @@
+## 42:4:17
+JA: すると預言者イザヤの巻物が彼に手渡された。そして巻物を開いて、こう書いてある箇所を見つけた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐπεδόθη = there was given (to give/deliver) ⟶ ZH: 交给 | EN: there was given
+3 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+4 βιβλίον = [the] scroll of (scroll) ⟶ ZH: 书卷 | EN: scroll
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 προφήτου = prophet ⟶ ZH: 先知 | EN: prophet
+7 Ἠσαΐου· = Isaiah; (Isaiah) ⟶ ZH: 以赛亚 | EN: Isaiah
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἀναπτύξας = having unrolled (to unroll) ⟶ ZH: 展开 | EN: having
+10 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+11 βιβλίον = scroll ⟶ ZH: 书卷 | EN: scroll
+12 εὗρεν = He found (to find/meet) ⟶ ZH: 找到 | EN: He found
+13 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+14 τόπον = place ⟶ ZH: 处 | EN: place
+15 οὗ = where (whither) ⟶ ZH: — | EN: where
+16 ἦν = it was (to be) ⟶ ZH: — | EN: —
+17 γεγραμμένον = written (to write) ⟶ ZH: 写着 | EN: written
+
+## 42:4:18
+JA: 「主の霊が私の上にある。貧しい者に福音を告げ知らせるために、彼が私に油を注いだからである。彼は私を遣わした。捕らわれ人に解放を、盲人に視力の回復を告げ、虐げられている者を解放して自由にし、
+1 πνεῦμα = [The] Spirit (spirit/breath) ⟶ ZH: 灵 | EN: The Spirit
+2 κυρίου = of [the] Lord [is] (lord) ⟶ ZH: 主的 | EN: is
+3 ἐπ᾽ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+4 ἐμέ = Me myself, (I/we) ⟶ ZH: 我 | EN: —
+5 οὗ = of which (which) ⟶ ZH: 因为 | EN: —
+6 εἵνεκεν = because (because of) ⟶ ZH: 因为 | EN: Because
+7 ἔχρισέν = He has anointed (to anoint) ⟶ ZH: 膏了 | EN: anointed
+8 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+9 εὐαγγελίσασθαι = to evangelise (to speak good news) ⟶ ZH: 传福音 | EN: —
+10 πτωχοῖς = to [the] poor, (poor) ⟶ ZH: 贫穷 | EN: to the poor
+11 ἀπέσταλκέν = He has sent (to send) ⟶ ZH: 差遣 | EN: Sent
+12 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+13 ἰὰσασθαι = to heal ⟶ (직역에 없음: 짝 짓지 말 것)
+14 τοὺς = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 συντετριμμένους = bruised (to break) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 τὴν = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+17 καρδίαν = heart ⟶ (직역에 없음: 짝 짓지 말 것)
+18 κηρύξαι = to proclaim (to preach) ⟶ ZH: 宣告 | EN: To proclaim
+19 αἰχμαλώτοις = to [the] captives (captive) ⟶ ZH: 被掳 | EN: captives
+20 ἄφεσιν = deliverance (forgiveness) ⟶ ZH: 释放 | EN: deliverance
+21 καὶ = and ⟶ ZH: — | EN: And
+22 τυφλοῖς = to [the] blind (blind) ⟶ ZH: 瞎眼 | EN: blind
+23 ἀνάβλεψιν = recovery of sight, (recovery of sight) ⟶ ZH: 看见 | EN: sight
+24 ἀποστεῖλαι = to send forth (to send) ⟶ ZH: 叫 | EN: send
+25 τεθραυσμένους = [the] oppressed (to crush) ⟶ ZH: 受压制 | EN: —
+26 ἐν = in (in/on/among) ⟶ ZH: 自由 | EN: —
+27 ἀφέσει = deliverance, (forgiveness) ⟶ ZH: 自由 | EN: deliverance
+
+## 42:4:19
+JA: 主の恵みの年を告げ知らせるためである。」
+1 κηρύξαι = to proclaim (to preach) ⟶ ZH: 宣告 | EN: To proclaim
+2 ἐνιαυτὸν = [the] year (year) ⟶ ZH: 禧年 | EN: year
+3 κυρίου = of [the] Lord’s (lord) ⟶ ZH: 主 | EN: —
+4 δεκτόν = favor. (acceptable) ⟶ ZH: 悦纳 | EN: —
+
+## 42:4:20
+JA: そして巻物を巻き、係の者に返して座った。すると会堂にいるすべての者の目が彼に注がれていた。
+1 καὶ = And ⟶ ZH: 于是 | EN: And
+2 πτύξας = having rolled up (to roll up) ⟶ ZH: 卷起来 | EN: having
+3 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+4 βιβλίον = scroll ⟶ ZH: 书卷 | EN: scroll
+5 ἀποδοὺς = having delivered [it] (to pay) ⟶ ZH: 交还 | EN: having
+6 τῷ = to the (the/this/who) ⟶ ZH: — | EN: to the
+7 ὑπηρέτῃ = attendant (servant) ⟶ ZH: 执事 | EN: —
+8 ἐκάθισεν = He sat down, (to seat) ⟶ ZH: 坐下 | EN: He sat down
+9 καὶ = and ⟶ ZH: — | EN: and
+10 πάντων = of all (all) ⟶ ZH: — | EN: of all
+11 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+12 ὀφθαλμοὶ = eyes (eye) ⟶ ZH: 眼睛 | EN: eyes
+13 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+14 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+15 συναγωγῇ = synagogue ⟶ ZH: 会堂里 | EN: synagogue
+16 ἦσαν = were (to be) ⟶ ZH: — | EN: were
+17 ἀτενίζοντες = fixed upon (to gaze) ⟶ ZH: 注视着 | EN: —
+18 αὐτῷ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:4:21
+JA: そこで彼は彼らに言い始めた。「今日、この聖書の言葉は、あなたがたが聞いたとおり成就した。」
+1 ἤρξατο = He began (be first) ⟶ ZH: 开始 | EN: He began
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 λέγειν = to say (to speak) ⟶ ZH: 说 | EN: to say
+4 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+5 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+6 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+7 σήμερον = Today ⟶ ZH: 今天 | EN: Today
+8 πεπλήρωται = has been fulfilled (to fulfill) ⟶ ZH: 应验了 | EN: has been fulfilled
+9 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 γραφὴ = Scripture (a writing) ⟶ ZH: 经 | EN: —
+11 αὕτη = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+12 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+13 τοῖς = the (the/this/who) ⟶ ZH: — | EN: —
+14 ὠσὶν = hearing (ear) ⟶ ZH: 耳 | EN: —
+15 ὑμῶν = of you. (you) ⟶ ZH: 你们 | EN: —
+
+## 42:4:22
+JA: すると皆は彼をほめ、その口から出る恵みの言葉に驚いて言っていた。「これはヨセフの子ではないか。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 πάντες = all ⟶ ZH: 众人 | EN: all
+3 ἐμαρτύρουν = were bearing witness (to testify) ⟶ ZH: 称赞 | EN: bearing
+4 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+5 καὶ = and ⟶ ZH: 并 | EN: and
+6 ἐθαύμαζον = they were marveling (to marvel) ⟶ ZH: 感到希奇 | EN: —
+7 ἐπὶ = at (upon/to/against) ⟶ ZH: 对 | EN: at
+8 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+9 λόγοις = words (word) ⟶ ZH: 恩言 | EN: words
+10 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+11 χάριτος = grace ⟶ ZH: 恩言 | EN: —
+12 τοῖς = which (the/this/who) ⟶ ZH: — | EN: —
+13 ἐκπορευομένοις = are proceeding (to depart) ⟶ ZH: 所出 | EN: —
+14 ἐκ = out of (out from) ⟶ ZH: 口中 | EN: out of
+15 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+16 στόματος = mouth ⟶ ZH: 口中 | EN: mouth
+17 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+18 καὶ = and ⟶ ZH: 又 | EN: and
+19 ἔλεγον· = they were saying; (to speak) ⟶ ZH: 说 | EN: said
+20 οὐχὶ = surely (not) ⟶ ZH: 不 | EN: —
+21 υἱός = [the] son (son) ⟶ ZH: 儿子 | EN: Son
+22 ἐστιν = is (to be) ⟶ ZH: 是 | EN: Is
+23 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+24 Ἰωσὴφ = of Joseph (Joseph) ⟶ ZH: 约瑟的 | EN: of Joseph
+25 οὗτος; = this? (this/he/she/it) ⟶ ZH: 这 | EN: this
+
+## 42:4:23
+JA: そこで彼は彼らに言った。「きっとあなたがたは、『医者よ、自分自身を治せ』ということわざを引いて、『カペナウムで行われたと私たちが聞いたことを、ここあなたの郷里でもせよ』と言うであろう。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+3 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+4 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 πάντως = Surely ⟶ ZH: 必 | EN: —
+6 ἐρεῖτέ = you will say (to say) ⟶ ZH: 说 | EN: you will say
+7 μοι = to Me (I/we) ⟶ ZH: 我 | EN: to Me
+8 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 παραβολὴν = proverb (parable) ⟶ ZH: 俗语 | EN: —
+10 ταύτην· = this; (this/he/she/it) ⟶ ZH: 这 | EN: this
+11 ἰατρέ = Physician ⟶ ZH: 医生 | EN: Physician
+12 θεράπευσον = do heal (to serve/heal) ⟶ ZH: 医治 | EN: heal
+13 σεαυτόν· = yourself! (yourself) ⟶ ZH: 你自己 | EN: yourself
+14 ὅσα = As much as (just as/how much) ⟶ ZH: 一切 | EN: —
+15 ἠκούσαμεν = we have heard (to hear) ⟶ ZH: 听见 | EN: heard
+16 γενόμενα = has been done (to be) ⟶ ZH: 所行 | EN: done
+17 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+18 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+19 Καφαρναούμ = Capernaum, (Capernaum) ⟶ ZH: 迦百农 | EN: Capernaum
+20 ποίησον = do perform (to do/make) ⟶ ZH: 行 | EN: —
+21 καὶ = also (and) ⟶ ZH: 也 | EN: also
+22 ὧδε = here ⟶ ZH: 这里 | EN: here
+23 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+24 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+25 πατρίδι = hometown (fatherland) ⟶ ZH: 家乡 | EN: —
+26 σου = of You. (you) ⟶ ZH: 你 | EN: —
+
+## 42:4:24
+JA: そして言った。「アーメン、あなたがたに言う。預言者は自分の郷里では歓迎されない。
+1 Εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+2 δέ· = then; (but/and) ⟶ ZH: 又 | EN: —
+3 ἀμὴν = Amen ⟶ ZH: 阿们 | EN: —
+4 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+5 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+6 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+7 οὐδεὶς = no (none) ⟶ ZH: 没有 | EN: no
+8 προφήτης = prophet ⟶ ZH: 先知 | EN: prophet
+9 δεκτός = acceptable ⟶ ZH: 被人悦纳 | EN: —
+10 ἐστιν = is (to be) ⟶ ZH: — | EN: is
+11 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+12 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+13 πατρίδι = hometown (fatherland) ⟶ ZH: 家乡 | EN: —
+14 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 自己 | EN: —
+
+## 42:4:25
+JA: しかし真実をもってあなたがたに言う。エリヤの時代に、天が三年六か月閉ざされて全地に大飢饉が起こったとき、イスラエルには多くのやもめがいた。
+1 ἐπ᾽ = In (upon/to/against) ⟶ ZH: 照 | EN: in
+2 ἀληθείας = truth ⟶ ZH: 实 | EN: truth
+3 δὲ = now (but/and) ⟶ ZH: — | EN: —
+4 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+5 ὑμῖν· = to you; (you) ⟶ ZH: 你们 | EN: to you
+6 πολλαὶ = many (much) ⟶ ZH: 许多 | EN: many
+7 χῆραι = widows (widow) ⟶ ZH: 寡妇 | EN: widows
+8 ἦσαν = there were (to be) ⟶ ZH: 有 | EN: —
+9 ἐν = in (in/on/among) ⟶ ZH: 当 | EN: in
+10 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+11 ἡμέραις = days (day) ⟶ ZH: 日子 | EN: days
+12 Ἠλίου = of Elijah (Elijah) ⟶ ZH: 以利亚的 | EN: of Elijah
+13 ἐν = in (in/on/among) ⟶ ZH: 中 | EN: —
+14 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 Ἰσραὴλ = Israel ⟶ ZH: 以色列 | EN: Israel
+16 ὅτε = when ⟶ ZH: — | EN: when
+17 ἐκλείσθη = was shut up (to shut) ⟶ ZH: 闭塞了 | EN: shut
+18 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+19 οὐρανὸς = heaven ⟶ ZH: 天 | EN: —
+20 ἐπὶ = for (upon/to/against) ⟶ ZH: — | EN: for
+21 ἔτη = years (year) ⟶ ZH: 年 | EN: years
+22 τρία = three ⟶ ZH: 三 | EN: three
+23 καὶ = and ⟶ ZH: 零 | EN: and
+24 μῆνας = months (month) ⟶ ZH: 月 | EN: months
+25 ἕξ = six, (six) ⟶ ZH: 六 | EN: six
+26 ὡς = when (which/how) ⟶ ZH: 那时 | EN: when
+27 ἐγένετο = there was (to be) ⟶ ZH: 有 | EN: —
+28 λιμὸς = a famine (hunger) ⟶ ZH: 饥荒 | EN: famine
+29 μέγας = great ⟶ ZH: 大 | EN: great
+30 ἐπὶ = upon (upon/to/against) ⟶ ZH: 遍 | EN: —
+31 πᾶσαν = all ⟶ ZH: 遍 | EN: all
+32 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+33 γῆν· = land; (earth) ⟶ ZH: 地 | EN: land
+
+## 42:4:26
+JA: しかしエリヤは彼女たちのだれのところにも遣わされず、ただシドンのサレプタにいる一人のやもめのところにだけ遣わされた。
+1 καὶ = and ⟶ ZH: 并 | EN: and
+2 πρὸς = to (to/with) ⟶ ZH: 往 | EN: to
+3 οὐδεμίαν = none ⟶ ZH: 任何一个 | EN: none
+4 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 她们 | EN: of them
+5 ἐπέμφθη = was sent (to send) ⟶ ZH: 奉差 | EN: sent
+6 Ἠλίας = Elijah ⟶ ZH: 以利亚 | EN: Elijah
+7 εἰ = only (if) ⟶ ZH: 只 | EN: —
+8 μὴ = except (not) ⟶ ZH: 只 | EN: —
+9 εἰς = to (toward) ⟶ ZH: 往 | EN: to
+10 Σάρεπτα = Zarephath ⟶ ZH: 撒勒法 | EN: —
+11 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Σιδωνίας = of Sidon (Sidonian) ⟶ ZH: 西顿的 | EN: of Sidon
+13 πρὸς = to (to/with) ⟶ ZH: 那里 | EN: —
+14 γυναῖκα = a woman (woman) ⟶ ZH: 寡妇 | EN: a woman
+15 χήραν = a widow. (widow) ⟶ ZH: 寡妇 | EN: a widow

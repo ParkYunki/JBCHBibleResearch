@@ -1,0 +1,209 @@
+## 41:15:34
+JA: そして第九時に、イエスは大声で叫んだ。「エロイ、エロイ、ラマ、サバクタニ。」訳せば、「わが神、わが神、なぜ私を見捨てたのか」である。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 τῇ = on the (the/this/who) ⟶ ZH: — | EN: —
+3 ἐνάτῃ = ninth (ninth (hour)) ⟶ ZH: 第九 | EN: ninth
+4 τῇ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 ὥρᾳ = hour ⟶ ZH: 时 | EN: hour
+6 ἐβόησεν = cried out (to cry out) ⟶ ZH: 喊着 | EN: cried
+7 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+9 φωνῇ = in a voice (voice/sound) ⟶ ZH: 声 | EN: voice
+10 μεγάλῃ = loud (great) ⟶ ZH: 大 | EN: —
+11 λέγων· = saying: (to speak) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 ελωι = Eloi (my God) ⟶ ZH: 以罗伊 | EN: Eloi
+13 ελωι = Eloi, (my God) ⟶ ZH: 以罗伊 | EN: Eloi
+14 λεμα = lema (why?) ⟶ ZH: 拉马 | EN: —
+15 σαβαχθανι; = sabachthani? (sabachthani) ⟶ ZH: 撒巴各大尼 | EN: sabachthani
+16 ὅ = Which ⟶ ZH: 就是 | EN: Which
+17 ἐστιν = is (to be) ⟶ ZH: 就是 | EN: is
+18 μεθερμηνευόμενον· = being translated; (to mean) ⟶ ZH: 翻出来 | EN: being
+19 ὁ = O (the/this/who) ⟶ ZH: — | EN: —
+20 θεός = God ⟶ ZH: 上帝 | EN: God
+21 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+22 ὁ = O (the/this/who) ⟶ ZH: — | EN: —
+23 θεός = God ⟶ ZH: 上帝 | EN: God
+24 μου = of Mine, (I/we) ⟶ ZH: 我的 | EN: —
+25 εἰς = to (toward) ⟶ ZH: 为什么 | EN: —
+26 τί = why (which?) ⟶ ZH: 为什么 | EN: why
+27 ἐγκατέλιπές = have You forsaken (to leave behind) ⟶ ZH: 离弃 | EN: —
+28 με; = Me (I/we) ⟶ ZH: 我 | EN: Me
+
+## 41:15:35
+JA: そしてそばに立っていた者のうちある者たちは、聞いて言っていた。「見よ、エリヤを呼んでいる。」
+1 καί = And ⟶ ZH: 就 | EN: And
+2 τινες = some (one) ⟶ ZH: 有的 | EN: —
+3 τῶν = of those (the/this/who) ⟶ ZH: 人 | EN: of those
+4 παρεστηκότων = having stood by (to stand by) ⟶ ZH: 旁边站着 | EN: standing
+5 ἀκούσαντες = listening (to hear) ⟶ ZH: 听见了 | EN: —
+6 ἔλεγον· = were saying; (to speak) ⟶ ZH: 说 | EN: said
+7 ἴδε = behold, (look!) ⟶ ZH: 看哪 | EN: Behold
+8 Ἠλίαν = Elijah ⟶ ZH: 以利亚 | EN: Elijah
+9 φωνεῖ = He calls. (to call) ⟶ ZH: 叫 | EN: He calls
+
+## 41:15:36
+JA: そしてある者が走って行き、海綿に酸いぶどう酒を満たして葦につけ、彼に飲ませようとして言った。「待て。エリヤが彼を降ろしに来るかどうか見よう。」
+1 δραμὼν = Having run (to run) ⟶ ZH: 跑去 | EN: having run
+2 δέ = then (but/and) ⟶ ZH: — | EN: —
+3 τις = someone (one) ⟶ ZH: 一个 | EN: —
+4 καὶ = and ⟶ ZH: — | EN: and
+5 γεμίσας = having filled (to fill) ⟶ ZH: 蘸满了 | EN: having filled
+6 σπόγγον = a sponge (sponge) ⟶ ZH: 海绵 | EN: a sponge
+7 ὄξους = with vinegar, (vinegar) ⟶ ZH: 醋 | EN: with vinegar
+8 περιθεὶς = having put (to put on) ⟶ ZH: 绑 | EN: having
+9 τε = both (and/both) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 καλάμῳ = on a reed (reed/stick/pen) ⟶ ZH: 在芦苇上 | EN: on a reed
+11 ἐπότιζεν = was giving to drink (to water) ⟶ ZH: 送给他喝 | EN: drink
+12 αὐτόν = him (he/she/it/self) ⟶ ZH: 送给他喝 | EN: Him
+13 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+14 ἄφετε = Wait! (to release) ⟶ ZH: 等一等 | EN: —
+15 ἴδωμεν = let us see (to perceive) ⟶ ZH: 看 | EN: let us see
+16 εἰ = if ⟶ ZH: 来不来 | EN: if
+17 ἔρχεται = comes (to come/go) ⟶ ZH: 来不来 | EN: comes
+18 Ἠλίας = Elijah ⟶ ZH: 以利亚 | EN: Elijah
+19 καθελεῖν = to take down ⟶ ZH: 取下 | EN: take
+20 αὐτόν = him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 41:15:37
+JA: しかしイエスは大声を発して息を引き取った。
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = But (but/and) ⟶ ZH: — | EN: —
+3 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 ἀφεὶς = having uttered (to release) ⟶ ZH: 喊叫 | EN: having uttered
+5 φωνὴν = a cry (voice/sound) ⟶ ZH: 声 | EN: cry
+6 μεγάλην = loud (great) ⟶ ZH: 大 | EN: loud
+7 ἐξέπνευσεν = breathed His last. (to expire) ⟶ ZH: 气就断了 | EN: —
+
+## 41:15:38
+JA: そして神殿の幕が上から下まで真っ二つに裂けた。
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+3 καταπέτασμα = veil (curtain) ⟶ ZH: 幔子 | EN: veil
+4 τοῦ = of the (the/this/who) ⟶ ZH: 殿里的 | EN: of the
+5 ναοῦ = temple ⟶ ZH: 殿里的 | EN: temple
+6 ἐσχίσθη = was torn (to split) ⟶ ZH: 裂 | EN: was torn
+7 εἰς = into (toward) ⟶ ZH: 为 | EN: —
+8 δύο = two ⟶ ZH: 两半 | EN: two
+9 ἀπ᾽ = from (away from) ⟶ ZH: 从 | EN: from
+10 ἄνωθεν = top (from above/again) ⟶ ZH: 上 | EN: top
+11 ἕως = until ⟶ ZH: 到 | EN: —
+12 κάτω = bottom. (under) ⟶ ZH: 下 | EN: bottom
+
+## 41:15:39
+JA: そして彼の向かいに立っていた百卒長は、彼がこのように息を引き取ったのを見て言った。「まことにこの人は神の子であった。」
+1 ἰδὼν = Having seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+2 δὲ = then (but/and) ⟶ ZH: 就 | EN: —
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 κεντυρίων = centurion ⟶ ZH: 百夫长 | EN: centurion
+5 ὁ = who (the/this/who) ⟶ ZH: — | EN: who
+6 παρεστηκὼς = having stood (to stand by) ⟶ ZH: 站着 | EN: standing
+7 ἐξ = from (out from) ⟶ ZH: 对面 | EN: —
+8 ἐναντίας = opposite of (against) ⟶ ZH: 对面 | EN: opposite
+9 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+10 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+11 οὕτως = thus (thus(-ly)) ⟶ ZH: 这样 | EN: —
+12 κράξας = having cried out (to cry) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ἐξέπνευσεν = He breathed His last, (to expire) ⟶ ZH: 断气 | EN: —
+14 εἶπεν· = he said; (to say) ⟶ ZH: 说 | EN: said
+15 ἀληθῶς = Truly ⟶ ZH: 真 | EN: Truly
+16 οὗτος = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+17 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 ἄνθρωπος = man (a human) ⟶ ZH: 人 | EN: Man
+19 υἱὸς = [the] Son (son) ⟶ ZH: 儿子 | EN: Son
+20 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+21 ἦν = was. (to be) ⟶ ZH: 是 | EN: was
+
+## 41:15:40
+JA: さて、遠くから見ている女たちもいた。その中にはマグダラのマリヤ、小ヤコブとヨセの母マリヤ、そしてサロメもいた。
+1 ἦσαν = There were (to be) ⟶ ZH: 有 | EN: there were
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 καὶ = also (and) ⟶ ZH: 还 | EN: also
+4 γυναῖκες = women (woman) ⟶ ZH: 妇女 | EN: women
+5 ἀπὸ = from (away from) ⟶ ZH: 远远地 | EN: —
+6 μακρόθεν = afar off (from afar) ⟶ ZH: 远远地 | EN: off
+7 θεωροῦσαι = looking on (to see/experience) ⟶ ZH: 观看 | EN: —
+8 ἐν = among (in/on/among) ⟶ ZH: 其中 | EN: among
+9 αἷς = whom (which) ⟶ ZH: 其中 | EN: whom
+10 ἦν = was (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 καὶ = also (and) ⟶ ZH: — | EN: also
+12 Μαρία = Mary ⟶ ZH: 马利亚 | EN: Mary
+13 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Μαγδαληνὴ = Magdalene ⟶ ZH: 抹大拉的 | EN: Magdalene
+15 καὶ = and ⟶ ZH: 又 | EN: and
+16 Μαρία = Mary ⟶ ZH: 马利亚 | EN: Mary
+17 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+18 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 Ἰακώβου = of James (James) ⟶ ZH: 雅各 | EN: of James
+20 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+21 μικροῦ = least (small) ⟶ ZH: 小 | EN: —
+22 καὶ = and ⟶ ZH: 和 | EN: and
+23 Ἰωσῆτος = of Joses (Joses) ⟶ ZH: 约西的 | EN: of Joses
+24 μήτηρ = mother ⟶ ZH: 母亲 | EN: —
+25 καὶ = and ⟶ ZH: 并 | EN: and
+26 Σαλώμη = Salome, (Salome) ⟶ ZH: 撒罗米 | EN: Salome
+
+## 41:15:41
+JA: 彼女たちは、彼がガリラヤにいたとき彼に従い、彼に仕えていた。またほかにも、彼と共にエルサレムに上って来た多くの女たちがいた。
+1 αἳ = who (which) ⟶ ZH: 她们 | EN: who
+2 καί = and ⟶ (직역에 없음: 짝 짓지 말 것)
+3 ὅτε = when ⟶ ZH: 时候 | EN: when
+4 ἦν = He was (to be) ⟶ ZH: — | EN: He was
+5 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+6 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Γαλιλαίᾳ = Galilee ⟶ ZH: 加利利 | EN: Galilee
+8 ἠκολούθουν = were following (to follow) ⟶ ZH: 跟随 | EN: were following
+9 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+10 καὶ = and ⟶ ZH: — | EN: and
+11 διηκόνουν = they were ministering (to serve) ⟶ ZH: 服事 | EN: ministering
+12 αὐτῷ = to Him, (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+13 καὶ = and ⟶ ZH: 还 | EN: —
+14 ἄλλαι = other (another) ⟶ ZH: — | EN: other
+15 πολλαὶ = many (much) ⟶ ZH: 许多 | EN: many
+16 αἱ = those (the/this/who) ⟶ ZH: — | EN: —
+17 συναναβᾶσαι = having come up (to ascend with) ⟶ ZH: 一同上 | EN: came
+18 αὐτῷ = with Him (he/she/it/self) ⟶ ZH: 和他 | EN: with Him
+19 εἰς = to (toward) ⟶ ZH: — | EN: to
+20 Ἱεροσόλυμα = Jerusalem. (Jerusalem) ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+
+## 41:15:42
+JA: そしてすでに夕方になったが、それは準備の日、すなわち安息日の前日であったので、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἤδη = already ⟶ ZH: — | EN: —
+3 ὀψίας = when evening (evening) ⟶ ZH: 晚上 | EN: evening
+4 γενομένης = having arrived, (to be) ⟶ ZH: 到了 | EN: having
+5 ἐπεὶ = since ⟶ ZH: 因为 | EN: —
+6 ἦν = it was [the] (to be) ⟶ ZH: 是 | EN: it was the
+7 παρασκευὴ = Preparation (Preparation Day) ⟶ ZH: 预备日 | EN: Preparation
+8 ὅ = that (which) ⟶ ZH: 就是 | EN: that
+9 ἐστιν = is (to be) ⟶ ZH: 就是 | EN: is
+10 προσάββατον = before Sabbath (to/with + σάββατον=Sabbath) ⟶ ZH: 安息日的前一日 | EN: before Sabbath
+
+## 41:15:43
+JA: アリマタヤのヨセフが来た。彼は身分の高い議員で、自分も神の国を待ち望んでいた。彼は大胆にもピラトのところに入って行き、イエスの体を願い出た。
+1 ἐλθὼν = coming (to come/go) ⟶ ZH: 来了 | EN: —
+2 Ἰωσὴφ = Joseph ⟶ ZH: 约瑟 | EN: Joseph
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 ἀπὸ = from (away from) ⟶ ZH: — | EN: —
+5 Ἁριμαθαίας = Arimathea, (Arimathea) ⟶ ZH: 亚利马太的 | EN: Arimathea
+6 εὐσχήμων = a prominent (proper) ⟶ ZH: 尊贵的 | EN: —
+7 βουλευτὴς = Council member (member of a council) ⟶ ZH: 议员 | EN: —
+8 ὃς = who (which) ⟶ ZH: 他 | EN: who
+9 καὶ = also (and) ⟶ ZH: 也 | EN: also
+10 αὐτὸς = himself (he/she/it/self) ⟶ ZH: 自己 | EN: himself
+11 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+12 προσδεχόμενος = waiting for (to wait for/welcome) ⟶ ZH: 等候 | EN: waiting for
+13 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+14 βασιλείαν = kingdom ⟶ ZH: 国 | EN: Kingdom
+15 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 θεοῦ = of God, (God) ⟶ ZH: 上帝 | EN: of God
+17 τολμήσας = having boldness (be bold) ⟶ ZH: 放胆 | EN: —
+18 εἰσῆλθεν = he went in (to enter) ⟶ ZH: 进去 | EN: —
+19 πρὸς = to (to/with) ⟶ ZH: 见 | EN: to
+20 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+21 Πιλᾶτον = Pilate ⟶ ZH: 彼拉多 | EN: Pilate
+22 καὶ = and ⟶ ZH: — | EN: and
+23 ᾐτήσατο = asked for (to ask) ⟶ ZH: 求 | EN: asked for
+24 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+25 σῶμα = body ⟶ ZH: 身体 | EN: body
+26 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+27 Ἰησοῦ = of Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣的 | EN: of Jesus

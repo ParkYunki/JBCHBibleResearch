@@ -1,0 +1,228 @@
+## 66:21:17
+JA: また、城壁を測ると、百四十四ペキスであった。これは人の尺度で、御使いの尺度でもある。
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 ἐμέτρησεν = he measured (to measure) ⟶ ZH: 量了 | EN: he measured
+3 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+4 τεῖχος = wall ⟶ ZH: 墙 | EN: —
+5 αὐτῆς = of it (he/she/it/self) ⟶ ZH: 城 | EN: —
+6 ἑκατὸν = one hundred (hundred) ⟶ ZH: 一百四十四 | EN: hundred
+7 τεσσεράκοντα = forty ⟶ ZH: 一百四十四 | EN: —
+8 τεσσάρων = four ⟶ ZH: 一百四十四 | EN: —
+9 πηχῶν = cubits, (cubit/hour) ⟶ ZH: 肘 | EN: cubits
+10 μέτρον = [the] measure (measure) ⟶ ZH: 尺寸 | EN: measure
+11 ἀνθρώπου = of man (a human) ⟶ ZH: 人的 | EN: man
+12 ὅ = that (which) ⟶ ZH: — | EN: that
+13 ἐστιν = is (to be) ⟶ ZH: 就是 | EN: is
+14 ἀγγέλου = of the angel. (angel) ⟶ ZH: 天使的 | EN: —
+
+## 66:21:18
+JA: 城壁は碧玉で造られ、都は透き通ったガラスのような純金であった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἦν = was (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἐνδώμησις = structure (material) ⟶ ZH: 造的 | EN: —
+5 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+6 τείχους = wall ⟶ ZH: 墙 | EN: wall
+7 αὐτῆς = of it (he/she/it/self) ⟶ ZH: — | EN: —
+8 ἴασπις = [was] jasper, (jasper) ⟶ ZH: 碧玉 | EN: jasper
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+11 πόλις = city ⟶ ZH: 城 | EN: city
+12 χρυσίον = gold ⟶ ZH: 金 | EN: —
+13 καθαρὸν = pure (clean) ⟶ ZH: 精 | EN: pure
+14 ὅμοιον = like ⟶ ZH: 如同 | EN: —
+15 ὑάλῳ = as glass (glass) ⟶ ZH: 玻璃 | EN: glass
+16 καθαρῷ = clear. (clean) ⟶ ZH: 明净的 | EN: —
+
+## 66:21:19
+JA: 都の城壁の土台は、あらゆる宝石で飾られていた。第一の土台は碧玉、第二はサファイア、第三は玉髄、第四はエメラルド、
+1 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+3 θεμέλιοι = foundations (foundation) ⟶ ZH: 根基 | EN: foundations
+4 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+5 τείχους = wall ⟶ ZH: 墙的 | EN: wall
+6 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+7 πόλεως = city ⟶ ZH: 城 | EN: city
+8 παντὶ = with every (all) ⟶ ZH: 各样 | EN: with every
+9 λίθῳ = stone ⟶ ZH: 宝石 | EN: stone
+10 τιμίῳ = precious ⟶ ZH: 宝石 | EN: precious
+11 κεκοσμημένοι = adorned. (to arrange) ⟶ ZH: 修饰 | EN: adorned
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 θεμέλιος = foundation ⟶ ZH: 根基 | EN: foundation
+14 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 πρῶτος = first ⟶ ZH: 第一 | EN: first
+16 ἴασπις = jasper, (jasper) ⟶ ZH: 碧玉 | EN: jasper
+17 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+18 δεύτερος = second (secondly) ⟶ ZH: 第二 | EN: second
+19 σάπφιρος = sapphire, (sapphire) ⟶ ZH: 蓝宝石 | EN: sapphire
+20 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+21 τρίτος = third ⟶ ZH: 第三 | EN: third
+22 χαλκηδών = chalcedony, (chalcedony) ⟶ ZH: 绿玛瑙 | EN: chalcedony
+23 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+24 τέταρτος = fourth ⟶ ZH: 第四 | EN: fourth
+25 σμάραγδος = emerald, (emerald) ⟶ ZH: 绿宝石 | EN: emerald
+
+## 66:21:20
+JA: 第五は赤縞めのう、第六は赤めのう、第七は貴かんらん石、第八は緑柱石、第九は黄玉、第十は緑玉髄、第十一はヒヤシンス石、第十二は紫水晶であった。
+1 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+2 πέμπτος = fifth ⟶ ZH: 第五 | EN: fifth
+3 σαρδόνυξ = sardonyx, (sardonyx) ⟶ ZH: 红玛瑙 | EN: sardonyx
+4 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἕκτος = sixth ⟶ ZH: 第六 | EN: sixth
+6 σάρδιον = sardius, (gem) ⟶ ZH: 红宝石 | EN: sardius
+7 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἕβδομος = seventh ⟶ ZH: 第七 | EN: seventh
+9 χρυσόλιθος = chrysolite, (chrysolite) ⟶ ZH: 黄璧玺 | EN: chrysolite
+10 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ὄγδοος = eighth ⟶ ZH: 第八 | EN: eighth
+12 βήρυλλος = beryl, (beryl) ⟶ ZH: 水苍玉 | EN: beryl
+13 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+14 ἔνατος = ninth (ninth (hour)) ⟶ ZH: 第九 | EN: ninth
+15 τοπάζιον = topaz, (topaz) ⟶ ZH: 红璧玺 | EN: topaz
+16 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+17 δέκατος = tenth ⟶ ZH: 第十 | EN: tenth
+18 χρυσόπρασος = chrysoprase, (chrysoprase) ⟶ ZH: 翡翠 | EN: chrysoprase
+19 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+20 ἑνδέκατος = eleventh ⟶ ZH: 第十一 | EN: eleventh
+21 ὑάκινθος = jacinth, (hyacinth) ⟶ ZH: 紫玛瑙 | EN: jacinth
+22 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+23 δωδέκατος = twelfth ⟶ ZH: 第十二 | EN: twelfth
+24 ἀμέθυστος = amethyst. (amethyst) ⟶ ZH: 紫晶 | EN: amethyst
+
+## 66:21:21
+JA: 十二の門は十二の真珠であり、どの門もそれぞれ一つの真珠でできていた。都の大通りは透き通ったガラスのような純金であった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+3 δώδεκα = twelve ⟶ ZH: 十二个 | EN: twelve
+4 πυλῶνες = gates [were] (gate) ⟶ ZH: 门 | EN: are
+5 δώδεκα = twelve ⟶ ZH: 十二颗 | EN: twelve
+6 μαργαρῖται = pearls. (pearl) ⟶ ZH: 珍珠 | EN: pearls
+7 ἀνὰ = each ⟶ ZH: — | EN: each
+8 εἷς = one ⟶ ZH: — | EN: one
+9 ἕκαστος = each ⟶ ZH: 每 | EN: —
+10 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+11 πυλώνων = gates (gate) ⟶ ZH: 门 | EN: gates
+12 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+13 ἐξ = of (out from) ⟶ ZH: — | EN: of
+14 ἑνὸς = one ⟶ ZH: 一颗 | EN: one
+15 μαργαρίτου = pearl. (pearl) ⟶ ZH: 珍珠 | EN: pearl
+16 Καὶ = and ⟶ ZH: — | EN: and
+17 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+18 πλατεῖα = street (wide) ⟶ ZH: 街道 | EN: street
+19 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+20 πόλεως = city ⟶ ZH: 城 | EN: city
+21 χρυσίον = gold ⟶ ZH: 金 | EN: —
+22 καθαρὸν = pure (clean) ⟶ ZH: 精 | EN: pure
+23 ὡς = as (which/how) ⟶ ZH: 好像 | EN: —
+24 ὕαλος = glass ⟶ ZH: 玻璃 | EN: glass
+25 διαυγής = translucent. (translucent) ⟶ ZH: 明透的 | EN: —
+
+## 66:21:22
+JA: わたしは都の中に聖所を見なかった。全能者である神、主と小羊とが、その聖所だからである。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ναὸν = temple ⟶ ZH: 殿 | EN: temple
+3 οὐκ = not (no) ⟶ ZH: 未 | EN: not
+4 εἶδον = I saw (to perceive) ⟶ ZH: 见 | EN: see
+5 ἐν = in (in/on/among) ⟶ ZH: 内 | EN: in
+6 αὐτῇ· = it; (he/she/it/self) ⟶ ZH: 城 | EN: it
+7 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 γὰρ = for ⟶ ZH: 因 | EN: for
+9 κύριος = the Lord (lord) ⟶ ZH: 主 | EN: the LORD
+10 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 θεὸς = God ⟶ ZH: 上帝 | EN: God
+12 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 παντοκράτωρ = Almighty ⟶ ZH: 全能者 | EN: Almighty
+14 ναὸς = temple ⟶ ZH: 殿 | EN: temple
+15 αὐτῆς = of it (he/she/it/self) ⟶ ZH: 城的 | EN: —
+16 ἐστιν = is (to be) ⟶ ZH: 为 | EN: are
+17 καὶ = and ⟶ ZH: 和 | EN: and
+18 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+19 ἀρνίον = Lamb. (lamb) ⟶ ZH: 羔羊 | EN: Lamb
+
+## 66:21:23
+JA: 都には、それを照らす太陽も月も必要がない。神の栄光が都を照らし、小羊が都のともし火だからである。
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 ἡ = the (the/this/who) ⟶ ZH: 那 | EN: the
+3 πόλις = city ⟶ ZH: 城 | EN: city
+4 οὐ = no ⟶ ZH: 不 | EN: no
+5 χρείαν = need ⟶ ZH: 用 | EN: need
+6 ἔχει = has (to have/be) ⟶ ZH: 用 | EN: has
+7 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+8 ἡλίου = sun ⟶ ZH: 日 | EN: sun
+9 οὐδὲ = nor (and not) ⟶ ZH: — | EN: nor
+10 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+11 σελήνης = moon ⟶ ZH: 月 | EN: moon
+12 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+13 φαίνωσιν = they may shine (to shine/appear) ⟶ ZH: 光照 | EN: they may shine
+14 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 αὐτῇ· = in it; (he/she/it/self) ⟶ ZH: — | EN: —
+16 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+17 γὰρ = for ⟶ ZH: 因 | EN: for
+18 δόξα = glory ⟶ ZH: 荣耀 | EN: glory
+19 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+21 ἐφώτισεν = enlightened (to illuminate) ⟶ ZH: 光照 | EN: —
+22 αὐτήν = it, (he/she/it/self) ⟶ ZH: — | EN: it
+23 καὶ = and ⟶ ZH: 又 | EN: and
+24 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+25 λύχνος = lamp ⟶ ZH: 灯 | EN: lamp
+26 αὐτῆς = of it (he/she/it/self) ⟶ ZH: 城的 | EN: —
+27 τὸ = [is] the (the/this/who) ⟶ ZH: — | EN: —
+28 ἀρνίον = Lamb. (lamb) ⟶ ZH: 羔羊 | EN: Lamb
+
+## 66:21:24
+JA: 諸国民はその光によって歩み、地の王たちは自分たちの栄光を都に携えて来る。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 περιπατήσουσιν = will walk (to walk) ⟶ ZH: 行走 | EN: will walk
+3 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἔθνη = nations (Gentile nation) ⟶ ZH: 列国 | EN: nations
+5 τῶν = those (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 σωζομένων = being saved (to save) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 διὰ = through (through/because of) ⟶ ZH: 在 | EN: —
+8 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+9 φωτὸς = light ⟶ ZH: 光 | EN: light
+10 αὐτῆς = of it (he/she/it/self) ⟶ ZH: 城的 | EN: —
+11 καὶ = and ⟶ ZH: — | EN: and
+12 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+13 βασιλεῖς = kings (king) ⟶ ZH: 君王 | EN: kings
+14 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+15 γῆς = earth ⟶ ZH: 地 | EN: earth
+16 φέρουσιν = bring (to bear/lead) ⟶ ZH: 带 | EN: bring
+17 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+18 δόξαν = glory ⟶ ZH: 荣耀 | EN: glory
+19 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+20 τὴν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+21 τιμὴν = honor ⟶ (직역에 없음: 짝 짓지 말 것)
+22 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 自己的 | EN: —
+23 εἰς = into (toward) ⟶ ZH: 进 | EN: into
+24 αὐτήν = it. (he/she/it/self) ⟶ ZH: 那城 | EN: it
+
+## 66:21:25
+JA: 都の門は昼間決して閉じられない。そこには夜がないからである。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+3 πυλῶνες = gates (gate) ⟶ ZH: 门 | EN: gates
+4 αὐτῆς = of it (he/she/it/self) ⟶ ZH: 城 | EN: —
+5 οὐ = certainly (no) ⟶ ZH: 总 | EN: —
+6 μὴ = not ⟶ ZH: 不 | EN: not
+7 κλεισθῶσιν = may be shut (to shut) ⟶ ZH: 关闭 | EN: shut
+8 ἡμέρας· = by day; (day) ⟶ ZH: 白昼 | EN: by day
+9 νὺξ = night ⟶ ZH: 黑夜 | EN: night
+10 γὰρ = for ⟶ ZH: 因为 | EN: for
+11 οὐκ = not (no) ⟶ ZH: 没 | EN: —
+12 ἔσται = will be (to be) ⟶ ZH: 有 | EN: —
+13 ἐκεῖ = there. (there) ⟶ ZH: 在那里 | EN: there
+
+## 66:21:26
+JA: 人々は諸国民の栄光と誉れとを都に携えて来る。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 οἴσουσιν = they will bring (to bear/lead) ⟶ ZH: 带 | EN: they will bring
+3 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+4 δόξαν = glory ⟶ ZH: 荣耀 | EN: glory
+5 καὶ = and ⟶ ZH: — | EN: and
+6 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+7 τιμὴν = honor ⟶ ZH: 尊贵 | EN: honor
+8 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 ἐθνῶν = nations (Gentile nation) ⟶ ZH: 列国的 | EN: nations
+10 εἰς = into (toward) ⟶ ZH: 进 | EN: into
+11 αὐτήν = it. (he/she/it/self) ⟶ ZH: 那城 | EN: it

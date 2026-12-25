@@ -1,0 +1,221 @@
+## 27:5:6
+JA: その時、王の顔色は変わり、思いが彼を騒がせ、腰の関節はゆるみ、ひざは互いに打ち合った。
+1 אֱדַיִן = then ⟶ ZH: 于是 | EN: then
+2 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: —
+3 זִיוֹהִי = brightness<es> his (splendor) ⟶ ZH: 脸色 | EN: —
+4 שְׁנוֹהִי = they changed him (to change) ⟶ ZH: 变了 | EN: changed
+5 וְרַעיֹנֹהִי = and thoughts his (thought) ⟶ ZH: 他的思念 | EN: thoughts
+6 יְבַהֲלוּנֵּהּ = they alarmed him (to dismay) ⟶ ZH: 惊惶 | EN: —
+7 וְקִטְרֵי = and [the] joints of (joint) ⟶ ZH: 节 | EN: and the joints of
+8 חַרְצֵהּ = loin[s] his (loin) ⟶ ZH: 腰 | EN: loins
+9 מִשְׁתָּרַיִן = [were] loosened (to loose) ⟶ ZH: 松开 | EN: —
+10 וְאַרְכֻבָּתֵהּ = and knees his (knee) ⟶ ZH: 他的双膝 | EN: knees
+11 דָּא = this [one] ⟶ ZH: 彼此 | EN: one
+12 לְדָא = to this [one] ⟶ ZH: 彼此 | EN: —
+13 נָקְשָׁן = [were] knocking (to knock) ⟶ ZH: 相碰 | EN: —
+
+## 27:5:7
+JA: 王は大声で呼ばわり、魔術師、カルデヤ人、占星術者を連れて来させた。王はバビロンの知者たちに答えて言った。「だれでもこの文字を読み、その解き明かしをわたしに示す者は、紫の衣を着せられ、首に金の鎖をかけ、国で第三の者として治める。」
+1 קָרֵא = [was] calling ⟶ ZH: 吩咐 | EN: calls
+2 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+3 בְּחַיִל = with power (strength) ⟶ ZH: 大声 | EN: —
+4 לְהֶעָלָה = to bring in (to come) ⟶ ZH: 领进来 | EN: bring
+5 לְאָשְׁפַיָּא = <obj.> conjurers the (enchanter) ⟶ ZH: 用法术的 | EN: —
+6 כַּשְׂדָּאֵי = Chaldeans the (Chaldean) ⟶ ZH: 迦勒底人 | EN: Chaldeans
+7 וְגָזְרַיָּא = and astrologers the (to determine) ⟶ ZH: 观兆的 | EN: —
+8 עָנֵה = [was] replying (to answer) ⟶ ZH: — | EN: —
+9 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+10 וְאָמַר = and [was] saying (to say) ⟶ ZH: 说 | EN: said
+11 לְחַכִּימֵי = to [the] wise men of (wise) ⟶ ZH: 智慧人 | EN: to the wise men of
+12 בָבֶל = Babylon ⟶ ZH: 巴比伦 | EN: Babylon
+13 דִּי = that ⟶ ZH: — | EN: that
+14 כָל־ = any (all) ⟶ ZH: 谁 | EN: Any
+15 אֱנָשׁ = person (man) ⟶ ZH: 谁 | EN: —
+16 דִּי־ = who ⟶ ZH: — | EN: who
+17 יִקְרֵה = he will read aloud ⟶ ZH: 读 | EN: reads
+18 כְּתָבָה = writing the (inscription) ⟶ ZH: 文字 | EN: writing
+19 דְנָה = this ⟶ ZH: 这 | EN: this
+20 וּפִשְׁרֵהּ = and interpretation its (interpretation) ⟶ ZH: 讲解 | EN: interpretation
+21 יְחַוִּנַּנִי = he will declare to me (to show) ⟶ ZH: 告诉我 | EN: —
+22 אַרְגְּוָנָא = <the> purple (purple) ⟶ ZH: 紫袍 | EN: purple
+23 יִלְבַּשׁ = he will be clothed (to clothe) ⟶ ZH: 身穿 | EN: —
+24 וְהַמְנִיכָא = and necklace the (chain) ⟶ ZH: 链 | EN: —
+25 דִי־ = of ⟶ ZH: — | EN: of
+26 דַהֲבָא = <the> gold (gold) ⟶ ZH: 金 | EN: gold
+27 עַל־ = [will be] on (since) ⟶ ZH: — | EN: —
+28 צַוְּארֵהּ = neck his (neck) ⟶ ZH: 颈 | EN: neck
+29 וְתַלְתִּי = and third (third) ⟶ ZH: 第三 | EN: third
+30 בְמַלְכוּתָא = in kingdom the (kingdom) ⟶ ZH: 国 | EN: kingdom
+31 יִשְׁלַט ס = he will rule (to rule) ⟶ ZH: — | EN: —
+
+## 27:5:8
+JA: その時、王の知者たちはみな入って来たが、その文字を読むことも、その解き明かしを王に知らせることもできなかった。
+1 אֱדַיִן = then ⟶ ZH: 于是 | EN: Then
+2 עָלִּין = [were] going in (to come) ⟶ ZH: 进来 | EN: —
+3 כֹּל = all ⟶ ZH: 一切 | EN: all
+4 חַכִּימֵי = [the] wise men of (wise) ⟶ ZH: 智慧人 | EN: the wise men of
+5 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+6 וְלָא־ = and not (not) ⟶ ZH: 不 | EN: —
+7 כָהֲלִין = [they were] able (be able) ⟶ ZH: 能 | EN: able
+8 כְּתָבָא = writing the (inscription) ⟶ ZH: 文字 | EN: writing
+9 לְמִקְרֵא = to read aloud (to read) ⟶ ZH: 读 | EN: read
+10 וּפִשְׁרֵהּ = and interpretation its (interpretation) ⟶ ZH: 讲解 | EN: interpretation
+11 לְהוֹדָעָה = to make known (to know) ⟶ ZH: 告诉 | EN: to make known
+12 לְמַלְכָּא = to king the ⟶ ZH: 王 | EN: king
+
+## 27:5:9
+JA: そこでベルシャザル王はひどく騒ぎ、顔色が変わり、貴族たちもうろたえた。
+1 אֱדַיִן = then ⟶ ZH: — | EN: then
+2 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: King
+3 בֵלְשַׁאצַּר = Belshazzar ⟶ ZH: 伯沙撒 | EN: Belshazzar
+4 שַׂגִּיא = exceedingly (greatly) ⟶ ZH: 甚 | EN: greatly
+5 מִתְבָּהַל = [was] alarmed (to dismay) ⟶ ZH: 惊惶 | EN: troubled
+6 וְזִיוֹהִי = and brightness<es> his (splendor) ⟶ ZH: 脸色 | EN: his countenance
+7 שָׁנַיִן = [were] changing (to change) ⟶ ZH: 改变 | EN: changing
+8 עֲלוֹהִי = on him (since) ⟶ ZH: — | EN: in him
+9 וְרַבְרְבָנוֹהִי = and nobles his (noble) ⟶ ZH: 他的大臣 | EN: his great men
+10 מִשְׁתַּבְּשִׁין = [were] dumbfounded (be perplexed) ⟶ ZH: 困惑 | EN: perplexed
+
+## 27:5:10
+JA: 王妃は、王とその貴族たちの言葉のために宴会の家に入って来た。王妃は答えて言った。「王よ、とこしえに生きられますように。あなたの思いがあなたを騒がせないように。顔色を変えられませんように。
+1 מַלְכְּתָא = queen the ⟶ ZH: 王后 | EN: The queen
+2 לָקֳבֵל = <to> before (before) ⟶ ZH: 因 | EN: on account of
+3 מִלֵּי = [the] words of (word) ⟶ ZH: 话 | EN: the words of
+4 מַלְכָּא = king the ⟶ ZH: 王 | EN: the king
+5 וְרַבְרְבָנוֹהִי = and nobles his (noble) ⟶ ZH: 他大臣 | EN: his great men
+6 לְבֵית = to [the] house of (house) ⟶ ZH: 厅 | EN: to the banquet-house
+7 מִשְׁתְּיָא = feast the (feast) ⟶ ZH: 宴会 | EN: to the banquet-house
+8 עַלַּת = she went in (to come) ⟶ ZH: 进入 | EN: come up
+9 עֲנָת = she replied (to answer) ⟶ ZH: — | EN: answered
+10 מַלְכְּתָא = queen the ⟶ ZH: 王后 | EN: The queen
+11 וַאֲמֶרֶת = and she said (to say) ⟶ ZH: 说 | EN: and said
+12 מַלְכָּא = king O ⟶ ZH: 王 | EN: king
+13 לְעָלְמִין = for ever (perpetuity) ⟶ ZH: 万岁 | EN: for all ages
+14 חֱיִי = live! (to live) ⟶ ZH: 万岁 | EN: live
+15 אַל־ = may not ⟶ ZH: 不要 | EN: do not let
+16 יְבַהֲלוּךְ = they alarm you (to dismay) ⟶ ZH: 惊惶 | EN: trouble you
+17 רַעְיוֹנָךְ = thought[s] your (thought) ⟶ ZH: 你的思念 | EN: thoughts
+18 וְזִיוָיךְ = and brightness<es> your (splendor) ⟶ ZH: 你的脸色 | EN: your countenance
+19 אַל־ = may not ⟶ ZH: 不要 | EN: nor
+20 יִשְׁתַּנּוֹ = they be changed (to change) ⟶ ZH: 改变 | EN: be changed
+
+## 27:5:11
+JA: あなたの国に、聖なる神々の霊を宿す一人の人がいます。あなたの父の時代に、光と悟りと神々の知恵のような知恵が彼のうちに見いだされました。あなたの父ネブカデネザル王は、彼を呪術者、魔術師、カルデヤ人、占星術者の長とされました。王よ、あなたの父がです。
+1 אִיתַי = there (there is) ⟶ ZH: 有 | EN: there
+2 גְּבַר = [is] a man (man) ⟶ ZH: 人 | EN: is a man
+3 בְּמַלְכוּתָךְ = in kingdom your (kingdom) ⟶ ZH: 国 | EN: kingdom
+4 דִּי = who (that) ⟶ ZH: — | EN: —
+5 רוּחַ = a spirit of (spirit) ⟶ ZH: 灵 | EN: spirit
+6 אֱלָהִין = gods ⟶ ZH: 神 | EN: gods
+7 קַדִּישִׁין = holy ⟶ ZH: 圣 | EN: holy
+8 בֵּהּ = [is] in him ⟶ ZH: 里头 | EN: —
+9 וּבְיוֹמֵי = and in [the] days of (day) ⟶ ZH: 日子 | EN: and in the days of
+10 אֲבוּךְ = father your ⟶ ZH: 父亲 | EN: father
+11 נַהִירוּ = illumination ⟶ ZH: 光明 | EN: —
+12 וְשָׂכְלְתָנוּ = and insight (insight) ⟶ ZH: 悟性 | EN: —
+13 וְחָכְמָה = and wisdom ⟶ ZH: 智慧 | EN: wisdom
+14 כְּחָכְמַת־ = like [the] wisdom of ⟶ ZH: 好像 | EN: —
+15 אֱלָהִין = gods ⟶ ZH: 神 | EN: —
+16 הִשְׁתְּכַחַת = it was found (to find) ⟶ ZH: 有 | EN: found
+17 בֵּהּ = in him ⟶ ZH: 里头 | EN: in him
+18 וּמַלְכָּא = and king the ⟶ ZH: 王 | EN: King
+19 נְבֻכַדְנֶצַּר = Nebuchadnezzar ⟶ ZH: 尼布甲尼撒 | EN: Nebuchadnezzar
+20 אֲבוּךְ = father your ⟶ ZH: 父亲 | EN: father
+21 רַב = chief of (great) ⟶ ZH: 领袖 | EN: chief of
+22 חַרְטֻמִּין = [the] magicians (magician) ⟶ ZH: 术士 | EN: —
+23 אָשְׁפִין = conjurers (enchanter) ⟶ ZH: 用法术的 | EN: —
+24 כַּשְׂדָּאִין = Chaldeans (Chaldean) ⟶ ZH: 迦勒底人 | EN: Chaldeans
+25 גָּזְרִין = astrologers (to determine) ⟶ ZH: 观兆的 | EN: —
+26 הֲקִימֵהּ = he appointed him (to stand) ⟶ ZH: 立 | EN: —
+27 אֲבוּךְ = father your ⟶ ZH: 父亲 | EN: father
+28 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+
+## 27:5:12
+JA: それは、優れた霊と知識と悟り、すなわち夢を解き、なぞを明かし、結び目を解く力が、彼、すなわち王がベルテシャザルと名づけたダニエルのうちに見いだされたからです。今、ダニエルを呼んでください。彼が解き明かしを示すでしょう。」
+1 כָּל־ = as to (to) ⟶ ZH: 因为 | EN: —
+2 קֳבֵל = because (before) ⟶ ZH: 因为 | EN: because
+3 דִּי = that ⟶ ZH: — | EN: that
+4 רוּחַ = a spirit (spirit) ⟶ ZH: 灵 | EN: spirit
+5 יַתִּירָה = extraordinary (preeminent) ⟶ ZH: 美好 | EN: —
+6 וּמַנְדַּע = and understanding (knowledge) ⟶ ZH: 知识 | EN: and understanding
+7 וְשָׂכְלְתָנוּ = and insight (insight) ⟶ ZH: 悟性 | EN: —
+8 מְפַשַּׁר = an interpreter of (to interpret) ⟶ ZH: 解 | EN: —
+9 חֶלְמִין = dreams (dream) ⟶ ZH: 梦 | EN: dreams
+10 וַאַחֲוָיַת = and declaring of (explanation) ⟶ ZH: 说明 | EN: —
+11 אֲחִידָן = riddles (riddle) ⟶ ZH: 谜语 | EN: —
+12 וּמְשָׁרֵא = and loosening of (to loose) ⟶ ZH: 解开 | EN: —
+13 קִטְרִין = knots (joint) ⟶ ZH: 疑难 | EN: knots
+14 הִשְׁתְּכַחַת = it was found (to find) ⟶ ZH: 有 | EN: found
+15 בֵּהּ = in him (him) ⟶ ZH: 他里头 | EN: in him
+16 בְּדָנִיֵּאל = in Daniel ⟶ ZH: 但以理 | EN: in Daniel
+17 דִּי־ = whom ⟶ ZH: — | EN: —
+18 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: king
+19 שָׂם־ = he made (to set) ⟶ ZH: 称为 | EN: made
+20 שְׁמֵהּ = name his (name) ⟶ ZH: — | EN: name
+21 בֵּלְטְשַׁאצַּר = Belteshazzar ⟶ ZH: 伯提沙撒 | EN: Belteshazzar
+22 כְּעַן = now ⟶ ZH: 现在 | EN: now
+23 דָּנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+24 יִתְקְרֵי = let him be summoned (to read) ⟶ ZH: 召 | EN: let
+25 וּפִשְׁרָה = and interpretation the (interpretation) ⟶ ZH: 讲解 | EN: interpretation
+26 יְהַחֲוֵה פ = he will declare (to show) ⟶ ZH: 说明 | EN: —
+
+## 27:5:13
+JA: そこでダニエルは王の前に連れて来られた。王はダニエルに答えて言った。「あなたが、わたしの父である王がユダから連れて来たユダの捕囚の子らの一人、ダニエルか。
+1 בֵּאדַיִן = <in> then (then) ⟶ ZH: 于是 | EN: Then
+2 דָּנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+3 הֻעַל = he was brought (to come) ⟶ ZH: 领 | EN: brought
+4 קֳדָם = before ⟶ ZH: 面前 | EN: before
+5 מַלְכָּא = king the ⟶ ZH: 王 | EN: king; the
+6 עָנֵה = [was] replying (to answer) ⟶ ZH: — | EN: —
+7 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+8 וְאָמַר = and [was] saying (to say) ⟶ ZH: 说 | EN: said
+9 לְדָנִיֵּאל = to Daniel ⟶ ZH: 但以理 | EN: to Daniel
+10 אַנְתְּ = you ⟶ ZH: 你 | EN: You
+11 הוּא = he (he;_she;_it) ⟶ ZH: — | EN: —
+12 דָנִיֵּאל = [are] Daniel ⟶ ZH: 但以理 | EN: Daniel
+13 דִּי־ = who ⟶ ZH: — | EN: who
+14 מִן־ = [is] one of ⟶ ZH: 一个 | EN: —
+15 בְּנֵי = [the] sons of (son) ⟶ ZH: 人 | EN: the sons of
+16 גָלוּתָא = exile the (captivity) ⟶ ZH: — | EN: —
+17 דִּי = of ⟶ ZH: — | EN: of
+18 יְהוּד = Judah ⟶ ZH: 犹大 | EN: Judah
+19 דִּי = whom ⟶ ZH: — | EN: whom
+20 הַיְתִי = he brought (to come) ⟶ ZH: 掳来 | EN: —
+21 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+22 אַבִי = father my (father) ⟶ ZH: 父 | EN: father
+23 מִן־ = from ⟶ ZH: 从 | EN: —
+24 יְהוּד = Judah ⟶ ZH: 犹大 | EN: Judah
+
+## 27:5:14
+JA: わたしはあなたについて、神々の霊があなたのうちにあり、光と悟りと優れた知恵があなたのうちに見いだされると聞いた。
+1 וְשִׁמְעֵת = and I have heard (to hear) ⟶ ZH: 听说 | EN: And I have heard
+2 עֲלָךְ = concerning you (since) ⟶ ZH: — | EN: —
+3 דִּי = that ⟶ ZH: — | EN: that
+4 רוּחַ = a spirit of (spirit) ⟶ ZH: 灵 | EN: spirit
+5 אֱלָהִין = gods (god) ⟶ ZH: 神的 | EN: gods
+6 בָּךְ = [is] in you ⟶ ZH: 里头 | EN: you
+7 וְנַהִירוּ = and illumination (illumination) ⟶ ZH: 光明 | EN: —
+8 וְשָׂכְלְתָנוּ = and insight (insight) ⟶ ZH: 悟性 | EN: —
+9 וְחָכְמָה = and wisdom (wisdom) ⟶ ZH: 智慧 | EN: wisdom
+10 יַתִּירָה = extraordinary (preeminent) ⟶ ZH: 美好的 | EN: —
+11 הִשְׁתְּכַחַת = it was found (to find) ⟶ ZH: 有 | EN: found
+12 בָּךְ = in you ⟶ ZH: — | EN: in you
+
+## 27:5:15
+JA: 今、知者たちと魔術師たちがわたしの前に連れて来られ、この文字を読んでその解き明かしをわたしに知らせようとしたが、彼らはその事の解き明かしを示すことができなかった。
+1 וּכְעַן = and now (now) ⟶ ZH: 现在 | EN: And now
+2 הֻעַלּוּ = they have been brought (to come) ⟶ ZH: 领到 | EN: —
+3 קָדָמַי = before me (before) ⟶ ZH: 我面前 | EN: before me
+4 חַכִּימַיָּא = wise men the (wise) ⟶ ZH: 智慧人 | EN: wise men, the
+5 אָשְׁפַיָּא = conjurers the (enchanter) ⟶ ZH: 用法术的 | EN: —
+6 דִּי־ = that ⟶ ZH: — | EN: that
+7 כְתָבָה = writing the (inscription) ⟶ ZH: 文字 | EN: writing
+8 דְנָה = this ⟶ ZH: 这 | EN: this
+9 יִקְרוֹן = they will read aloud (to read) ⟶ ZH: 读 | EN: read
+10 וּפִשְׁרֵהּ = and interpretation its ⟶ ZH: 讲解 | EN: interpretation
+11 לְהוֹדָעֻתַנִי = to make known to me (to know) ⟶ ZH: 告诉我 | EN: know
+12 וְלָא־ = and not (not) ⟶ ZH: 不 | EN: —
+13 כָהֲלִין = [they were] able (be able) ⟶ ZH: 能 | EN: able
+14 פְּשַׁר־ = [the] interpretation of ⟶ ZH: 讲解 | EN: the interpretation of
+15 מִלְּתָא = matter the (word) ⟶ ZH: 事 | EN: —
+16 לְהַחֲוָיָה = to declare (to show) ⟶ ZH: 说明 | EN: —

@@ -1,0 +1,204 @@
+## 43:18:5
+JA: 彼らは彼に答えた。「ナザレのイエスを。」彼は彼らに言われる。「私である。」彼を引き渡そうとしていたユダも、彼らと一緒に立っていた。
+1 ἀπεκρίθησαν = They answered (to answer) ⟶ ZH: 回答 | EN: They answered
+2 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 他 | EN: —
+3 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ναζωραῖον = of Nazareth. (Nazarene) ⟶ ZH: 拿撒勒人 | EN: —
+6 λέγει = He says (to speak) ⟶ ZH: 说 | EN: says
+7 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+8 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 Ἰησοῦς· = Jesus: (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 ἐγώ = I myself (I/we) ⟶ ZH: 我 | EN: —
+11 εἰμι = am [He]. (to be) ⟶ ZH: 就是 | EN: —
+12 εἱστήκει = Had been standing (to stand) ⟶ ZH: 站 | EN: standing
+13 δὲ = now (but/and) ⟶ ZH: — | EN: —
+14 καὶ = also (and) ⟶ ZH: 也 | EN: —
+15 Ἰούδας = Judas (Judah/Judas/Jude) ⟶ ZH: 犹大 | EN: Judas
+16 ὁ = who (the/this/who) ⟶ ZH: — | EN: who
+17 παραδιδοὺς = is delivering up (to deliver) ⟶ ZH: 出卖 | EN: delivered
+18 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+19 μετ᾽ = with (with/after) ⟶ ZH: 同 | EN: with
+20 αὐτῶν = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 43:18:6
+JA: 彼が彼らに「私である」と言われたとき、彼らは後ずさりして、地に倒れた。
+1 ὡς = When (which/how) ⟶ ZH: 一 | EN: When
+2 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: therefore
+3 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+4 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+5 ὅτι· = that: (that/since) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 ἐγώ = I myself (I/we) ⟶ ZH: 我 | EN: —
+7 εἰμι = am [He], (to be) ⟶ ZH: 就是 | EN: —
+8 ἀπῆλθον = they drew (to go away) ⟶ ZH: 退 | EN: —
+9 εἰς = toward ⟶ ZH: — | EN: —
+10 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ὀπίσω = back (after) ⟶ ZH: 后 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἔπεσαν = fell (to collapse) ⟶ ZH: 倒 | EN: fell
+14 χαμαί = to [the] ground. (on the ground) ⟶ ZH: 地上 | EN: ground
+
+## 43:18:7
+JA: そこで再び彼らに尋ねられた。「だれを捜しているのか。」彼らは言った。「ナザレのイエスを。」
+1 Πάλιν = Again ⟶ ZH: 又 | EN: Again
+2 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: therefore
+3 ἐπηρώτησεν = He questioned (to question) ⟶ ZH: 问 | EN: He questioned
+4 αὐτούς· = them: (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 τίνα = Whom (which?) ⟶ ZH: 谁 | EN: Whom
+6 ζητεῖτε; = seek you? (to seek) ⟶ ZH: 找 | EN: seek
+7 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 δὲ = And (but/and) ⟶ ZH: — | EN: And
+9 εἶπαν· = they said; (to say) ⟶ ZH: 说 | EN: they said
+10 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+11 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Ναζωραῖον = of Nazareth. (Nazarene) ⟶ ZH: 拿撒勒人 | EN: —
+
+## 43:18:8
+JA: イエスは答えられた。「私であると言ったではないか。私を捜しているのなら、この人々は去らせよ。」
+1 ἀπεκρίθη = Answered (to answer) ⟶ ZH: 回答 | EN: answered
+2 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+4 εἶπον = I have told (to say) ⟶ ZH: 告诉 | EN: —
+5 ὑμῖν = you ⟶ ZH: 你们 | EN: you
+6 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+7 ἐγώ = I myself (I/we) ⟶ ZH: 我 | EN: —
+8 εἰμι = am [He]. (to be) ⟶ ZH: 就是 | EN: —
+9 εἰ = If ⟶ ZH: 若 | EN: if
+10 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: —
+11 ἐμὲ = Me myself (I/we) ⟶ ZH: 我 | EN: —
+12 ζητεῖτε = you seek, (to seek) ⟶ ZH: 找 | EN: you seek
+13 ἄφετε = do allow (to release) ⟶ ZH: 让 | EN: —
+14 τούτους = these (this/he/she/it) ⟶ ZH: 这些人 | EN: these
+15 ὑπάγειν· = to go away; (to go) ⟶ ZH: 去 | EN: to go away
+
+## 43:18:9
+JA: それは、「あなたが私に与えてくださった者のうち、私は一人も失わなかった」と彼が言われた言葉が成就するためであった。
+1 ἵνα = so that (in order that/to) ⟶ ZH: 要 | EN: —
+2 πληρωθῇ = may be fulfilled (to fulfill) ⟶ ZH: 应验 | EN: fulfilled
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 λόγος = word ⟶ ZH: 话 | EN: word
+5 ὃν = that (which) ⟶ ZH: 所 | EN: that
+6 εἶπεν = He had spoken (to say) ⟶ ZH: 说 | EN: —
+7 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+8 οὓς = Those whom (which) ⟶ ZH: 人 | EN: Those whom
+9 δέδωκάς = You have given (to give) ⟶ ZH: 赐给 | EN: You have given
+10 μοι = Me (I/we) ⟶ ZH: 我 | EN: Me
+11 οὐκ = not (no) ⟶ ZH: 没有 | EN: not
+12 ἀπώλεσα = I lost (to destroy) ⟶ ZH: 失落 | EN: —
+13 ἐξ = of (out from) ⟶ ZH: — | EN: of
+14 αὐτῶν = them (he/she/it/self) ⟶ ZH: — | EN: them
+15 οὐδένα = not [one]. (none) ⟶ ZH: 一个 | EN: one
+
+## 43:18:10
+JA: シモン・ペテロは剣を持っていたので、それを抜いて大祭司の僕に切りかかり、その右の耳を切り落とした。その僕の名はマルコスであった。
+1 Σίμων = Simon ⟶ ZH: 西门 | EN: Simon
+2 οὖν = then (therefore/then) ⟶ ZH: — | EN: —
+3 Πέτρος = Peter ⟶ ZH: 彼得 | EN: Peter
+4 ἔχων = having (to have/be) ⟶ ZH: 带着 | EN: having
+5 μάχαιραν = a sword (sword) ⟶ ZH: 刀 | EN: a sword
+6 εἵλκυσεν = drew (to draw/persuade) ⟶ ZH: 拔出来 | EN: drew
+7 αὐτὴν = it (he/she/it/self) ⟶ ZH: — | EN: it
+8 καὶ = and ⟶ ZH: 就 | EN: and
+9 ἔπαισεν = he struck (to strike) ⟶ ZH: 砍了 | EN: struck
+10 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+11 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 ἀρχιερέως = high priest (high-priest) ⟶ ZH: 大祭司 | EN: —
+13 δοῦλον = servant (slave) ⟶ ZH: 仆人 | EN: servant
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἀπέκοψεν = cut off (to cut off) ⟶ ZH: 削掉 | EN: cut off
+16 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+17 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+18 ὠτάριον = ear ⟶ ZH: 耳 | EN: —
+19 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 δεξιόν· = right; (right) ⟶ ZH: 右 | EN: right
+21 ἦν = Was (to be) ⟶ ZH: — | EN: was
+22 δὲ = now (but/and) ⟶ ZH: — | EN: —
+23 ὄνομα = name ⟶ ZH: 名叫 | EN: name
+24 τῷ = of the (the/this/who) ⟶ ZH: — | EN: —
+25 δούλῳ = servant (slave) ⟶ ZH: 仆人 | EN: servant
+26 Μάλχος = Malchus. (Malchus) ⟶ ZH: 马勒古 | EN: Malchus
+
+## 43:18:11
+JA: そこでイエスはペテロに言われた。「剣をさやに納めよ。父が私に与えてくださった杯を、私が飲まないでいられようか。」
+1 Εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 οὖν = therefore (therefore/then) ⟶ ZH: 于是 | EN: therefore
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Πέτρῳ· = to Peter; (Peter) ⟶ ZH: 彼得 | EN: to Peter
+7 βάλε = do put (to throw) ⟶ ZH: 收 | EN: Put
+8 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+9 μάχαιραν = sword ⟶ ZH: 刀 | EN: sword
+10 σου = of you (you) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 εἰς = into (toward) ⟶ ZH: 入 | EN: into
+12 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+13 θήκην = sheath. (sheath) ⟶ ZH: 鞘 | EN: sheath
+14 τὸ = The (the/this/who) ⟶ ZH: 那 | EN: the
+15 ποτήριον = cup ⟶ ZH: 杯 | EN: cup
+16 ὃ = which ⟶ ZH: 所 | EN: —
+17 δέδωκέν = has given (to give) ⟶ ZH: 给 | EN: has given
+18 μοι = Me (I/we) ⟶ ZH: 我 | EN: Me
+19 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+20 πατὴρ = Father ⟶ ZH: 父 | EN: Father
+21 οὐ = certainly (no) ⟶ ZH: 岂可不 | EN: —
+22 μὴ = surely (not) ⟶ ZH: 岂可不 | EN: —
+23 πίω = shall I drink (to drink) ⟶ ZH: 喝 | EN: drink
+24 αὐτό; = it? (he/she/it/self) ⟶ ZH: — | EN: it
+
+## 43:18:12
+JA: そこで一隊の兵士と千人隊長とユダヤ人の下役たちは、イエスを捕らえて縛り、
+1 Ἡ = <the> (the/this/who) ⟶ ZH: 那 | EN: —
+2 οὖν = Then (therefore/then) ⟶ ZH: 于是 | EN: —
+3 σπεῖρα = the cohort (band) ⟶ ZH: 队兵 | EN: —
+4 καὶ = and ⟶ ZH: 和 | EN: and
+5 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+6 χιλίαρχος = commander (military officer) ⟶ ZH: 千夫长 | EN: —
+7 καὶ = and ⟶ ZH: 并 | EN: and
+8 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+9 ὑπηρέται = officers (servant) ⟶ ZH: 差役 | EN: officers
+10 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+11 Ἰουδαίων = Jews (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+12 συνέλαβον = took hold of (to seize/conceive/help) ⟶ ZH: 拿住 | EN: took
+13 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+15 καὶ = and ⟶ ZH: — | EN: and
+16 ἔδησαν = bound (to bind) ⟶ ZH: 捆绑了 | EN: bound
+17 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 43:18:13
+JA: まずアンナスのところに連れて行った。彼は、その年の大祭司であったカヤパのしゅうとだったからである。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 ἤγαγον = they brought away (to bring) ⟶ ZH: 带 | EN: away
+3 αὐτὸν = him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+5 Ἅνναν = Annas ⟶ ZH: 亚那 | EN: Annas
+6 πρῶτον· = first; (first) ⟶ ZH: 先 | EN: first
+7 ἦν = he was (to be) ⟶ ZH: 是 | EN: he was
+8 γὰρ = for ⟶ ZH: 因为 | EN: for
+9 πενθερὸς = father-in-law ⟶ ZH: 岳父 | EN: father-in-law
+10 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Καϊάφα = of Caiaphas (Caiaphas) ⟶ ZH: 该亚法的 | EN: of Caiaphas
+12 ὃς = who (which) ⟶ ZH: 大祭司的 | EN: who
+13 ἦν = was (to be) ⟶ ZH: 作 | EN: was
+14 ἀρχιερεὺς = high priest (high-priest) ⟶ ZH: 大祭司的 | EN: priest
+15 τοῦ = on the (the/this/who) ⟶ ZH: — | EN: —
+16 ἐνιαυτοῦ = year ⟶ ZH: 年 | EN: year
+17 ἐκείνου = same. (that) ⟶ ZH: 那一 | EN: —
+
+## 43:18:14
+JA: カヤパは、一人の人が民のために死ぬのは得策である、とユダヤ人たちに助言した者である。
+1 ἦν = Was (to be) ⟶ ZH: 就是 | EN: was
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 Καϊάφας = Caiaphas ⟶ ZH: 该亚法 | EN: Caiaphas
+4 ὁ = the [one] (the/this/who) ⟶ ZH: 那位 | EN: one
+5 συμβουλεύσας = having given counsel (to consult) ⟶ ZH: 献策 | EN: counsel
+6 τοῖς = to the (the/this/who) ⟶ ZH: 向 | EN: to the
+7 Ἰουδαίοις = Jews (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+8 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+9 συμφέρει = it is profitable (to be profitable) ⟶ ZH: 有益 | EN: —
+10 ἕνα = for one (one) ⟶ ZH: 一个 | EN: —
+11 ἄνθρωπον = man (a human) ⟶ ZH: 人 | EN: man
+12 ἀποθανεῖν = to die ⟶ ZH: 死 | EN: —
+13 ὑπὲρ = for (above/for) ⟶ ZH: 替 | EN: for
+14 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+15 λαοῦ = people. (a people) ⟶ ZH: 百姓 | EN: people

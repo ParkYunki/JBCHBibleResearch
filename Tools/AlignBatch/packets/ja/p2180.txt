@@ -1,0 +1,200 @@
+## 27:2:32
+JA: その像は、頭は純金、胸と腕は銀、腹と腿は青銅、
+1 הוּא = it (he;_she;_it) ⟶ ZH: 这 | EN: —
+2 צַלְמָא = image the (image) ⟶ ZH: 像 | EN: image
+3 רֵאשֵׁהּ = head its (head) ⟶ ZH: 头 | EN: head
+4 דִּי־ = of ⟶ ZH: — | EN: of
+5 דְהַב = gold ⟶ ZH: 金 | EN: gold
+6 טָב = good (fine) ⟶ ZH: 纯 | EN: —
+7 חֲדוֹהִי = breast<s> its (breast) ⟶ ZH: 胸膛 | EN: its
+8 וּדְרָעוֹהִי = and arms its (arm) ⟶ ZH: 和膀臂 | EN: arms
+9 דִּי = of ⟶ ZH: — | EN: of
+10 כְסַף = silver ⟶ ZH: 银 | EN: silver
+11 מְעוֹהִי = belli<es> its (belly) ⟶ ZH: 肚腹 | EN: its
+12 וְיַרְכָתֵהּ = and loins its (thigh) ⟶ ZH: 和腰 | EN: its
+13 דִּי = of ⟶ ZH: — | EN: of
+14 נְחָשׁ = bronze ⟶ ZH: 铜 | EN: bronze
+
+## 27:2:33
+JA: すねは鉄、足は一部が鉄、一部が粘土であった。
+1 שָׁקוֹהִי = legs its (leg) ⟶ ZH: 腿 | EN: legs
+2 דִּי = of ⟶ ZH: — | EN: of
+3 פַרְזֶל = iron ⟶ ZH: 铁 | EN: iron
+4 רַגְלוֹהִי = feet its (foot) ⟶ ZH: 脚 | EN: feet
+5 מִנְּהֵין = some of them ⟶ ZH: 部分 | EN: —
+6 דִּי = of ⟶ ZH: — | EN: of
+7 פַרְזֶל = iron ⟶ ZH: 铁 | EN: iron
+8 וּמִנְּהֵין = and some of them ⟶ ZH: 部分 | EN: —
+9 דִּי = of ⟶ ZH: — | EN: of
+10 חֲסַף = clay ⟶ ZH: 泥 | EN: clay
+
+## 27:2:34
+JA: あなたが見ておられると、一つの石が人の手によらずに切り出され、その像の鉄と粘土の足を打ち、それを砕いた。
+1 חָזֵה = seeing (to see) ⟶ ZH: 观看 | EN: —
+2 הֲוַיְתָ = you were (to be) ⟶ ZH: 观看 | EN: You were
+3 עַד = until (till) ⟶ ZH: 直到 | EN: until
+4 דִּי = that ⟶ ZH: — | EN: that
+5 הִתְגְּזֶרֶת = it was cut out (to determine) ⟶ ZH: 凿出来 | EN: cut
+6 אֶבֶן = a stone (stone) ⟶ ZH: 石头 | EN: a stone
+7 דִּי־ = which ⟶ ZH: — | EN: —
+8 לָא = not ⟶ ZH: 非 | EN: —
+9 בִידַיִן = [was] by hands (hand) ⟶ ZH: 人手 | EN: hands
+10 וּמְחָת = and it struck (to smite) ⟶ ZH: 打 | EN: struck
+11 לְצַלְמָא = <obj.> image the (image) ⟶ ZH: 像 | EN: image
+12 עַל־ = on (since) ⟶ ZH: — | EN: on
+13 רַגְלוֹהִי = feet its (foot) ⟶ ZH: 脚 | EN: feet
+14 דִּי = of ⟶ ZH: — | EN: of
+15 פַרְזְלָא = iron the (iron) ⟶ ZH: 铁 | EN: iron
+16 וְחַסְפָּא = and clay the (clay) ⟶ ZH: 泥 | EN: clay
+17 וְהַדֵּקֶת = and it shattered (to break up) ⟶ ZH: 砸碎 | EN: —
+18 הִמּוֹן = them (they) ⟶ ZH: 脚 | EN: them
+
+## 27:2:35
+JA: その時、鉄、粘土、青銅、銀、金はみなともに砕け、夏の打ち場のもみがらのようになり、風がそれを吹き払って、跡形もなくなった。そしてその像を打った石は大きな山となって、全地に満ちた。
+1 בֵּאדַיִן = <in> then (then) ⟶ ZH: 于是 | EN: then
+2 דָּקוּ = they were shattered (to break up) ⟶ ZH: 砸得粉碎 | EN: —
+3 כַחֲדָה = as one (one) ⟶ ZH: 一同 | EN: —
+4 פַּרְזְלָא = iron the (iron) ⟶ ZH: 铁 | EN: iron, the
+5 חַסְפָּא = clay the (clay) ⟶ ZH: 泥 | EN: clay, the
+6 נְחָשָׁא = bronze the (bronze) ⟶ ZH: 铜 | EN: bronze, the
+7 כַּסְפָּא = silver the (silver) ⟶ ZH: 银 | EN: silver
+8 וְדַהֲבָא = and gold the (gold) ⟶ ZH: 金 | EN: gold
+9 וַהֲווֹ = and they were ⟶ ZH: 成 | EN: —
+10 כְּעוּר = like chaff (chaff) ⟶ ZH: 糠秕 | EN: chaff
+11 מִן־ = from ⟶ ZH: — | EN: from
+12 אִדְּרֵי־ = threshing floors of (threshing floor) ⟶ ZH: 禾场 | EN: —
+13 קַיִט = summer ⟶ ZH: 夏天 | EN: summer
+14 וּנְשָׂא = and it carried away (to carry) ⟶ ZH: 吹散 | EN: carried
+15 הִמּוֹן = them (they) ⟶ ZH: — | EN: them
+16 רוּחָא = wind the (spirit) ⟶ ZH: 风 | EN: wind
+17 וְכָל־ = and any ⟶ ZH: — | EN: —
+18 אֲתַר = place ⟶ ZH: 处 | EN: place
+19 לָא־ = not ⟶ ZH: 无 | EN: —
+20 הִשְׁתֲּכַח = it was found (to find) ⟶ ZH: 寻 | EN: found
+21 לְהוֹן = for them (them) ⟶ ZH: — | EN: for them
+22 וְאַבְנָא = and stone the (stone) ⟶ ZH: 石头 | EN: stone
+23 דִּי־ = which (that) ⟶ ZH: — | EN: —
+24 מְחָת = it struck (to smite) ⟶ ZH: 打碎 | EN: struck
+25 לְצַלְמָא = <obj.> image the (image) ⟶ ZH: 像 | EN: image
+26 הֲוָת = it became ⟶ ZH: 变成 | EN: —
+27 לְטוּר = <into> a mountain (mountain) ⟶ ZH: 山 | EN: mountain
+28 רַב = great ⟶ ZH: 大 | EN: great
+29 וּמְלָת = and it filled (to fill) ⟶ ZH: 充满 | EN: filled
+30 כָּל־ = all ⟶ ZH: 全 | EN: all
+31 אַרְעָא = earth the (earth) ⟶ ZH: 地 | EN: —
+
+## 27:2:36
+JA: これがその夢です。わたしたちはその解き明かしを王の前に申し上げます。
+1 דְּנָה = this ⟶ ZH: 这 | EN: This
+2 חֶלְמָא = [was] dream the (dream) ⟶ ZH: 梦 | EN: dream
+3 וּפִשְׁרֵהּ = and interpretation its (interpretation) ⟶ ZH: 讲解 | EN: interpretation
+4 נֵאמַר = we will tell (to say) ⟶ ZH: 说明 | EN: tell
+5 קֳדָם־ = before ⟶ ZH: 面前 | EN: before
+6 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: king
+
+## 27:2:37
+JA: 王よ、あなたは諸王の王です。天の神はあなたに国と権力と力と栄誉を与えられました。
+1 אַנְתְּ = you ⟶ ZH: 你 | EN: You
+2 מַלְכָּא = king O ⟶ ZH: 王 | EN: king
+3 מֶלֶךְ = [are] [the] king of ⟶ ZH: 王 | EN: king
+4 מַלְכַיָּא = kings the ⟶ ZH: 诸王 | EN: kings
+5 דִּי = whom (that) ⟶ ZH: — | EN: —
+6 אֱלָהּ = [the] God of (god) ⟶ ZH: 上帝 | EN: the God of
+7 שְׁמַיָּא = heavens the (heaven) ⟶ ZH: 天上 | EN: heavens
+8 מַלְכוּתָא = kingdom the (kingdom) ⟶ ZH: 国度 | EN: kingdom
+9 חִסְנָא = power the (authority) ⟶ ZH: 权柄 | EN: —
+10 וְתָקְפָּא = and strength the (might) ⟶ ZH: 能力 | EN: strength
+11 וִיקָרָא = and honor the (honor) ⟶ ZH: 和尊荣 | EN: —
+12 יְהַב־ = he has given (to give) ⟶ ZH: 赐 | EN: given
+13 לָךְ = to you (you) ⟶ ZH: 给你 | EN: to you
+
+## 27:2:38
+JA: 人の子ら、野の獣、空の鳥がどこに住んでいても、神はそれらをあなたの手に渡し、あなたをそのすべての支配者とされました。あなたがその金の頭です。
+1 וּבְכָל־ = and over all ⟶ ZH: 凡 | EN: over
+2 דִּי = that ⟶ ZH: — | EN: —
+3 דָיְרִין = [are] dwelling (to dwell) ⟶ ZH: 住 | EN: are dwelling
+4 בְּנֵי־ = [the] sons of (son) ⟶ ZH: 世人 | EN: sons
+5 אֲנָשָׁא = <the> humankind (man) ⟶ ZH: 世人 | EN: —
+6 חֵיוַת = [the] animal[s] of (beast) ⟶ ZH: 走兽 | EN: —
+7 בָּרָא = field the (field) ⟶ ZH: 田野 | EN: field
+8 וְעוֹף־ = and [the] bird[s] of (bird) ⟶ ZH: 飞鸟 | EN: and the bird of
+9 שְׁמַיָּא = heavens the (heaven) ⟶ ZH: 天空 | EN: heavens
+10 יְהַב = he has given (to give) ⟶ ZH: 交 | EN: He has given
+11 בִּידָךְ = in hand your (hand) ⟶ ZH: 手 | EN: hand
+12 וְהַשְׁלְטָךְ = and he has made ruler you (to rule) ⟶ ZH: 掌管 | EN: —
+13 בְּכָלְּהוֹן = over all of them ⟶ ZH: 这一切 | EN: all
+14 אַנְתְּ = you ⟶ ZH: 你 | EN: you
+15 הוּא = [are] it (he;_she;_it) ⟶ ZH: 就是 | EN: —
+16 רֵאשָׁה = head the (head) ⟶ ZH: 头 | EN: head
+17 דִּי = of ⟶ ZH: — | EN: of
+18 דַהֲבָא = <the> gold (gold) ⟶ ZH: 金 | EN: gold
+
+## 27:2:39
+JA: あなたの後に、あなたより劣る別の国が起こり、さらに第三の青銅の国が起こって全地を治めます。
+1 וּבָתְרָךְ = and after you (place) ⟶ ZH: 在你以后 | EN: And after you
+2 תְּקוּם = it will arise (to stand) ⟶ ZH: 兴起 | EN: —
+3 מַלְכוּ = a kingdom ⟶ ZH: 国 | EN: kingdom
+4 אָחֳרִי = another ⟶ ZH: 另一 | EN: another
+5 אֲרַעא = earthward ⟶ ZH: 低劣 | EN: —
+6 מִנָּךְ = more than you (from) ⟶ ZH: 比你 | EN: than
+7 וּמַלְכוּ = and a kingdom ⟶ ZH: 国 | EN: kingdom
+8 תְלִיתָאָה = third ⟶ ZH: 第三 | EN: third
+9 אָחֳרִי = another ⟶ ZH: — | EN: another
+10 דִּי = of ⟶ ZH: — | EN: of
+11 נְחָשָׁא = bronze the (bronze) ⟶ ZH: 铜 | EN: bronze
+12 דִּי = which ⟶ ZH: — | EN: —
+13 תִשְׁלַט = it will rule (to rule) ⟶ ZH: 掌管 | EN: —
+14 בְּכָל־ = over all (all) ⟶ ZH: 全 | EN: over all
+15 אַרְעָא = earth the ⟶ ZH: 地 | EN: earth
+
+## 27:2:40
+JA: 第四の国は鉄のように強いでしょう。鉄はすべてのものを砕き、粉々にするからです。これらすべてを粉々にする鉄のように、それは砕き、粉々にします。
+1 וּמַלְכוּ = and a kingdom (kingdom) ⟶ ZH: 国 | EN: kingdom
+2 רְבִיעָאָה = fourth ⟶ ZH: 第四 | EN: fourth
+3 תֶּהֱוֵא = it will be (to be) ⟶ ZH: — | EN: —
+4 תַקִּיפָה = strong ⟶ ZH: 坚强 | EN: strong
+5 כְּפַרְזְלָא = like <the> iron ⟶ ZH: 如铁 | EN: iron
+6 כָּל־ = as to (to) ⟶ ZH: 因为 | EN: —
+7 קֳבֵל = because (before) ⟶ ZH: 因为 | EN: because
+8 דִּי = that ⟶ ZH: — | EN: that
+9 פַרְזְלָא = iron the ⟶ ZH: 铁 | EN: iron
+10 מְהַדֵּק = [is] shattering ⟶ ZH: 打碎 | EN: —
+11 וְחָשֵׁל = and [is] crushing (to shatter) ⟶ ZH: 压碎 | EN: —
+12 כֹּלָּא = <the> everything ⟶ ZH: 万物 | EN: —
+13 וּכְפַרְזְלָא = and like <the> iron ⟶ ZH: 如铁 | EN: iron
+14 דִּי־ = which ⟶ ZH: — | EN: —
+15 מְרָעַע = [is] crushing ⟶ ZH: 压碎 | EN: —
+16 כָּל־ = all ⟶ ZH: 一切 | EN: all
+17 אִלֵּין = these ⟶ ZH: 这 | EN: these
+18 תַּדִּק = it will shatter ⟶ ZH: 打碎 | EN: —
+19 וְתֵרֹעַ = so it may crush ⟶ ZH: 压碎 | EN: —
+
+## 27:2:41
+JA: あなたが足と足の指を、一部は陶工の粘土、一部は鉄であるのを見られたように、それは分裂した国となります。しかしそこには鉄の堅さがいくらかあります。あなたが鉄が粘土の土と混じっているのを見られたとおりです。
+1 וְדִי־ = and that ⟶ ZH: 既 | EN: —
+2 חֲזַיְתָה = you saw ⟶ ZH: 见 | EN: seen
+3 רַגְלַיָּא = feet the (foot) ⟶ ZH: 脚 | EN: feet
+4 וְאֶצְבְּעָתָא = and toes the (digit) ⟶ ZH: 和脚趾 | EN: toes
+5 מִנְּהֵן = some of them ⟶ ZH: 部分 | EN: some
+6 חֲסַף = clay ⟶ ZH: 泥 | EN: clay
+7 דִּי־ = of ⟶ ZH: 窑匠的 | EN: of
+8 פֶחָר = a potter (potter) ⟶ ZH: 窑匠的 | EN: —
+9 וּמִנְּהֵין = and some of them ⟶ ZH: 部分 | EN: —
+10 פַּרְזֶל = iron ⟶ ZH: 铁 | EN: iron
+11 מַלְכוּ = a kingdom (kingdom) ⟶ ZH: 国 | EN: kingdom
+12 פְלִיגָה = divided (to divide) ⟶ ZH: 分裂 | EN: divided
+13 תֶּהֱוֵה = it will be ⟶ ZH: 必 | EN: —
+14 וּמִן־ = and some of ⟶ ZH: — | EN: —
+15 נִצְבְּתָא = firmness the (firmness) ⟶ ZH: 坚固 | EN: —
+16 דִי = of ⟶ ZH: 铁的 | EN: of
+17 פַרְזְלָא = iron the ⟶ ZH: 铁的 | EN: iron
+18 לֶהֱוֵא־ = it will be ⟶ ZH: 必有 | EN: —
+19 בַהּ = in it (her) ⟶ ZH: 必有 | EN: in it
+20 כָּל־ = as to (to) ⟶ ZH: 因为 | EN: —
+21 קֳבֵל = because (before) ⟶ ZH: 因为 | EN: because
+22 דִּי = that ⟶ ZH: 因为 | EN: that
+23 חֲזַיְתָה = you saw ⟶ ZH: 见 | EN: seen
+24 פַּרְזְלָא = iron the ⟶ ZH: 铁 | EN: iron
+25 מְעָרַב = mixed (to mix) ⟶ ZH: 掺杂 | EN: mixed
+26 בַּחֲסַף = with [the] clay of ⟶ ZH: 与 | EN: clay
+27 טִינָא = clay the (common) ⟶ ZH: 泥土 | EN: —

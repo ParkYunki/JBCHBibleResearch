@@ -1,0 +1,201 @@
+## 26:40:3
+JA: 主がわたしをそこに連れて行かれると、見よ、一人の人がいた。その姿は青銅の姿のようで、手に亜麻の縄と測り竿を持ち、門に立っていた。
+1 וַיָּבֵיא = and he brought (to come (in)) ⟶ ZH: 带 | EN: And He brings
+2 אוֹתִי = <obj.> me ([Obj.]) ⟶ ZH: — | EN: me
+3 שָׁמָּה = there towards (there) ⟶ ZH: 那里 | EN: there
+4 וְהִנֵּה־ = and there! (behold) ⟶ ZH: 看哪 | EN: —
+5 אִישׁ = a man (man) ⟶ ZH: 人 | EN: a man
+6 מַרְאֵהוּ = appearance his ⟶ ZH: 他的形状 | EN: appearance
+7 כְּמַרְאֵה = [was] like [the] appearance of ⟶ ZH: 好像 | EN: appearance
+8 נְחֹשֶׁת = bronze ⟶ ZH: 铜 | EN: bronze
+9 וּפְתִיל־ = and a cord of (cord) ⟶ ZH: 绳 | EN: —
+10 פִּשְׁתִּים = linen<s> (flax) ⟶ ZH: 麻 | EN: —
+11 בְּיָדוֹ = [was] in hand his (hand) ⟶ ZH: 手里 | EN: hand
+12 וּקְנֵה = and [the] reed of (branch) ⟶ ZH: 竿 | EN: —
+13 הַמִּדָּה = <the> measurement (measure) ⟶ ZH: 量度 | EN: —
+14 וְהוּא = and he (he;_she;_it) ⟶ ZH: — | EN: and he
+15 עֹמֵד = [was] standing (to stand) ⟶ ZH: 站 | EN: is standing
+16 בַּשָּׁעַר = in the gate (gate) ⟶ ZH: 门口 | EN: gate
+
+## 26:40:4
+JA: その人はわたしに言った。「人の子よ、目で見、耳で聞き、わたしがあなたに示すすべてのことに心を留めよ。あなたがここに連れて来られたのは、わたしがそれをあなたに示すためである。あなたが見るすべてのことをイスラエルの家に告げよ。」
+1 וַיְדַבֵּר = and he spoke (to speak) ⟶ ZH: 说 | EN: speaks
+2 אֵלַי = to me (to(wards)) ⟶ ZH: 对我 | EN: to me
+3 הָאִישׁ = the man (man) ⟶ ZH: 那人 | EN: the man
+4 בֶּן־ = O son of (son) ⟶ ZH: 人子 | EN: Son
+5 אָדָם = humankind (man) ⟶ ZH: 人子 | EN: —
+6 רְאֵה = see ⟶ ZH: 看 | EN: see
+7 בְעֵינֶיךָ = with eyes your (eye) ⟶ ZH: 眼 | EN: eyes
+8 וּבְאָזְנֶיךָ = and with ears your (ear) ⟶ ZH: 耳 | EN: ears
+9 שְּׁמָע = hear (to hear) ⟶ ZH: 听 | EN: hear
+10 וְשִׂים = and set (to set) ⟶ ZH: 留心 | EN: And set
+11 לִבְּךָ = heart your (heart) ⟶ ZH: 留心 | EN: heart
+12 לְכֹל = to all ⟶ ZH: 一切 | EN: to all
+13 אֲשֶׁר־ = that ⟶ ZH: 所 | EN: that
+14 אֲנִי = I ⟶ ZH: 我 | EN: I
+15 מַרְאֶה = [am] about to show ⟶ ZH: 指示 | EN: showing
+16 אוֹתָךְ = <obj.> you ⟶ ZH: — | EN: you
+17 כִּי = for ⟶ ZH: 因为 | EN: For
+18 לְמַעַן = so as (because) ⟶ ZH: 为要 | EN: —
+19 הַרְאוֹתְכָה = to show you ⟶ ZH: 指示 | EN: show
+20 הֻבָאתָה = you have been brought (to come (in)) ⟶ ZH: 带 | EN: You have been brought
+21 הֵנָּה = hither ⟶ ZH: 这里 | EN: —
+22 הַגֵּד = tell (to tell) ⟶ ZH: 告诉 | EN: —
+23 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+24 כָּל־ = all ⟶ ZH: 凡 | EN: all
+25 אֲשֶׁר־ = that ⟶ ZH: 所 | EN: that
+26 אַתָּה = you (you(m.s.)) ⟶ ZH: 你 | EN: you
+27 רֹאֶה = [are] about to see ⟶ ZH: 看见 | EN: seeing
+28 לְבֵית = to [the] house of (house) ⟶ ZH: 家 | EN: to the house of
+29 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+
+## 26:40:5
+JA: 見よ、宮の外側を囲む壁があった。その人の手には六キュビトの測り竿があった。そのキュビトは一キュビトに一手幅を加えたものである。彼がその建物の厚さを測ると一竿、高さも一竿であった。
+1 וְהִנֵּה = and there! (behold) ⟶ ZH: 看哪 | EN: —
+2 חוֹמָה = a wall (wall) ⟶ ZH: 墙 | EN: a wall
+3 מִחוּץ = [was] from [the] outside (outside) ⟶ ZH: 外 | EN: outside
+4 לַבַּיִת = of the house (house) ⟶ ZH: 殿 | EN: of the house
+5 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+6 סָבִיב = all around ⟶ ZH: — | EN: —
+7 וּבְיַד = and in [the] hand of (hand) ⟶ ZH: 手中 | EN: hand
+8 הָאִישׁ = the man (man) ⟶ ZH: 那人 | EN: the man
+9 קְנֵה = [the] reed of ⟶ ZH: 竿 | EN: reed
+10 הַמִּדָּה = the measurement (measure) ⟶ ZH: 量度 | EN: —
+11 שֵׁשׁ־ = [was] six (six) ⟶ ZH: 六 | EN: six
+12 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+13 בָּאַמָּה = by the cubit ⟶ ZH: 每肘 | EN: cubit
+14 וָטֹפַח = and a hand breadth (handbreadth) ⟶ ZH: 掌 | EN: breadth
+15 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: and he measures
+16 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+17 רֹחַב = [the] breadth of (width) ⟶ ZH: 厚度 | EN: —
+18 הַבִּנְיָן = the structure (building) ⟶ ZH: 建筑 | EN: —
+19 קָנֶה = a reed ⟶ ZH: 竿 | EN: reed
+20 אֶחָד = one ⟶ ZH: 一 | EN: —
+21 וְקוֹמָה = and [the] height (height) ⟶ ZH: 高度 | EN: —
+22 קָנֶה = a reed ⟶ ZH: 竿 | EN: —
+23 אֶחָד = one ⟶ ZH: 一 | EN: —
+
+## 26:40:6
+JA: 彼は東に面する門に行き、その階段を上り、門の敷居を測ると、幅一竿、もう一つの敷居も幅一竿であった。
+1 וַיָּבוֹא = and he went (to come (in)) ⟶ ZH: 到了 | EN: and he goes
+2 אֶל־ = to (to(wards)) ⟶ ZH: — | EN: to
+3 שַׁעַר = [the] gate ⟶ ZH: 门 | EN: the gate
+4 אֲשֶׁר = which ⟶ ZH: — | EN: —
+5 פָּנָיו = face its (face) ⟶ ZH: 朝 | EN: its
+6 דֶּרֶךְ = [was] [the] direction (way) ⟶ ZH: — | EN: —
+7 הַקָּדִימָה = the east towards (east) ⟶ ZH: 东 | EN: —
+8 וַיַּעַל = and he went up (to ascend) ⟶ ZH: 上了 | EN: up
+9 בְּמַעֲלוֹתָיו = on steps its (step) ⟶ ZH: 台阶 | EN: steps
+10 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: and he measures
+11 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+12 סַף = [the] threshold of ⟶ ZH: 门槛 | EN: the threshold of
+13 הַשַּׁעַר = the gate ⟶ ZH: 门 | EN: —
+14 קָנֶה = a reed ⟶ ZH: 竿 | EN: reed
+15 אֶחָד = one ⟶ ZH: 一 | EN: one
+16 רֹחַב = breadth ⟶ ZH: 宽 | EN: —
+17 וְאֵת = and <obj.> ⟶ ZH: — | EN: And
+18 סַף = [the] threshold ⟶ ZH: 门槛 | EN: —
+19 אֶחָד = one ⟶ ZH: 另一个 | EN: —
+20 קָנֶה = a reed ⟶ ZH: 竿 | EN: reed
+21 אֶחָד = one ⟶ ZH: 一 | EN: —
+22 רֹחַב = breadth ⟶ ZH: 宽 | EN: —
+
+## 26:40:7
+JA: 控え室は長さ一竿、幅一竿、控え室の間は五キュビト、内側の門の玄関のそばの門の敷居は一竿であった。
+1 וְהַתָּא = and the chamber ⟶ ZH: 卫房 | EN: —
+2 קָנֶה = a reed ⟶ ZH: 竿 | EN: reed
+3 אֶחָד = one ⟶ ZH: 一 | EN: one
+4 אֹרֶךְ = length ⟶ ZH: 长 | EN: —
+5 וְקָנֶה = and a reed ⟶ ZH: 竿 | EN: reed
+6 אֶחָד = one ⟶ ZH: 一 | EN: —
+7 רֹחַב = breadth (width) ⟶ ZH: 宽 | EN: —
+8 וּבֵין = and between (between) ⟶ ZH: 之间 | EN: and between
+9 הַתָּאִים = the chambers ⟶ ZH: 卫房 | EN: —
+10 חָמֵשׁ = five ⟶ ZH: 五 | EN: —
+11 אַמּוֹת = cubits (cubit) ⟶ ZH: 肘 | EN: cubits
+12 וְסַף = and [the] threshold of (threshold) ⟶ ZH: 门槛 | EN: and the threshold of
+13 הַשַּׁעַר = the gate ⟶ ZH: 门槛 | EN: the gate
+14 מֵאֵצֶל = from beside (beside) ⟶ ZH: 挨着 | EN: —
+15 אוּלָם = [the] porch of (porch) ⟶ ZH: 门廊 | EN: the porch of
+16 הַשַּׁעַר = the gate ⟶ ZH: 门廊 | EN: the gate
+17 מֵהַבַּיִת = from the inside (house) ⟶ ZH: 里面 | EN: —
+18 קָנֶה = a reed ⟶ ZH: 竿 | EN: reed
+19 אֶחָד = one ⟶ ZH: 一 | EN: —
+
+## 26:40:8
+JA: 彼が内側の門の玄関を測ると一竿であった。
+1 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: And he measures
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 אֻלָם = [the] porch of (porch) ⟶ ZH: 门廊 | EN: the porch of
+4 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门廊 | EN: the gate
+5 מֵהַבַּיִת = from the inside (house) ⟶ ZH: 里面 | EN: —
+6 קָנֶה = a reed (branch) ⟶ ZH: 竿 | EN: reed
+7 אֶחָד = one ⟶ ZH: 一 | EN: —
+
+## 26:40:9
+JA: 彼が門の玄関を測ると八キュビト、その柱は二キュビトで、門の玄関は内側にあった。
+1 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: and he measures
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 אֻלָם = [the] porch of ⟶ ZH: 门廊 | EN: the porch of
+4 הַשַּׁעַר = the gate ⟶ ZH: 门廊 | EN: —
+5 שְׁמֹנֶה = eight ⟶ ZH: 八 | EN: —
+6 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+7 וְאֵילָיו = and pillars its (pillar) ⟶ ZH: 柱子 | EN: its
+8 שְׁתַּיִם = two ⟶ ZH: 二 | EN: —
+9 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+10 וְאֻלָם = and [the] porch of ⟶ ZH: 门廊 | EN: and the porch of
+11 הַשַּׁעַר = the gate ⟶ ZH: 门廊 | EN: —
+12 מֵהַבָּיִת = [was] from the inside (house) ⟶ ZH: 里面 | EN: —
+
+## 26:40:10
+JA: 東の門の控え室は、こちら側に三つ、あちら側に三つあり、三つとも同じ寸法であった。柱もこちら側とあちら側で同じ寸法であった。
+1 וְתָאֵי = and [the] chambers of (chamber) ⟶ ZH: 卫房 | EN: little chambers
+2 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: gate
+3 דֶּרֶךְ = [the] direction of (way) ⟶ ZH: 东 | EN: eastward
+4 הַקָּדִים = the east (east) ⟶ ZH: 东 | EN: eastward
+5 שְׁלֹשָׁה = three ⟶ ZH: 三 | EN: three
+6 מִפֹּה = from here ⟶ ZH: 这边 | EN: on this side
+7 וּשְׁלֹשָׁה = and three ⟶ ZH: 三 | EN: three
+8 מִפֹּה = from here ⟶ ZH: 那边 | EN: on that side
+9 מִדָּה = a measurement ⟶ ZH: 尺寸 | EN: one measure
+10 אַחַת = one ⟶ ZH: 一样 | EN: one measure
+11 לִשְׁלָשְׁתָּם = [belonged] to [the] three of them ⟶ ZH: 三间 | EN: three of them
+12 וּמִדָּה = and a measurement ⟶ ZH: 尺寸 | EN: one measure
+13 אַחַת = one ⟶ ZH: 一样 | EN: one measure
+14 לָאֵילִם = [belonged] to the pillars (pillar) ⟶ ZH: 柱子 | EN: posts
+15 מִפֹּה = from here ⟶ ZH: 两边 | EN: on this side
+16 וּמִפּוֹ = and from here ⟶ ZH: 两边 | EN: on that side
+
+## 26:40:11
+JA: 彼が門の入口の幅を測ると十キュビト、門の長さは十三キュビトであった。
+1 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: And he measures
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 רֹחַב = [the] breadth of (width) ⟶ ZH: 宽度 | EN: breadth
+4 פֶּתַח־ = [the] entrance of (entrance) ⟶ ZH: 门口 | EN: opening
+5 הַשַּׁעַר = the gate ⟶ ZH: 门口 | EN: the gate
+6 עֶשֶׂר = ten ⟶ ZH: 十 | EN: ten
+7 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+8 אֹרֶךְ = [the] length of (length) ⟶ ZH: 长度 | EN: length
+9 הַשַּׁעַר = the gate ⟶ ZH: 门 | EN: the gate
+10 שְׁלוֹשׁ = thir- (three) ⟶ ZH: 十三 | EN: thirteen
+11 עֶשְׂרֵה = teen (ten) ⟶ ZH: 十三 | EN: thirteen
+12 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:12
+JA: 控え室の前には一キュビトの仕切りがあり、あちら側にも一キュビトの仕切りがあった。控え室はこちら側に六キュビト、あちら側に六キュビトであった。
+1 וּגְבוּל = and a barrier ⟶ ZH: 界栏 | EN: a border
+2 לִפְנֵי = <to> before (face) ⟶ ZH: 前 | EN: before
+3 הַתָּאוֹת = the chambers ⟶ ZH: 卫房 | EN: little chambers
+4 אַמָּה = [was] a cubit ⟶ ZH: 肘 | EN: one cubit
+5 אֶחָת = one ⟶ ZH: 一 | EN: one cubit
+6 וְאַמָּה־ = and [was] a cubit ⟶ ZH: 肘 | EN: one cubit
+7 אַחַת = one ⟶ ZH: 一 | EN: one cubit
+8 גְּבוּל = a barrier ⟶ ZH: — | EN: border
+9 מִפֹּה = from here ⟶ ZH: 这边 | EN: on this side
+10 וְהַתָּא = and the chamber ⟶ ZH: 卫房 | EN: little chamber
+11 שֵׁשׁ־ = [was] six ⟶ ZH: 六 | EN: six cubits
+12 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: six cubits
+13 מִפּוֹ = from here ⟶ ZH: 这边 | EN: on this side
+14 וְשֵׁשׁ = and six ⟶ ZH: 六 | EN: six cubits
+15 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: six cubits
+16 מִפּוֹ = from here ⟶ ZH: 那边 | EN: on that side

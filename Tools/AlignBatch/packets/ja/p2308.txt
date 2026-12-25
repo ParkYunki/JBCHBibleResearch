@@ -1,0 +1,200 @@
+## 38:14:2
+JA: わたしはすべての国々を集めて、エルサレムと戦わせる。町は取られ、家々はかすめられ、女たちは犯され、町の半分は捕囚として出て行く。しかし残りの民は町から断たれない。
+1 וְאָסַפְתִּי = and I will gather (to gather) ⟶ ZH: 聚集 | EN: gathered
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 כָּל־ = all ⟶ ZH: 万 | EN: all
+4 הַגּוֹיִם = the nations (nation) ⟶ ZH: 国 | EN: the nations
+5 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: to
+6 יְרוּשָׁלִַם = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+7 לַמִּלְחָמָה = for <the> battle (battle) ⟶ ZH: 争战 | EN: battle
+8 וְנִלְכְּדָה = and it will be captured (to capture) ⟶ ZH: 攻取 | EN: captured
+9 הָעִיר = the city ⟶ ZH: 城 | EN: the city
+10 וְנָשַׁסּוּ = and they will be plundered (to plunder) ⟶ ZH: 抢夺 | EN: —
+11 הַבָּתִּים = the houses (house) ⟶ ZH: 房屋 | EN: the houses
+12 וְהַנָּשִׁים = and the women (woman) ⟶ ZH: 妇女 | EN: And the women
+13 תִּשָּׁכַבְנָה = they will be lain with (to lie down) ⟶ ZH: 玷污 | EN: lain
+14 וְיָצָא = and it will go out (to come out) ⟶ ZH: 去 | EN: gone
+15 חֲצִי = <the> half of (half) ⟶ ZH: 一半 | EN: Half
+16 הָעִיר = the city ⟶ ZH: 城 | EN: the city
+17 בַּגּוֹלָה = in <the> exile (captivity) ⟶ ZH: 掳 | EN: —
+18 וְיֶתֶר = and [the] rest of (remainder) ⟶ ZH: 其余 | EN: —
+19 הָעָם = the people (people) ⟶ ZH: 民 | EN: the people
+20 לֹא = not ⟶ ZH: 不 | EN: not
+21 יִכָּרֵת = it will be cut off (to cut) ⟶ ZH: 剪除 | EN: cut
+22 מִן־ = from ⟶ ZH: 从 | EN: from
+23 הָעִיר = the city ⟶ ZH: 城 | EN: the city
+
+## 38:14:3
+JA: エホバは出て行き、それらの国々と戦われる。戦いの日に戦われた日のように。
+1 וְיָצָא = and he will go forth (to come out) ⟶ ZH: 出去 | EN: forth
+2 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+3 וְנִלְחַם = and he will fight ⟶ ZH: 攻击 | EN: fighting
+4 בַּגּוֹיִם = against the nations (nation) ⟶ ZH: 国 | EN: against
+5 הָהֵם = <the> those (they(masc.)) ⟶ ZH: 那些 | EN: those
+6 כְּיוֹם = like [the] day ⟶ ZH: 像 | EN: day
+7 הִלָּחֲמו = fought he ⟶ ZH: 争战 | EN: fought
+8 בְּיוֹם = in a day of ⟶ ZH: 日 | EN: in a day of
+9 קְרָב = battle ⟶ ZH: 争战 | EN: —
+
+## 38:14:4
+JA: その日、彼の足はエルサレムの東の前にあるオリーブ山の上に立つ。オリーブ山はその真ん中から東と西に裂けて、非常に大きな谷となり、山の半分は北へ、半分は南へ移る。
+1 וְעָמְדוּ = and they will stand (to stand) ⟶ ZH: 站 | EN: stood
+2 רַגְלָיו = feet his (foot) ⟶ ZH: 他的脚 | EN: feet
+3 בַּיּוֹם־ = on the day (day;_when) ⟶ ZH: 日 | EN: day
+4 הַהוּא = <the> that (he;_she;_it) ⟶ ZH: 那 | EN: —
+5 עַל־ = on ⟶ ZH: 在 | EN: On
+6 הַר = [the] mountain of ⟶ ZH: 山 | EN: mountain
+7 הַזֵּתִים = <the> Olives ⟶ ZH: 橄榄 | EN: Olives
+8 אֲשֶׁר = which ⟶ ZH: — | EN: —
+9 עַל־ = [is] on ⟶ ZH: — | EN: —
+10 פְּנֵי = [the] face of (face) ⟶ ZH: — | EN: —
+11 יְרוּשָׁלִַם = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+12 מִקֶּדֶם = from [the] east (front) ⟶ ZH: 东面 | EN: east
+13 וְנִבְקַע = and it will be split open (to break up|open) ⟶ ZH: 分裂 | EN: —
+14 הַר = [the] mountain of ⟶ ZH: 山 | EN: —
+15 הַזֵּיתִים = <the> Olives ⟶ ZH: 橄榄 | EN: Olives
+16 מֵחֶצְיוֹ = from middle its ⟶ ZH: 从中间 | EN: its
+17 מִזְרָחָה = east -ward (east) ⟶ ZH: 向东 | EN: —
+18 וָיָמָּה = and west -ward (sea) ⟶ ZH: 向西 | EN: west
+19 גֵּיא = a valley (valley) ⟶ ZH: 谷 | EN: valley
+20 גְּדוֹלָה = great ⟶ ZH: 大 | EN: great
+21 מְאֹד = very (much) ⟶ ZH: 极 | EN: very
+22 וּמָשׁ = and it will depart (to remove) ⟶ ZH: 挪移 | EN: —
+23 חֲצִי = <the> half of ⟶ ZH: 一半 | EN: half
+24 הָהָר = the mountain ⟶ ZH: 山 | EN: —
+25 צָפוֹנָה = north -ward (north) ⟶ ZH: 向北 | EN: north
+26 וְחֶצְיוֹ־ = and half of it ⟶ ZH: 一半 | EN: half
+27 נֶגְבָּה = south -ward (south) ⟶ ZH: 向南 | EN: south
+
+## 38:14:5
+JA: あなたがたはわたしの山々の谷へ逃げる。山々の谷はアツァルにまで及ぶからである。あなたがたはユダの王ウジヤの時代に地震を避けて逃げたように逃げる。わが神エホバは来られ、すべての聖なる者たちがあなたとともにいる。
+1 וְנַסְתֶּם = and you will flee ⟶ ZH: 逃 | EN: —
+2 גֵּיא־ = [the] valley of ⟶ ZH: 谷 | EN: the valley of
+3 הָרַי = mountains my ⟶ ZH: 我山 | EN: mountains
+4 כִּי־ = for ⟶ ZH: 因为 | EN: For
+5 יַגִּיעַ = it will reach (to touch) ⟶ ZH: 延 | EN: —
+6 גֵּי־ = [the] valley of ⟶ ZH: 山谷 | EN: the valley of
+7 הָרִים = mountains ⟶ ZH: 山谷 | EN: mountains
+8 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: to
+9 אָצַל = Azal ⟶ ZH: 亚萨 | EN: Azal
+10 וְנַסְתֶּם = and you will flee ⟶ ZH: 逃跑 | EN: —
+11 כַּאֲשֶׁר = just as (as which) ⟶ ZH: 像 | EN: —
+12 נַסְתֶּם = you fled ⟶ ZH: 逃避 | EN: you fled
+13 מִפְּנֵי = from before (face) ⟶ ZH: — | EN: before
+14 הָרַעַשׁ = the earthquake (quaking) ⟶ ZH: 地震 | EN: —
+15 בִּימֵי = in [the] days of (day;_when) ⟶ ZH: 年间 | EN: In the days of
+16 עֻזִּיָּה = Uzziah ⟶ ZH: 乌西雅 | EN: Uzziah
+17 מֶלֶךְ־ = [the] king of (king) ⟶ ZH: 王 | EN: king
+18 יְהוּדָה = Judah ⟶ ZH: 犹大 | EN: Judah
+19 וּבָא = and he will come (to come (in)) ⟶ ZH: 来 | EN: come
+20 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+21 אֱלֹהַי = God my (God) ⟶ ZH: 我的上帝 | EN: God
+22 כָּל־ = all ⟶ ZH: 一切 | EN: All
+23 קְדֹשִׁים = holy [ones] (holy) ⟶ ZH: 圣者 | EN: holy ones
+24 עִמָּךְ = [will be] with you (with) ⟶ ZH: 与你同来 | EN: —
+
+## 38:14:6
+JA: その日には、光がなく、輝くものは縮む。
+1 וְהָיָה = and it will be ⟶ ZH: — | EN: And it has come to pass
+2 בַּיּוֹם = on the day (day;_when) ⟶ ZH: 日 | EN: in that day
+3 הַהוּא = <the> that (he;_she;_it) ⟶ ZH: 那 | EN: in that day
+4 לֹא־ = not ⟶ ZH: 没 | EN: is not
+5 יִהְיֶה = it will be ⟶ ZH: 有 | EN: is not
+6 אוֹר = light ⟶ ZH: 光 | EN: precious light
+7 יְקָרוֹת = splendid [ones] (precious) ⟶ ZH: 荣耀的 | EN: precious light
+8 וְקִפָּאוֹן = and frost (thickness) ⟶ ZH: 凝缩 | EN: dense darkness
+
+## 38:14:7
+JA: それはエホバに知られている一つの日であって、昼でもなく夜でもない。夕暮れの時に光がある。
+1 וְהָיָה = and it will be ⟶ ZH: 将是 | EN: —
+2 יוֹם־ = a day ⟶ ZH: 日子 | EN: day
+3 אֶחָד = one ⟶ ZH: 独一的 | EN: one
+4 הוּא = it (he;_she;_it) ⟶ ZH: 那 | EN: It
+5 יִוָּדַע = it will be known (to know) ⟶ ZH: 知道 | EN: known
+6 לַיהוָה = to Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+7 לֹא־ = not ⟶ ZH: 不是 | EN: not
+8 יוֹם = day ⟶ ZH: 白昼 | EN: day
+9 וְלֹא־ = and not ⟶ ZH: 也不是 | EN: —
+10 לָיְלָה = night ⟶ ZH: 黑夜 | EN: night
+11 וְהָיָה = and it will be ⟶ ZH: — | EN: —
+12 לְעֵת־ = to [the] time of (time) ⟶ ZH: 到了 | EN: —
+13 עֶרֶב = evening ⟶ ZH: 晚上 | EN: —
+14 יִהְיֶה־ = it will be ⟶ ZH: 有 | EN: —
+15 אוֹר = light ⟶ ZH: 光 | EN: light
+
+## 38:14:8
+JA: その日、生ける水がエルサレムから流れ出て、その半分は東の海へ、その半分は西の海へ向かう。夏にも冬にもそうである。
+1 וְהָיָה = and it will be ⟶ ZH: — | EN: —
+2 בַּיּוֹם = on the day (day;_when) ⟶ ZH: 日 | EN: day
+3 הַהוּא = <the> that (he;_she;_it) ⟶ ZH: 那 | EN: —
+4 יֵצְאוּ = they will go out (to come out) ⟶ ZH: 出来 | EN: go
+5 מַיִם־ = waters (water) ⟶ ZH: 水 | EN: waters
+6 חַיִּים = living (alive) ⟶ ZH: 活 | EN: Living
+7 מִירוּשָׁלִַם = from Jerusalem (Jerusalem) ⟶ ZH: 从耶路撒冷 | EN: from Jerusalem
+8 חֶצְיָם = half of them ⟶ ZH: 一半 | EN: Half of them
+9 אֶל־ = to ⟶ ZH: 往 | EN: to
+10 הַיָּם = the sea ⟶ ZH: 海 | EN: Sea
+11 הַקַּדְמוֹנִי = <the> eastern (eastern) ⟶ ZH: 东 | EN: Eastern
+12 וְחֶצְיָם = and half of them ⟶ ZH: 一半 | EN: And half of them
+13 אֶל־ = to ⟶ ZH: 往 | EN: to
+14 הַיָּם = the sea ⟶ ZH: 海 | EN: Sea
+15 הָאַחֲרוֹן = <the> western (last) ⟶ ZH: 西 | EN: Western
+16 בַּקַּיִץ = in the summer (summer) ⟶ ZH: 夏天 | EN: summer
+17 וּבָחֹרֶף = and in the winter (autumn) ⟶ ZH: 冬天 | EN: winter
+18 יִהְיֶה = it will be ⟶ ZH: 如此 | EN: —
+
+## 38:14:9
+JA: エホバは全地の王となられる。その日、エホバはただひとり、その名もただ一つとなる。
+1 וְהָיָה = and he will become ⟶ ZH: 作 | EN: become
+2 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+3 לְמֶלֶךְ = <into> king (king) ⟶ ZH: 王 | EN: King
+4 עַל־ = over (upon) ⟶ ZH: — | EN: over
+5 כָּל־ = all ⟶ ZH: 全 | EN: all
+6 הָאָרֶץ = the earth (land) ⟶ ZH: 地 | EN: the earth
+7 בַּיּוֹם = on the day (day;_when) ⟶ ZH: 日 | EN: day
+8 הַהוּא = <the> that (he;_she;_it) ⟶ ZH: 那 | EN: —
+9 יִהְיֶה = he will be ⟶ ZH: 是 | EN: —
+10 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+11 אֶחָד = one ⟶ ZH: 独一的 | EN: one
+12 וּשְׁמוֹ = and name his (name) ⟶ ZH: 他的名 | EN: Name
+13 אֶחָד = one ⟶ ZH: 独一的 | EN: one
+
+## 38:14:10
+JA: 全地はアラバのように変わる。ゲバからエルサレムの南のリンモンまで。エルサレムは高くそびえ、その所に立つ。ベニヤミンの門から第一の門の所、隅の門まで、またハナネルのやぐらから王の酒ぶねまで。
+1 יִסּוֹב = it will change (to turn) ⟶ ZH: 变为 | EN: —
+2 כָּל־ = all ⟶ ZH: 全 | EN: All
+3 הָאָרֶץ = the land (land) ⟶ ZH: 地 | EN: the land
+4 כָּעֲרָבָה = like the Arabah (Arabah) ⟶ ZH: 亚拉巴 | EN: —
+5 מִגֶּבַע = from Geba (Geba) ⟶ ZH: 从迦巴 | EN: —
+6 לְרִמּוֹן = to Rimmon (Rimmon) ⟶ ZH: 临门 | EN: to Rimmon
+7 נֶגֶב = [the] south of (south) ⟶ ZH: 南方 | EN: south
+8 יְרוּשָׁלִָם = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+9 וְרָאֲמָה = and it will rise (to rise) ⟶ ZH: 高起 | EN: —
+10 וְיָשְׁבָה = and it will remain (to dwell) ⟶ ZH: 在 | EN: —
+11 תַחְתֶּיהָ = in place its (underneath) ⟶ ZH: 本处 | EN: place
+12 לְמִשַּׁעַר = <to> from [the] gate of ⟶ ZH: 门 | EN: Gate
+13 בִּנְיָמִן = Benjamin ((Gate of )Benjamin) ⟶ ZH: 便雅悯 | EN: Benjamin
+14 עַד־ = to ⟶ ZH: 到 | EN: To
+15 מְקוֹם = [the] place of (standing place) ⟶ ZH: 之处 | EN: the place of
+16 שַׁעַר = [the] gate ⟶ ZH: 门 | EN: gate
+17 הָרִאשׁוֹן = <the> first (first) ⟶ ZH: 第一 | EN: first
+18 עַד־ = to ⟶ ZH: 到 | EN: to
+19 שַׁעַר = [the] gate of ⟶ ZH: 门 | EN: gate
+20 הַפִּנִּים = the corners (Corner( Gate)) ⟶ ZH: 角 | EN: —
+21 וּמִגְדַּל = and [the] tower of (Tower) ⟶ ZH: 楼 | EN: Tower
+22 חֲנַנְאֵל = Hananel (of Hananel) ⟶ ZH: 哈楠业 | EN: —
+23 עַד = to ⟶ ZH: 到 | EN: To
+24 יִקְבֵי = [the] wine-presses of (wine) ⟶ ZH: 酒榨 | EN: —
+25 הַמֶּלֶךְ = the king (king) ⟶ ZH: 王 | EN: the king
+
+## 38:14:11
+JA: 人々はそこに住み、再び滅ぼし尽くすべきのろいはなく、エルサレムは安らかに住む。
+1 וְיָשְׁבוּ = and people will dwell ⟶ ZH: 住 | EN: And they have dwelt
+2 בָהּ = in it (her) ⟶ ZH: 在其中 | EN: in her
+3 וְחֵרֶם = and total destruction (devoted thing) ⟶ ZH: 灭绝 | EN: And destruction
+4 לֹא = not ⟶ ZH: 不 | EN: is no more
+5 יִהְיֶה־ = it will be (to be) ⟶ ZH: 有 | EN: is no more
+6 עוֹד = again (still) ⟶ ZH: 再 | EN: is no more
+7 וְיָשְׁבָה = and it will remain ⟶ ZH: 居住 | EN: has dwelt
+8 יְרוּשָׁלִַם = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+9 לָבֶטַח = to security (security) ⟶ ZH: 安然 | EN: confidently

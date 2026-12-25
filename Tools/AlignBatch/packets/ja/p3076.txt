@@ -1,0 +1,294 @@
+## 66:3:4
+JA: しかし、サルデスには、その衣を汚さなかった者が数名いる。彼らは白い衣を着て、わたしと共に歩む。彼らはそれにふさわしい者だからである。
+1 ἀλλ᾽ = But ⟶ ZH: 然而 | EN: —
+2 ἔχεις = you have (to have/be) ⟶ ZH: 还有 | EN: You have
+3 ὀλίγα = a few (little/few) ⟶ ZH: 几 | EN: a few
+4 ὀνόματα = people (name) ⟶ ZH: 名 | EN: —
+5 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+6 Σάρδεσιν = Sardis ⟶ ZH: 撒狄 | EN: Sardis
+7 ἃ = who (which) ⟶ ZH: 的 | EN: who
+8 οὐκ = not (no) ⟶ ZH: 未曾 | EN: not
+9 ἐμόλυναν = soiled (to defile) ⟶ ZH: 污秽 | EN: —
+10 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+11 ἱμάτια = garments (clothing) ⟶ ZH: 衣服 | EN: garments
+12 αὐτῶν = of them, (he/she/it/self) ⟶ ZH: 自己 | EN: —
+13 καὶ = and ⟶ ZH: — | EN: and
+14 περιπατήσουσιν = they will walk (to walk) ⟶ ZH: 同行 | EN: they will walk
+15 μετ᾽ = with (with/after) ⟶ ZH: 与 | EN: with
+16 ἐμοῦ = Me (I/we) ⟶ ZH: 我 | EN: Me
+17 ἐν = in (in/on/among) ⟶ ZH: 穿 | EN: in
+18 λευκοῖς = white, (white) ⟶ ZH: 白衣 | EN: white
+19 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+20 ἄξιοί = worthy ⟶ ZH: 配得过的 | EN: worthy
+21 εἰσιν = they are. (to be) ⟶ ZH: 是 | EN: they are
+
+## 66:3:5
+JA: 勝利を得る者は、このように白い衣を着せられる。わたしは決してその名を命の書から消し去らない。また、わたしの父の前と御使いたちの前で、その名を言い表す。
+1 ὁ = The [one] (the/this/who) ⟶ ZH: 凡 | EN: one
+2 νικῶν = overcoming (to conquer) ⟶ ZH: 得胜 | EN: overcoming
+3 οὕτως = thus (thus(-ly)) ⟶ ZH: 这样 | EN: thus
+4 περιβαλεῖται = will be clothed (to clothe) ⟶ ZH: 穿 | EN: will be clothed
+5 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+6 ἱματίοις = garments (clothing) ⟶ ZH: 衣 | EN: garments
+7 λευκοῖς = white, (white) ⟶ ZH: 白 | EN: white
+8 καὶ = And ⟶ ZH: 也 | EN: and
+9 οὐ = certainly (no) ⟶ ZH: 必 | EN: —
+10 μὴ = not ⟶ ZH: 不 | EN: not
+11 ἐξαλείψω = will I blot out (to blot out) ⟶ ZH: 涂抹 | EN: blot
+12 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+13 ὄνομα = name ⟶ ZH: 名 | EN: name
+14 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+15 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+16 τῆς = the (the/this/who) ⟶ ZH: — | EN: —
+17 βίβλου = book ⟶ ZH: 册 | EN: —
+18 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+19 ζωῆς = of life (life) ⟶ ZH: 生命 | EN: of Life
+20 καὶ = and ⟶ ZH: 且 | EN: and
+21 ὁμολογήσω = I will acknowledge (to confess/profess) ⟶ ZH: 认 | EN: —
+22 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+23 ὄνομα = name ⟶ ZH: 名 | EN: name
+24 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+25 ἐνώπιον = before ⟶ ZH: 面前 | EN: before
+26 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+27 πατρός = Father ⟶ ZH: 父 | EN: Father
+28 μου = of Mine (I/we) ⟶ ZH: 我 | EN: —
+29 καὶ = and ⟶ ZH: 和 | EN: and
+30 ἐνώπιον = before ⟶ ZH: 面前 | EN: before
+31 τῶν = the (the/this/who) ⟶ ZH: — | EN: —
+32 ἀγγέλων = angels (angel) ⟶ ZH: 众使者 | EN: —
+33 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 我父 | EN: —
+
+## 66:3:6
+JA: 耳のある者は、御霊が諸教会に言われることを聞きなさい。』
+1 ὁ = The [one] (the/this/who) ⟶ ZH: 凡 | EN: —
+2 ἔχων = having (to have/be) ⟶ ZH: 有 | EN: having
+3 οὖς = an ear (ear) ⟶ ZH: 耳 | EN: —
+4 ἀκουσάτω = he should hear (to hear) ⟶ ZH: 应当听 | EN: hear
+5 τί = what (which?) ⟶ ZH: 所 | EN: what
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+7 πνεῦμα = Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+8 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+9 ταῖς = to the (the/this/who) ⟶ ZH: 向 | EN: to the
+10 ἐκκλησίαις = churches. (assembly) ⟶ ZH: 众教会 | EN: —
+
+## 66:3:7
+JA: また、ヒラデルヒヤにある教会の御使いに書き送れ。『聖なる方、真実な方、ダビデの鍵を持つ方、開けばだれも閉じることがなく、閉じればだれも開くことのない方が、こう言われる。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 τῷ = to the (the/this/who) ⟶ ZH: 给 | EN: to the
+3 ἀγγέλῳ = angel ⟶ ZH: 使者 | EN: —
+4 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+5 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+6 Φιλαδελφείᾳ = Philadelphia ⟶ ZH: 非拉铁非 | EN: Philadelphia
+7 ἐκκλησίας = church (assembly) ⟶ ZH: 教会 | EN: —
+8 γράψον· = do write: (to write) ⟶ ZH: 写信 | EN: write
+9 τάδε = These things (this) ⟶ ZH: — | EN: These things
+10 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+11 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+12 ἅγιος = Holy [One], (holy) ⟶ ZH: 圣洁 | EN: One
+13 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+14 ἀληθινός = True [One], (true) ⟶ ZH: 真实 | EN: One
+15 ὁ = who (the/this/who) ⟶ ZH: — | EN: —
+16 ἔχων = is having (to have/be) ⟶ ZH: 拿着 | EN: having
+17 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+18 κλεῖν = key ⟶ ZH: 钥匙 | EN: key
+19 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 Δαυίδ = of David, (David) ⟶ ZH: 大卫的 | EN: of David
+21 ὁ = who (the/this/who) ⟶ ZH: — | EN: —
+22 ἀνοίγων = is opening (to open) ⟶ ZH: 开了 | EN: opening
+23 καὶ = and ⟶ ZH: 就 | EN: and
+24 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+25 κλείσει = will shut (to shut) ⟶ ZH: 关 | EN: will shut
+26 αὐτήν = it (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+27 εἴ = (only (if) ⟶ (직역에 없음: 짝 짓지 말 것)
+28 μὴ = except (not) ⟶ (직역에 없음: 짝 짓지 말 것)
+29 ὁ = that which (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+30 ἀνοίγων· = is being open); (to open) ⟶ (직역에 없음: 짝 짓지 말 것)
+31 καὶ = and ⟶ ZH: — | EN: and
+32 κλείων = shutting (to shut) ⟶ ZH: 关了 | EN: shutting
+33 καὶ = and ⟶ ZH: 就 | EN: and
+34 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+35 ἀνοίγει· = opens; (to open) ⟶ ZH: 开 | EN: —
+
+## 66:3:8
+JA: わたしはあなたの行いを知っている。見よ、わたしはあなたの前に、だれも閉じることのできない開かれた門を置いた。あなたには少ししか力がないが、わたしの言葉を守り、わたしの名を否まなかった。
+1 οἶδά = I know (to perceive) ⟶ ZH: 知道 | EN: known
+2 σου = your (you) ⟶ ZH: 你的 | EN: your
+3 τὰ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 ἔργα = deeds. (work) ⟶ ZH: 行为 | EN: —
+5 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: behold
+6 δέδωκα = I have set (to give) ⟶ ZH: 给 | EN: I have set
+7 ἐνώπιόν = before ⟶ ZH: 面前 | EN: before
+8 σου = you ⟶ ZH: 你 | EN: you
+9 θύραν = a door (door) ⟶ ZH: 门 | EN: a door
+10 ἠνεῳγμένην = opened (to open) ⟶ ZH: 敞开的 | EN: opened
+11 ἣν = which ⟶ ZH: — | EN: which
+12 οὐδεὶς = no [one] (none) ⟶ ZH: 无人 | EN: no one
+13 δύναται = is able (be able) ⟶ ZH: 能 | EN: is able
+14 κλεῖσαι = to shut ⟶ ZH: 关 | EN: to shut
+15 αὐτήν· = it; (he/she/it/self) ⟶ ZH: — | EN: it
+16 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+17 μικρὰν = little (small) ⟶ ZH: 一点 | EN: little
+18 ἔχεις = you have (to have/be) ⟶ ZH: 有 | EN: you have
+19 δύναμιν = power ⟶ ZH: 力量 | EN: power
+20 καὶ = and yet (and) ⟶ ZH: 也 | EN: and yet
+21 ἐτήρησάς = you have kept (to keep) ⟶ ZH: 曾遵守 | EN: kept
+22 μου = My (I/we) ⟶ ZH: 我的 | EN: My
+23 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+24 λόγον = word ⟶ ZH: 道 | EN: word
+25 καὶ = and ⟶ ZH: — | EN: and
+26 οὐκ = not (no) ⟶ ZH: 没有 | EN: not
+27 ἠρνήσω = denied (to deny) ⟶ ZH: 弃绝 | EN: denied
+28 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+29 ὄνομά = name ⟶ ZH: 名 | EN: Name
+30 μου = of Me. (I/we) ⟶ ZH: 我的 | EN: —
+
+## 66:3:9
+JA: 見よ、サタンの会堂に属する者、すなわち、ユダヤ人だと自称しながら実はそうではなく、偽っている者たちを、わたしはあなたに与える。見よ、彼らが来て、あなたの足もとにひれ伏し、わたしがあなたを愛したことを知るようにする。
+1 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: behold
+2 διδῶ = I may give (to give) ⟶ ZH: — | EN: give
+3 ἐκ = [those] from (out from) ⟶ ZH: 那 | EN: —
+4 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+5 συναγωγῆς = synagogue ⟶ ZH: 会堂 | EN: synagogue
+6 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 σατανᾶ = of Satan — (Satan) ⟶ ZH: 撒但 | EN: —
+8 τῶν = those (the/this/who) ⟶ ZH: — | EN: —
+9 λεγόντων = declaring (to speak) ⟶ ZH: 称 | EN: —
+10 ἑαυτοὺς = themselves (my/your/him-self) ⟶ ZH: 自 | EN: themselves
+11 Ἰουδαίους = Jews (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+12 εἶναι = to be ⟶ ZH: 是 | EN: to be
+13 καὶ = and ⟶ ZH: — | EN: and
+14 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+15 εἰσίν = are, (to be) ⟶ ZH: 是 | EN: are
+16 ἀλλὰ = but ⟶ ZH: 乃是 | EN: but
+17 ψεύδονται = they lie — (to lie) ⟶ ZH: 说谎话 | EN: —
+18 ἰδοὺ = behold (look!) ⟶ ZH: 看哪 | EN: —
+19 ποιήσω = I will cause (to do/make) ⟶ ZH: 使 | EN: —
+20 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+21 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+22 ἥξουσιν = they will come (to come/be present) ⟶ ZH: 来 | EN: come
+23 καὶ = and ⟶ ZH: — | EN: and
+24 προσκυνήσουσιν = they will worship (to worship) ⟶ ZH: 下拜 | EN: —
+25 ἐνώπιον = before ⟶ ZH: 前 | EN: before
+26 τῶν = the (the/this/who) ⟶ ZH: — | EN: —
+27 ποδῶν = feet (foot) ⟶ ZH: 脚 | EN: feet
+28 σου = of you (you) ⟶ ZH: 你 | EN: —
+29 καὶ = and ⟶ ZH: 也 | EN: and
+30 γνῶσιν = they may know (to know) ⟶ ZH: 知道 | EN: know
+31 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+32 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+33 ἠγάπησά = loved (to love) ⟶ ZH: 已经爱 | EN: loved
+34 σε = you. (you) ⟶ ZH: 你 | EN: you
+
+## 66:3:10
+JA: あなたは、わたしの忍耐の言葉を守ったので、わたしもまた、地上に住む者たちを試みるために全世界に来ようとしている試練の時から、あなたを守る。
+1 ὅτι = Because (that/since) ⟶ ZH: 既 | EN: Because
+2 ἐτήρησας = you have kept (to keep) ⟶ ZH: 遵守 | EN: kept
+3 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+4 λόγον = word ⟶ ZH: 道 | EN: word
+5 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+6 ὑπομονῆς = patient endurance (perseverance) ⟶ ZH: 忍耐的 | EN: endurance
+7 μου = of Mine, (I/we) ⟶ ZH: 我 | EN: —
+8 κἀγώ = I myself also (and I) ⟶ ZH: 我 | EN: also
+9 σε = you ⟶ ZH: 你 | EN: you
+10 τηρήσω = will keep (to keep) ⟶ ZH: 保守 | EN: will keep
+11 ἐκ = out of (out from) ⟶ ZH: 免去 | EN: —
+12 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+13 ὥρας = hour ⟶ ZH: 时候 | EN: hour
+14 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+15 πειρασμοῦ = trial (temptation/testing) ⟶ ZH: 试炼 | EN: trial
+16 τῆς = which (the/this/who) ⟶ ZH: 那 | EN: —
+17 μελλούσης = is being about (to ensue) ⟶ ZH: 要 | EN: about
+18 ἔρχεσθαι = to come (to come/go) ⟶ ZH: 临到 | EN: to come
+19 ἐπὶ = upon (upon/to/against) ⟶ ZH: 临到 | EN: —
+20 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+21 οἰκουμένης = inhabited world (world) ⟶ ZH: 世界 | EN: world
+22 ὅλης = whole (all) ⟶ ZH: 全 | EN: —
+23 πειράσαι = to try (to test/tempt) ⟶ ZH: 试炼 | EN: to try
+24 τοὺς = those (the/this/who) ⟶ ZH: 之人 | EN: those
+25 κατοικοῦντας = dwelling (to dwell) ⟶ ZH: 住 | EN: dwelling
+26 ἐπὶ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+27 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+28 γῆς = earth. (earth) ⟶ ZH: 地 | EN: earth
+
+## 66:3:11
+JA: わたしはすぐに来る。あなたの冠をだれにも奪われないように、持っているものを堅く保て。
+1 ἰδού = behold (look!) ⟶ (직역에 없음: 짝 짓지 말 것)
+2 ἔρχομαι = I am coming (to come/go) ⟶ ZH: 来 | EN: —
+3 ταχύ· = quickly; (quickly) ⟶ ZH: 快 | EN: quickly
+4 κράτει = do hold fast (to grasp/seize) ⟶ ZH: 持守 | EN: holding
+5 ὃ = to what (which) ⟶ ZH: 所 | EN: —
+6 ἔχεις = you have, (to have/be) ⟶ ZH: 有 | EN: you have
+7 ἵνα = so that (in order that/to) ⟶ ZH: 免得 | EN: —
+8 μηδεὶς = no one (nothing) ⟶ ZH: 人 | EN: no one
+9 λάβῃ = may take (to take) ⟶ ZH: 夺去 | EN: may
+10 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+11 στέφανόν = crown ⟶ ZH: 冠冕 | EN: —
+12 σου = of you. (you) ⟶ ZH: 你的 | EN: —
+
+## 66:3:12
+JA: 勝利を得る者を、わたしの神の聖所の柱としよう。彼は決して再び外に出ることはない。また彼の上に、わたしの神の名と、わたしの神の都、すなわち天からわたしの神のもとから下って来る新しいエルサレムの名と、わたしの新しい名とを書き記す。
+1 ὁ = The [one] (the/this/who) ⟶ ZH: 的 | EN: —
+2 νικῶν = overcoming, (to conquer) ⟶ ZH: 得胜 | EN: —
+3 ποιήσω = I will make (to do/make) ⟶ ZH: 叫 | EN: make
+4 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+5 στῦλον = a pillar (pillar) ⟶ ZH: 柱子 | EN: a pillar
+6 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+7 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ναῷ = temple ⟶ ZH: 殿 | EN: temple
+9 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+10 θεοῦ = God ⟶ ZH: 上帝 | EN: God
+11 μου = of Mine, (I/we) ⟶ ZH: 我 | EN: —
+12 καὶ = and ⟶ ZH: 也 | EN: and
+13 ἔξω = out (out/outside(r)) ⟶ ZH: 出去 | EN: out
+14 οὐ = certainly (no) ⟶ ZH: 必 | EN: —
+15 μὴ = not ⟶ ZH: 不 | EN: not
+16 ἐξέλθῃ = shall he go (to go out) ⟶ ZH: 出去 | EN: go
+17 ἔτι = anymore, (still) ⟶ ZH: 再 | EN: anymore
+18 καὶ = And ⟶ ZH: 又 | EN: and
+19 γράψω = I will write (to write) ⟶ ZH: 写 | EN: I will write
+20 ἐπ᾽ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+21 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+22 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+23 ὄνομα = name ⟶ ZH: 名 | EN: Name
+24 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+25 θεοῦ = God ⟶ ZH: 上帝的 | EN: God
+26 μου = of Mine (I/we) ⟶ ZH: 我 | EN: —
+27 καὶ = and ⟶ ZH: 和 | EN: and
+28 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+29 ὄνομα = name ⟶ ZH: 名 | EN: name
+30 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+31 πόλεως = city ⟶ ZH: 城的 | EN: city
+32 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+33 θεοῦ = God ⟶ ZH: 上帝 | EN: God
+34 μου = of Mine, (I/we) ⟶ ZH: 我 | EN: —
+35 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+36 καινῆς = new ⟶ ZH: 新 | EN: New
+37 Ἰερουσαλήμ = Jerusalem, (Jerusalem) ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+38 ἡ = which (the/this/who) ⟶ ZH: 的 | EN: —
+39 καταβαίνουσα = is descending (to come/go down) ⟶ ZH: 降下来 | EN: —
+40 ἐκ = out of (out from) ⟶ ZH: 从 | EN: —
+41 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+42 οὐρανοῦ = heaven ⟶ ZH: 天 | EN: Heaven
+43 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+44 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+45 θεοῦ = God ⟶ ZH: 上帝 | EN: —
+46 μου = of Mine, (I/we) ⟶ ZH: 我 | EN: —
+47 καὶ = and ⟶ ZH: 并 | EN: —
+48 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+49 ὄνομά = name ⟶ ZH: 名 | EN: Name
+50 μου = of Me (I/we) ⟶ ZH: 我的 | EN: —
+51 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+52 καινόν = new. (new) ⟶ ZH: 新 | EN: new
+
+## 66:3:13
+JA: 耳のある者は、御霊が諸教会に言われることを聞きなさい。』
+1 ὁ = The [one] (the/this/who) ⟶ ZH: 凡 | EN: —
+2 ἔχων = having (to have/be) ⟶ ZH: 有 | EN: having
+3 οὖς = an ear (ear) ⟶ ZH: 耳 | EN: —
+4 ἀκουσάτω = he should hear (to hear) ⟶ ZH: 应当听 | EN: hear
+5 τί = what (which?) ⟶ ZH: 所 | EN: what
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+7 πνεῦμα = Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+8 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+9 ταῖς = to the (the/this/who) ⟶ ZH: 向 | EN: to the
+10 ἐκκλησίαις = churches. (assembly) ⟶ ZH: 众教会 | EN: —

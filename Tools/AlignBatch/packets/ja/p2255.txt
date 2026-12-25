@@ -1,0 +1,172 @@
+## 32:1:9
+JA: 彼は彼らに言った。「わたしはヘブル人である。わたしは海と陸とを造られた天の神エホバを恐れている。」
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: And he says
+2 אֲלֵיהֶם = to them (to(wards)) ⟶ ZH: 对他们 | EN: to them
+3 עִבְרִי = [am] a Hebrew (Hebrew) ⟶ ZH: 希伯来人 | EN: Hebrew
+4 אָנֹכִי = I ⟶ ZH: 我 | EN: I
+5 וְאֶת־ = and <obj.> ⟶ ZH: — | EN: and
+6 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+7 אֱלֹהֵי = [the] God of (God) ⟶ ZH: 上帝 | EN: God
+8 הַשָּׁמַיִם = the heavens (heaven) ⟶ ZH: 天上 | EN: the heavens
+9 אֲנִי = I ⟶ ZH: 我 | EN: —
+10 יָרֵא = [am] fearing (afraid) ⟶ ZH: 敬畏 | EN: fear
+11 אֲשֶׁר־ = who (which) ⟶ ZH: 那位 | EN: who
+12 עָשָׂה = he made (to make) ⟶ ZH: 创造 | EN: made
+13 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+14 הַיָּם = the sea (sea) ⟶ ZH: 海 | EN: the sea
+15 וְאֶת־ = and <obj.> ⟶ ZH: 和 | EN: and
+16 הַיַּבָּשָׁה = the dry land (dry land) ⟶ ZH: 旱地 | EN: the dry land
+
+## 32:1:10
+JA: 人々は大きな恐れで恐れ、彼に言った。「あなたは何ということをしたのか。」人々は、彼がエホバの前から逃れていることを知っていた。彼が彼らに告げていたからである。
+1 וַיִּירְאוּ = and they feared (to fear) ⟶ ZH: 惧怕 | EN: fear
+2 הָאֲנָשִׁים = the men ⟶ ZH: 那些人 | EN: the men
+3 יִרְאָה = a fear (fear) ⟶ ZH: 大大 | EN: fear
+4 גְדוֹלָה = great ⟶ ZH: 大大 | EN: great
+5 וַיֹּאמְרוּ = and they said (to say) ⟶ ZH: 说 | EN: say
+6 אֵלָיו = to him (to(wards)) ⟶ ZH: 对他 | EN: to him
+7 מַה־ = what? ⟶ ZH: 什么 | EN: What
+8 זֹּאת = this ⟶ ZH: 这 | EN: this
+9 עָשִׂיתָ = have you done (to make) ⟶ ZH: 做 | EN: done
+10 כִּי־ = for ⟶ ZH: 因为 | EN: For
+11 יָדְעוּ = they knew (to know) ⟶ ZH: 知道 | EN: known
+12 הָאֲנָשִׁים = the men ⟶ ZH: 那些人 | EN: the men
+13 כִּי־ = that ⟶ ZH: — | EN: that
+14 מִלִּפְנֵי = from to before (face) ⟶ ZH: 躲避 | EN: —
+15 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+16 הוּא = he (he;_she;_it) ⟶ ZH: 他 | EN: he
+17 בֹרֵחַ = [was] fleeing (to flee) ⟶ ZH: 躲避 | EN: is fleeing
+18 כִּי = for ⟶ ZH: 因为 | EN: for
+19 הִגִּיד = he had told (to tell) ⟶ ZH: 告诉了 | EN: told
+20 לָהֶם = to <the> them (them) ⟶ ZH: 他们 | EN: —
+
+## 32:1:11
+JA: 彼らは彼に言った。「海がわれわれに対して静まるために、われわれはあなたに何をすべきか。」海がますます荒れ狂っていたからである。
+1 וַיֹּאמְרוּ = and they said (to say) ⟶ ZH: 说 | EN: And they say
+2 אֵלָיו = to him (to(wards)) ⟶ ZH: 对他 | EN: to him
+3 מַה־ = what? ⟶ ZH: 怎样 | EN: What
+4 נַּעֲשֶׂה = will we do (to make) ⟶ ZH: 行 | EN: —
+5 לָּךְ = to <the> you (you) ⟶ ZH: 向你 | EN: —
+6 וְיִשְׁתֹּק = so it may be calm (be quiet) ⟶ ZH: 平静 | EN: may
+7 הַיָּם = the sea ⟶ ZH: 海 | EN: the sea
+8 מֵעָלֵינוּ = from on <the> us (upon) ⟶ ZH: 向我们 | EN: —
+9 כִּי = for ⟶ ZH: 因为 | EN: for
+10 הַיָּם = the sea ⟶ ZH: 海浪 | EN: the sea
+11 הוֹלֵךְ = [was] going (to go) ⟶ ZH: 越来越 | EN: —
+12 וְסֹעֵר = and storming (to rage) ⟶ ZH: 翻腾 | EN: —
+
+## 32:1:12
+JA: 彼は彼らに言った。「わたしを持ち上げて海に投げ込め。そうすれば海はあなたがたに対して静まる。この大嵐があなたがたに臨んだのはわたしのためであると、わたしは知っているからである。」
+1 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: And he says
+2 אֲלֵיהֶם = to them ⟶ ZH: 对他们 | EN: to them
+3 שָׂאוּנִי = pick up me (to lift) ⟶ ZH: 抬起来 | EN: up
+4 וַהֲטִילֻנִי = and throw me (to cast) ⟶ ZH: 抛 | EN: —
+5 אֶל־ = into ⟶ ZH: 在 | EN: into
+6 הַיָּם = the sea ⟶ ZH: 海 | EN: the sea
+7 וְיִשְׁתֹּק = so it may be calm (be quiet) ⟶ ZH: 平静 | EN: —
+8 הַיָּם = the sea ⟶ ZH: 海 | EN: the sea
+9 מֵעֲלֵיכֶם = from on <the> you ⟶ ZH: 向你们 | EN: —
+10 כִּי = for ⟶ ZH: 因为 | EN: for
+11 יוֹדֵעַ = [am] knowing (to know) ⟶ ZH: 知道 | EN: know
+12 אָנִי = I ⟶ ZH: 我 | EN: I
+13 כִּי = that ⟶ ZH: — | EN: that
+14 בְשֶׁלִּי = by which to <the> me (me) ⟶ ZH: 因我的缘故 | EN: —
+15 הַסַּעַר = the storm (tempest) ⟶ ZH: 风暴 | EN: storm
+16 הַגָּדוֹל = <the> great (great) ⟶ ZH: 大 | EN: great
+17 הַזֶּה = <the> this (this) ⟶ ZH: 这 | EN: this
+18 עֲלֵיכֶם = [is] on you ⟶ ZH: 你们 | EN: you
+
+## 32:1:13
+JA: 人々は陸地に戻ろうとして漕いだ(掘った)が、できなかった。海が彼らに向かってますます荒れ狂っていたからである。
+1 וַיַּחְתְּרוּ = and they rowed (to dig) ⟶ ZH: 划桨 | EN: row
+2 הָאֲנָשִׁים = the men (human) ⟶ ZH: 那些人 | EN: the men
+3 לְהָשִׁיב = to return ⟶ ZH: 回 | EN: —
+4 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: to
+5 הַיַּבָּשָׁה = the dry land (dry land) ⟶ ZH: 旱地 | EN: the dry land
+6 וְלֹא = and not (not) ⟶ ZH: 不能 | EN: —
+7 יָכֹלוּ = they were able (be able) ⟶ ZH: 不能 | EN: able
+8 כִּי = for ⟶ ZH: 因为 | EN: for
+9 הַיָּם = the sea (sea) ⟶ ZH: 海浪 | EN: the sea
+10 הוֹלֵךְ = [was] going (to go) ⟶ ZH: 越来越 | EN: —
+11 וְסֹעֵר = and storming (to rage) ⟶ ZH: 翻腾 | EN: —
+12 עֲלֵיהֶם = on them (upon) ⟶ ZH: 向他们 | EN: —
+
+## 32:1:14
+JA: 彼らはエホバに呼ばわって言った。「ああエホバよ、どうかこの人の命のためにわれわれを滅ぼさないでください。罪のない血をわれわれに負わせないでください。エホバよ、あなたは御心のままに行われたからです。」
+1 וַיִּקְרְאוּ = and they called out (to call) ⟶ ZH: 求告 | EN: —
+2 אֶל־ = to (to(wards)) ⟶ ZH: — | EN: to
+3 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+4 וַיֹּאמְרוּ = and they said (to say) ⟶ ZH: 说 | EN: say
+5 אָנָּה = we beg you (Please!) ⟶ ZH: 恳求 | EN: —
+6 יְהוָה = O Yahweh ⟶ ZH: 耶和华 | EN: —
+7 אַל־ = do not ⟶ ZH: 不要 | EN: do not
+8 נָא = please ⟶ ZH: — | EN: please
+9 נֹאבְדָה = let us perish (to perish) ⟶ ZH: 灭亡 | EN: let us perish
+10 בְּנֶפֶשׁ = by [the] life of (soul) ⟶ ZH: 性命 | EN: life
+11 הָאִישׁ = the man (man) ⟶ ZH: 人 | EN: —
+12 הַזֶּה = <the> this (this) ⟶ ZH: 这 | EN: this
+13 וְאַל־ = and may not ⟶ ZH: 不要 | EN: —
+14 תִּתֵּן = you put (to give) ⟶ ZH: 归 | EN: —
+15 עָלֵינוּ = on us (upon) ⟶ ZH: 在我们身上 | EN: on us
+16 דָּם = blood ⟶ ZH: 血 | EN: blood
+17 נָקִיא = innocent ⟶ ZH: 无辜 | EN: innocent
+18 כִּי־ = for ⟶ ZH: 因为 | EN: For
+19 אַתָּה = you (you(m.s.)) ⟶ ZH: 你 | EN: You
+20 יְהוָה = O Yahweh ⟶ ZH: 耶和华 | EN: —
+21 כַּאֲשֶׁר = just as (as which) ⟶ ZH: 照 | EN: —
+22 חָפַצְתָּ = you pleased (to delight in) ⟶ ZH: 喜悦 | EN: pleased
+23 עָשִׂיתָ = you have done (to make) ⟶ ZH: 行了 | EN: You have done
+
+## 32:1:15
+JA: 彼らはヨナを持ち上げて海に投げ込んだ。すると海はその怒りをやめた。
+1 וַיִּשְׂאוּ = and they picked up (to lift) ⟶ ZH: 抬起来 | EN: up
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 יוֹנָה = Jonah ⟶ ZH: 约拿 | EN: Jonah
+4 וַיְטִלֻהוּ = and they threw him (to cast) ⟶ ZH: 抛 | EN: —
+5 אֶל־ = into (to(wards)) ⟶ ZH: 在 | EN: into
+6 הַיָּם = the sea ⟶ ZH: 海 | EN: the sea
+7 וַיַּעֲמֹד = and it stopped (to stand) ⟶ ZH: 止息了 | EN: —
+8 הַיָּם = the sea ⟶ ZH: 海 | EN: the sea
+9 מִזַּעְפּוֹ = from storming its (rage) ⟶ ZH: 狂怒 | EN: its
+
+## 32:1:16
+JA: 人々は大きな恐れでエホバを恐れ、エホバに犠牲をささげ、誓願を立てた。
+1 וַיִּירְאוּ = and they feared (to fear) ⟶ ZH: 敬畏 | EN: fear
+2 הָאֲנָשִׁים = the men (human) ⟶ ZH: 那些人 | EN: the men
+3 יִרְאָה = a fear (fear) ⟶ ZH: 大大 | EN: fear
+4 גְדוֹלָה = great ⟶ ZH: 大大 | EN: great
+5 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+6 יְהוָה = Yahweh ⟶ ZH: 耶和华 | EN: —
+7 וַיִּזְבְּחוּ־ = and they sacrificed (to sacrifice) ⟶ ZH: 献 | EN: —
+8 זֶבַח = a sacrifice (sacrifice) ⟶ ZH: 祭 | EN: a sacrifice
+9 לַיהוָה = to Yahweh ⟶ ZH: 向耶和华 | EN: —
+10 וַיִּדְּרוּ = and they vowed (to vow) ⟶ ZH: 许 | EN: vow
+11 נְדָרִים = vows (vow) ⟶ ZH: 愿 | EN: vows
+
+## 32:1:17
+JA: エホバは一匹の大きな魚を備えて、ヨナを呑ませられた。ヨナは三日三夜、魚の腹の中にいた。
+1 וַיְמַן = and he appointed (to count) ⟶ ZH: 安排 | EN: appoints
+2 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+3 דָּג = a fish (fish) ⟶ ZH: 鱼 | EN: fish
+4 גָּדוֹל = great ⟶ ZH: 大 | EN: great
+5 לִבְלֹעַ = to swallow (to swallow up) ⟶ ZH: 吞了 | EN: to swallow
+6 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+7 יוֹנָה = Jonah ⟶ ZH: 约拿 | EN: Jonah
+8 וַיְהִי = and he was (to be) ⟶ ZH: — | EN: —
+9 יוֹנָה = Jonah ⟶ ZH: 约拿 | EN: Jonah
+10 בִּמְעֵי = in [the] inward parts of (belly) ⟶ ZH: 腹中 | EN: —
+11 הַדָּג = the fish (fish) ⟶ ZH: 鱼 | EN: the fish
+12 שְׁלֹשָׁה = three ⟶ ZH: 三 | EN: three
+13 יָמִים = days (day;_when) ⟶ ZH: 日 | EN: days
+14 וּשְׁלֹשָׁה = and three (three) ⟶ ZH: 三 | EN: and three
+15 לֵילוֹת = nights (night) ⟶ ZH: 夜 | EN: nights
+
+## 32:2:1
+JA: ヨナは魚の腹の中から自分の神エホバに祈った。
+1 וַיִּתְפַּלֵּל = and he prayed (to pray) ⟶ ZH: 祷告 | EN: prays
+2 יוֹנָה = Jonah ⟶ ZH: 约拿 | EN: Jonah
+3 אֶל־ = to (to(wards)) ⟶ ZH: — | EN: to
+4 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+5 אֱלֹהָיו = God his (God) ⟶ ZH: 他的上帝 | EN: God
+6 מִמְּעֵי = from [the] inward parts of (belly) ⟶ ZH: 腹中 | EN: —
+7 הַדָּגָה = the fish (fish) ⟶ ZH: 鱼 | EN: the fish

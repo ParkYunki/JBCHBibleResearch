@@ -1,0 +1,246 @@
+## 43:20:13
+JA: 彼らは彼女に言う。「女よ、なぜ泣いているのか。」彼女は彼らに言う。「だれかが私の主を取り去りました。どこに置いたのか、私には分かりません。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 λέγουσιν = say (to speak) ⟶ ZH: 说 | EN: say
+3 αὐτῇ = to her (he/she/it/self) ⟶ ZH: 对她 | EN: to her
+4 ἐκεῖνοι· = they; (that) ⟶ ZH: 他们 | EN: they
+5 γύναι = Woman, (woman) ⟶ ZH: 妇人 | EN: Woman
+6 τί = why (which?) ⟶ ZH: 为什么 | EN: why
+7 κλαίεις; = weep you? (to weep) ⟶ ZH: 哭 | EN: weep
+8 λέγει = She says (to speak) ⟶ ZH: 说 | EN: She says
+9 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+10 ὅτι = Because (that/since) ⟶ ZH: 因为 | EN: Because
+11 ἦραν = they have taken away (to take up) ⟶ ZH: 挪走了 | EN: took
+12 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+13 κύριόν = Lord ⟶ ZH: 主 | EN: Lord
+14 μου = of mine, (I/we) ⟶ ZH: 我的 | EN: —
+15 καὶ = and ⟶ ZH: — | EN: and
+16 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+17 οἶδα = I know (to perceive) ⟶ ZH: 知道 | EN: known
+18 ποῦ = where (where?) ⟶ ZH: 哪里 | EN: where
+19 ἔθηκαν = they have laid (to place) ⟶ ZH: 放 | EN: laid
+20 αὐτόν = Him. (he/she/it/self) ⟶ ZH: — | EN: Him
+
+## 43:20:14
+JA: こう言ってから、後ろを振り向くと、イエスが立っておられるのを見る。しかし、それがイエスであることが分からなかった。
+1 Καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 ταῦτα = These things (this/he/she/it) ⟶ ZH: 这些话 | EN: these things
+3 εἰποῦσα = having said (to say) ⟶ ZH: 说了 | EN: having said
+4 ἐστράφη = she turned (to turn) ⟶ ZH: 转过身来 | EN: she turned
+5 εἰς = to (toward) ⟶ ZH: — | EN: —
+6 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+7 ὀπίσω = back (after) ⟶ ZH: — | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 θεωρεῖ = she sees (to see/experience) ⟶ ZH: 看见 | EN: sees
+10 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+12 ἑστῶτα = already standing [there] (to stand) ⟶ ZH: 站在那里 | EN: standing
+13 καὶ = and ⟶ ZH: 却 | EN: and
+14 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+15 ᾔδει = knew (to perceive) ⟶ ZH: 知道 | EN: known
+16 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+17 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+19 ἐστιν = it is. (to be) ⟶ ZH: 是 | EN: it is
+
+## 43:20:15
+JA: イエスは彼女に言われる。「女よ、なぜ泣いているのか。だれを捜しているのか。」彼女は、園の番人だと思って言う。「君よ、もしあなたがあの方を運び去ったのなら、どこに置いたのか教えてください。私があの方を引き取ります。」
+1 λέγει = Says (to speak) ⟶ ZH: 说 | EN: says
+2 αὐτῇ = to her (he/she/it/self) ⟶ ZH: 对她 | EN: to her
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 γύναι = Woman, (woman) ⟶ ZH: 妇人 | EN: Woman
+6 τί = why (which?) ⟶ ZH: 为什么 | EN: why
+7 κλαίεις; = do you weep? (to weep) ⟶ ZH: 哭 | EN: do you weep
+8 τίνα = Whom (which?) ⟶ ZH: 谁 | EN: Whom
+9 ζητεῖς; = do you seek? (to seek) ⟶ ZH: 找 | EN: do you seek
+10 ἐκείνη = She (that) ⟶ ZH: 她 | EN: She
+11 δοκοῦσα = thinking (to think) ⟶ ZH: 以为 | EN: —
+12 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+13 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+14 κηπουρός = gardener ⟶ ZH: 看园的 | EN: gardener
+15 ἐστιν = He is (to be) ⟶ ZH: 是 | EN: He is
+16 λέγει = she says (to speak) ⟶ ZH: 说 | EN: says
+17 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+18 κύριε = Sir, (lord) ⟶ ZH: 先生 | EN: —
+19 εἰ = if ⟶ ZH: 若是 | EN: if
+20 σὺ = you yourself (you) ⟶ ZH: 你 | EN: —
+21 ἐβάστασας = carried off (to carry) ⟶ ZH: 移走了 | EN: carried
+22 αὐτόν = him, (he/she/it/self) ⟶ ZH: 他 | EN: Him
+23 εἰπέ = do tell (to say) ⟶ ZH: 告诉 | EN: tell
+24 μοι = me (I/we) ⟶ ZH: 我 | EN: me
+25 ποῦ = where (where?) ⟶ ZH: 哪里 | EN: where
+26 ἔθηκας = you have laid (to place) ⟶ ZH: 放 | EN: laid
+27 αὐτόν = Him, (he/she/it/self) ⟶ ZH: 他 | EN: Him
+28 κἀγὼ = and I myself (and I) ⟶ ZH: 我 | EN: —
+29 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+30 ἀρῶ = will take away. (to take up) ⟶ ZH: 取 | EN: take
+
+## 43:20:16
+JA: イエスは彼女に言われる。「マリヤ。」彼女は振り向いて、ヘブル語で彼に言う。「ラボニ」——訳すと「先生」——。
+1 λέγει = Says (to speak) ⟶ ZH: 说 | EN: says
+2 αὐτῇ = to her (he/she/it/self) ⟶ ZH: 对她 | EN: to her
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 Μαριάμ = Mary. (Mary) ⟶ ZH: 马利亚 | EN: Mary
+6 στραφεῖσα = Having turned around (to turn) ⟶ ZH: 转过来 | EN: turned
+7 ἐκείνη = she (that) ⟶ ZH: 她 | EN: she
+8 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+9 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+10 Ἑβραϊστί· = in Hebrew; (in Aramaic) ⟶ ZH: 用希伯来话 | EN: —
+11 ραββουνι = Rabboni, (Rabboni) ⟶ ZH: 拉波尼 | EN: Rabboni
+12 ὃ = that (which) ⟶ ZH: 就是 | EN: That
+13 λέγεται = is to say, (to speak) ⟶ ZH: 意思 | EN: is to say
+14 διδάσκαλε = Teacher. (teacher) ⟶ ZH: 老师 | EN: Teacher
+
+## 43:20:17
+JA: イエスは彼女に言われる。「私にすがりつくのはやめよ。まだ父のもとに上っていないのだから。私の兄弟たちのところに行って、彼らに言え。『私は、私の父であり、あなたがたの父である方、私の神であり、あなたがたの神である方のもとに上る』と。」
+1 λέγει = Says (to speak) ⟶ ZH: 说 | EN: says
+2 αὐτῇ = to her (he/she/it/self) ⟶ ZH: 对她 | EN: to her
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Ἰησοῦς· = Jesus: (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 μή = Not ⟶ ZH: 不要 | EN: not
+6 μου = Me (I/we) ⟶ ZH: 我 | EN: Me
+7 ἅπτου· = do yourself touch; (to kindle) ⟶ ZH: 拉住 | EN: touching
+8 οὔπω = not yet ⟶ ZH: 还没有 | EN: not yet
+9 γὰρ = for ⟶ ZH: 因为 | EN: for
+10 ἀναβέβηκα = have I ascended (to ascend) ⟶ ZH: 升上去 | EN: ascended
+11 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+12 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+13 πατέρα = Father ⟶ ZH: 父 | EN: Father
+14 μου = of mine. (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 πορεύου = do go (to travel) ⟶ ZH: 去 | EN: —
+16 δὲ = however (but/and) ⟶ ZH: — | EN: —
+17 πρὸς = to (to/with) ⟶ ZH: 往 | EN: to
+18 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+19 ἀδελφούς = brothers (brother) ⟶ ZH: 弟兄 | EN: brothers
+20 μου = of Mine (I/we) ⟶ ZH: 我 | EN: —
+21 καὶ = and ⟶ ZH: — | EN: and
+22 εἰπὲ = do say (to say) ⟶ ZH: 告诉 | EN: say
+23 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+24 ἀναβαίνω = I am ascending (to ascend) ⟶ ZH: 升上去 | EN: ascend
+25 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+26 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+27 πατέρα = Father ⟶ ZH: 父 | EN: Father
+28 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+29 καὶ = and ⟶ ZH: 也 | EN: and
+30 πατέρα = Father ⟶ ZH: 父 | EN: Father
+31 ὑμῶν = of you (you) ⟶ ZH: 你们的 | EN: —
+32 καὶ = and [to] (and) ⟶ ZH: 到 | EN: to
+33 θεόν = God ⟶ ZH: 上帝 | EN: God
+34 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+35 καὶ = and ⟶ ZH: 也 | EN: and
+36 θεὸν = God ⟶ ZH: 上帝 | EN: God
+37 ὑμῶν = of you. (you) ⟶ ZH: 你们的 | EN: —
+
+## 43:20:18
+JA: マグダラのマリヤは行って、弟子たちに、「私は主を見ました」と告げ、また主が彼女にこれらのことを言われたと告げた。
+1 Ἔρχεται = Comes (to come/go) ⟶ ZH: 去 | EN: comes
+2 Μαριὰμ = Mary ⟶ ZH: 马利亚 | EN: Mary
+3 ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Μαγδαληνὴ = Magdalene ⟶ ZH: 抹大拉的 | EN: Magdalene
+5 ἀγγέλλουσα = reporting (to report) ⟶ ZH: 告诉 | EN: reporting
+6 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: to the
+7 μαθηταῖς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+8 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+9 ἑώρακα = I have seen (to see) ⟶ ZH: 看见了 | EN: seen
+10 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+11 κύριον = Lord, (lord) ⟶ ZH: 主 | EN: LORD
+12 καὶ = and [that] (and) ⟶ ZH: 又 | EN: that
+13 ταῦτα = these things (this/he/she/it) ⟶ ZH: 这些话 | EN: these things
+14 εἶπεν = He had said (to say) ⟶ ZH: 说了 | EN: said
+15 αὐτῇ = to her. (he/she/it/self) ⟶ ZH: 对她 | EN: to her
+
+## 43:20:19
+JA: その日、すなわち週の初めの日の夕方、弟子たちはユダヤ人を恐れて、自分たちのいる所の戸を閉じていた。そこへイエスが来て真ん中に立ち、彼らに言われる。「平安があなたがたにあるように。」
+1 Οὔσης = When is being (to be) ⟶ ZH: 到了 | EN: being
+2 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: therefore
+3 ὀψίας = evening ⟶ ZH: 晚上 | EN: evening
+4 τῇ = of the (the/this/who) ⟶ ZH: — | EN: of the
+5 ἡμέρᾳ = day ⟶ ZH: 日 | EN: day
+6 ἐκείνῃ = same (that) ⟶ ZH: 那 | EN: —
+7 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+8 μιᾷ = first (one) ⟶ ZH: 第一日 | EN: first
+9 τῶν = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 σαββάτων = of [the] week (Sabbath) ⟶ ZH: 七日 | EN: weeks
+11 καὶ = and ⟶ ZH: — | EN: and
+12 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+13 θυρῶν = doors (door) ⟶ ZH: 门 | EN: doors
+14 κεκλεισμένων = shut (to shut) ⟶ ZH: 关了 | EN: shut
+15 ὅπου = where (where(-ever)) ⟶ ZH: 地方 | EN: where
+16 ἦσαν = were (to be) ⟶ ZH: 所在 | EN: been
+17 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+18 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+19 συνηγμένοι = assembled (to assemble) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 διὰ = through (through/because of) ⟶ ZH: 因 | EN: through
+21 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+22 φόβον = fear ⟶ ZH: 怕 | EN: fear
+23 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+24 Ἰουδαίων = Jews, (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+25 ἦλθεν = came (to come/go) ⟶ ZH: 来 | EN: came
+26 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+27 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+28 καὶ = and ⟶ ZH: — | EN: and
+29 ἔστη = stood (to stand) ⟶ ZH: 站 | EN: stood
+30 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+31 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+32 μέσον = midst ⟶ ZH: 中间 | EN: midst
+33 καὶ = and ⟶ ZH: — | EN: and
+34 λέγει = He says (to speak) ⟶ ZH: 说 | EN: says
+35 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+36 εἰρήνη = Peace ⟶ ZH: 平安 | EN: Peace
+37 ὑμῖν = to you. (you) ⟶ ZH: 你们 | EN: to you
+
+## 43:20:20
+JA: こう言ってから、手とわき腹とを彼らに見せられた。弟子たちは主を見て喜んだ。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 τοῦτο = this (this/he/she/it) ⟶ ZH: 这话 | EN: this
+3 εἰπὼν = having said (to say) ⟶ ZH: 说了 | EN: having said
+4 ἔδειξεν = He showed (to show) ⟶ ZH: 指给 | EN: He showed
+5 καὶ = also (and) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+7 χεῖρας = hands (hand) ⟶ ZH: 手 | EN: hands
+8 καὶ = and ⟶ ZH: 和 | EN: and
+9 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+10 πλευρὰν = side ⟶ ZH: 肋旁 | EN: side
+11 αὐτοῦ = of him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 αὐτοῖς = to them. (he/she/it/self) ⟶ ZH: 他们 | EN: —
+13 ἐχάρησαν = Rejoiced (to rejoice) ⟶ ZH: 喜乐了 | EN: rejoiced
+14 οὖν = then (therefore/then) ⟶ ZH: 就 | EN: —
+15 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+16 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+17 ἰδόντες = having seen (to perceive) ⟶ ZH: 看见了 | EN: having seen
+18 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+19 κύριον = Lord. (lord) ⟶ ZH: 主 | EN: LORD
+
+## 43:20:21
+JA: イエスは再び彼らに言われた。「平安があなたがたにあるように。父が私を遣わされたように、私もあなたがたを遣わす。」
+1 Εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: therefore
+3 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+6 πάλιν· = again; (again) ⟶ ZH: 又 | EN: again
+7 εἰρήνη = Peace ⟶ ZH: 平安 | EN: Peace
+8 ὑμῖν· = to you; (you) ⟶ ZH: 你们 | EN: to you
+9 καθὼς = even as (as/just as) ⟶ ZH: 怎样 | EN: —
+10 ἀπέσταλκέν = has has sent forth (to send) ⟶ ZH: 差遣了 | EN: sent
+11 με = me (I/we) ⟶ ZH: 我 | EN: Me
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 πατὴρ = Father ⟶ ZH: 父 | EN: Father
+14 κἀγὼ = I myself also (and I) ⟶ ZH: 我也 | EN: also
+15 πέμπω = send (to send) ⟶ ZH: 差遣 | EN: send
+16 ὑμᾶς = you. (you) ⟶ ZH: 你们 | EN: you
+
+## 43:20:22
+JA: こう言ってから、彼らに息を吹きかけて言われる。「聖霊を受けよ。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 τοῦτο = this (this/he/she/it) ⟶ ZH: 这话 | EN: this
+3 εἰπὼν = having said (to say) ⟶ ZH: 说了 | EN: having said
+4 ἐνεφύσησεν = He breathed on [them] (to breathe into) ⟶ ZH: 向他们吹一口气 | EN: them
+5 καὶ = and ⟶ ZH: — | EN: —
+6 λέγει = He says (to speak) ⟶ ZH: 说 | EN: says
+7 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+8 λάβετε = do receive (to take) ⟶ ZH: 受 | EN: Receive
+9 πνεῦμα = [the] Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+10 ἅγιον = Holy. (holy) ⟶ ZH: 圣灵 | EN: Holy

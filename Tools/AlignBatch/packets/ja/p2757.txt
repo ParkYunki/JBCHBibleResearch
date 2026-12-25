@@ -1,0 +1,217 @@
+## 44:18:3
+JA: そして同業者であったので、その家に住み込んで一緒に仕事をした。その職業は天幕造りであった。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 διὰ = due to (through/because of) ⟶ ZH: 因为 | EN: —
+3 τὸ = of the (the/this/who) ⟶ ZH: — | EN: of the
+4 ὁμότεχνον = same trade (of the same trade) ⟶ ZH: 同业 | EN: same
+5 εἶναι = being (to be) ⟶ ZH: — | EN: being
+6 ἔμενεν = he was staying (to stay) ⟶ ZH: 同住 | EN: —
+7 παρ᾽ = with (from with) ⟶ ZH: 和 | EN: with
+8 αὐτοῖς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἠργάζετο· = he was working; (to work) ⟶ ZH: 作工 | EN: working
+11 ἦσαν = they were (to be) ⟶ ZH: 本是 | EN: they were
+12 γὰρ = for ⟶ ZH: — | EN: for
+13 σκηνοποιοὶ = tentmakers (tentmaker) ⟶ ZH: 制造帐棚 | EN: tentmakers
+14 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 τέχνῃ· = by trade; (skill) ⟶ ZH: 业 | EN: —
+
+## 44:18:4
+JA: パウロは安息日ごとに会堂で論じ、ユダヤ人やギリシア人を説得しようとした。
+1 διελέγετο = he was reasoning (to dispute) ⟶ ZH: 辩论 | EN: he was reasoning
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+4 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+5 συναγωγῇ = synagogue ⟶ ZH: 会堂 | EN: synagogue
+6 κατὰ = on (according to) ⟶ ZH: 每逢 | EN: —
+7 πᾶν = every (all) ⟶ ZH: 每逢 | EN: every
+8 σάββατον = Sabbath, (Sabbath) ⟶ ZH: 安息日 | EN: Sabbath
+9 ἔπειθέν = was persuading (to persuade) ⟶ ZH: 劝化 | EN: persuading
+10 τε = both (and/both) ⟶ ZH: — | EN: both
+11 Ἰουδαίους = Jews (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+12 καὶ = and ⟶ ZH: 和 | EN: and
+13 Ἕλληνας = Greeks. (a Greek) ⟶ ZH: 希腊人 | EN: Greeks
+
+## 44:18:5
+JA: シラスとテモテがマケドニアから下って来ると、パウロは御言葉を語ることに専念し、イエスがキリストであることをユダヤ人たちに力強く証しした。
+1 Ὡς = When (which/how) ⟶ ZH: 时候 | EN: when
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 κατῆλθον = came down (to descend) ⟶ ZH: 下来 | EN: came down
+4 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+5 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Μακεδονίας = Macedonia ⟶ ZH: 马其顿 | EN: Macedonia
+7 ὅ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 τε = both (and/both) ⟶ ZH: — | EN: both
+9 Σιλᾶς = Silas ⟶ ZH: 西拉 | EN: Silas
+10 καὶ = and ⟶ ZH: 和 | EN: and
+11 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Τιμόθεος = Timothy, (Timothy) ⟶ ZH: 提摩太 | EN: —
+13 συνείχετο = was occupied (to hold/oppress) ⟶ ZH: 专心 | EN: —
+14 τῷ = with the (the/this/who) ⟶ ZH: — | EN: —
+15 λόγῳ = word ⟶ ZH: 传道 | EN: —
+16 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 Παῦλος = Paul ⟶ ZH: 保罗 | EN: Paul
+18 διαμαρτυρόμενος = earnestly testifying (to testify solemnly) ⟶ ZH: 郑重证明 | EN: testifying
+19 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: to the
+20 Ἰουδαίοις = Jews (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+21 εἶναι = to be ⟶ ZH: 是 | EN: —
+22 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+23 χριστὸν = Christ ⟶ ZH: 基督 | EN: Christ
+24 Ἰησοῦν = Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+
+## 44:18:6
+JA: しかし彼らが反抗して口汚くののしったので、パウロは衣のちりを払い落として言った。「あなたがたの血は、あなたがたの頭に帰せよ。私には責任がない。今後、私は異邦人のところに行く。」
+1 Ἀντιτασσομένων = When are opposing (to resist) ⟶ ZH: 抗拒 | EN: on their resisting
+2 δὲ = however (but/and) ⟶ ZH: — | EN: and
+3 αὐτῶν = they (he/she/it/self) ⟶ ZH: 他们 | EN: on their resisting
+4 καὶ = and ⟶ ZH: — | EN: and
+5 βλασφημούντων = denigrating [him], (to blaspheme) ⟶ ZH: 毁谤 | EN: slandering
+6 ἐκτιναξάμενος = having shaken out (to shake out/off) ⟶ ZH: 抖着 | EN: having shaken
+7 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+8 ἱμάτια = garments (clothing) ⟶ ZH: 衣服 | EN: garments
+9 εἶπεν = he said (to say) ⟶ ZH: 说 | EN: he said
+10 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+11 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+12 τὸ = The (the/this/who) ⟶ ZH: — | EN: —
+13 αἷμα = blood ⟶ ZH: 血 | EN: Your blood
+14 ὑμῶν = of You (you) ⟶ ZH: 你们的 | EN: Your blood
+15 ἐπὶ = [be] upon (upon/to/against) ⟶ ZH: 归到 | EN: on
+16 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+17 κεφαλὴν = head ⟶ ZH: 头 | EN: your head
+18 ὑμῶν = of you, (you) ⟶ ZH: 你们自己 | EN: your head
+19 καθαρὸς = clean ⟶ ZH: 干净的 | EN: I am clean
+20 ἐγώ· = I myself [am]; (I/we) ⟶ ZH: 我 | EN: I am clean
+21 ἀπὸ = From (away from) ⟶ ZH: 从 | EN: from now on
+22 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+23 νῦν = now on (now) ⟶ ZH: 今 | EN: from now on
+24 εἰς = to (toward) ⟶ ZH: 往 | EN: to
+25 τὰ = the (the/this/who) ⟶ ZH: — | EN: the nations
+26 ἔθνη = Gentiles (Gentile nation) ⟶ ZH: 外邦人 | EN: the nations
+27 πορεύσομαι = I will go. (to travel) ⟶ ZH: 去 | EN: I will go on
+
+## 44:18:7
+JA: パウロはそこを去って、神をあがめるテテオ・ユストという人の家に行った。その家は会堂の隣にあった。
+1 Καὶ = And ⟶ ZH: 于是 | EN: And
+2 μεταβὰς = having departed (to depart) ⟶ ZH: 离开 | EN: having departed
+3 ἐκεῖθεν = from there ⟶ ZH: 那里 | EN: from there
+4 εἰσῆλθεν = he entered (to enter) ⟶ ZH: 进了 | EN: —
+5 εἰς = to [the] (toward) ⟶ ZH: — | EN: to the
+6 οἰκίαν = house (home) ⟶ ZH: 家 | EN: house
+7 τινὸς = of a certain one (one) ⟶ ZH: 一个 | EN: of a certain one
+8 ὀνόματι = named (name) ⟶ ZH: 名叫 | EN: —
+9 Τιτίου = Titius ⟶ ZH: 提提犹 | EN: —
+10 Ἰούστου = Justus ⟶ ZH: 士都 | EN: Justus
+11 σεβομένου = worshiping (be devout) ⟶ ZH: 敬拜 | EN: —
+12 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+13 θεόν = God, (God) ⟶ ZH: 上帝 | EN: God
+14 οὗ = of whom (which) ⟶ ZH: 他的 | EN: —
+15 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+16 οἰκία = house (home) ⟶ ZH: 家 | EN: house
+17 ἦν = was (to be) ⟶ ZH: — | EN: was
+18 συνομοροῦσα = adjoining (be next to) ⟶ ZH: 靠近 | EN: adjoining
+19 τῇ = to the (the/this/who) ⟶ ZH: — | EN: —
+20 συναγωγῇ = synagogue. (synagogue) ⟶ ZH: 会堂 | EN: synagogue
+
+## 44:18:8
+JA: 会堂司クリスポは、一家を挙げて主を信じた。また、多くのコリント人も、パウロの話を聞いて信じ、バプテスマを受けた。
+1 Κρίσπος = Crispus ⟶ ZH: 基利司布 | EN: Crispus
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἀρχισυνάγωγος = ruler of the synagogue (synagogue leader) ⟶ ZH: 管会堂的 | EN: ruler of the synagogue
+5 ἐπίστευσεν = believed (to trust (in)) ⟶ ZH: 信了 | EN: believed
+6 τῷ = in the (the/this/who) ⟶ ZH: — | EN: in the
+7 κυρίῳ = Lord ⟶ ZH: 主 | EN: LORD
+8 σὺν = with ⟶ ZH: 和 | EN: with
+9 ὅλῳ = all ⟶ ZH: 全 | EN: all
+10 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+11 οἴκῳ = household (house) ⟶ ZH: 家 | EN: —
+12 αὐτοῦ = of him, (he/she/it/self) ⟶ ZH: — | EN: —
+13 καὶ = And ⟶ ZH: 还有 | EN: and
+14 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+15 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+16 Κορινθίων = Corinthians (Corinthian) ⟶ ZH: 哥林多人 | EN: Corinthians
+17 ἀκούοντες = hearing (to hear) ⟶ ZH: 听了 | EN: hearing
+18 ἐπίστευον = were believing (to trust (in)) ⟶ ZH: 相信 | EN: were believing
+19 καὶ = and ⟶ ZH: — | EN: and
+20 ἐβαπτίζοντο = were baptized. (to baptize) ⟶ ZH: 受了洗 | EN: —
+
+## 44:18:9
+JA: ある夜、主は幻の中でパウロに言われた。「恐れるな。語り続けよ。黙っていてはならない。
+1 Εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 κύριος = Lord ⟶ ZH: 主 | EN: LORD
+5 ἐν = in [the] (in/on/among) ⟶ ZH: 夜间 | EN: in the
+6 νυκτὶ = night ⟶ ZH: 夜间 | EN: night
+7 δι᾽ = through (through/because of) ⟶ ZH: 在 | EN: through
+8 ὁράματος = a vision (vision) ⟶ ZH: 异象 | EN: a vision
+9 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Παύλῳ· = to Paul; (Paul) ⟶ ZH: 保罗 | EN: to Paul
+11 μὴ = Not ⟶ ZH: 不要 | EN: not
+12 φοβοῦ = do fear (to fear) ⟶ ZH: 怕 | EN: —
+13 ἀλλὰ = but ⟶ ZH: 只管 | EN: but
+14 λάλει = do continue speaking (to speak) ⟶ ZH: 讲 | EN: speaking
+15 καὶ = and ⟶ ZH: — | EN: and
+16 μὴ = not ⟶ ZH: 不要 | EN: not
+17 σιωπήσῃς = may be silent, (be quiet) ⟶ ZH: 沉默 | EN: silent
+
+## 44:18:10
+JA: 私があなたと共にいる。だれもあなたを襲って危害を加える者はない。この町には、私の民が大勢いるからである。」
+1 διότι = because ⟶ ZH: 因为 | EN: because
+2 ἐγώ = I myself (I/we) ⟶ ZH: 我 | EN: —
+3 εἰμι = am (to be) ⟶ ZH: 同在 | EN: am
+4 μετὰ = with (with/after) ⟶ ZH: 与 | EN: with
+5 σοῦ = you, (you) ⟶ ZH: 你 | EN: you
+6 καὶ = and ⟶ ZH: — | EN: and
+7 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+8 ἐπιθήσεταί = will lay a hand on (to put/lay on) ⟶ ZH: 下手 | EN: —
+9 σοι = you ⟶ ZH: 你 | EN: you
+10 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 κακῶσαί = to harm ⟶ ZH: 害 | EN: —
+12 σε· = you; (you) ⟶ ZH: 你 | EN: you
+13 διότι = because ⟶ ZH: 因为 | EN: because
+14 λαός = people (a people) ⟶ ZH: 百姓 | EN: people
+15 ἐστίν = there is (to be) ⟶ ZH: 有 | EN: —
+16 μοι = to me (I/we) ⟶ ZH: 我 | EN: —
+17 πολὺς = many (much) ⟶ ZH: 许多 | EN: many
+18 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+19 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 πόλει = city ⟶ ZH: 城里 | EN: city
+21 ταύτῃ· = this; (this/he/she/it) ⟶ ZH: 这 | EN: this
+
+## 44:18:11
+JA: パウロは一年六か月の間そこにとどまって、彼らの間で神の言葉を教えた。
+1 ἐκάθισεν = He remained (to seat) ⟶ ZH: 住了 | EN: —
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐνιαυτὸν = a year (year) ⟶ ZH: 一年 | EN: a year
+4 καὶ = and ⟶ ZH: 零 | EN: and
+5 μῆνας = months (month) ⟶ ZH: 个月 | EN: months
+6 ἓξ = six ⟶ ZH: 六 | EN: six
+7 διδάσκων = teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+8 ἐν = among (in/on/among) ⟶ ZH: 在 | EN: among
+9 αὐτοῖς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+10 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+11 λόγον = word ⟶ ZH: 道 | EN: word
+12 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 θεοῦ = of God. (God) ⟶ ZH: 上帝的 | EN: of God
+
+## 44:18:12
+JA: ところが、ガリオがアカヤ州の総督であったとき、ユダヤ人たちが一斉にパウロに反抗して立ち、彼を法廷に引き立てて、
+1 Γαλλίωνος = When Gallio (Gallio) ⟶ ZH: 迦流 | EN: Gallio
+2 δὲ = however (but/and) ⟶ ZH: — | EN: —
+3 ἀνθυπάτου = proconsul ⟶ ZH: 方伯 | EN: proconsul
+4 ὄντος = being (to be) ⟶ ZH: 作 | EN: being
+5 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἀχαΐας = of Achaia (Achaia) ⟶ ZH: 亚该亚 | EN: of Achaia
+7 κατεπέστησαν = rose up (to attack) ⟶ ZH: 起来攻击 | EN: —
+8 ὁμοθυμαδὸν = with one accord (united) ⟶ ZH: 同心 | EN: with one accord
+9 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+10 Ἰουδαῖοι = Jews (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+11 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Παύλῳ = against Paul (Paul) ⟶ ZH: 保罗 | EN: Paul
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἤγαγον = led (to bring) ⟶ ZH: 带 | EN: —
+15 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+16 ἐπὶ = to (upon/to/against) ⟶ ZH: 到 | EN: to
+17 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+18 βῆμα = judgment seat, (judgement seat) ⟶ ZH: 审判台 | EN: judgment seat

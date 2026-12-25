@@ -1,0 +1,167 @@
+## 42:20:31
+JA: 三男もその女をめとり、こうして七人とも子を残さずに死にました。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+3 τρίτος = third ⟶ ZH: 第三 | EN: third
+4 ἔλαβεν = took (to take) ⟶ ZH: 娶了 | EN: took
+5 αὐτήν = her (he/she/it/self) ⟶ ZH: 她 | EN: her
+6 ὡσαύτως = likewise ⟶ (직역에 없음: 짝 짓지 말 것)
+7 ὡσαύτως = likewise ⟶ ZH: 这样 | EN: —
+8 δὲ = then (but/and) ⟶ ZH: — | EN: —
+9 καὶ = also (and) ⟶ ZH: 也 | EN: also
+10 οἱ = the (the/this/who) ⟶ ZH: 那 | EN: the
+11 ἑπτὰ = seven ⟶ ZH: 七 | EN: —
+12 οὐ = not (no) ⟶ ZH: 没有 | EN: —
+13 κατέλιπον = did leave (to leave behind) ⟶ ZH: 留下 | EN: —
+14 τέκνα = children (child) ⟶ ZH: 孩子 | EN: children
+15 καὶ = and ⟶ ZH: — | EN: and
+16 ἀπέθανον = died. (to die) ⟶ ZH: 死了 | EN: died
+
+## 42:20:32
+JA: 最後にその女も死にました。
+1 ὕστερον = Finally (later) ⟶ ZH: 后来 | EN: —
+2 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 πάντων = of all (all) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 καὶ = also (and) ⟶ ZH: 也 | EN: also
+5 ἡ = the (the/this/who) ⟶ ZH: 那 | EN: the
+6 γυνὴ = woman ⟶ ZH: 妇人 | EN: woman
+7 ἀπέθανεν = died. (to die) ⟶ ZH: 死了 | EN: died
+
+## 42:20:33
+JA: すると復活の時、その女はだれの妻になるのでしょうか。七人ともその女を妻にしたのです。」
+1 ἡ = The (the/this/who) ⟶ ZH: 那 | EN: the
+2 γυνὴ = woman ⟶ ZH: 妇人 | EN: —
+3 οὖν = therefore (therefore/then) ⟶ ZH: 那么 | EN: —
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+5 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἀναστάσει = resurrection, (resurrection) ⟶ ZH: 复活 | EN: resurrection
+7 τίνος = of which (which?) ⟶ ZH: 哪一个的 | EN: of which
+8 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们 | EN: of them
+9 γίνεται = does she become (to be) ⟶ ZH: 是 | EN: does she become
+10 γυνή; = wife? (woman) ⟶ ZH: 妻子 | EN: wife
+11 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 γὰρ = For ⟶ ZH: 因为 | EN: For
+13 ἑπτὰ = the seven (seven) ⟶ ZH: 七 | EN: seven
+14 ἔσχον = had (to have/be) ⟶ ZH: 娶过 | EN: had
+15 αὐτὴν = her (he/she/it/self) ⟶ ZH: 她 | EN: her
+16 γυναῖκα = as wife. (woman) ⟶ ZH: — | EN: as wife
+
+## 42:20:34
+JA: イエスは言った。「この世の子らはめとったり嫁いだりするが、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἀποκριθεὶς = answering (to answer) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+4 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+5 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+7 οἱ = The (the/this/who) ⟶ ZH: — | EN: The
+8 υἱοὶ = sons (son) ⟶ ZH: 子 | EN: sons
+9 τοῦ = of the (the/this/who) ⟶ ZH: 之 | EN: —
+10 αἰῶνος = age (an age) ⟶ ZH: 世代 | EN: age
+11 τούτου = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+12 γαμοῦσιν = marry (to marry) ⟶ ZH: 娶 | EN: marry
+13 καὶ = and ⟶ ZH: — | EN: and
+14 γαμίσκονται = are given in marriage, (to give in marriage) ⟶ ZH: 嫁 | EN: are given in marriage
+
+## 42:20:35
+JA: 次の世に入って死者の中から復活するのにふさわしいとされた人々は、めとることも嫁ぐこともない。
+1 οἱ = those (the/this/who) ⟶ ZH: 那些 | EN: those
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 καταξιωθέντες = having been considered worthy (to consider worthy) ⟶ ZH: 被算为配得 | EN: worthy
+4 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+5 αἰῶνος = age (an age) ⟶ ZH: 世代 | EN: age
+6 ἐκείνου = that [one] (that) ⟶ ZH: 那 | EN: —
+7 τυχεῖν = to obtain (to obtain/happen) ⟶ ZH: 得 | EN: to obtain
+8 καὶ = and ⟶ ZH: 并 | EN: and
+9 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+10 ἀναστάσεως = resurrection ⟶ ZH: 复活 | EN: resurrection
+11 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 ἐκ = from (out from) ⟶ ZH: 从 | EN: —
+13 νεκρῶν = [the] dead (dead) ⟶ ZH: 死人 | EN: dead
+14 οὔτε = neither ⟶ ZH: 也不 | EN: neither
+15 γαμοῦσιν = marry (to marry) ⟶ ZH: 娶 | EN: marry
+16 οὔτε = nor (neither) ⟶ ZH: 也不 | EN: nor
+17 γαμίζονται· = are given in marriage; (to give in marriage) ⟶ ZH: 嫁 | EN: marriage
+
+## 42:20:36
+JA: この人たちは、もはや死ぬことがない。天使に等しい者であり、復活にあずかる者として、神の子だからである。
+1 οὐδὲ = neither (and not) ⟶ ZH: 不 | EN: neither
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ἀποθανεῖν = to die ⟶ ZH: 死 | EN: to die
+4 ἔτι = any more (still) ⟶ ZH: 再 | EN: —
+5 δύνανται = are they able, (be able) ⟶ ZH: 能 | EN: are they able
+6 ἰσάγγελοι = like [the] angels (like an angel) ⟶ ZH: 和天使一样 | EN: like
+7 γάρ = for ⟶ ZH: — | EN: —
+8 εἰσιν = they are, (to be) ⟶ ZH: — | EN: they are
+9 καὶ = and ⟶ ZH: — | EN: —
+10 υἱοί = sons (son) ⟶ ZH: 儿子 | EN: sons
+11 εἰσιν = they are (to be) ⟶ ZH: 是 | EN: they are
+12 τοῦ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+14 τῆς = of the (the/this/who) ⟶ ZH: 之 | EN: of the
+15 ἀναστάσεως = resurrection ⟶ ZH: 复活 | EN: resurrection
+16 υἱοὶ = sons (son) ⟶ ZH: 子 | EN: sons
+17 ὄντες = being. (to be) ⟶ ZH: 既是 | EN: being
+
+## 42:20:37
+JA: 死者が復活することは、モーセも『柴』の個所で、主をアブラハムの神、イサクの神、ヤコブの神と呼んで、示している。
+1 ὅτι = for (that/since) ⟶ ZH: — | EN: —
+2 δὲ = however (but/and) ⟶ ZH: 至于 | EN: —
+3 ἐγείρονται = are raised (to arise) ⟶ ZH: 复活 | EN: are raised
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+5 νεκροί = dead, (dead) ⟶ ZH: 死人 | EN: dead
+6 καὶ = even (and) ⟶ ZH: 连 | EN: even
+7 Μωϋσῆς = Moses ⟶ ZH: 摩西 | EN: Moses
+8 ἐμήνυσεν = showed (to disclose) ⟶ ZH: 指明了 | EN: showed
+9 ἐπὶ = at (upon/to/against) ⟶ ZH: 在 | EN: at
+10 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+11 βάτου = bush (thorn bush) ⟶ ZH: 荆棘 | EN: Bush
+12 ὡς = when (which/how) ⟶ ZH: — | EN: —
+13 λέγει = he names (to speak) ⟶ ZH: 称 | EN: —
+14 κύριον = [the] Lord (lord) ⟶ ZH: 主 | EN: the LORD
+15 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+16 θεὸν = God ⟶ ZH: 上帝 | EN: God
+17 Ἀβραὰμ = of Abraham (Abraham) ⟶ ZH: 亚伯拉罕的 | EN: of Abraham
+18 καὶ = and ⟶ ZH: — | EN: and
+19 τὸν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 θεὸν = God ⟶ ZH: 上帝 | EN: God
+21 Ἰσαὰκ = of Isaac (Isaac) ⟶ ZH: 以撒的 | EN: of Isaac
+22 καὶ = and ⟶ ZH: — | EN: and
+23 τὸν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+24 θεὸν = God ⟶ ZH: 上帝 | EN: God
+25 Ἰακώβ = of Jacob.’ (Jacob) ⟶ ZH: 雅各的 | EN: of Jacob
+
+## 42:20:38
+JA: 神は死んだ者の神ではなく、生きている者の神なのだ。すべての人は、神によって生きているからである。」
+1 θεὸς = God ⟶ ZH: 上帝 | EN: God
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+4 ἔστιν = He is (to be) ⟶ ZH: 是 | EN: He is
+5 νεκρῶν = of [the] dead (dead) ⟶ ZH: 死人的 | EN: dead
+6 ἀλλὰ = but ⟶ ZH: 而 | EN: but
+7 ζώντων· = of [the] living; (to live) ⟶ ZH: 活人的 | EN: living
+8 πάντες = all ⟶ ZH: 都 | EN: all
+9 γὰρ = for ⟶ ZH: 因为 | EN: for
+10 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 在他那里 | EN: to Him
+11 ζῶσιν = live. (to live) ⟶ ZH: 活 | EN: live
+
+## 42:20:39
+JA: そこで、律法学者の中には、「先生、立派なお答えです」と言う者もいた。
+1 Ἀποκριθέντες = Answering (to answer) ⟶ ZH: 回答 | EN: answering
+2 δέ = now (but/and) ⟶ ZH: — | EN: —
+3 τινες = some (one) ⟶ ZH: 几个 | EN: —
+4 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+5 γραμματέων = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+6 εἶπαν· = said; (to say) ⟶ ZH: 说 | EN: said
+7 διδάσκαλε = Teacher, (teacher) ⟶ ZH: 老师 | EN: Teacher
+8 καλῶς = well ⟶ ZH: 好 | EN: well
+9 εἶπας = you have spoken. (to say) ⟶ ZH: 说 | EN: —
+
+## 42:20:40
+JA: 彼らは、もはや何もあえて尋ねようとはしなかった。
+1 οὐκέτι = no longer (no + ἔτι=still) ⟶ ZH: 不 | EN: no longer
+2 γὰρ = then (for) ⟶ ZH: — | EN: —
+3 ἐτόλμων = were they daring (be bold) ⟶ ZH: 敢 | EN: dared
+4 ἐπερωτᾶν = to ask (to question) ⟶ ZH: 问 | EN: —
+5 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+6 οὐδέν = no [thing]. (none) ⟶ ZH: 什么 | EN: —

@@ -1,0 +1,239 @@
+## 41:16:8
+JA: そして彼女たちは出て行き、墓から逃げた。震えと驚きが彼女たちを捕らえていたからである。そしてだれにも何も言わなかった。恐ろしかったからである。[そして命じられたすべてのことを、ペテロの周りの者たちに手短に報告した。その後、イエス自身も、東から西まで、彼らを通して永遠の救いの聖なる朽ちない宣教を送り出した。アーメン。]
+1 καὶ = And ⟶ ZH: 就 | EN: And
+2 ἐξελθοῦσαι = having gone out (to go out) ⟶ ZH: 出来 | EN: having come forth
+3 ταχὺ = quickly ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἔφυγον = they fled (to flee) ⟶ ZH: 逃跑 | EN: they fled
+5 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from the tomb
+6 τοῦ = the (the/this/who) ⟶ ZH: — | EN: from the tomb
+7 μνημείου· = tomb; (grave) ⟶ ZH: 坟墓 | EN: from the tomb
+8 εἶχεν = had (to have/be) ⟶ ZH: — | EN: had seized
+9 γὰρ = for ⟶ ZH: 因为 | EN: and
+10 αὐτὰς = them (he/she/it/self) ⟶ ZH: — | EN: them
+11 τρόμος = trembling ⟶ ZH: 发抖 | EN: trembling
+12 καὶ = and ⟶ ZH: 又 | EN: and
+13 ἔκστασις = amazement. (amazement) ⟶ ZH: 惊奇 | EN: amazement
+14 καὶ = and ⟶ ZH: — | EN: and
+15 οὐδενὶ = to no [one] (none) ⟶ ZH: 人 | EN: to no one
+16 οὐδὲν = no [thing] (none) ⟶ ZH: 什么 | EN: anything
+17 εἶπαν· = they spoke; (to say) ⟶ ZH: 告诉 | EN: they said
+18 ἐφοβοῦντο = they were afraid (to fear) ⟶ ZH: 害怕 | EN: they were afraid
+19 γάρ = for. (for) ⟶ ZH: 因为 | EN: for
+20 [[Πάντα = (8b) all (all) ⟶ ZH: 一切 | EN: —
+21 δὲ = now (but/and) ⟶ ZH: — | EN: —
+22 τὰ = the [things] (the/this/who) ⟶ ZH: 所 | EN: —
+23 παρηγγελμένα = instructed (to order) ⟶ ZH: 吩咐 | EN: —
+24 τοῖς = to [those] (the/this/who) ⟶ ZH: 人 | EN: —
+25 περὶ = around (about) ⟶ ZH: 周围 | EN: —
+26 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+27 Πέτρον = Peter ⟶ ZH: 彼得 | EN: —
+28 συντόμως = promptly (concisely) ⟶ ZH: 简要地 | EN: —
+29 ἐξήγγειλαν = they reported. (to proclaim) ⟶ ZH: 告诉了 | EN: —
+30 Μετὰ = After (with/after) ⟶ ZH: 此后 | EN: —
+31 δὲ = now (but/and) ⟶ ZH: — | EN: —
+32 ταῦτα = these [things] (this/he/she/it) ⟶ ZH: 此后 | EN: —
+33 καὶ = also (and) ⟶ ZH: — | EN: —
+34 αὐτὸς = Himself (he/she/it/self) ⟶ ZH: 自己 | EN: —
+35 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+36 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: —
+37 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: —
+38 ἀνατολῆς = [the] east (east) ⟶ ZH: 东 | EN: —
+39 καὶ = and ⟶ ZH: — | EN: —
+40 ἄχρι = to (until) ⟶ ZH: 到 | EN: —
+41 δύσεως = [the] west (sunset) ⟶ ZH: 西 | EN: —
+42 ἐξαπέστειλεν = sent out (to send out/away) ⟶ ZH: 传出了 | EN: —
+43 δι᾽ = through (through/because of) ⟶ ZH: 藉着 | EN: —
+44 αὐτῶν = them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+45 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+46 ἱερὸν = sacred (temple) ⟶ ZH: 神圣 | EN: —
+47 καὶ = and ⟶ ZH: — | EN: —
+48 ἄφθαρτον = imperishable (incorruptible) ⟶ ZH: 不朽 | EN: —
+49 κήρυγμα = preaching ⟶ ZH: 福音 | EN: —
+50 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+51 αἰωνίου = of eternal (eternal) ⟶ ZH: 永远 | EN: —
+52 σωτηρίας = salvation. (salvation) ⟶ ZH: 得救 | EN: —
+53 ἀμήν.¶]] = Amen. (amen) ⟶ ZH: 阿们 | EN: —
+
+## 42:7:50
+JA: しかし彼は女に言った。「あなたの信仰があなたを救った。安心して行きなさい。」
+1 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+4 τὴν = the (the/this/who) ⟶ ZH: 那 | EN: the
+5 γυναῖκα· = woman; (woman) ⟶ ZH: 女人 | EN: woman
+6 ἡ = The (the/this/who) ⟶ ZH: — | EN: —
+7 πίστις = faith ⟶ ZH: 信 | EN: faith
+8 σου = of You (you) ⟶ ZH: 你的 | EN: —
+9 σέσωκέν = has saved (to save) ⟶ ZH: 救了 | EN: has saved
+10 σε· = you; (you) ⟶ ZH: 你 | EN: you
+11 πορεύου = do go (to travel) ⟶ ZH: 去 | EN: —
+12 εἰς = in (toward) ⟶ ZH: 平安地 | EN: —
+13 εἰρήνην = peace. (peace) ⟶ ZH: 平安地 | EN: peace
+
+## 42:12:11
+JA: 人々があなたがたを会堂や役人や権力者のところへ引いて行くとき、どのように、また何を弁明しようか、あるいは何を言おうかと心配するな。
+1 Ὅταν = When (when(-ever)) ⟶ ZH: — | EN: when
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 εἰσφέρωσιν = they may bring in (to bring in) ⟶ ZH: 带 | EN: bring
+4 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+5 ἐπὶ = before (upon/to/against) ⟶ ZH: 到 | EN: before
+6 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+7 συναγωγὰς = synagogues (synagogue) ⟶ ZH: 会堂 | EN: synagogues
+8 καὶ = and ⟶ ZH: — | EN: and
+9 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἀρχὰς = rulers (beginning) ⟶ ZH: 官长 | EN: rulers
+11 καὶ = and ⟶ ZH: 和 | EN: and
+12 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+13 ἐξουσίας = authorities, (authority) ⟶ ZH: 掌权的 | EN: authorities
+14 μὴ = not ⟶ ZH: 不要 | EN: not
+15 μεριμνήσητε = may be anxious (to worry) ⟶ ZH: 忧虑 | EN: anxious
+16 πῶς = how (how?!) ⟶ ZH: 怎样 | EN: how
+17 ἢ = or (or/than) ⟶ ZH: — | EN: or
+18 τί = what (which?) ⟶ ZH: — | EN: what
+19 ἀπολογήσησθε = you may present a defense (to defend oneself) ⟶ ZH: 分诉 | EN: may
+20 ἢ = or (or/than) ⟶ ZH: 或 | EN: or
+21 τί = what (which?) ⟶ ZH: 什么 | EN: what
+22 εἴπητε· = you may say; (to say) ⟶ ZH: 说 | EN: you may say
+
+## 42:12:16
+JA: そして彼らに譬えを語って言った。「ある金持ちの畑が豊作であった。
+1 Εἶπεν = He spoke (to say) ⟶ ZH: 说 | EN: He spoke
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 παραβολὴν = a parable (parable) ⟶ ZH: 比喻 | EN: —
+4 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+5 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+6 λέγων· = saying; (to speak) ⟶ ZH: — | EN: saying
+7 ἀνθρώπου = Of a man (a human) ⟶ ZH: 财主 | EN: man
+8 τινὸς = certain (one) ⟶ ZH: 一个 | EN: certain
+9 πλουσίου = rich ⟶ ZH: 财主 | EN: rich
+10 εὐφόρησεν = brought forth abundantly (be fruitful) ⟶ ZH: 出产丰盛 | EN: brought
+11 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+12 χώρα = ground. (country) ⟶ ZH: 田地 | EN: —
+
+## 42:12:17
+JA: 彼は心の中で考えて言った。『どうしよう。私の作物をしまっておく場所がない。』
+1 καὶ = And ⟶ ZH: — | EN: and
+2 διελογίζετο = he was reasoning (to reason) ⟶ ZH: 思想 | EN: he was reasoning
+3 ἐν = within (in/on/among) ⟶ ZH: 心里 | EN: within
+4 ἑαυτῷ = himself (my/your/him-self) ⟶ ZH: 心里 | EN: himself
+5 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+6 τί = What (which?) ⟶ ZH: 怎么 | EN: What
+7 ποιήσω = shall I do (to do/make) ⟶ ZH: 办 | EN: —
+8 ὅτι = for (that/since) ⟶ ZH: — | EN: —
+9 οὐκ = not (no) ⟶ ZH: 没有 | EN: —
+10 ἔχω = I have (to have/be) ⟶ ZH: 没有 | EN: I have
+11 ποῦ = where (where?) ⟶ ZH: 地方 | EN: —
+12 συνάξω = I will store up (to assemble) ⟶ ZH: 收藏 | EN: —
+13 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+14 καρπούς = fruits (fruit) ⟶ ZH: 出产 | EN: fruits
+15 μου; = of mine? (I/we) ⟶ ZH: 我 | EN: —
+
+## 42:12:18
+JA: そして言った。『こうしよう。倉を壊して、もっと大きいのを建て、そこに穀物と財産をみな納めよう。
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 εἶπεν· = he said; (to say) ⟶ ZH: 说 | EN: he said
+3 τοῦτο = This (this/he/she/it) ⟶ ZH: 这样 | EN: This
+4 ποιήσω· = will I do: (to do/make) ⟶ ZH: 做 | EN: —
+5 καθελῶ = I will tear down (to take down) ⟶ ZH: 拆了 | EN: down
+6 μου = my (I/we) ⟶ ZH: 我 | EN: my
+7 τὰς = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 ἀποθήκας = barns (storehouse) ⟶ ZH: 仓房 | EN: —
+9 καὶ = and ⟶ ZH: — | EN: and
+10 μείζονας = greater (great) ⟶ ZH: 更大 | EN: greater
+11 οἰκοδομήσω = will build (to build) ⟶ ZH: 盖 | EN: will build
+12 καὶ = and ⟶ ZH: — | EN: and
+13 συνάξω = will store up (to assemble) ⟶ ZH: 收藏 | EN: —
+14 ἐκεῖ = there ⟶ ZH: 那里 | EN: there
+15 πάντα = all ⟶ ZH: 一切 | EN: all
+16 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+17 σῖτον = grain ⟶ ZH: 粮食 | EN: —
+18 μου = of mine (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 καὶ = and ⟶ ZH: 和 | EN: and
+20 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+21 ἀγαθά = goods (good-doer) ⟶ ZH: 财物 | EN: good
+22 μου = of mine (I/we) ⟶ ZH: 我 | EN: —
+
+## 42:12:19
+JA: そして自分の魂に言おう。魂よ、おまえには長年分のたくさんの良いものが蓄えられている。休め、食べよ、飲め、楽しめ。』
+1 καὶ = And ⟶ ZH: 然后 | EN: and
+2 ἐρῶ = I will say (to say) ⟶ ZH: 说 | EN: I will say
+3 τῇ = to the (the/this/who) ⟶ ZH: 对 | EN: —
+4 ψυχῇ = soul ⟶ ZH: 灵魂 | EN: soul
+5 μου· = of mine; (I/we) ⟶ ZH: 我 | EN: —
+6 ψυχή = Soul, (soul) ⟶ ZH: 灵魂 | EN: Soul
+7 ἔχεις = you have (to have/be) ⟶ ZH: 有 | EN: you have
+8 πολλὰ = many (much) ⟶ ZH: 许多 | EN: many
+9 ἀγαθὰ = good things (good-doer) ⟶ ZH: 好东西 | EN: good things
+10 κείμενα = laid up (to lay/be appointed) ⟶ ZH: 积存 | EN: laid up
+11 εἰς = for (toward) ⟶ ZH: 可用 | EN: for
+12 ἔτη = years (year) ⟶ ZH: 年 | EN: years
+13 πολλά = many. (much) ⟶ ZH: 许多 | EN: many
+14 ἀναπαύου = do rest yourself (to give rest) ⟶ ZH: 安逸 | EN: resting
+15 φάγε = do eat, (to eat) ⟶ ZH: 吃 | EN: eat
+16 πίε = do drink, (to drink) ⟶ ZH: 喝 | EN: drink
+17 εὐφραίνου = do be merry. (to celebrate) ⟶ ZH: 快乐 | EN: merry
+
+## 42:12:20
+JA: しかし神は彼に言った。『愚か者よ、今夜おまえの魂は取り去られる。そうしたら、おまえが用意したものは、だれのものになるのか。』
+1 εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 δὲ = then (but/and) ⟶ ZH: 却 | EN: —
+3 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 θεός· = God; (God) ⟶ ZH: 上帝 | EN: God
+6 ἄφρων = Fool! (foolish) ⟶ ZH: 愚蠢 | EN: —
+7 ταύτῃ = On this (this/he/she/it) ⟶ ZH: 今夜 | EN: This
+8 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 νυκτὶ = night ⟶ ZH: 今夜 | EN: night
+10 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+11 ψυχήν = soul ⟶ ZH: 灵魂 | EN: —
+12 σου = of you (you) ⟶ ZH: 你 | EN: of you
+13 ἀπαιτοῦσιν = is required (to demand) ⟶ ZH: 追讨 | EN: is required
+14 ἀπὸ = of (away from) ⟶ ZH: — | EN: —
+15 σοῦ = you. (you) ⟶ ZH: — | EN: you
+16 ἃ = what (which) ⟶ ZH: 所 | EN: what
+17 δὲ = now (but/and) ⟶ ZH: — | EN: —
+18 ἡτοίμασας = you did prepare — (to make ready) ⟶ ZH: 预备 | EN: —
+19 τίνι = to whom (which?) ⟶ ZH: 谁 | EN: whom
+20 ἔσται; = will [it] be? (to be) ⟶ ZH: 归 | EN: —
+
+## 42:13:29
+JA: そして人々は、東からも西からも、北からも南からも来て、神の国で宴会の席に着くであろう。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἥξουσιν = they will come (to come/be present) ⟶ ZH: 来 | EN: they will come
+3 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+4 ἀνατολῶν = east ⟶ ZH: 东 | EN: east
+5 καὶ = and ⟶ ZH: — | EN: and
+6 δυσμῶν = west ⟶ ZH: 西 | EN: west
+7 καὶ = and ⟶ ZH: — | EN: and
+8 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+9 βορρᾶ = north (the north) ⟶ ZH: 北 | EN: north
+10 καὶ = and ⟶ ZH: — | EN: and
+11 νότου = south ⟶ ZH: 南 | EN: south
+12 καὶ = and ⟶ ZH: — | EN: and
+13 ἀνακλιθήσονται = will recline (to recline) ⟶ ZH: 坐席 | EN: will recline
+14 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+15 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+16 βασιλείᾳ = kingdom ⟶ ZH: 国 | EN: Kingdom
+17 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 θεοῦ = of God. (God) ⟶ ZH: 上帝的 | EN: of God
+
+## 42:14:3
+JA: そこでイエスは律法学者たちやパリサイ人たちに答えて言った。「安息日にいやすことは許されているか、いないか。」
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回应 | EN: answering
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 εἶπεν = spoke (to say) ⟶ ZH: 说 | EN: spoke
+6 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+7 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+8 νομικοὺς = lawyers (lawyer) ⟶ ZH: 律法师 | EN: lawyers
+9 καὶ = and ⟶ ZH: 和 | EN: and
+10 Φαρισαίους = to [the] Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+11 λέγων· = saying; (to speak) ⟶ ZH: — | EN: saying
+12 εἰ = if ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ἔξεστιν = Is it lawful (it is permitted) ⟶ ZH: 可以 | EN: Is it lawful
+14 τῷ = on the (the/this/who) ⟶ ZH: 在 | EN: on the
+15 σαββάτῳ = Sabbath ⟶ ZH: 安息日 | EN: Sabbath
+16 θεραπεῦσαι = to heal (to serve/heal) ⟶ ZH: 治病 | EN: to heal
+17 ἢ = or (or/than) ⟶ ZH: — | EN: —
+18 οὔ; = not? (no) ⟶ ZH: 不 | EN: —

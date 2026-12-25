@@ -1,0 +1,172 @@
+## 26:45:20
+JA: その月の七日にも、過ちを犯した者や愚かな者のために同じようにし、宮のために贖いをせよ。
+1 וְכֵן = and thus (so) ⟶ ZH: 这样 | EN: And so
+2 תַּעֲשֶׂה = you will do (to make) ⟶ ZH: 行 | EN: you do
+3 בְּשִׁבְעָה = on [day] seven (seven) ⟶ ZH: 七 | EN: on the seventh
+4 בַחֹדֶשׁ = in the month (month) ⟶ ZH: 本月 | EN: the month
+5 מֵאִישׁ = from anyone (man) ⟶ ZH: 为 | EN: because of each
+6 שֹׁגֶה = [who] errs (to wander) ⟶ ZH: 误犯 | EN: erring one
+7 וּמִפֶּתִי = and from a simple person (simple) ⟶ ZH: 愚蒙 | EN: and because of the simple one
+8 וְכִפַּרְתֶּם = and you will make atonement for (to atone) ⟶ ZH: 赎罪 | EN: and you have purified
+9 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+10 הַבָּיִת = the house (house) ⟶ ZH: 殿 | EN: the house
+
+## 26:45:21
+JA: 第一の月の十四日に、あなたがたは過越の祭りを守る。七日の祭りで、種なしパンを食べなければならない。
+1 בָּרִאשׁוֹן = in the first [month] (first) ⟶ ZH: 正月 | EN: month
+2 בְּאַרְבָּעָה = on four- (four) ⟶ ZH: 十四 | EN: —
+3 עָשָׂר = teen (ten) ⟶ ZH: 十四 | EN: —
+4 יוֹם = day ⟶ ZH: 日 | EN: day
+5 לַחֹדֶשׁ = of the month (month) ⟶ ZH: 正月 | EN: of the month
+6 יִהְיֶה = it will be (to be) ⟶ ZH: 守 | EN: —
+7 לָכֶם = for you (you) ⟶ ZH: 你们 | EN: —
+8 הַפָּסַח = the passover (Passover) ⟶ ZH: 逾越节 | EN: the Passover
+9 חָג = a festival (feast) ⟶ ZH: 节期 | EN: —
+10 שְׁבֻעוֹת = weeks (week) ⟶ ZH: 七 | EN: —
+11 יָמִים = days ⟶ ZH: 日 | EN: days
+12 מַצּוֹת = unleavened bread<s> (unleavened bread) ⟶ ZH: 无酵饼 | EN: unleavened
+13 יֵאָכֵל = it will be eaten (to eat) ⟶ ZH: 吃 | EN: eaten
+
+## 26:45:22
+JA: その日、君は自分と国のすべての民のために、若い雄牛を罪祭として備える。
+1 וְעָשָׂה = and he will provide (to make) ⟶ ZH: 预备 | EN: —
+2 הַנָּשִׂיא = the prince (leader) ⟶ ZH: 首领 | EN: the prince
+3 בַּיּוֹם = on the day (day;_when) ⟶ ZH: 日 | EN: day
+4 הַהוּא = <the> that (he;_she;_it) ⟶ ZH: 当 | EN: —
+5 בַּעֲדוֹ = for himself ⟶ ZH: 为自己 | EN: for himself
+6 וּבְעַד = and for ⟶ ZH: 和 | EN: and for
+7 כָּל־ = all ⟶ ZH: 众民 | EN: all
+8 עַם = [the] people of (people) ⟶ ZH: 众民 | EN: the people of
+9 הָאָרֶץ = the land (land) ⟶ ZH: 这地 | EN: the land
+10 פַּר = a young bull (bullock) ⟶ ZH: 公牛 | EN: —
+11 חַטָּאת = a sin offering (sin) ⟶ ZH: 赎罪祭 | EN: —
+
+## 26:45:23
+JA: 祭りの七日の間、彼は七日間毎日、傷のない若い雄牛七頭と雄羊七頭をエホバへの燔祭として備え、毎日雄やぎ一頭を罪祭として備える。
+1 וְשִׁבְעַת = and [the] seven ⟶ ZH: 七 | EN: the seven days
+2 יְמֵי־ = [the] days of ⟶ ZH: 日 | EN: the seven days
+3 הֶחָג = the festival (feast) ⟶ ZH: 节期 | EN: the celebration
+4 יַעֲשֶׂה = he will provide (to make) ⟶ ZH: 预备 | EN: he prepares
+5 עוֹלָה = a burnt offering (burnt offering) ⟶ ZH: 燔祭 | EN: burnt-offering
+6 לַיהוָה = to Yahweh (LORD) ⟶ ZH: 耶和华 | EN: to YHWH
+7 שִׁבְעַת = seven ⟶ ZH: 七 | EN: seven bullocks
+8 פָּרִים = young bulls (bullock) ⟶ ZH: 公牛 | EN: seven bullocks
+9 וְשִׁבְעַת = and seven ⟶ ZH: 七 | EN: and seven rams
+10 אֵילִים = rams (ram) ⟶ ZH: 公绵羊 | EN: and seven rams
+11 תְּמִימִם = unblemished ⟶ ZH: 无残疾 | EN: perfect ones
+12 לַיּוֹם = to the day ⟶ ZH: 每日 | EN: daily
+13 שִׁבְעַת = [the] seven ⟶ ZH: — | EN: seven days
+14 הַיָּמִים = the days ⟶ ZH: — | EN: seven days
+15 וְחַטָּאת = and a sin offering (sin) ⟶ ZH: 赎罪祭 | EN: and a sin-offering
+16 שְׂעִיר = a male goat of (he-goat) ⟶ ZH: 公山羊 | EN: kid
+17 עִזִּים = goats (goat) ⟶ ZH: 公山羊 | EN: goats
+18 לַיּוֹם = to the day ⟶ ZH: 每日 | EN: daily
+
+## 26:45:24
+JA: 素祭として、雄牛一頭に一エパ、雄羊一頭に一エパを備え、一エパにつき油一ヒンを備える。
+1 וּמִנְחָה = and a grain offering (offering) ⟶ ZH: 素祭 | EN: —
+2 אֵיפָה = an ephah ⟶ ZH: 伊法 | EN: an ephah
+3 לַפָּר = to the young bull (bullock) ⟶ ZH: 公牛 | EN: —
+4 וְאֵיפָה = and an ephah ⟶ ZH: 伊法 | EN: and an ephah
+5 לָאַיִל = to the ram (ram) ⟶ ZH: 公绵羊 | EN: ram
+6 יַעֲשֶׂה = he will provide (to make) ⟶ ZH: 预备 | EN: —
+7 וְשֶׁמֶן = and oil (oil) ⟶ ZH: 油 | EN: oil
+8 הִין = a hin (hin) ⟶ ZH: 欣 | EN: a hin
+9 לָאֵיפָה = to the ephah ⟶ ZH: 伊法 | EN: ephah
+
+## 26:45:25
+JA: 第七の月の十五日の祭りにも、彼は七日の間、同じように罪祭、燔祭、素祭、油を備える。
+1 בַּשְּׁבִיעִי = in the seventh [month] (seventh) ⟶ ZH: 七月 | EN: month
+2 בַּחֲמִשָּׁה = on fif- (five) ⟶ ZH: 十五 | EN: —
+3 עָשָׂר = teen (ten) ⟶ ZH: 十五 | EN: —
+4 יוֹם = day ⟶ ZH: 日 | EN: day
+5 לַחֹדֶשׁ = of the month (month) ⟶ ZH: 七月 | EN: of the month
+6 בֶּחָג = at the festival (feast) ⟶ ZH: 节期 | EN: —
+7 יַעֲשֶׂה = he will provide (to make) ⟶ ZH: 预备 | EN: —
+8 כָאֵלֶּה = like these [things] (these) ⟶ ZH: 照样 | EN: these
+9 שִׁבְעַת = [the] seven ⟶ ZH: 七 | EN: seven
+10 הַיָּמִים = the days ⟶ ZH: 日 | EN: days
+11 כַּחַטָּאת = like the sin offering (sin) ⟶ ZH: 照着赎罪祭 | EN: —
+12 כָּעֹלָה = like the burnt offering (burnt offering) ⟶ ZH: 燔祭 | EN: —
+13 וְכַמִּנְחָה = and like the grain offering (offering) ⟶ ZH: 素祭 | EN: —
+14 וְכַשָּׁמֶן ס = and like the oil (oil) ⟶ ZH: 油 | EN: oil
+
+## 26:46:1
+JA: 主エホバはこう言われる。東に面する内庭の門は、働く六日の間は閉じておき、安息日に開き、新月の日に開く。
+1 כֹּה־ = thus ⟶ ZH: 如此 | EN: Thus
+2 אָמַר = he says (to say) ⟶ ZH: 说 | EN: said
+3 אֲדֹנָי = [the] Lord (Lord) ⟶ ZH: 主 | EN: Lord
+4 יְהוִה = Yahweh (YHWH|Yahweh) ⟶ ZH: 耶和华 | EN: —
+5 שַׁעַר = [the] gate of (gate) ⟶ ZH: 门 | EN: The gate of
+6 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院 | EN: —
+7 הַפְּנִימִית = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+8 הַפֹּנֶה = which faces (to turn) ⟶ ZH: 朝 | EN: —
+9 קָדִים = east ⟶ ZH: 东 | EN: —
+10 יִהְיֶה = it will be (to be) ⟶ ZH: — | EN: —
+11 סָגוּר = shut (to shut) ⟶ ZH: 关闭 | EN: shut
+12 שֵׁשֶׁת = [the] six (six) ⟶ ZH: 六 | EN: the six
+13 יְמֵי = [the] days of ⟶ ZH: 日 | EN: the day of
+14 הַמַּעֲשֶׂה = <the> work (deed) ⟶ ZH: 作工 | EN: work
+15 וּבְיוֹם = and on [the] day of ⟶ ZH: 安息日 | EN: day
+16 הַשַּׁבָּת = the sabbath (Sabbath) ⟶ ZH: 安息日 | EN: —
+17 יִפָּתֵחַ = it will be opened ⟶ ZH: 敞开 | EN: opened
+18 וּבְיוֹם = and on [the] day of ⟶ ZH: 月朔 | EN: days
+19 הַחֹדֶשׁ = the new moon (month) ⟶ ZH: 月朔 | EN: the new moon
+20 יִפָּתֵחַ = it will be opened ⟶ ZH: 敞开 | EN: opened
+
+## 26:46:2
+JA: 君は外から門の玄関の道を通って入り、門の戸柱のそばに立つ。祭司たちは彼の燔祭と酬恩祭をささげ、彼は門の敷居で礼拝してから出て行く。門は夕方まで閉じられない。
+1 וּבָא = and he will go (to come (in)) ⟶ ZH: 进入 | EN: gone
+2 הַנָּשִׂיא = the prince (leader) ⟶ ZH: 首领 | EN: the prince
+3 דֶּרֶךְ = [the] way of (way) ⟶ ZH: 经 | EN: the way of
+4 אוּלָם = [the] porch of (porch) ⟶ ZH: 廊子 | EN: the porch of
+5 הַשַּׁעַר = the gate ⟶ ZH: 这门 | EN: the gate
+6 מִחוּץ = from outside (outside) ⟶ ZH: 从外面 | EN: outside
+7 וְעָמַד = and he will stand (to stand) ⟶ ZH: 站在 | EN: stood
+8 עַל־ = at ⟶ ZH: 站在 | EN: —
+9 מְזוּזַת = [the] doorpost of (doorpost) ⟶ ZH: 框 | EN: —
+10 הַשַּׁעַר = the gate ⟶ ZH: 门 | EN: the gate
+11 וְעָשׂוּ = and they will offer (to make) ⟶ ZH: 献上 | EN: —
+12 הַכֹּהֲנִים = the priests (priest) ⟶ ZH: 祭司 | EN: the priests
+13 אֶת־ = <obj.> ⟶ ZH: — | EN: —
+14 עוֹלָתוֹ = burnt offering his (burnt offering) ⟶ ZH: 他的燔祭 | EN: —
+15 וְאֶת־ = and <obj.> ⟶ ZH: 和 | EN: and
+16 שְׁלָמָיו = peace offerings his (peace offering) ⟶ ZH: 平安祭 | EN: —
+17 וְהִשְׁתַּחֲוָה = and he will bow down (to bow) ⟶ ZH: 敬拜 | EN: bowed
+18 עַל־ = at ⟶ ZH: 在 | EN: —
+19 מִפְתַּן = [the] threshold of (threshold) ⟶ ZH: 门槛 | EN: —
+20 הַשַּׁעַר = the gate ⟶ ZH: — | EN: the gate
+21 וְיָצָא = and he will go out (to come out) ⟶ ZH: 出去 | EN: —
+22 וְהַשַּׁעַר = and the gate ⟶ ZH: 这门 | EN: and the gate
+23 לֹא־ = not ⟶ ZH: 不 | EN: not
+24 יִסָּגֵר = it will be shut (to shut) ⟶ ZH: 关闭 | EN: shut
+25 עַד־ = until (till) ⟶ ZH: 直到 | EN: until
+26 הָעָרֶב = the evening (evening) ⟶ ZH: 晚上 | EN: the evening
+
+## 26:46:3
+JA: その地の民は、安息日と新月に、その門の入口でエホバの前に礼拝する。
+1 וְהִשְׁתַּחֲווּ = and they will bow down (to bow) ⟶ ZH: 敬拜 | EN: bowed
+2 עַם־ = [the] people of (people) ⟶ ZH: 百姓 | EN: the people of
+3 הָאָרֶץ = the land (land) ⟶ ZH: 这地 | EN: the land
+4 פֶּתַח = [the] entrance of (entrance) ⟶ ZH: 口 | EN: —
+5 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: gate
+6 הַהוּא = <the> that (he;_she;_it) ⟶ ZH: 这 | EN: —
+7 בַּשַּׁבָּתוֹת = on the sabbaths (Sabbath) ⟶ ZH: 安息日 | EN: Sabbaths
+8 וּבֶחֳדָשִׁים = and on the new moons (month) ⟶ ZH: 月朔 | EN: moons
+9 לִפְנֵי = <to> before (face) ⟶ ZH: 面前 | EN: before
+10 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+
+## 26:46:4
+JA: 君が安息日にエホバにささげる燔祭は、傷のない小羊六頭と傷のない雄羊一頭である。
+1 וְהָעֹלָה = and the burnt offering (burnt offering) ⟶ ZH: 燔祭 | EN: —
+2 אֲשֶׁר־ = which ⟶ ZH: 耶和华的 | EN: —
+3 יַקְרִב = he will bring near (to present) ⟶ ZH: 献 | EN: brings
+4 הַנָּשִׂיא = the prince (leader) ⟶ ZH: 首领 | EN: the prince
+5 לַיהוָה = to Yahweh (LORD) ⟶ ZH: 耶和华的 | EN: —
+6 בְּיוֹם = on [the] day of (day;_when) ⟶ ZH: 安息日 | EN: on the day of
+7 הַשַּׁבָּת = the sabbath (Sabbath) ⟶ ZH: 安息日 | EN: —
+8 שִׁשָּׁה = [will be] six (six) ⟶ ZH: 六 | EN: six
+9 כְבָשִׂים = lambs (lamb) ⟶ ZH: 羊羔 | EN: lambs
+10 תְּמִימִם = unblemished ⟶ ZH: 无残疾 | EN: —
+11 וְאַיִל = and a ram (ram) ⟶ ZH: 公绵羊 | EN: and a ram
+12 תָּמִים = unblemished ⟶ ZH: 无残疾 | EN: —

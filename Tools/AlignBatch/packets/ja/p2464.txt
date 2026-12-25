@@ -1,0 +1,205 @@
+## 41:10:42
+JA: そこでイエスは彼らを呼び寄せて言う。「あなたがたも知っているように、異邦人の支配者と見なされている者たちは彼らの上に君臨し、偉い者たちは彼らの上に権力をふるう。
+1 Ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+2 Καὶ = And ⟶ ZH: — | EN: and
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 προσκαλεσάμενος = having called near (to call to/summon) ⟶ ZH: 叫 | EN: called
+5 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+6 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+8 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+9 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: —
+10 οἴδατε = You know (to perceive) ⟶ ZH: 知道 | EN: known
+11 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+12 οἱ = those (the/this/who) ⟶ ZH: 那些 | EN: —
+13 δοκοῦντες = being accounted (to think) ⟶ ZH: 认为 | EN: —
+14 ἄρχειν = to rule over (be first) ⟶ ZH: 管辖 | EN: rule
+15 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+16 ἐθνῶν = Gentiles (Gentile nation) ⟶ ZH: 外邦人 | EN: —
+17 κατακυριεύουσιν = exercise lordship over (to master) ⟶ ZH: 主宰 | EN: exercise lordship over
+18 αὐτῶν = them, (he/she/it/self) ⟶ ZH: 他们 | EN: them
+19 καὶ = and ⟶ ZH: — | EN: —
+20 οἱ = those (the/this/who) ⟶ ZH: — | EN: —
+21 μεγάλοι = great ones (great) ⟶ ZH: 大人物 | EN: great ones
+22 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+23 κατεξουσιάζουσιν = exercise authority over (to rule) ⟶ ZH: 操权管束 | EN: authority
+24 αὐτῶν = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 41:10:43
+JA: しかしあなたがたの間ではそうではない。むしろ、あなたがたの間で偉くなりたいと望む者は、あなたがたに仕える者となり、
+1 οὐχ = Not (no) ⟶ ZH: 不是 | EN: not
+2 οὕτως = thus (thus(-ly)) ⟶ ZH: 这样 | EN: —
+3 δέ = however (but/and) ⟶ ZH: 但 | EN: —
+4 ἐστιν = is it (to be) ⟶ ZH: 不是 | EN: —
+5 ἐν = among (in/on/among) ⟶ ZH: 在 | EN: among
+6 ὑμῖν = you, (you) ⟶ ZH: 你们 | EN: you
+7 ἀλλ᾽ = Instead (but) ⟶ ZH: 而是 | EN: —
+8 ὃς = who[ever] (which) ⟶ ZH: 谁 | EN: whoever
+9 ἂν = maybe (if) ⟶ ZH: — | EN: —
+10 θέλῃ = shall desire (to will/desire) ⟶ ZH: 愿 | EN: —
+11 μέγας = great ⟶ ZH: 大 | EN: great
+12 γενέσθαι = to become (to be) ⟶ ZH: 为 | EN: to become
+13 ἐν = among (in/on/among) ⟶ ZH: 中间 | EN: among
+14 ὑμῖν = you, (you) ⟶ ZH: 你们 | EN: you
+15 ἔσται = will be (to be) ⟶ ZH: 作 | EN: will be
+16 ὑμῶν = your (you) ⟶ ZH: 你们的 | EN: your
+17 διάκονος· = servant; (servant) ⟶ ZH: 仆役 | EN: —
+
+## 41:10:44
+JA: あなたがたの間で第一になりたいと望む者は、すべての人の僕となる。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 ὃς = who[ever] (which) ⟶ ZH: 谁 | EN: whoever
+3 ἂν = maybe (if) ⟶ ZH: — | EN: —
+4 θέλῃ = shall desire (to will/desire) ⟶ ZH: 愿 | EN: —
+5 ἐν = among (in/on/among) ⟶ ZH: 中间 | EN: —
+6 ὑμῖν = you ⟶ ZH: 你们 | EN: you
+7 εἶναι = to become (to be) ⟶ ZH: 为 | EN: to become
+8 πρῶτος = first, (first) ⟶ ZH: 首 | EN: first
+9 ἔσται = will be (to be) ⟶ ZH: 作 | EN: will be
+10 πάντων = of all (all) ⟶ ZH: 众人的 | EN: of all
+11 δοῦλος = slave. (slave) ⟶ ZH: 奴仆 | EN: —
+
+## 41:10:45
+JA: なぜなら、人の子も仕えられるためではなく、仕えるために、また多くの人のための身代金として自分の命を与えるために来たからである。」
+1 καὶ = Even (and) ⟶ ZH: — | EN: even
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 υἱὸς = Son ⟶ ZH: 子 | EN: Son
+5 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 ἀνθρώπου = of Man (a human) ⟶ ZH: 人 | EN: of Man
+7 οὐκ = not (no) ⟶ ZH: 不是 | EN: not
+8 ἦλθεν = came (to come/go) ⟶ ZH: 来 | EN: come
+9 διακονηθῆναι = to be served (to serve) ⟶ ZH: 服事 | EN: —
+10 ἀλλὰ = but ⟶ ZH: 而是 | EN: but
+11 διακονῆσαι = to serve ⟶ ZH: 服事 | EN: —
+12 καὶ = and ⟶ ZH: 并且 | EN: and
+13 δοῦναι = to give ⟶ ZH: 舍 | EN: to give
+14 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+15 ψυχὴν = life (soul) ⟶ ZH: 生命 | EN: life
+16 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+17 λύτρον = [as] a ransom (ransom) ⟶ ZH: 赎价 | EN: ransom
+18 ἀντὶ = for ⟶ ZH: 作 | EN: for
+19 πολλῶν = many. (much) ⟶ ZH: 多人的 | EN: many
+
+## 41:10:46
+JA: そして彼らはエリコに来る。そして彼が弟子たちや大勢の群衆とともにエリコから出て行くとき、テマイの子バルテマイという盲目の物乞いが道ばたに座っていた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἔρχονται = they come (to come/go) ⟶ ZH: 来 | EN: they come
+3 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+4 Ἰεριχώ = Jericho. (Jericho) ⟶ ZH: 耶利哥 | EN: Jericho
+5 καὶ = And ⟶ ZH: — | EN: and
+6 ἐκπορευομένου = when was going out (to depart) ⟶ ZH: 出 | EN: going
+7 αὐτοῦ = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+8 ἀπὸ = from (away from) ⟶ ZH: 出 | EN: from
+9 Ἰεριχὼ = Jericho — (Jericho) ⟶ ZH: 耶利哥 | EN: Jericho
+10 καὶ = and ⟶ ZH: 和 | EN: and
+11 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+12 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+13 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+14 καὶ = and ⟶ ZH: 并 | EN: —
+15 ὄχλου = a crowd (crowd) ⟶ ZH: 群人 | EN: —
+16 ἱκανοῦ = large — (sufficient) ⟶ ZH: 一大 | EN: —
+17 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+18 υἱὸς = son ⟶ ZH: 儿子 | EN: son
+19 Τιμαίου = of Timaeus (Timaeus) ⟶ ZH: 底买的 | EN: —
+20 Βαρτιμαῖος = Bartimaeus, (Bartimaeus) ⟶ ZH: 巴底买 | EN: —
+21 ὁ = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+22 τυφλὸς = blind ⟶ ZH: 瞎子 | EN: —
+23 προσαίτης = beggar, (a beggar) ⟶ ZH: 讨饭的 | EN: —
+24 ἐκάθητο = was sitting (to sit) ⟶ ZH: 坐 | EN: sitting
+25 παρὰ = beside (from with) ⟶ ZH: 旁 | EN: beside
+26 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+27 ὁδόν = road. (road) ⟶ ZH: 路 | EN: —
+
+## 41:10:47
+JA: そしてナザレのイエスだと聞いて、彼は叫び出して言い始めた。「ダビデの子イエスよ、私を憐れんでください。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἀκούσας = having heard (to hear) ⟶ ZH: 听见 | EN: having heard
+3 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ναζαρηνός = of Nazareth (Nazarene) ⟶ ZH: 拿撒勒人 | EN: —
+7 ἐστιν = it is, (to be) ⟶ ZH: 是 | EN: it is
+8 ἤρξατο = he began (be first) ⟶ ZH: 开始 | EN: he began
+9 κράζειν = to cry out (to cry) ⟶ ZH: 喊着 | EN: to cry out
+10 καὶ = and ⟶ ZH: — | EN: and
+11 λέγειν· = to say; (to speak) ⟶ ZH: 说 | EN: to say
+12 ὁ = O (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 υἱὲ = Son ⟶ ZH: 儿子 | EN: Son
+14 Δαυὶδ = of David (David) ⟶ ZH: 大卫的 | EN: —
+15 Ἰησοῦ = Jesus, (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: —
+16 ἐλέησόν = do have mercy on (to have mercy) ⟶ ZH: 可怜 | EN: —
+17 με = me. (I/we) ⟶ ZH: 我 | EN: me
+
+## 41:10:48
+JA: そして多くの者が、黙らせようとして彼を叱った。しかし彼はますます叫んだ。「ダビデの子よ、私を憐れんでください。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐπετίμων = were rebuking (to rebuke) ⟶ ZH: 责备 | EN: were rebuking
+3 αὐτῷ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+5 ἵνα = that (in order that/to) ⟶ ZH: 叫 | EN: that
+6 σιωπήσῃ = he may be silent. (be quiet) ⟶ ZH: 不要作声 | EN: silent
+7 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 δὲ = but (but/and) ⟶ ZH: 却 | EN: but
+9 πολλῷ = much ⟶ ZH: 越发 | EN: —
+10 μᾶλλον = more ⟶ ZH: 越发 | EN: more
+11 ἔκραζεν· = he was crying out; (to cry) ⟶ ZH: 喊着 | EN: out
+12 υἱὲ = Son ⟶ ZH: 儿子 | EN: Son
+13 Δαυίδ = of David, (David) ⟶ ZH: 大卫的 | EN: of David
+14 ἐλέησόν = do have mercy on (to have mercy) ⟶ ZH: 可怜 | EN: —
+15 με = me. (I/we) ⟶ ZH: 我 | EN: me
+
+## 41:10:49
+JA: そしてイエスは立ち止まって言った。「彼を呼べ。」そこで人々は盲人を呼んで彼に言う。「安心しなさい。立ちなさい。あなたを呼んでおられる。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 στὰς = having stopped (to stand) ⟶ ZH: 站住 | EN: having
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 εἶπεν· = commanded: (to say) ⟶ ZH: 说 | EN: commanded
+6 φωνήσατε = do call (to call) ⟶ ZH: 叫 | EN: called
+7 αὐτόν = him. (he/she/it/self) ⟶ ZH: 他 | EN: him
+8 καὶ = And ⟶ ZH: — | EN: and
+9 φωνοῦσιν = they call (to call) ⟶ ZH: 叫 | EN: they call
+10 τὸν = the (the/this/who) ⟶ ZH: 那 | EN: the
+11 τυφλὸν = blind [man] (blind) ⟶ ZH: 瞎子 | EN: blind man
+12 λέγοντες = saying (to speak) ⟶ ZH: 说 | EN: saying
+13 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 对他 | EN: to him
+14 θάρσει = take courage! (take heart) ⟶ ZH: 放心 | EN: Take courage
+15 ἔγειρε = do rise up (to arise) ⟶ ZH: 起来 | EN: rise
+16 φωνεῖ = He calls (to call) ⟶ ZH: 叫 | EN: He calls
+17 σε = you. (you) ⟶ ZH: 你 | EN: you
+
+## 41:10:50
+JA: そこで彼は上着を脱ぎ捨て、躍り上がってイエスのところに来た。
+1 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: and
+3 ἀποβαλὼν = having cast away (to throw away) ⟶ ZH: 丢下 | EN: having cast away
+4 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+5 ἱμάτιον = cloak (clothing) ⟶ ZH: 外衣 | EN: —
+6 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+7 ἀναπηδήσας = having jumped up (to jump up) ⟶ ZH: 跳起来 | EN: having
+8 ἦλθεν = he came (to come/go) ⟶ ZH: 走 | EN: came
+9 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+10 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Ἰησοῦν = Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+
+## 41:10:51
+JA: そしてイエスは彼に答えて言った。「私に何をしてほしいのか。」そこで盲人は彼に言った。「ラボニ、見えるようになることです。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+3 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+6 εἶπεν· = said; (to say) ⟶ ZH: 说 | EN: says
+7 τί = What (which?) ⟶ ZH: 什么 | EN: What
+8 σοι = to you (you) ⟶ ZH: 你 | EN: to you
+9 θέλεις = do you desire (to will/desire) ⟶ ZH: 要 | EN: —
+10 ποιήσω; = I may do (to do/make) ⟶ ZH: 做 | EN: I may do
+11 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 δὲ = And (but/and) ⟶ ZH: — | EN: And
+13 τυφλὸς = the blind [man] (blind) ⟶ ZH: 瞎子 | EN: the blind man
+14 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+15 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+16 ραββουνι = Rabboni, (Rabboni) ⟶ ZH: 拉波尼 | EN: Rabboni
+17 ἵνα = that (in order that/to) ⟶ ZH: — | EN: that
+18 ἀναβλέψω = I may receive sight. (to look up/see again) ⟶ ZH: 能看见 | EN: may

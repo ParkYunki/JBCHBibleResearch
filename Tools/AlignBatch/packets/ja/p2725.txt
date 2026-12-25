@@ -1,0 +1,213 @@
+## 44:9:24
+JA: しかし、その陰謀はサウロに知られた。彼らはサウロを殺そうと、昼も夜も町の門を見張っていた。
+1 ἐγνώσθη = became known (to know) ⟶ ZH: 知道了 | EN: known
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Σαύλῳ = to Saul (Saul) ⟶ ZH: 扫罗 | EN: to Saul
+5 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἐπιβουλὴ = plot ⟶ ZH: 计谋 | EN: —
+7 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+8 παρετηροῦντο = They were themselves watching (to observe) ⟶ ZH: 守候 | EN: watching
+9 δὲ = now (but/and) ⟶ ZH: — | EN: —
+10 καὶ = also (and) ⟶ ZH: 又 | EN: also
+11 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+12 πύλας = gates (gate) ⟶ ZH: 城门 | EN: gates
+13 ἡμέρας = by day (day) ⟶ ZH: 昼 | EN: day
+14 τε = and (and/both) ⟶ ZH: — | EN: and
+15 καὶ = also (and) ⟶ ZH: — | EN: —
+16 νυκτός = night, (night) ⟶ ZH: 夜 | EN: night
+17 ὅπως = so that (that) ⟶ ZH: 要 | EN: —
+18 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+19 ἀνέλωσιν· = they may execute; (to do away with) ⟶ ZH: 杀 | EN: may
+
+## 44:9:25
+JA: そこで彼の弟子たちは、夜の間に彼を連れ出し、かごに入れて城壁伝いにつり降ろした。
+1 λαβόντες = having taken (to take) ⟶ ZH: — | EN: having taken
+2 δὲ = however (but/and) ⟶ ZH: — | EN: —
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 μαθηταὶ = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+5 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+6 νυκτὸς = by night (night) ⟶ ZH: 夜间 | EN: by night
+7 διὰ = through (through/because of) ⟶ ZH: 从 | EN: —
+8 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+9 τείχους = wall ⟶ ZH: 城墙 | EN: wall
+10 καθῆκαν = they let down (to lower) ⟶ ZH: 缒下去 | EN: down
+11 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+12 χαλάσαντες = having lowered [him] (to lower) ⟶ ZH: 缒下去 | EN: —
+13 ἐν = in (in/on/among) ⟶ ZH: 用 | EN: in
+14 σπυρίδι = a basket. (basket) ⟶ ZH: 筐子 | EN: a basket
+
+## 44:9:26
+JA: サウロはエルサレムに着いて、弟子たちの仲間に加わろうとしたが、みな彼を弟子だとは信じないで、恐れていた。
+1 Παραγενόμενος = Having arrived (to come) ⟶ ZH: 到了 | EN: having
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 Σαῦλος = Saul ⟶ (직역에 없음: 짝 짓지 말 것)
+5 εἰς = in (toward) ⟶ ZH: — | EN: —
+6 Ἰερουσαλὴμ = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+7 ἐπείραζεν = he was trying (to test/tempt) ⟶ ZH: 想要 | EN: —
+8 κολλᾶσθαι = to join ⟶ ZH: 结交 | EN: to join
+9 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: to the
+10 μαθηταῖς· = disciples; (disciple) ⟶ ZH: 门徒 | EN: disciples
+11 καὶ = And ⟶ ZH: 却 | EN: and
+12 πάντες = all ⟶ ZH: 都 | EN: all
+13 ἐφοβοῦντο = were afraid of (to fear) ⟶ ZH: 怕 | EN: afraid
+14 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+15 μὴ = not ⟶ ZH: 不 | EN: not
+16 πιστεύοντες = believing (to trust (in)) ⟶ ZH: 信 | EN: believing
+17 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+18 ἐστὶν = he is (to be) ⟶ ZH: 是 | EN: he is
+19 μαθητής = a disciple. (disciple) ⟶ ZH: 门徒 | EN: a disciple
+
+## 44:9:27
+JA: しかしバルナバは彼を引き受けて、使徒たちのところへ連れて行き、彼が道で主を見た次第、主が彼に語られたこと、また彼がダマスコでイエスの名によって大胆に語った次第を説明した。
+1 Βαρναβᾶς = Barnabas ⟶ ZH: 巴拿巴 | EN: Barnabas
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ἐπιλαβόμενος = having taken (to catch) ⟶ ZH: 接待 | EN: having taken
+4 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+5 ἤγαγεν = he brought [him] (to bring) ⟶ ZH: 领 | EN: brought
+6 πρὸς = to (to/with) ⟶ ZH: 去见 | EN: to
+7 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἀποστόλους = apostles (apostle) ⟶ ZH: 使徒 | EN: apostles
+9 καὶ = and ⟶ ZH: — | EN: and
+10 διηγήσατο = he related (to relate fully) ⟶ ZH: 述说出来 | EN: —
+11 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: — | EN: to them
+12 πῶς = how (how?!) ⟶ ZH: 怎样 | EN: how
+13 ἐν = on (in/on/among) ⟶ ZH: 在 | EN: —
+14 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+15 ὁδῷ = road ⟶ ZH: 路 | EN: —
+16 εἶδεν = he had seen (to perceive) ⟶ ZH: 看见 | EN: saw
+17 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+18 κύριον = Lord ⟶ ZH: 主 | EN: LORD
+19 καὶ = and ⟶ ZH: — | EN: and
+20 ὅτι = that (that/since) ⟶ ZH: 怎样 | EN: that
+21 ἐλάλησεν = He had spoken (to speak) ⟶ ZH: 说话 | EN: spoke
+22 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+23 καὶ = and ⟶ ZH: — | EN: and
+24 πῶς = how (how?!) ⟶ ZH: 怎样 | EN: how
+25 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+26 Δαμασκῷ = Damascus ⟶ ZH: 大马色 | EN: Damascus
+27 ἐπαρρησιάσατο = he had spoken boldly (to preach boldly) ⟶ ZH: 放胆传道 | EN: boldly
+28 ἐν = in (in/on/among) ⟶ ZH: 奉 | EN: in
+29 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+30 ὀνόματι = name ⟶ ZH: 名 | EN: Name
+31 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+32 Ἰησοῦ = of Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣的 | EN: of Jesus
+
+## 44:9:28
+JA: それからサウロは、エルサレムで使徒たちと自由に行き来し、主の名によって大胆に語った。
+1 καὶ = And ⟶ ZH: 于是 | EN: And
+2 ἦν = he was (to be) ⟶ ZH: — | EN: he was
+3 μετ᾽ = with (with/after) ⟶ ZH: 和 | EN: with
+4 αὐτῶν = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 εἰσπορευόμενος = coming in (to enter) ⟶ ZH: 入 | EN: coming in
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ἐκπορευόμενος = going out (to depart) ⟶ ZH: 出 | EN: going out
+8 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+9 Ἰερουσαλήμ = Jerusalem, (Jerusalem) ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+
+## 44:9:29
+JA: またギリシア語を話すユダヤ人たちと語り合い、論じ合ったが、彼らはサウロを殺そうとねらっていた。
+1 καὶ = [29] and (and) ⟶ (직역에 없음: 짝 짓지 말 것)
+2 παρρησιαζόμενος = speaking boldly (to preach boldly)
+3 ἐν = in (in/on/among)
+4 τῷ = the (the/this/who)
+5 ὀνόματι = name
+6 τοῦ = of the (the/this/who)
+7 κυρίου = Lord
+8 Ἰησοῦ = Jesus, (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 ἐλάλει = He was speaking (to speak)
+10 τε = also (and/both)
+11 καὶ = and
+12 συνεζήτει = he was debating (to debate)
+13 πρὸς = with (to/with)
+14 τοὺς = the (the/this/who)
+15 Ἑλληνιστάς· = Hellenists; (Hellenist)
+16 οἱ = <the> (the/this/who)
+17 δὲ = but (but/and)
+18 ἐπεχείρουν = they were seeking (to attempt)
+19 ἀνελεῖν = to execute (to do away with)
+20 αὐτόν = him. (he/she/it/self)
+
+## 44:9:30
+JA: 兄弟たちはそれを知って、彼をカイザリアに連れて下り、タルソへ送り出した。
+1 ἐπιγνόντες = Having known [it] (to come to know) ⟶ ZH: 知道了 | EN: known
+2 δὲ = however (but/and) ⟶ ZH: — | EN: —
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἀδελφοὶ = brothers (brother) ⟶ ZH: 弟兄们 | EN: brothers
+5 κατήγαγον = brought down (to bring down) ⟶ ZH: 送 | EN: brought
+6 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+7 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+8 Καισάρειαν = Caesarea ⟶ ZH: 该撒利亚 | EN: Caesarea
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἐξαπέστειλαν = sent away (to send out/away) ⟶ ZH: 打发 | EN: sent
+11 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+12 εἰς = to (toward) ⟶ ZH: 往 | EN: to
+13 Ταρσόν = Tarsus. (Tarsus) ⟶ ZH: 大数 | EN: Tarsus
+
+## 44:9:31
+JA: こうして教会は、ユダヤ、ガリラヤ、サマリアの全地方にわたって平和を保ち、築き上げられ、主を恐れて歩み、聖霊に励まされて、ますます増えていった。
+1 Ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+2 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+3 οὖν = then (therefore/then) ⟶ ZH: 于是 | EN: Then
+4 ἐκκλησία = church (assembly) ⟶ ZH: 教会 | EN: —
+5 καθ᾽ = throughout (according to) ⟶ ZH: 全地 | EN: throughout
+6 ὅλης = all ⟶ ZH: 全地 | EN: all
+7 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Ἰουδαίας = of Judea (Judea) ⟶ ZH: 犹太 | EN: Judea
+9 καὶ = and ⟶ ZH: — | EN: and
+10 Γαλιλαίας = Galilee ⟶ ZH: 加利利 | EN: Galilee
+11 καὶ = and ⟶ ZH: — | EN: and
+12 Σαμαρείας = Samaria ⟶ ZH: 撒玛利亚 | EN: Samaria
+13 εἶχεν = had (to have/be) ⟶ ZH: 得 | EN: had
+14 εἰρήνην = peace, (peace) ⟶ ZH: 平安 | EN: peace
+15 οἰκοδομουμένη = being edified (to build) ⟶ ZH: 被建立 | EN: being
+16 καὶ = and ⟶ ZH: — | EN: and
+17 πορευομένη = going on (to travel) ⟶ ZH: 行事 | EN: going on
+18 τῷ = in the (the/this/who) ⟶ ZH: — | EN: in the
+19 φόβῳ = fear ⟶ ZH: 敬畏 | EN: fear
+20 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+21 κυρίου = Lord, (lord) ⟶ ZH: 主 | EN: LORD
+22 καὶ = and ⟶ ZH: 并 | EN: and
+23 τῇ = in the (the/this/who) ⟶ ZH: — | EN: in the
+24 παρακλήσει = comfort (encouragement) ⟶ ZH: 安慰 | EN: comfort
+25 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+26 ἁγίου = Holy ⟶ ZH: 圣灵的 | EN: Holy
+27 πνεύματος = Spirit (spirit/breath) ⟶ ZH: 圣灵的 | EN: Spirit
+28 ἐπληθύνετο = it were multiplied. (to multiply) ⟶ ZH: 增多 | EN: multiplied
+
+## 44:9:32
+JA: さて、ペテロはあらゆる所を巡り歩いていたが、ルダに住む聖徒たちのところにも下って行った。
+1 Ἐγένετο = It came to pass that (to be) ⟶ ZH: — | EN: it came to pass that
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 Πέτρον = Peter ⟶ ZH: 彼得 | EN: Peter
+4 διερχόμενον = passing (to pass through) ⟶ ZH: 走遍 | EN: passing
+5 διὰ = through (through/because of) ⟶ ZH: 走遍 | EN: —
+6 πάντων = all [quarters] (all) ⟶ ZH: 各处 | EN: quarters
+7 κατελθεῖν = descending (to descend) ⟶ ZH: 下 | EN: —
+8 καὶ = also (and) ⟶ ZH: 也 | EN: also
+9 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+10 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+11 ἁγίους = saints (holy) ⟶ ZH: 圣徒 | EN: —
+12 τοὺς = those (the/this/who) ⟶ ZH: — | EN: —
+13 κατοικοῦντας = inhabiting (to dwell) ⟶ ZH: 住 | EN: —
+14 Λύδδα = Lydda. (Lydda) ⟶ ZH: 吕大 | EN: Lydda
+
+## 44:9:33
+JA: そこで、アイネヤという人に出会った。この人は中風を患い、八年間寝床に伏していた。
+1 εὗρεν = He found (to find/meet) ⟶ ZH: 遇见 | EN: he found
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐκεῖ = there ⟶ ZH: 那里 | EN: there
+4 ἄνθρωπόν = a man (a human) ⟶ ZH: 人 | EN: man
+5 τινα = certain (one) ⟶ ZH: 一个 | EN: certain
+6 ὀνόματι = named (name) ⟶ ZH: 名叫 | EN: —
+7 Αἰνέαν = Aeneas ⟶ ZH: 以尼雅 | EN: Aeneas
+8 ἐξ = for (out from) ⟶ ZH: — | EN: —
+9 ἐτῶν = years (year) ⟶ ZH: 年 | EN: years
+10 ὀκτὼ = eight ⟶ ZH: 八 | EN: eight
+11 κατακείμενον = lying (to recline) ⟶ ZH: 躺了 | EN: —
+12 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+13 κραβάττου = a bed (bed) ⟶ ZH: 床 | EN: —
+14 ὃς = who (which) ⟶ ZH: — | EN: —
+15 ἦν = was (to be) ⟶ ZH: — | EN: was
+16 παραλελυμένος = paralyzed. (to paralyze) ⟶ ZH: 瘫痪了 | EN: —

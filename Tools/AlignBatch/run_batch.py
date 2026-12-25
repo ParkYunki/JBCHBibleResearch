@@ -40,7 +40,7 @@ def call(method, url, key, body=None):
 
 
 def submit(args, key):
-    system = (HERE / "prompt_ko.md").read_text(encoding="utf-8")
+    system = (HERE / args.prompt).read_text(encoding="utf-8")
     pk = sorted((HERE / args.packets).glob("p*.txt"))
     out = HERE / args.out
     if args.skip_done:
@@ -123,6 +123,7 @@ def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("submit")
+    s.add_argument("--prompt", default="prompt_ko.md", help="지시문 파일(이 폴더 기준), 예: prompt_ja.md")
     s.add_argument("--packets", default="packets/ko")
     s.add_argument("--out", default="results/ko")
     s.add_argument("--first", type=int, default=0)

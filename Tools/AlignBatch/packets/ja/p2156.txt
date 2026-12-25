@@ -1,0 +1,162 @@
+## 26:41:24
+JA: 扉には二枚の戸があり、二枚の回る戸であった。一つの扉に二枚、もう一つの扉に二枚あった。
+1 וּשְׁתַּיִם = and two ⟶ ZH: 两扇 | EN: and two
+2 דְּלָתוֹת = leaves ⟶ ZH: 门扇 | EN: —
+3 לַדְּלָתוֹת = [belonged] to the doors ⟶ ZH: 门 | EN: doors
+4 שְׁתַּיִם = two ⟶ ZH: 两扇 | EN: two
+5 מוּסַבּוֹת = turning (to turn) ⟶ ZH: 能转动 | EN: turning
+6 דְּלָתוֹת = leaves ⟶ ZH: 门扇 | EN: —
+7 שְׁתַּיִם = two [leaves] ⟶ ZH: 两片 | EN: two
+8 לְדֶלֶת = [belonged] to a door ⟶ ZH: 门 | EN: door
+9 אֶחָת = one ⟶ ZH: 一扇 | EN: one
+10 וּשְׁתֵּי = and two ⟶ ZH: 两片 | EN: two
+11 דְלָתוֹת = leaves ⟶ ZH: — | EN: —
+12 לָאַחֶרֶת = [belonged] to the other [door] (another) ⟶ ZH: 另一扇 | EN: other
+
+## 26:41:25
+JA: 本殿の扉には、壁に作られていたように、ケルビムとなつめやしが作られていた。玄関の前の外側には木のひさしがあった。
+1 וַעֲשׂוּיָה = and [it was] done ⟶ ZH: 刻着 | EN: And made
+2 אֲלֵיהֶן = to them ⟶ ZH: — | EN: on them
+3 אֶל־ = to ⟶ ZH: 上 | EN: on the doors
+4 דַּלְתוֹת = [the] doors of (door) ⟶ ZH: 门扇 | EN: on the doors
+5 הַהֵיכָל = the temple (temple) ⟶ ZH: 殿 | EN: the temple
+6 כְּרוּבִים = cherubim (cherub) ⟶ ZH: 基路伯 | EN: cherubim
+7 וְתִמֹרִים = and palm trees (palm) ⟶ ZH: 棕树 | EN: palm-trees
+8 כַּאֲשֶׁר = just as (as which) ⟶ ZH: 一样 | EN: as
+9 עֲשׂוּיִם = [they were] done ⟶ ZH: 刻 | EN: made
+10 לַקִּירוֹת = to the walls (wall) ⟶ ZH: 墙 | EN: on the walls
+11 וְעָב = and a threshold of (threshold) ⟶ ZH: 檐 | EN: thickness
+12 עֵץ = wood (tree) ⟶ ZH: 木头 | EN: wood
+13 אֶל־ = [was] to ⟶ ZH: 前 | EN: at the front
+14 פְּנֵי = [the] face of (face) ⟶ ZH: 前 | EN: at the front
+15 הָאוּלָם = the porch (porch) ⟶ ZH: 廊子 | EN: the porch
+16 מֵהַחוּץ = from the outside (outside) ⟶ ZH: 外面 | EN: on the outside
+
+## 26:41:26
+JA: 玄関の両脇には、こちら側とあちら側に閉じた窓となつめやしがあり、宮の脇間とひさしにもあった。
+1 וְחַלּוֹנִים = and windows (window) ⟶ ZH: 窗 | EN: narrow windows
+2 אֲטֻמוֹת = closed (to shutter) ⟶ ZH: 严紧 | EN: narrow windows
+3 וְתִמֹרִים = and palm trees (palm) ⟶ ZH: 棕树 | EN: palm-trees
+4 מִפּוֹ = from here ⟶ ZH: 两旁 | EN: on this side
+5 וּמִפּוֹ = and from here ⟶ ZH: 两旁 | EN: on that side
+6 אֶל־ = to (to(wards)) ⟶ ZH: 两旁 | EN: at the sides
+7 כִּתְפוֹת = [the] sides of (shoulder) ⟶ ZH: 两旁 | EN: at the sides
+8 הָאוּלָם = the porch (porch) ⟶ ZH: 廊子 | EN: the porch
+9 וְצַלְעוֹת = and [the] side-chambers of (side) ⟶ ZH: 旁屋 | EN: side-chambers
+10 הַבַּיִת = the house (house) ⟶ ZH: 殿 | EN: the house
+11 וְהָעֻבִּים = and the thresholds (threshold) ⟶ ZH: 檐 | EN: the thick places
+
+## 26:42:1
+JA: 彼はわたしを北の方の道から外庭に連れ出し、区切られた所の前、北の建物の前にある部屋に連れて行った。
+1 וַיּוֹצִאֵנִי = and he brought out me (to come out) ⟶ ZH: 带我出来 | EN: And he brings me forth
+2 אֶל־ = to ⟶ ZH: 到 | EN: to
+3 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院 | EN: the outer court
+4 הַחִיצוֹנָה = <the> outer (outer) ⟶ ZH: 外 | EN: the outer court
+5 הַדֶּרֶךְ = the way ⟶ ZH: 往 | EN: the way
+6 דֶּרֶךְ = [the] direction of ⟶ ZH: 往 | EN: northward
+7 הַצָּפוֹן = the north ⟶ ZH: 北 | EN: northward
+8 וַיְבִאֵנִי = and he brought me (to come (in)) ⟶ ZH: 带我 | EN: he brings me
+9 אֶל־ = to ⟶ ZH: 到 | EN: into
+10 הַלִּשְׁכָּה = the room (chamber) ⟶ ZH: 屋子 | EN: chamber
+11 אֲשֶׁר = which ⟶ ZH: — | EN: that
+12 נֶגֶד = [was] before ⟶ ZH: 对着 | EN: opposite
+13 הַגִּזְרָה = the separate place (cutting|separation) ⟶ ZH: 空地 | EN: the separate place
+14 וַאֲשֶׁר־ = and which ⟶ ZH: — | EN: that
+15 נֶגֶד = [was] before ⟶ ZH: 对着 | EN: opposite
+16 הַבִּנְיָן = the structure (building) ⟶ ZH: 建筑 | EN: the building
+17 אֶל־ = to ⟶ ZH: 北边 | EN: at the north
+18 הַצָּפוֹן = the north ⟶ ZH: 北边 | EN: at the north
+
+## 26:42:2
+JA: その正面は長さ百キュビトで、北に入口があり、幅は五十キュビトであった。
+1 אֶל־ = to (to(wards)) ⟶ ZH: 前面 | EN: —
+2 פְּנֵי־ = [the] face of (face) ⟶ ZH: 前面 | EN: —
+3 אֹרֶךְ = length ⟶ ZH: 长 | EN: length
+4 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+5 הַמֵּאָה = the hundred (hundred) ⟶ ZH: 一百 | EN: hundred
+6 פֶּתַח = [the] entrance of (entrance) ⟶ ZH: 门 | EN: —
+7 הַצָּפוֹן = the north (north) ⟶ ZH: 北 | EN: the north
+8 וְהָרֹחַב = and the breadth (width) ⟶ ZH: 宽 | EN: —
+9 חֲמִשִּׁים = [was] fifty (fifty) ⟶ ZH: 五十 | EN: —
+10 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+
+## 26:42:3
+JA: 内庭に属する二十キュビトの向かい、外庭に属する敷石の向かいに、回廊と回廊が向かい合って三層になっていた。
+1 נֶגֶד = before ⟶ ZH: 对着 | EN: Opposite
+2 הָעֶשְׂרִים = the twenty [cubits] (twenty) ⟶ ZH: 二十 | EN: twenty
+3 אֲשֶׁר = which ⟶ ZH: — | EN: that
+4 לֶחָצֵר = [belonged] to the courtyard ⟶ ZH: 院 | EN: the inner court
+5 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: the inner court
+6 וְנֶגֶד = and before ⟶ ZH: 对着 | EN: opposite
+7 רִצְפָה = [the] pavement (pavement) ⟶ ZH: 铺石地 | EN: pavement
+8 אֲשֶׁר = which ⟶ ZH: — | EN: that
+9 לֶחָצֵר = [belonged] to the courtyard ⟶ ZH: 院 | EN: the outer court
+10 הַחִיצוֹנָה = <the> outer (outer) ⟶ ZH: 外 | EN: the outer court
+11 אַתִּיק = a gallery ⟶ ZH: 楼廊 | EN: gallery
+12 אֶל־ = [was] to (to(wards)) ⟶ ZH: 对着 | EN: face toward
+13 פְּנֵי־ = [the] face of (face) ⟶ ZH: 对着 | EN: face toward
+14 אַתִּיק = a gallery ⟶ ZH: 楼廊 | EN: gallery
+15 בַּשְּׁלִשִׁים = in the thirds (third) ⟶ ZH: 三层 | EN: in the three
+
+## 26:42:4
+JA: 部屋の前には、内側に向かって幅十キュビトの通路があり、長さ一キュビトの道であった。部屋の入口は北にあった。
+1 וְלִפְנֵי = and [was] <to> before (face) ⟶ ZH: 前面 | EN: —
+2 הַלְּשָׁכוֹת = the rooms (chamber) ⟶ ZH: 屋子 | EN: —
+3 מַהֲלַךְ = a passage of (journey) ⟶ ZH: 通道 | EN: —
+4 עֶשֶׂר = ten ⟶ ZH: 十 | EN: ten
+5 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+6 רֹחַב = breadth (width) ⟶ ZH: 宽 | EN: breadth
+7 אֶל־ = to (to(wards)) ⟶ ZH: 通往 | EN: to
+8 הַפְּנִימִית = the inner [court] (inner) ⟶ ZH: 里面 | EN: inner
+9 דֶּרֶךְ = a way of (way) ⟶ ZH: 路 | EN: a way of
+10 אַמָּה = a cubit ⟶ ZH: 肘 | EN: cubit
+11 אֶחָת = one ⟶ ZH: 一 | EN: one
+12 וּפִתְחֵיהֶם = and entrances their (entrance) ⟶ ZH: 门 | EN: —
+13 לַצָּפוֹן = [were] to the north (north) ⟶ ZH: 北 | EN: north
+
+## 26:42:5
+JA: 上の部屋は狭かった。回廊が建物の下の部屋や中の部屋よりも、上の部屋から多くの場所を取ったからである。
+1 וְהַלְּשָׁכוֹת = and the rooms (chamber) ⟶ ZH: 屋子 | EN: —
+2 הָעֶלְיוֹנֹת = <the> upper (high) ⟶ ZH: 上层 | EN: upper
+3 קְצֻרוֹת = [were] short (be short) ⟶ ZH: 窄 | EN: short
+4 כִּי־ = for ⟶ ZH: 因为 | EN: for
+5 יוֹכְלוּ = they consumed (to eat) ⟶ ZH: 占去 | EN: —
+6 אַתִּיקִים = galleries (gallery) ⟶ ZH: 楼廊 | EN: galleries
+7 מֵהֵנָה = from them (them) ⟶ ZH: 它们 | EN: —
+8 מֵהַתַּחְתֹּנוֹת = more than the lower [rooms] (lower) ⟶ ZH: 下层 | EN: lower
+9 וּמֵהַתִּכֹנוֹת = and more than the middle [rooms] (middle) ⟶ ZH: 中层 | EN: middle
+10 בִּנְיָן = [the] structure (building) ⟶ ZH: 建筑 | EN: —
+
+## 26:42:6
+JA: それらは三層に分かれていて、庭の柱のような柱がなかった。それゆえ上の層は地面から見て下の層や中の層よりも狭くなっていた。
+1 כִּי = for ⟶ ZH: 因为 | EN: for
+2 מְשֻׁלָּשׁוֹת = [were] divided into three parts (to do three) ⟶ ZH: 三层 | EN: threefold
+3 הֵנָּה = they (they(fem.)) ⟶ ZH: 它们 | EN: they
+4 וְאֵין = and not (nothing) ⟶ ZH: 没有 | EN: they have no
+5 לָהֶן = [belonged] to them (them) ⟶ ZH: 没有 | EN: they have no
+6 עַמּוּדִים = columns ⟶ ZH: 柱子 | EN: pillars
+7 כְּעַמּוּדֵי = like [the] columns of ⟶ ZH: 像 | EN: as the pillars
+8 הַחֲצֵרוֹת = the courtyards (court) ⟶ ZH: 院子 | EN: the court
+9 עַל־ = there- (upon) ⟶ ZH: 所以 | EN: therefore
+10 כֵּן = -fore (so) ⟶ ZH: 所以 | EN: therefore
+11 נֶאֱצַל = it was shortened (to reserve) ⟶ ZH: 缩窄 | EN: kept back
+12 מֵהַתַּחְתּוֹנוֹת = more than the lower [rooms] (lower) ⟶ ZH: 下层 | EN: more than the lower
+13 וּמֵהַתִּיכֹנוֹת = and more than the middle [rooms] (middle) ⟶ ZH: 中层 | EN: than the middle
+14 מֵהָאָרֶץ = from the ground (land) ⟶ ZH: 地面 | EN: from the ground
+
+## 26:42:7
+JA: 部屋に沿って外側にある壁は、外庭の方に向かい、部屋の前にあって、長さ五十キュビトであった。
+1 וְגָדֵר = and [the] wall (wall) ⟶ ZH: 墙 | EN: the wall
+2 אֲשֶׁר־ = which ⟶ ZH: — | EN: that
+3 לַחוּץ = [was] to the outside (outside) ⟶ ZH: 外面 | EN: at the outside
+4 לְעֻמַּת = <to> close to (close) ⟶ ZH: 靠着 | EN: alongside
+5 הַלְּשָׁכוֹת = the rooms ⟶ ZH: 屋子 | EN: the chambers
+6 דֶּרֶךְ = [the] direction of (way) ⟶ ZH: 向着 | EN: the way
+7 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院 | EN: the outer-court
+8 הַחִצוֹנָה = <the> outer (outer) ⟶ ZH: 外 | EN: the outer-court
+9 אֶל־ = to (to(wards)) ⟶ ZH: 前面 | EN: at the front
+10 פְּנֵי = [the] face of (face) ⟶ ZH: 前面 | EN: at the front
+11 הַלְּשָׁכוֹת = the rooms ⟶ ZH: 屋子 | EN: the chambers
+12 אָרְכּוֹ = length its (length) ⟶ ZH: 长 | EN: its length
+13 חֲמִשִּׁים = [was] fifty (fifty) ⟶ ZH: 五十 | EN: fifty
+14 אַמָּה = cubit[s] (cubit) ⟶ ZH: 肘 | EN: cubits

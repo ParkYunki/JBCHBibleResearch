@@ -1,0 +1,209 @@
+## 40:13:57
+JA: そして彼らは彼につまずいた。しかしイエスは彼らに言った。「預言者は、自分の郷里と自分の家の外では敬われないことはない。」
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐσκανδαλίζοντο = they were offended (to cause to stumble) ⟶ ZH: 跌倒 | EN: —
+3 ἐν = at (in/on/among) ⟶ ZH: 因 | EN: at
+4 αὐτῷ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 δὲ = But (but/and) ⟶ ZH: — | EN: —
+7 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+8 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+9 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+10 οὐκ = Not (no) ⟶ ZH: 没有 | EN: not
+11 ἔστιν = is (to be) ⟶ ZH: 没有 | EN: is
+12 προφήτης = a prophet (prophet) ⟶ ZH: 先知 | EN: A prophet
+13 ἄτιμος = without Honor (dishonored) ⟶ ZH: 不受尊敬 | EN: without honor
+14 εἰ = only (if) ⟶ ZH: 除了 | EN: —
+15 μὴ = except (not) ⟶ ZH: 除了 | EN: except
+16 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+17 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+18 πατρίδι = hometown (fatherland) ⟶ ZH: 本乡 | EN: —
+19 αὐτοῦ = of him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 καὶ = and ⟶ ZH: 和 | EN: and
+21 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+22 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+23 οἰκίᾳ = household (home) ⟶ ZH: 本家 | EN: —
+24 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 本家 | EN: —
+
+## 40:19:18
+JA: 彼は彼に言う。「どの戒めですか。」そこでイエスは言った。「殺すな、姦淫するな、盗むな、偽証するな、
+1 Λέγει = He says (to speak) ⟶ ZH: 说 | EN: He says
+2 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+3 ποίας; = Which [commandments]? (what?) ⟶ ZH: 什么 | EN: —
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 δὲ = And (but/and) ⟶ ZH: — | EN: And
+6 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+7 εἶπεν· = was speaking; (to say) ⟶ ZH: 说 | EN: —
+8 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 οὐ = Not (no) ⟶ ZH: 不可 | EN: not
+10 φονεύσεις = will you murder, (to murder) ⟶ ZH: 杀人 | EN: murder
+11 οὐ = not (no) ⟶ ZH: 不可 | EN: not
+12 μοιχεύσεις = will you commit adultery, (to commit adultery) ⟶ ZH: 奸淫 | EN: adultery
+13 οὐ = not (no) ⟶ ZH: 不可 | EN: not
+14 κλέψεις = will you steal, (to steal) ⟶ ZH: 偷盗 | EN: steal
+15 οὐ = not (no) ⟶ ZH: 不可 | EN: not
+16 ψευδομαρτυρήσεις = will you bear false witness, (to perjure) ⟶ ZH: 作假见证 | EN: witness
+
+## 40:19:22
+JA: しかし若者はこの言葉を聞いて、悲しみながら去って行った。なぜなら多くの資産を持っていたからである。
+1 Ἀκούσας = Having heard (to hear) ⟶ ZH: 听见 | EN: having heard
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+4 νεανίσκος = young man ⟶ ZH: 少年人 | EN: young man
+5 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 τοῦτον = this (this/he/she/it) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 λόγον = statement (word) ⟶ ZH: 这话 | EN: —
+8 ἀπῆλθεν = he went away (to go away) ⟶ ZH: 走了 | EN: away
+9 λυπούμενος· = grieving; (to grieve) ⟶ ZH: 忧愁地 | EN: —
+10 ἦν = he was [one] (to be) ⟶ ZH: — | EN: —
+11 γὰρ = for ⟶ ZH: 因为 | EN: for
+12 ἔχων = having (to have/be) ⟶ ZH: — | EN: —
+13 κτήματα = possessions (possession) ⟶ ZH: 产业 | EN: possessions
+14 πολλά = many. (much) ⟶ ZH: 很多 | EN: many
+
+## 40:20:23
+JA: 彼は彼らに言う。「確かにあなたがたは私の杯を飲む。しかし私の右と左に座ることは、私が与えるものではなく、私の父によって備えられている者たちのためである。」
+1 Καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 λέγει = He says (to speak) ⟶ ZH: 说 | EN: He says
+3 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+4 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 μὲν = Indeed (on one hand) ⟶ ZH: — | EN: indeed
+6 ποτήριόν = the cup (cup) ⟶ ZH: 杯 | EN: cup
+7 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: Mine
+8 πίεσθε = You will drink (to drink) ⟶ ZH: 必要喝 | EN: you will drink
+9 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+10 τὸ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 βάπτισμα = baptism ⟶ (직역에 없음: 짝 짓지 말 것)
+12 ὃ = what (which) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ἐγὼ = I myself (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+14 βαπτίζομαι = am baptized (to baptize) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 βαπτισθήσεσθε = will be baptized (to baptize) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 δὲ = but (but/and) ⟶ ZH: 但 | EN: but
+18 καθίσαι = to sit (to seat) ⟶ ZH: 坐 | EN: to sit
+19 ἐκ = on (out from) ⟶ ZH: — | EN: on
+20 δεξιῶν = [the] right hand (right) ⟶ ZH: 右边 | EN: right
+21 μου = of Me (I/we) ⟶ ZH: 我的 | EN: —
+22 καὶ = and ⟶ ZH: 和 | EN: and
+23 ἐξ = on (out from) ⟶ ZH: — | EN: on
+24 εὐωνύμων = [the] left (left/south) ⟶ ZH: 左边 | EN: left
+25 μου = of me (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+26 οὐκ = not (no) ⟶ ZH: 不是 | EN: not
+27 ἔστιν = is (to be) ⟶ ZH: 不是 | EN: is
+28 ἐμὸν = Mine (my) ⟶ ZH: 我 | EN: —
+29 τοῦτο = this (this/he/she/it) ⟶ ZH: — | EN: —
+30 δοῦναι = to give, (to give) ⟶ ZH: 赐 | EN: to give
+31 ἀλλ᾽ = but [to those] (but) ⟶ ZH: 而是 | EN: those
+32 οἷς = for whom (which) ⟶ ZH: 为谁 | EN: for whom
+33 ἡτοίμασται = it has been prepared (to make ready) ⟶ ZH: 所预备 | EN: it has been prepared
+34 ὑπὸ = by (by/under) ⟶ ZH: — | EN: by
+35 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+36 πατρός = Father ⟶ ZH: 父 | EN: Father
+37 μου = of Mine. (I/we) ⟶ ZH: 我 | EN: —
+
+## 40:21:4
+JA: さて、このことが起こったのは、預言者を通して言われたことが成就するためであった。言わく、
+1 Τοῦτο = This (this/he/she/it) ⟶ ZH: 这 | EN: this
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ὅλον = all ⟶ (직역에 없음: 짝 짓지 말 것)
+4 γέγονεν = has come to pass (to be) ⟶ ZH: 成就 | EN: came
+5 ἵνα = that (in order that/to) ⟶ ZH: 要 | EN: that
+6 πληρωθῇ = it may be fulfilled (to fulfill) ⟶ ZH: 应验 | EN: fulfilled
+7 τὸ = that (the/this/who) ⟶ ZH: 所说的话 | EN: that
+8 ῥηθὲν = having been spoken (to say) ⟶ ZH: 所说的话 | EN: spoken
+9 διὰ = through (through/because of) ⟶ ZH: 藉着 | EN: through
+10 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+11 προφήτου = prophet ⟶ ZH: 先知 | EN: prophet
+12 λέγοντος· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+
+## 40:27:4
+JA: 言った。「私は罪のない血を裏切って罪を犯した。」しかし彼らは言った。「我々に何の関わりがあるか。お前自身が見るがよい。」
+1 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: said
+2 ἥμαρτον = I sinned (to sin) ⟶ ZH: 犯罪了 | EN: I sinned
+3 παραδοὺς = having betrayed (to deliver) ⟶ ZH: 出卖了 | EN: having
+4 αἷμα = blood ⟶ ZH: 血 | EN: blood
+5 ἀθῷον = innocent. (innocent) ⟶ ZH: 无辜的 | EN: innocent
+6 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 δὲ = Then (but/and) ⟶ ZH: — | EN: —
+8 εἶπαν· = they said; (to say) ⟶ ZH: 说 | EN: —
+9 τί = What [is that] (which?) ⟶ ZH: 什么 | EN: that
+10 πρὸς = to (to/with) ⟶ ZH: 与 | EN: to
+11 ἡμᾶς; = us? (I/we) ⟶ ZH: 我们 | EN: us
+12 σὺ = You yourself (you) ⟶ ZH: 你自己 | EN: —
+13 ὄψῃ = will see. (to see) ⟶ ZH: 承当 | EN: will see
+
+## 40:27:58
+JA: この人がピラトのところに行って、イエスの体を願い出た。そこでピラトはそれを渡すように命じた。
+1 οὗτος = He (this/he/she/it) ⟶ ZH: 这人 | EN: he
+2 προσελθὼν = having gone (to come near/agree) ⟶ ZH: 去 | EN: having gone
+3 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Πιλάτῳ = to Pilate (Pilate) ⟶ ZH: 彼拉多 | EN: to Pilate
+5 ᾐτήσατο = asked for (to ask) ⟶ ZH: 求 | EN: asked for
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+7 σῶμα = body ⟶ ZH: 身体 | EN: body
+8 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Ἰησοῦ = of Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: of Jesus
+10 τότε = Then ⟶ ZH: 于是 | EN: then
+11 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Πιλᾶτος = Pilate ⟶ ZH: 彼拉多 | EN: Pilate
+13 ἐκέλευσεν = commanded it (to order) ⟶ ZH: 吩咐 | EN: commanded
+14 ἀποδοθῆναι = to be given up (to pay) ⟶ ZH: 交给 | EN: given
+15 τὸ = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 σῶμα = body. (body) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 41:2:2
+JA: そして多くの者が集まって、戸口のあたりまでもう隙間がないほどになった。そして彼は彼らに御言葉を語っていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 εὐθέως = immediately ⟶ (직역에 없음: 짝 짓지 말 것)
+3 συνήχθησαν = were gathered together (to assemble) ⟶ ZH: 聚集 | EN: were gathered together
+4 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+5 ὥστε = so that (so) ⟶ ZH: 甚至 | EN: so that
+6 μηκέτι = no more (never again) ⟶ ZH: 没有 | EN: no more
+7 χωρεῖν = to have space (to make room for) ⟶ ZH: 空地 | EN: —
+8 μηδὲ = not even [space] (nor) ⟶ ZH: 连 | EN: even
+9 τὰ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 πρὸς = at (to/with) ⟶ ZH: 前 | EN: at
+11 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+12 θύραν = door, (door) ⟶ ZH: 门 | EN: door
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἐλάλει = He was speaking (to speak) ⟶ ZH: 讲 | EN: He was speaking
+15 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+16 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+17 λόγον = word. (word) ⟶ ZH: 道 | EN: word
+
+## 41:7:37
+JA: そして彼らは非常に驚いて言った。「この方のなさったことはみなすばらしい。耳の聞こえない者を聞こえるようにし、口のきけない者を話せるようにする。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ὑπερπερισσῶς = above measure (above/for + περισσῶς=more-abundantly) ⟶ ZH: 分外 | EN: measure
+3 ἐξεπλήσσοντο = they were astonished (be astonished) ⟶ ZH: 惊奇 | EN: astonished
+4 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+5 καλῶς = Well ⟶ ZH: 好 | EN: well
+6 πάντα = all things (all) ⟶ ZH: 都 | EN: all things
+7 πεποίηκεν = He has done (to do/make) ⟶ ZH: 做 | EN: He has done
+8 καὶ = both (and) ⟶ ZH: — | EN: both
+9 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+10 κωφοὺς = deaf (deaf/mute) ⟶ ZH: 聋子 | EN: deaf
+11 ποιεῖ = He makes (to do/make) ⟶ ZH: 使 | EN: He makes
+12 ἀκούειν = to hear ⟶ ZH: 听见 | EN: to hear
+13 καὶ = and ⟶ ZH: — | EN: and
+14 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+15 ἀλάλους = mute ⟶ ZH: 哑巴 | EN: mute
+16 λαλεῖν = to speak. (to speak) ⟶ ZH: 说话 | EN: to speak
+
+## 41:12:10
+JA: あなたがたはこの聖書の言葉を読んだことがないのか。『家を建てる者たちが捨てた石、これが隅のかしら石となった。
+1 οὐδὲ = Not even (and not) ⟶ ZH: 连 | EN: And
+2 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: this Writing
+3 γραφὴν = Scripture (a writing) ⟶ ZH: 经文 | EN: this Writing
+4 ταύτην = this (this/he/she/it) ⟶ ZH: 这 | EN: this Writing
+5 ἀνέγνωτε· = have you read: (to read) ⟶ ZH: 念过 | EN: you did not read
+6 λίθον = [The] stone (stone) ⟶ ZH: 石头 | EN: stone
+7 ὃν = which ⟶ ZH: — | EN: that
+8 ἀπεδοκίμασαν = rejected (to reject) ⟶ ZH: 弃 | EN: rejected
+9 οἱ = those (the/this/who) ⟶ ZH: — | EN: the builders
+10 οἰκοδομοῦντες = building, (to build) ⟶ ZH: 匠人 | EN: the builders
+11 οὗτος = this (this/he/she/it) ⟶ ZH: — | EN: it became
+12 ἐγενήθη = has become (to be) ⟶ ZH: 成了 | EN: it became
+13 εἰς = the (toward) ⟶ ZH: 成了 | EN: the head of a corner
+14 κεφαλὴν = chief (head) ⟶ ZH: 头块石头 | EN: the head of a corner
+15 γωνίας· = of [the] corner; (corner) ⟶ ZH: 房角 | EN: the head of a corner

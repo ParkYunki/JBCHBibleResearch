@@ -1,0 +1,190 @@
+## 41:6:43
+JA: そして人々はパン切れを十二のかごいっぱいに集め、魚の残りも集めた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἦραν = they took up (to take up) ⟶ ZH: 收拾起来 | EN: they took up
+3 κλάσματα = of fragments (fragment) ⟶ ZH: 碎块 | EN: —
+4 δώδεκα = twelve ⟶ ZH: 十二个 | EN: twelve
+5 κοφίνων = hand-baskets (basket) ⟶ ZH: 篮子 | EN: hand-baskets
+6 πληρώματα = fullness (fulfillment) ⟶ ZH: 装满了 | EN: —
+7 καὶ = and ⟶ ZH: 还有 | EN: and
+8 ἀπὸ = of (away from) ⟶ ZH: 还有 | EN: of
+9 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἰχθύων = fish. (fish) ⟶ ZH: 鱼 | EN: fishes
+
+## 41:6:44
+JA: そしてパンを食べた者は男五千人であった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἦσαν = were (to be) ⟶ ZH: 有 | EN: were
+3 οἱ = those (the/this/who) ⟶ ZH: — | EN: those
+4 φαγόντες = having eaten of (to eat) ⟶ ZH: 吃 | EN: —
+5 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἄρτους = loaves (bread) ⟶ ZH: 饼 | EN: loaves
+7 ὡσεὶ = about (like/as/about) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 πεντακισχίλιοι = five thousand ⟶ ZH: 五千 | EN: five thousand
+9 ἄνδρες = men. (man) ⟶ ZH: 男人 | EN: men
+
+## 41:6:45
+JA: そしてすぐに、彼は自分が群衆を解散させる間に、弟子たちを強いて舟に乗せ、向こう岸のベツサイダへ先に行かせた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+3 ἠνάγκασεν = He compelled (to compel) ⟶ ZH: 催 | EN: —
+4 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+5 μαθητὰς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+7 ἐμβῆναι = to climb (to get into) ⟶ ZH: 上 | EN: —
+8 εἰς = into (toward) ⟶ ZH: 上 | EN: into
+9 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+10 πλοῖον = boat ⟶ ZH: 船 | EN: boat
+11 καὶ = and ⟶ ZH: — | EN: and
+12 προάγειν = to go before (to go/bring before) ⟶ ZH: 先渡 | EN: to go before
+13 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+14 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+15 πέραν = other side ⟶ ZH: 对岸 | EN: other side
+16 πρὸς = to (to/with) ⟶ ZH: 去 | EN: to
+17 Βηθσαϊδὰν = Bethsaida ⟶ ZH: 伯赛大 | EN: Bethsaida
+18 ἕως = until ⟶ ZH: 等 | EN: until
+19 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+20 ἀπολύει = dismisses (to release) ⟶ ZH: 散开 | EN: —
+21 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+22 ὄχλον = crowd. (crowd) ⟶ ZH: 群众 | EN: —
+
+## 41:6:46
+JA: そして彼らに別れを告げてから、祈るために山へ去った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἀποταξάμενος = having taken leave (to leave) ⟶ ZH: 辞别了 | EN: having taken leave
+3 αὐτοῖς = of them (he/she/it/self) ⟶ ZH: 他们 | EN: of them
+4 ἀπῆλθεν = He departed (to go away) ⟶ ZH: 去 | EN: —
+5 εἰς = into (toward) ⟶ ZH: 往 | EN: —
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+7 ὄρος = mountain ⟶ ZH: 山 | EN: mountain
+8 προσεύξασθαι = to pray. (to pray) ⟶ ZH: 祷告 | EN: to pray
+
+## 41:6:47
+JA: そして夕方になると、舟は湖の真ん中にあり、彼ひとりが陸にいた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ὀψίας = when evening (evening) ⟶ ZH: 晚上 | EN: evening
+3 γενομένης = having come (to be) ⟶ ZH: 到了 | EN: having come
+4 ἦν = was (to be) ⟶ ZH: — | EN: was
+5 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+6 πλοῖον = boat ⟶ ZH: 船 | EN: boat
+7 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+8 μέσῳ = [the] midst (midst) ⟶ ZH: 中 | EN: the midst
+9 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+10 θαλάσσης = sea, (sea) ⟶ ZH: 海 | EN: sea
+11 καὶ = and ⟶ ZH: — | EN: and
+12 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+13 μόνος = alone ⟶ ZH: 独自 | EN: alone
+14 ἐπὶ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+15 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+16 γῆς = land. (earth) ⟶ ZH: 岸 | EN: land
+
+## 41:6:48
+JA: そして逆風のために彼らが漕ぎ悩んでいるのを見て、夜の第四の見張りのころ、湖の上を歩いて彼らのところに来た。そして彼らのそばを通り過ぎようとした。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἰδὼν = seeing (to perceive) ⟶ ZH: 看见 | EN: saw
+3 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+4 βασανιζομένους = straining (to torture) ⟶ ZH: 甚苦 | EN: —
+5 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+6 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+7 ἐλαύνειν = rowing, (to drive) ⟶ ZH: 摇橹 | EN: rowing
+8 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+9 γὰρ = for ⟶ ZH: 因为 | EN: for
+10 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ἄνεμος = wind ⟶ ZH: 风 | EN: wind
+12 ἐναντίος = contrary (against) ⟶ ZH: 逆的 | EN: —
+13 αὐτοῖς = to them, (he/she/it/self) ⟶ ZH: — | EN: to them
+14 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+15 περὶ = About ⟶ ZH: 约 | EN: about
+16 τετάρτην = [the] fourth (fourth) ⟶ ZH: 四 | EN: the fourth
+17 φυλακὴν = watch (prison/watch) ⟶ ZH: 更 | EN: watch
+18 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+19 νυκτὸς = night ⟶ ZH: 夜 | EN: night
+20 ἔρχεται = He comes (to come/go) ⟶ ZH: 去 | EN: He comes
+21 πρὸς = to (to/with) ⟶ ZH: 往 | EN: to
+22 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+23 περιπατῶν = walking (to walk) ⟶ ZH: 行走 | EN: walking
+24 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+25 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+26 θαλάσσης = sea ⟶ ZH: 海面 | EN: sea
+27 καὶ = and ⟶ ZH: 并且 | EN: and
+28 ἤθελεν = He was wishing (to will/desire) ⟶ ZH: 想要 | EN: wished
+29 παρελθεῖν = to pass by ⟶ ZH: 走过 | EN: pass
+30 αὐτούς = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 41:6:49
+JA: しかし彼らは彼が湖の上を歩いているのを見て、幽霊だと思い、叫び声を上げた。
+1 Οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: 但 | EN: And
+3 ἰδόντες = having seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+4 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+6 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+7 θαλάσσης = sea ⟶ ZH: 海面 | EN: sea
+8 περιπατοῦντα = walking (to walk) ⟶ ZH: 行走 | EN: walking
+9 ἔδοξαν = they thought (to think) ⟶ ZH: 以为 | EN: thought
+10 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+11 φάντασμά = a ghost (ghost) ⟶ ZH: 鬼魂 | EN: —
+12 ἐστιν = [it] is, (to be) ⟶ ZH: 是 | EN: —
+13 καὶ = and ⟶ ZH: 就 | EN: and
+14 ἀνέκραξαν· = cried out; (to yell) ⟶ ZH: 喊叫起来 | EN: cried out
+
+## 41:6:50
+JA: なぜなら、みな彼を見ておびえたからである。しかしすぐに彼は彼らと話して、言う。「元気を出せ。私だ。恐れるな。」
+1 πάντες = All ⟶ ZH: 都 | EN: all
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 εἶδον = saw (to perceive) ⟶ ZH: 看见了 | EN: saw
+5 καὶ = and ⟶ ZH: 就 | EN: and
+6 ἐταράχθησαν = were troubled. (to trouble) ⟶ ZH: 惊慌 | EN: were troubled
+7 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 δὲ = now (but/and) ⟶ ZH: 但 | EN: —
+9 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+10 ἐλάλησεν = He spoke (to speak) ⟶ ZH: 说话 | EN: He spoke
+11 μετ᾽ = with (with/after) ⟶ ZH: 对 | EN: with
+12 αὐτῶν = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+13 καὶ = and ⟶ ZH: — | EN: and
+14 λέγει = says (to speak) ⟶ ZH: 说 | EN: says
+15 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+16 θαρσεῖτε = Take courage! (take heart) ⟶ ZH: 放心 | EN: Take courage
+17 ἐγώ = I myself (I/we) ⟶ ZH: 我 | EN: —
+18 εἰμι = am [He], (to be) ⟶ ZH: 是 | EN: —
+19 μὴ = not ⟶ ZH: 不要 | EN: not
+20 φοβεῖσθε = do fear. (to fear) ⟶ ZH: 怕 | EN: —
+
+## 41:6:51
+JA: そして彼が彼らのところに舟に上がると、風はやんだ。そして彼らは心の中で非常に驚いた。
+1 καὶ = And ⟶ ZH: 于是 | EN: And
+2 ἀνέβη = He went up (to ascend) ⟶ ZH: 上了 | EN: He went up
+3 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+4 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 εἰς = into (toward) ⟶ ZH: 上了 | EN: into
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+7 πλοῖον = boat, (boat) ⟶ ZH: 船 | EN: boat
+8 καὶ = and ⟶ ZH: 就 | EN: and
+9 ἐκόπασεν = ceased (to abate) ⟶ ZH: 停了 | EN: —
+10 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ἄνεμος = wind. (wind) ⟶ ZH: 风 | EN: wind
+12 καὶ = And ⟶ ZH: — | EN: and
+13 λίαν = exceedingly (greatly) ⟶ ZH: 极其 | EN: —
+14 ἐκ = over (out from) ⟶ ZH: 极其 | EN: —
+15 περισσοῦ = excessive (excessive/abundant) ⟶ ZH: 极其 | EN: —
+16 ἐν = in (in/on/among) ⟶ ZH: 里 | EN: in
+17 ἑαυτοῖς = themselves (my/your/him-self) ⟶ ZH: 心 | EN: themselves
+18 ἐξίσταντο = they were amazed (to amaze) ⟶ ZH: 惊奇 | EN: they were amazed
+19 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+20 ἐθαύμαζον· = were marveling; (to marvel) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 41:6:52
+JA: なぜなら、彼らはパンのことを悟らず、その心が鈍くなっていたからである。
+1 οὐ = not (no) ⟶ ZH: 不 | EN: not
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 συνῆκαν = they understood (to understand) ⟶ ZH: 明白 | EN: —
+4 ἐπὶ = by (upon/to/against) ⟶ ZH: — | EN: —
+5 τοῖς = the (the/this/who) ⟶ ZH: 那 | EN: the
+6 ἄρτοις = loaves, (bread) ⟶ ZH: 饼 | EN: loaves
+7 ἀλλ᾽ = but ⟶ ZH: 反倒 | EN: —
+8 ἦν = were (to be) ⟶ ZH: 是 | EN: been
+9 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+10 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+11 καρδία = heart ⟶ ZH: 心 | EN: heart
+12 πεπωρωμένη = hardened. (to harden) ⟶ ZH: 刚硬 | EN: —

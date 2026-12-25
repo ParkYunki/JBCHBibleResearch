@@ -1,0 +1,226 @@
+## 42:15:12
+JA: 弟のほうが父に言った。『お父さん、財産のうち私が受け取るべき分をください。』そこで父は身代を二人に分けてやった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 νεώτερος = younger (new) ⟶ ZH: 小的 | EN: younger
+5 αὐτῶν = of them (he/she/it/self) ⟶ ZH: — | EN: of them
+6 τῷ = to the (the/this/who) ⟶ ZH: 对 | EN: to the
+7 πατρί· = father; (father) ⟶ ZH: 父亲 | EN: father
+8 πάτερ = Father, (father) ⟶ ZH: 父亲 | EN: Father
+9 δός = do give (to give) ⟶ ZH: 给 | EN: give
+10 μοι = to me (I/we) ⟶ ZH: 我 | EN: me
+11 τὸ = what (the/this/who) ⟶ ZH: 那 | EN: —
+12 ἐπιβάλλον = is due [to me] (to put on/seize) ⟶ ZH: 应得 | EN: —
+13 μέρος = portion (part) ⟶ ZH: 一份 | EN: portion
+14 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+15 οὐσίας = property. (estate) ⟶ ZH: 家产 | EN: —
+16 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+17 δὲ = then (but/and) ⟶ ZH: — | EN: —
+18 διεῖλεν = he divided (to distribute) ⟶ ZH: 分给 | EN: he divided
+19 αὐτοῖς = between them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+20 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+21 βίον = property. (life) ⟶ ZH: 产业 | EN: —
+
+## 42:15:13
+JA: それから幾日もたたないうちに、弟は何もかもまとめて遠い国に旅立ち、そこで放蕩の限りを尽くして財産を浪費してしまった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 μετ᾽ = after (with/after) ⟶ ZH: 过了 | EN: after
+3 οὐ = not (no) ⟶ ZH: 不 | EN: not
+4 πολλὰς = many (much) ⟶ ZH: 多 | EN: many
+5 ἡμέρας = days (day) ⟶ ZH: 几日 | EN: days
+6 συναγαγὼν = having gathered together (to assemble) ⟶ ZH: 收拾起来 | EN: together
+7 πάντα = all [things] (all) ⟶ ZH: 一切 | EN: all
+8 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+9 νεώτερος = younger (new) ⟶ ZH: 小 | EN: younger
+10 υἱὸς = son ⟶ ZH: 儿子 | EN: son
+11 ἀπεδήμησεν = went away (to go abroad) ⟶ ZH: 去了 | EN: went
+12 εἰς = into (toward) ⟶ ZH: 往 | EN: —
+13 χώραν = a country (country) ⟶ ZH: 方 | EN: country
+14 μακρὰν = distant (long/distant) ⟶ ZH: 远 | EN: —
+15 καὶ = and ⟶ ZH: — | EN: and
+16 ἐκεῖ = there ⟶ ZH: 在那里 | EN: there
+17 διεσκόρπισεν = he wasted (to scatter) ⟶ ZH: 浪费 | EN: —
+18 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+19 οὐσίαν = estate ⟶ ZH: 财产 | EN: —
+20 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+21 ζῶν = living (to live) ⟶ ZH: 度日 | EN: living
+22 ἀσώτως = prodigally. (in debauchery) ⟶ ZH: 放荡 | EN: —
+
+## 42:15:14
+JA: 何もかも使い果たしたとき、その国にひどい飢饉が起こり、彼は食べるにも困り始めた。
+1 δαπανήσαντος = When was spending (to spend) ⟶ ZH: 耗尽了 | EN: —
+2 δὲ = however (but/and) ⟶ ZH: — | EN: —
+3 αὐτοῦ = he (he/she/it/self) ⟶ ZH: 他 | EN: he
+4 πάντα = everything (all) ⟶ ZH: 一切 | EN: —
+5 ἐγένετο = there arose (to be) ⟶ ZH: 遭了 | EN: there
+6 λιμὸς = a famine (hunger) ⟶ ZH: 饥荒 | EN: famine
+7 ἰσχυρὰ = severe (strong) ⟶ ZH: 大 | EN: —
+8 κατὰ = throughout (according to) ⟶ ZH: — | EN: —
+9 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+10 χώραν = country ⟶ ZH: 地方 | EN: country
+11 ἐκείνην = that, (that) ⟶ ZH: 那 | EN: that
+12 καὶ = and ⟶ ZH: — | EN: and
+13 αὐτὸς = he himself (he/she/it/self) ⟶ ZH: 他 | EN: himself
+14 ἤρξατο = began (be first) ⟶ ZH: 开始 | EN: began
+15 ὑστερεῖσθαι = to be in need. (to lack) ⟶ ZH: 穷困起来 | EN: —
+
+## 42:15:15
+JA: そこで彼はその地方のある住民のところに身を寄せた。その人は彼を畑にやって豚を飼わせた。
+1 καὶ = And ⟶ ZH: 于是 | EN: and
+2 πορευθεὶς = having gone (to travel) ⟶ ZH: 去 | EN: having gone
+3 ἐκολλήθη = he joined himself (to join) ⟶ ZH: 投靠 | EN: he joined himself
+4 ἑνὶ = to one (one) ⟶ ZH: 一个 | EN: to one
+5 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+6 πολιτῶν = citizens (citizen) ⟶ ZH: 居民 | EN: citizens
+7 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+8 χώρας = country ⟶ ZH: 地方的 | EN: country
+9 ἐκείνης = of that, (that) ⟶ ZH: 那 | EN: of that
+10 καὶ = and ⟶ ZH: — | EN: and
+11 ἔπεμψεν = he sent (to send) ⟶ ZH: 打发 | EN: he sent
+12 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+13 εἰς = into (toward) ⟶ ZH: 到 | EN: into
+14 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+15 ἀγροὺς = fields (field) ⟶ ZH: 田 | EN: fields
+16 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: — | EN: —
+17 βόσκειν = to feed ⟶ ZH: 放 | EN: to feed
+18 χοίρους = pigs. (pig) ⟶ ZH: 猪 | EN: pigs
+
+## 42:15:16
+JA: 彼は豚が食べているいなご豆で腹を満たしたいほどであったが、だれも彼に何も与えなかった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐπεθύμει = he was longing (to long for) ⟶ ZH: 渴望 | EN: —
+3 χορτασθῆναι = to be fed (to feed) ⟶ ZH: 得饱 | EN: —
+4 τὴν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 κοιλίαν = stomach (belly/womb/stomach) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 αὐτοῦ = of him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 ἐκ = from (out from) ⟶ ZH: 用 | EN: from
+8 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+9 κερατίων = pods (husk) ⟶ ZH: 豆荚 | EN: —
+10 ὧν = that (which) ⟶ ZH: 所 | EN: that
+11 ἤσθιον = were eating (to eat) ⟶ ZH: 吃 | EN: were eating
+12 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+13 χοῖροι = pigs, (pig) ⟶ ZH: 猪 | EN: pigs
+14 καὶ = and ⟶ ZH: 也 | EN: and
+15 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+16 ἐδίδου = was giving (to give) ⟶ ZH: 给 | EN: was giving
+17 αὐτῷ = to him. (he/she/it/self) ⟶ ZH: 他 | EN: to him
+
+## 42:15:17
+JA: しかし彼は我に返って言った。『父のところでは、あんなに大勢の雇い人に有り余るほどパンがあるのに、私はここで飢え死にしそうだ。
+1 εἰς = To (toward) ⟶ ZH: 醒悟过来 | EN: to
+2 ἑαυτὸν = himself (my/your/him-self) ⟶ ZH: 醒悟过来 | EN: himself
+3 δὲ = however (but/and) ⟶ ZH: — | EN: —
+4 ἐλθὼν = having come (to come/go) ⟶ ZH: 醒悟过来 | EN: having come
+5 ἔφη· = he was saying; (to say) ⟶ ZH: 说 | EN: said
+6 πόσοι = How many (how much/many) ⟶ ZH: 多少 | EN: How many
+7 μίσθιοι = hired servants (hired worker) ⟶ ZH: 雇工 | EN: hired
+8 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+9 πατρός = father ⟶ ZH: 父亲 | EN: father
+10 μου = of mine (I/we) ⟶ ZH: 我 | EN: —
+11 περισσεύονται = have abundance (to abound/exceed) ⟶ ZH: 有余 | EN: —
+12 ἄρτων = of bread, (bread) ⟶ ZH: 口粮 | EN: of bread
+13 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+14 δὲ = however (but/and) ⟶ ZH: 倒 | EN: —
+15 λιμῷ = with hunger (hunger) ⟶ ZH: 饿 | EN: with hunger
+16 ὧδε = here ⟶ ZH: 在这里 | EN: here
+17 ἀπόλλυμαι = am perishing! (to destroy) ⟶ ZH: 死 | EN: am perishing
+
+## 42:15:18
+JA: 立ち上がって父のところに行き、こう言おう。「お父さん、私は天に対しても、あなたの前にも罪を犯しました。
+1 ἀναστὰς = Having risen up (to arise) ⟶ ZH: 起来 | EN: risen
+2 πορεύσομαι = I will go (to travel) ⟶ ZH: 去 | EN: I will go
+3 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+4 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+5 πατέρα = father ⟶ ZH: 父亲 | EN: father
+6 μου = of mine (I/we) ⟶ ZH: 我 | EN: —
+7 καὶ = and ⟶ ZH: — | EN: and
+8 ἐρῶ = I will say (to say) ⟶ ZH: 说 | EN: say
+9 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 对他 | EN: to him
+10 πάτερ = Father, (father) ⟶ ZH: 父亲 | EN: Father
+11 ἥμαρτον = I have sinned (to sin) ⟶ ZH: 犯了罪 | EN: —
+12 εἰς = against (toward) ⟶ ZH: 得罪了 | EN: —
+13 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 οὐρανὸν = heaven ⟶ ZH: 天 | EN: Heaven
+15 καὶ = and ⟶ ZH: 又 | EN: and
+16 ἐνώπιόν = before ⟶ ZH: 面前 | EN: before
+17 σου· = you; (you) ⟶ ZH: 你 | EN: you
+
+## 42:15:19
+JA: もうあなたの息子と呼ばれる資格はありません。雇い人の一人のようにしてください。」』
+1 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 οὐκέτι = no longer (no + ἔτι=still) ⟶ ZH: 不再 | EN: no longer
+3 εἰμὶ = am I (to be) ⟶ ZH: — | EN: —
+4 ἄξιος = worthy ⟶ ZH: 配 | EN: worthy
+5 κληθῆναι = to be called (to call) ⟶ ZH: 称为 | EN: to be called
+6 υἱός = son ⟶ ZH: 儿子 | EN: son
+7 σου = of you. (you) ⟶ ZH: 你的 | EN: —
+8 ποίησόν = do make (to do/make) ⟶ ZH: 当作 | EN: make
+9 με = me (I/we) ⟶ ZH: 我 | EN: me
+10 ὡς = like (which/how) ⟶ ZH: 当作 | EN: —
+11 ἕνα = one ⟶ ZH: 一个 | EN: one
+12 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+13 μισθίων = servants (hired worker) ⟶ ZH: 雇工 | EN: —
+14 σου = of you. (you) ⟶ ZH: 你的 | EN: —
+
+## 42:15:20
+JA: そこで彼は立ち上がって、自分の父のところに向かった。ところが、まだ遠く離れていたのに、父は彼を見つけて、あわれに思い、走り寄って彼の首を抱き、接吻した。
+1 καὶ = And ⟶ ZH: 于是 | EN: And
+2 ἀναστὰς = having risen up (to arise) ⟶ ZH: 起来 | EN: risen
+3 ἦλθεν = he went (to come/go) ⟶ ZH: 去 | EN: he went
+4 πρὸς = to (to/with) ⟶ ZH: 往 | EN: to
+5 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+6 πατέρα = father ⟶ ZH: 父亲 | EN: father
+7 ἑαυτοῦ = of himself (my/your/him-self) ⟶ ZH: 他 | EN: —
+8 Ἔτι = Still ⟶ ZH: 还 | EN: —
+9 δὲ = now (but/and) ⟶ ZH: — | EN: —
+10 αὐτοῦ = he (he/she/it/self) ⟶ ZH: 他 | EN: he
+11 μακρὰν = far (long/distant) ⟶ ZH: 远 | EN: far
+12 ἀπέχοντος = being distant (to have in full) ⟶ ZH: 离 | EN: distant
+13 εἶδεν = he saw (to perceive) ⟶ ZH: 看见 | EN: saw
+14 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+16 πατὴρ = father ⟶ ZH: 父亲 | EN: father
+17 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+18 καὶ = and ⟶ ZH: — | EN: and
+19 ἐσπλαγχνίσθη = was moved with compassion, (to pity) ⟶ ZH: 动了怜悯的心 | EN: was moved with compassion
+20 καὶ = and ⟶ ZH: — | EN: and
+21 δραμὼν = having run (to run) ⟶ ZH: 跑去 | EN: having
+22 ἐπέπεσεν = he fell (to fall/press upon) ⟶ ZH: 抱着 | EN: he fell
+23 ἐπὶ = upon (upon/to/against) ⟶ ZH: — | EN: —
+24 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+25 τράχηλον = neck ⟶ ZH: 颈项 | EN: neck
+26 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+27 καὶ = and ⟶ ZH: — | EN: and
+28 κατεφίλησεν = he kissed (to kiss) ⟶ ZH: 连连亲吻 | EN: kissed
+29 αὐτόν = him. (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 42:15:21
+JA: 息子は父に言った。『お父さん、私は天に対しても、あなたの前にも罪を犯しました。もうあなたの息子と呼ばれる資格はありません。雇い人の一人のようにしてください。』
+1 εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 υἱὸς = son ⟶ ZH: 儿子 | EN: son
+5 αὐτῷ· = to him: (he/she/it/self) ⟶ ZH: 对他 | EN: to him
+6 πάτερ = Father, (father) ⟶ ZH: 父亲 | EN: Father
+7 ἥμαρτον = I have sinned (to sin) ⟶ ZH: 犯了罪 | EN: —
+8 εἰς = against (toward) ⟶ ZH: 得罪了 | EN: —
+9 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 οὐρανὸν = heaven ⟶ ZH: 天 | EN: Heaven
+11 καὶ = and ⟶ ZH: 又 | EN: and
+12 ἐνώπιόν = before ⟶ ZH: 面前 | EN: before
+13 σου· = you; (you) ⟶ ZH: 你 | EN: you
+14 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+15 οὐκέτι = no longer (no + ἔτι=still) ⟶ ZH: 不再 | EN: no longer
+16 εἰμὶ = am I (to be) ⟶ ZH: — | EN: —
+17 ἄξιος = worthy ⟶ ZH: 配 | EN: worthy
+18 κληθῆναι = to be called (to call) ⟶ ZH: 称为 | EN: to be called
+19 υἱός = son ⟶ ZH: 儿子 | EN: son
+20 σου = of you (you) ⟶ ZH: 你的 | EN: —
+21 ποίησόν = do make (to do/make) ⟶ (직역에 없음: 짝 짓지 말 것)
+22 με = me (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+23 ὡς = as (which/how) ⟶ (직역에 없음: 짝 짓지 말 것)
+24 ἕνα = one ⟶ (직역에 없음: 짝 짓지 말 것)
+25 τῶν = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+26 μισθίων = servants (hired worker) ⟶ (직역에 없음: 짝 짓지 말 것)
+27 σου = of you. (you) ⟶ (직역에 없음: 짝 짓지 말 것)

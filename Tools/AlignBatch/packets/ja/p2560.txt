@@ -1,0 +1,195 @@
+## 42:15:2
+JA: するとパリサイ人たちも律法学者たちもつぶやいて言った。「この人は罪人たちを迎えて、一緒に食事をしている。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 διεγόγγυζον = were grumbling (to murmur) ⟶ ZH: 私下议论 | EN: —
+3 οἵ = the (the/this/who) ⟶ ZH: — | EN: the
+4 τε = both (and/both) ⟶ ZH: — | EN: —
+5 Φαρισαῖοι = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+8 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+9 λέγοντες = saying (to speak) ⟶ ZH: 说 | EN: saying
+10 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+11 οὗτος = This [man] (this/he/she/it) ⟶ ZH: 这个人 | EN: This
+12 ἁμαρτωλοὺς = sinners (sinful) ⟶ ZH: 罪人 | EN: sinners
+13 προσδέχεται = receives (to wait for/welcome) ⟶ ZH: 接待 | EN: receives
+14 καὶ = and ⟶ ZH: 又 | EN: and
+15 συνεσθίει = he eats with (to eat with) ⟶ ZH: 吃饭 | EN: eats
+16 αὐτοῖς = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 42:15:3
+JA: そこで彼は彼らにこの譬えを語って言った。
+1 Εἶπεν = He spoke (to say) ⟶ ZH: 讲 | EN: He spoke
+2 δὲ = then (but/and) ⟶ ZH: 就 | EN: —
+3 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+4 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 παραβολὴν = parable ⟶ ZH: 比喻 | EN: —
+7 ταύτην = this (this/he/she/it) ⟶ ZH: 这个 | EN: this
+8 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+
+## 42:15:4
+JA: 「あなたがたのうちのだれかが羊を百匹持っていて、そのうちの一匹をなくしたら、九十九匹を荒野に残して、なくした一匹を見つけるまで捜し歩かないだろうか。
+1 τίς = What (which?) ⟶ ZH: 谁 | EN: What
+2 ἄνθρωπος = man (a human) ⟶ ZH: 谁 | EN: man
+3 ἐξ = of (out from) ⟶ ZH: 中间 | EN: of
+4 ὑμῶν = you ⟶ ZH: 你们 | EN: you
+5 ἔχων = having (to have/be) ⟶ ZH: 有 | EN: having
+6 ἑκατὸν = a hundred (hundred) ⟶ ZH: 一百 | EN: hundred
+7 πρόβατα = sheep ⟶ ZH: 羊 | EN: sheep
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἀπολέσας = having lost (to destroy) ⟶ ZH: 失去 | EN: having lost
+10 ἐξ = of (out from) ⟶ ZH: 其中 | EN: of
+11 αὐτῶν = them (he/she/it/self) ⟶ ZH: 其中 | EN: them
+12 ἓν = one ⟶ ZH: 一只 | EN: one
+13 οὐ = not (no) ⟶ ZH: 不 | EN: not
+14 καταλείπει = leaves (to leave behind) ⟶ ZH: 撇 | EN: —
+15 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+16 ἐνενήκοντα = ninety ⟶ ZH: 九十九 | EN: —
+17 ἐννέα = nine ⟶ ZH: 九十九 | EN: —
+18 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+19 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+20 ἐρήμῳ = open field (deserted) ⟶ ZH: 野地 | EN: —
+21 καὶ = and ⟶ ZH: — | EN: and
+22 πορεύεται = goes (to travel) ⟶ ZH: 去 | EN: go
+23 ἐπὶ = after (upon/to/against) ⟶ ZH: 找 | EN: after
+24 τὸ = the [one] (the/this/who) ⟶ ZH: 那 | EN: one
+25 ἀπολωλὸς = having been lost (to destroy) ⟶ ZH: 失去 | EN: lost
+26 ἕως = until ⟶ ZH: 直到 | EN: until
+27 εὕρῃ = he may find (to find/meet) ⟶ ZH: 找着 | EN: he may find
+28 αὐτό; = it? (he/she/it/self) ⟶ ZH: — | EN: it
+
+## 42:15:5
+JA: そして見つけたら、喜んで自分の肩に担ぎ、
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εὑρὼν = having found [it] (to find/meet) ⟶ ZH: 找着了 | EN: found
+3 ἐπιτίθησιν = he lays [it] (to put/lay on) ⟶ ZH: 放 | EN: it
+4 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+5 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+6 ὤμους = shoulders (shoulder) ⟶ ZH: 肩 | EN: shoulders
+7 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+8 χαίρων = rejoicing, (to rejoice) ⟶ ZH: 欢欢喜喜 | EN: rejoicing
+
+## 42:15:6
+JA: 家に帰って友人や隣人たちを呼び集め、『一緒に喜んでください。なくした私の羊を見つけましたから』と言うであろう。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐλθὼν = having come (to come/go) ⟶ ZH: 回 | EN: having come
+3 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+4 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+5 οἶκον = house ⟶ ZH: 家 | EN: house
+6 συγκαλεῖ = he calls together (to call together) ⟶ ZH: 请 | EN: he calls together
+7 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+8 φίλους = friends (friendly/friend) ⟶ ZH: 朋友 | EN: friends
+9 καὶ = and ⟶ ZH: 和 | EN: and
+10 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+11 γείτονας = neighbours (neighbour) ⟶ ZH: 邻舍 | EN: —
+12 λέγων = saying (to speak) ⟶ ZH: 说 | EN: saying
+13 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 对他们 | EN: —
+14 συγχάρητέ = do rejoice with (to rejoice with) ⟶ ZH: 一同欢喜 | EN: Rejoice
+15 μοι = me, (I/we) ⟶ ZH: 我 | EN: me
+16 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+17 εὗρον = I have found (to find/meet) ⟶ ZH: 找着了 | EN: found
+18 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+19 πρόβατόν = sheep ⟶ ZH: 羊 | EN: —
+20 μου = of mine (I/we) ⟶ ZH: 我 | EN: —
+21 τὸ = the [one] (the/this/who) ⟶ ZH: — | EN: one
+22 ἀπολωλός = having been lost! (to destroy) ⟶ ZH: 失去 | EN: lost
+
+## 42:15:7
+JA: あなたがたに言う。これと同じように、悔い改める一人の罪人については、悔い改める必要のない九十九人の正しい人についてよりも、大きな喜びが天にあるであろう。
+1 Λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+2 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+3 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+4 οὕτως = in the same way (thus(-ly)) ⟶ ZH: 同样 | EN: —
+5 χαρὰ = joy ⟶ ZH: 欢喜 | EN: joy
+6 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+7 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 οὐρανῷ = heaven ⟶ ZH: 天上 | EN: Heaven
+9 ἔσται = there will be (to be) ⟶ ZH: 要 | EN: —
+10 ἐπὶ = over (upon/to/against) ⟶ ZH: 为 | EN: over
+11 ἑνὶ = one ⟶ ZH: 一个 | EN: one
+12 ἁμαρτωλῷ = sinner (sinful) ⟶ ZH: 罪人 | EN: sinner
+13 μετανοοῦντι = repenting (to repent) ⟶ ZH: 悔改 | EN: —
+14 ἢ = rather than (or/than) ⟶ ZH: 比 | EN: rather than
+15 ἐπὶ = over (upon/to/against) ⟶ ZH: 为 | EN: over
+16 ἐνενήκοντα = ninety ⟶ ZH: 九十九 | EN: —
+17 ἐννέα = nine ⟶ ZH: 九十九 | EN: —
+18 δικαίοις = righteous ones (just) ⟶ ZH: 义人 | EN: righteous
+19 οἵτινες = who (who/which) ⟶ ZH: 的 | EN: who
+20 οὐ = no ⟶ ZH: 不 | EN: no
+21 χρείαν = need ⟶ ZH: 需要 | EN: need
+22 ἔχουσιν = have (to have/be) ⟶ ZH: 需要 | EN: have
+23 μετανοίας = of repentance. (repentance) ⟶ ZH: 悔改 | EN: —
+
+## 42:15:8
+JA: あるいは、ドラクメ銀貨を十枚持っている女がいて、その一枚をなくしたら、ともしびをつけ、家を掃いて、見つけるまで念入りに捜さないだろうか。
+1 Ἢ = Or (or/than) ⟶ ZH: 或者 | EN: Or
+2 τίς = what (which?) ⟶ ZH: 哪一个 | EN: what
+3 γυνὴ = woman ⟶ ZH: 妇人 | EN: woman
+4 δραχμὰς = drachmas (drachma) ⟶ ZH: 德拉克马 | EN: drachmas
+5 ἔχουσα = having (to have/be) ⟶ ZH: 有 | EN: having
+6 δέκα = ten, (ten) ⟶ ZH: 十个 | EN: ten
+7 ἐὰν = if ⟶ ZH: 若 | EN: if
+8 ἀπολέσῃ = she may lose (to destroy) ⟶ ZH: 失落 | EN: she may lose
+9 δραχμὴν = drachma ⟶ ZH: — | EN: drachma
+10 μίαν = one, (one) ⟶ ZH: 一个 | EN: one
+11 οὐχὶ = surely (not) ⟶ ZH: 岂不 | EN: —
+12 ἅπτει = she lights (to kindle) ⟶ ZH: 点上 | EN: light
+13 λύχνον = a lamp (lamp) ⟶ ZH: 灯 | EN: a lamp
+14 καὶ = and ⟶ ZH: — | EN: and
+15 σαροῖ = she sweeps (to sweep) ⟶ ZH: 打扫 | EN: sweep
+16 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+17 οἰκίαν = house (home) ⟶ ZH: 屋子 | EN: house
+18 καὶ = and ⟶ ZH: — | EN: and
+19 ζητεῖ = she seeks (to seek) ⟶ ZH: 找 | EN: seek
+20 ἐπιμελῶς = carefully ⟶ ZH: 细细地 | EN: carefully
+21 ἕως = until ⟶ ZH: 直到 | EN: until
+22 οὗ = it (which) ⟶ ZH: — | EN: —
+23 εὕρῃ; = she may find? (to find/meet) ⟶ ZH: 找着 | EN: she may find
+
+## 42:15:9
+JA: そして見つけたら、友人や隣人たちを呼び集めて、『一緒に喜んでください。なくした銀貨を見つけましたから』と言うであろう。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εὑροῦσα = having found [it] (to find/meet) ⟶ ZH: 找着了 | EN: found
+3 συγκαλεῖ = she calls together (to call together) ⟶ ZH: 请 | EN: she calls together
+4 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+5 φίλας = friends (friendly/friend) ⟶ ZH: 朋友 | EN: friends
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 τὰς = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 γείτονας = neighbours (neighbour) ⟶ ZH: 邻舍 | EN: —
+9 λέγουσα· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+10 συγχάρητέ = do rejoice with (to rejoice with) ⟶ ZH: 一同欢喜 | EN: Rejoice
+11 μοι = me, (I/we) ⟶ ZH: 我 | EN: me
+12 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: for
+13 εὗρον = I have found (to find/meet) ⟶ ZH: 找着了 | EN: found
+14 τὴν = the (the/this/who) ⟶ ZH: 那个 | EN: the
+15 δραχμὴν = drachma ⟶ ZH: 德拉克马 | EN: drachma
+16 ἣν = that (which) ⟶ ZH: 的 | EN: that
+17 ἀπώλεσα = I lost. (to destroy) ⟶ ZH: 失落 | EN: I lost
+
+## 42:15:10
+JA: あなたがたに言う。これと同じように、悔い改める一人の罪人のために、神の御使いたちの前に喜びがある。」
+1 Οὕτως = Thus (thus(-ly)) ⟶ ZH: 同样 | EN: —
+2 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+3 ὑμῖν = to you, (you) ⟶ ZH: 你们 | EN: to you
+4 γίνεται = there is (to be) ⟶ ZH: 有 | EN: —
+5 χαρὰ = joy ⟶ ZH: 欢喜 | EN: joy
+6 ἐνώπιον = before ⟶ ZH: 面前 | EN: before
+7 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἀγγέλων = angels (angel) ⟶ ZH: 使者 | EN: —
+9 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+11 ἐπὶ = over (upon/to/against) ⟶ ZH: — | EN: over
+12 ἑνὶ = one ⟶ ZH: 一个 | EN: one
+13 ἁμαρτωλῷ = sinner (sinful) ⟶ ZH: 罪人 | EN: sinner
+14 μετανοοῦντι = repenting. (to repent) ⟶ ZH: 悔改 | EN: —
+
+## 42:15:11
+JA: また彼は言った。「ある人に二人の息子がいた。
+1 Εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+2 δέ· = then; (but/and) ⟶ ZH: 又 | EN: —
+3 ἄνθρωπός = A man (a human) ⟶ ZH: 人 | EN: man
+4 τις = certain (one) ⟶ ZH: 一个 | EN: certain
+5 εἶχεν = had (to have/be) ⟶ ZH: 有 | EN: had
+6 δύο = two ⟶ ZH: 两个 | EN: two
+7 υἱούς = sons. (son) ⟶ ZH: 儿子 | EN: sons

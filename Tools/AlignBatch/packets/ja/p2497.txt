@@ -1,0 +1,146 @@
+## 42:1:67
+JA: そして彼の父ザカリヤは聖霊に満たされ、預言して言った。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 Ζαχαρίας = Zechariah ⟶ ZH: 撒迦利亚 | EN: —
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 πατὴρ = father ⟶ ZH: 父亲 | EN: father
+5 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+6 ἐπλήσθη = was filled (to fill) ⟶ ZH: 充满 | EN: was filled
+7 πνεύματος = with [the] Spirit (spirit/breath) ⟶ ZH: 灵 | EN: Spirit
+8 ἁγίου = Holy ⟶ ZH: 圣 | EN: Holy
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἐπροφήτευσεν = prophesied (to prophesy) ⟶ ZH: 预言 | EN: prophesied
+11 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+
+## 42:1:68
+JA: 「ほむべきかな、イスラエルの神である主。彼はその民を顧みて、贖いをなし、
+1 εὐλογητὸς = Blessed [be] (praiseworthy) ⟶ ZH: 当受称颂的 | EN: is
+2 κύριος = [the] Lord (lord) ⟶ ZH: 主 | EN: the LORD
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 θεὸς = God ⟶ ZH: 上帝 | EN: God
+5 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰσραήλ = of Israel, (Israel) ⟶ ZH: 以色列的 | EN: of Israel
+7 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: Because
+8 ἐπεσκέψατο = He has visited (to visit/care for) ⟶ ZH: 眷顾 | EN: —
+9 καὶ = and ⟶ ZH: — | EN: And
+10 ἐποίησεν = He has performed (to do/make) ⟶ ZH: 施行 | EN: —
+11 λύτρωσιν = redemption ⟶ ZH: 救赎 | EN: redemption
+12 τῷ = [on] the (the/this/who) ⟶ ZH: — | EN: —
+13 λαῷ = people (a people) ⟶ ZH: 百姓 | EN: people
+14 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:1:69
+JA: その僕ダビデの家に、私たちのために救いの角を立てられた。
+1 καὶ = and ⟶ ZH: — | EN: And
+2 ἤγειρεν = has raised up (to arise) ⟶ ZH: 兴起了 | EN: raised
+3 κέρας = a horn (horn) ⟶ ZH: 角 | EN: a horn
+4 σωτηρίας = of salvation (salvation) ⟶ ZH: 拯救的 | EN: of salvation
+5 ἡμῖν = for us (I/we) ⟶ ZH: 为我们 | EN: —
+6 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: In
+7 τῷ = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 οἴκῳ = house ⟶ ZH: 家 | EN: house
+9 Δαυὶδ = of David (David) ⟶ ZH: 大卫 | EN: David
+10 τοῦ = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 παιδὸς = servant (child) ⟶ ZH: 仆人 | EN: servant
+12 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 42:1:70
+JA: 昔からの聖なる預言者たちの口によって語られたとおりに。
+1 καθὼς = even as (as/just as) ⟶ ZH: 正如 | EN: —
+2 ἐλάλησεν = He spoke (to speak) ⟶ ZH: 所说的 | EN: He spoke
+3 διὰ = through (through/because of) ⟶ ZH: 藉着 | EN: —
+4 στόματος = [the] mouth (mouth) ⟶ ZH: 口 | EN: the mouth
+5 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+6 ἁγίων = holy ⟶ ZH: 圣 | EN: holy
+7 τῶν = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 ἀπ᾽ = of (away from) ⟶ ZH: 从 | EN: of
+9 αἰῶνος = [old] age (an age) ⟶ ZH: 古以来 | EN: age
+10 προφητῶν = prophets (prophet) ⟶ ZH: 先知的 | EN: prophets
+11 αὐτοῦ· = of Him; (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:1:71
+JA: それは私たちの敵からの、また私たちを憎むすべての者の手からの救いである。
+1 σωτηρίαν = salvation ⟶ ZH: 拯救 | EN: Salvation
+2 ἐξ = from (out from) ⟶ ZH: 脱离 | EN: from
+3 ἐχθρῶν = [the] enemies (enemy) ⟶ ZH: 仇敌 | EN: enemies
+4 ἡμῶν = of us (I/we) ⟶ ZH: 我们的 | EN: —
+5 καὶ = and ⟶ ZH: 和 | EN: And
+6 ἐκ = from (out from) ⟶ ZH: — | EN: —
+7 χειρὸς = [the] hand (hand) ⟶ ZH: 手 | EN: the hand
+8 πάντων = of all (all) ⟶ ZH: 一切 | EN: of all
+9 τῶν = those (the/this/who) ⟶ ZH: 人 | EN: —
+10 μισούντων = hating (to hate) ⟶ ZH: 恨 | EN: hating
+11 ἡμᾶς = us, (I/we) ⟶ ZH: 我们 | EN: us
+
+## 42:1:72
+JA: 私たちの先祖たちにあわれみを施し、その聖なる契約を覚えるためである。
+1 ποιῆσαι = to fulfill (to do/make) ⟶ ZH: 施 | EN: To do
+2 ἔλεος = mercy ⟶ ZH: 怜悯 | EN: kindness
+3 μετὰ = toward (with/after) ⟶ ZH: 向 | EN: with
+4 τῶν = the (the/this/who) ⟶ ZH: — | EN: our fathers
+5 πατέρων = fathers (father) ⟶ ZH: 列祖 | EN: our fathers
+6 ἡμῶν = of us, (I/we) ⟶ ZH: 我们的 | EN: our fathers
+7 καὶ = and ⟶ ZH: — | EN: And
+8 μνησθῆναι = to remember ⟶ ZH: 记念 | EN: to be mindful
+9 διαθήκης = [the] covenant (covenant) ⟶ ZH: 约 | EN: His holy covenant
+10 ἁγίας = holy ⟶ ZH: 圣 | EN: His holy covenant
+11 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他的 | EN: His holy covenant
+
+## 42:1:73
+JA: これは彼が私たちの父アブラハムに誓われた誓いであり、私たちに与えるためである。
+1 ὅρκον = [the] oath (oath) ⟶ ZH: 誓 | EN: oath
+2 ὃν = that (which) ⟶ ZH: 所 | EN: that
+3 ὤμοσεν = He swore (to swear) ⟶ ZH: 起 | EN: He swore
+4 πρὸς = to (to/with) ⟶ ZH: 向 | EN: to
+5 Ἀβραὰμ = Abraham ⟶ ZH: 亚伯拉罕 | EN: Abraham
+6 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+7 πατέρα = father ⟶ ZH: 祖宗 | EN: father
+8 ἡμῶν = of us, (I/we) ⟶ ZH: 我们 | EN: —
+
+## 42:1:74
+JA: 私たちが敵の手から救われて、恐れなく彼に仕えることを、
+1 τοῦ = [74] <the> (the/this/who)
+2 δοῦναι = to grant (to give)
+3 ἡμῖν = us (I/we)
+4 ἀφόβως = without fear (fearlessly)
+5 ἐκ = from (out from)
+6 χειρὸς = [the] hand (hand)
+7 τῶν = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 ἐχθρῶν = enemies (enemy)
+9 ἡμῶν = of us (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 ῥυσθέντας = having been saved (to deliver)
+11 λατρεύειν = to serve (to minister)
+12 αὐτῷ = Him (he/she/it/self)
+
+## 42:1:75
+JA: 私たちのすべての日々、彼の前で聖と義とをもって。
+1 ἐν = in (in/on/among) ⟶ ZH: 用 | EN: in
+2 ὁσιότητι = holiness ⟶ ZH: 圣洁 | EN: holiness
+3 καὶ = and ⟶ ZH: 和 | EN: and
+4 δικαιοσύνῃ = righteousness ⟶ ZH: 公义 | EN: righteousness
+5 ἐνώπιον = before ⟶ ZH: 面前 | EN: Before
+6 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+7 πάσαις = all ⟶ ZH: 终身 | EN: all
+8 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+9 ἡμέραις = days (day) ⟶ ZH: 终身 | EN: days
+10 τὴς = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 ζωῆς = life ⟶ (직역에 없음: 짝 짓지 말 것)
+12 ἡμῶν = of us. (I/we) ⟶ ZH: — | EN: —
+
+## 42:1:76
+JA: そしてあなた、幼子よ、あなたはいと高き方の預言者と呼ばれる。主の前に先立って行き、その道を備えるからである。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 σὺ = you yourself (you) ⟶ ZH: 你 | EN: —
+3 δέ = now, (but/and) ⟶ ZH: — | EN: —
+4 παιδίον = child, (child) ⟶ ZH: 孩子 | EN: child
+5 προφήτης = prophet ⟶ ZH: 先知 | EN: Prophet
+6 ὑψίστου = of [the] Most High (highest) ⟶ ZH: 至高者的 | EN: —
+7 κληθήσῃ· = will be called; (to call) ⟶ ZH: 称为 | EN: called
+8 προπορεύσῃ = you will go (to travel before) ⟶ ZH: 行 | EN: you will go
+9 γὰρ = for ⟶ ZH: 因为 | EN: For
+10 ἐνώπιον = in front of (before) ⟶ ZH: 面前 | EN: —
+11 προσώπου = [the] face of (face) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 κυρίου = [the] Lord (lord) ⟶ ZH: 主的 | EN: the LORD
+13 ἑτοιμάσαι = to prepare (to make ready) ⟶ ZH: 预备 | EN: To prepare
+14 ὁδοὺς = ways (road) ⟶ ZH: 道路 | EN: ways
+15 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他的 | EN: —

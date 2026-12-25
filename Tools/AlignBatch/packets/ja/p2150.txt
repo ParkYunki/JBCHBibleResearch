@@ -1,0 +1,163 @@
+## 26:40:13
+JA: 彼が控え室の屋根から向かいの屋根までの門を測ると、幅二十五キュビトで、入口と入口が向かい合っていた。
+1 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: And he measures
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: the gate
+4 מִגַּג = from [the] roof of ⟶ ZH: 顶 | EN: from the roof
+5 הַתָּא = the chamber (chamber) ⟶ ZH: 卫房 | EN: little chamber
+6 לְגַגּוֹ = to roof its ⟶ ZH: 顶 | EN: to the roof
+7 רֹחַב = breadth (width) ⟶ ZH: 宽 | EN: breadth
+8 עֶשְׂרִים = twenty ⟶ ZH: 二十五 | EN: twenty-five
+9 וְחָמֵשׁ = and five (five) ⟶ ZH: 二十五 | EN: twenty-five
+10 אַמּוֹת = cubits (cubit) ⟶ ZH: 肘 | EN: cubits
+11 פֶּתַח = entrance ⟶ ZH: 门口 | EN: opening
+12 נֶגֶד = before ⟶ ZH: 对 | EN: opposite
+13 פָּתַח = entrance ⟶ ZH: 门口 | EN: opening
+
+## 26:40:14
+JA: 彼は柱を六十キュビトとした。門の周りの庭は柱に及んでいた。
+1 וַיַּעַשׂ = and he made (to make) ⟶ ZH: 作了 | EN: And he makes
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 אֵילִים = pillars ⟶ ZH: 柱子 | EN: posts
+4 שִׁשִּׁים = sixty ⟶ ZH: 六十 | EN: sixty
+5 אַמָּה = cubit[s] (cubit) ⟶ ZH: 肘 | EN: cubits
+6 וְאֶל־ = and [was] to (to(wards)) ⟶ ZH: 连接 | EN: to
+7 אֵיל = a pillar ⟶ ZH: 柱子 | EN: post
+8 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院子 | EN: the court
+9 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: the gate
+10 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+11 סָבִיב = all around ⟶ ZH: — | EN: all around
+
+## 26:40:15
+JA: 入口の門の前から内側の門の玄関の前までは五十キュビトであった。
+1 וְעַל = and on ⟶ ZH: 从 | EN: by the front
+2 פְּנֵי = [the] face of ⟶ ZH: 前面 | EN: by the front
+3 הַשַּׁעַר = the gate ⟶ ZH: 大门口 | EN: the gate
+4 הָאִיתוֹן = the entrance (entrance) ⟶ ZH: 大门口 | EN: entrance
+5 עַל־ = on ⟶ ZH: 到 | EN: by the front
+6 לִפְנֵי = <to> before ⟶ ZH: 前面 | EN: by the front
+7 אֻלָם = [the] porch of (porch) ⟶ ZH: 门廊 | EN: porch
+8 הַשַּׁעַר = the gate ⟶ ZH: 门廊 | EN: the inner gate
+9 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: the inner gate
+10 חֲמִשִּׁים = fifty ⟶ ZH: 五十 | EN: fifty
+11 אַמָּה = cubit[s] (cubit) ⟶ ZH: 肘 | EN: cubits
+
+## 26:40:16
+JA: 控え室とその柱には、門の内側の周りに閉じた窓があり、玄関にも同様にあった。窓は内側の周りにあり、柱にはなつめやしの模様があった。
+1 וְחַלֹּנוֹת = and windows ⟶ ZH: 窗 | EN: narrow windows
+2 אֲטֻמוֹת = closed (to shutter) ⟶ ZH: 严紧 | EN: narrow windows
+3 אֶל־ = [were] to ⟶ ZH: — | EN: in the little chambers
+4 הַתָּאִים = the chambers (chamber) ⟶ ZH: 卫房 | EN: in the little chambers
+5 וְאֶל = and to ⟶ ZH: 和 | EN: in their posts
+6 אֵלֵיהֵמָה = pillars their ⟶ ZH: 柱子 | EN: in their posts
+7 לִפְנִימָה = to within ⟶ ZH: 里面 | EN: the inside
+8 לַשַּׁעַר = to the gate (gate) ⟶ ZH: 门 | EN: the gate
+9 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+10 סָבִיב = all around ⟶ ZH: — | EN: all around
+11 וְכֵן = and thus (so) ⟶ ZH: 也是这样 | EN: and so
+12 לָאֵלַמּוֹת = to the porches (arches) ⟶ ZH: 廊子 | EN: to the arches
+13 וְחַלּוֹנוֹת = and windows ⟶ ZH: 窗 | EN: windows
+14 סָבִיב = [were] all around ⟶ ZH: 四围 | EN: all around
+15 סָבִיב = all around ⟶ ZH: — | EN: all around
+16 לִפְנִימָה = to within ⟶ ZH: 里面 | EN: the inside
+17 וְאֶל־ = and [were] to ⟶ ZH: 上 | EN: on the post
+18 אַיִל = a pillar ⟶ ZH: 柱 | EN: on the post
+19 תִּמֹרִים = palm trees (palm) ⟶ ZH: 棕树 | EN: palm-trees
+
+## 26:40:17
+JA: 彼はわたしを外庭に連れて行った。見よ、そこには部屋と、庭の周りに敷かれた敷石があり、敷石の上には三十の部屋があった。
+1 וַיְבִיאֵנִי = and he brought me (to come (in)) ⟶ ZH: 带 | EN: And he brings me
+2 אֶל־ = into ⟶ ZH: 到 | EN: into
+3 הֶחָצֵר = the courtyard ⟶ ZH: 院 | EN: the outer court
+4 הַחִיצוֹנָה = the outer (outer) ⟶ ZH: 外 | EN: the outer court
+5 וְהִנֵּה = and there! (behold) ⟶ ZH: 看哪 | EN: behold
+6 לְשָׁכוֹת = rooms ⟶ ZH: 屋子 | EN: chambers
+7 וְרִצְפָה = and a pavement ⟶ ZH: 和铺石地 | EN: a pavement
+8 עָשׂוּי = made (to make) ⟶ ZH: 有 | EN: made
+9 לֶחָצֵר = for the courtyard ⟶ ZH: 院子 | EN: the court
+10 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+11 סָבִיב = all around ⟶ ZH: — | EN: all around
+12 שְׁלֹשִׁים = thirty ⟶ ZH: 三十 | EN: thirty
+13 לְשָׁכוֹת = rooms ⟶ ZH: 屋子 | EN: chambers
+14 אֶל־ = to ⟶ ZH: 上 | EN: on the pavement
+15 הָרִצְפָה = the pavement ⟶ ZH: 铺石地 | EN: on the pavement
+
+## 26:40:18
+JA: 敷石は門の脇にあって、門の長さに相当した。これは下の敷石である。
+1 וְהָרִצְפָה = and the pavement ⟶ ZH: 铺石地 | EN: and the pavement
+2 אֶל־ = [was] to (to(wards)) ⟶ ZH: 在 | EN: —
+3 כֶּתֶף = [the] side of (shoulder) ⟶ ZH: 两旁 | EN: the side of
+4 הַשְּׁעָרִים = the gates ⟶ ZH: 门 | EN: the gates
+5 לְעֻמַּת = <to> corresponding to (close) ⟶ ZH: 相对 | EN: corresponding
+6 אֹרֶךְ = [the] length of (length) ⟶ ZH: 长度 | EN: the length of
+7 הַשְּׁעָרִים = the gates ⟶ ZH: 门 | EN: the gates
+8 הָרִצְפָה = the pavement ⟶ ZH: 铺石地 | EN: pavement
+9 הַתַּחְתּוֹנָה = <the> lower (lower) ⟶ ZH: 较低 | EN: lower
+
+## 26:40:19
+JA: 彼が下の門の前から内庭の外側の前までの幅を測ると、東も北も百キュビトであった。
+1 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: and he measures
+2 רֹחַב = [the] breadth (width) ⟶ ZH: 宽度 | EN: the breadth
+3 מִלִּפְנֵי = from to before ⟶ ZH: 前面 | EN: before
+4 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: gate
+5 הַתַּחְתּוֹנָה = <the> lower (lower) ⟶ ZH: 下 | EN: lower
+6 לִפְנֵי = to [the] front of ⟶ ZH: 到 | EN: to the front of
+7 הֶחָצֵר = the courtyard (court) ⟶ ZH: 院 | EN: —
+8 הַפְּנִימִי = <the> inner (inner) ⟶ ZH: 内 | EN: inner
+9 מִחוּץ = from outside (outside) ⟶ ZH: 外面 | EN: —
+10 מֵאָה = a hundred (hundred) ⟶ ZH: 一百 | EN: hundred
+11 אַמָּה = cubit[s] (cubit) ⟶ ZH: 肘 | EN: cubits
+12 הַקָּדִים = the east (east) ⟶ ZH: 东面 | EN: —
+13 וְהַצָּפוֹן = and the north (north) ⟶ ZH: 和北面 | EN: —
+
+## 26:40:20
+JA: 外庭の北に面する門の長さと幅を彼は測った。
+1 וְהַשַּׁעַר = and the gate (gate) ⟶ ZH: 门 | EN: gate
+2 אֲשֶׁר = which ⟶ ZH: — | EN: —
+3 פָּנָיו = face its (face) ⟶ ZH: 朝 | EN: its
+4 דֶּרֶךְ = [was] [the] direction of (way) ⟶ ZH: — | EN: —
+5 הַצָּפוֹן = the north (north) ⟶ ZH: 北 | EN: —
+6 לֶחָצֵר = of the courtyard (court) ⟶ ZH: 院 | EN: —
+7 הַחִיצוֹנָה = <the> outer (outer) ⟶ ZH: 外 | EN: outer
+8 מָדַד = he measured (to measure) ⟶ ZH: 量 | EN: measured
+9 אָרְכּוֹ = length its (length) ⟶ ZH: 长 | EN: length
+10 וְרָחְבּוֹ = and breadth its (width) ⟶ ZH: 和宽 | EN: breadth
+
+## 26:40:21
+JA: その控え室はこちら側に三つ、あちら側に三つあり、その柱と玄関は最初の門の寸法と同じで、長さ五十キュビト、幅二十五キュビトであった。
+1 וְתָאָיו = and chambers its (chamber) ⟶ ZH: 卫房 | EN: chambers
+2 שְׁלוֹשָׁה = three ⟶ ZH: 三 | EN: three
+3 מִפּוֹ = from here ⟶ ZH: 这边 | EN: —
+4 וּשְׁלֹשָׁה = and three ⟶ ZH: 三 | EN: and three
+5 מִפּוֹ = from here ⟶ ZH: 那边 | EN: —
+6 וְאֵילָיו = and pillars its (pillar) ⟶ ZH: 柱子 | EN: its
+7 וְאֵלַמָּיו = and porches its (arches) ⟶ ZH: 和廊子 | EN: its
+8 הָיָה = it was (to be) ⟶ ZH: 一样 | EN: —
+9 כְּמִדַּת = like [the] measurement of (measure) ⟶ ZH: 尺寸 | EN: —
+10 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: gate
+11 הָרִאשׁוֹן = <the> first (first) ⟶ ZH: 第一 | EN: first
+12 חֲמִשִּׁים = [was] fifty (fifty) ⟶ ZH: 五十 | EN: fifty
+13 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+14 אָרְכּוֹ = length its (length) ⟶ ZH: 长 | EN: length
+15 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: breadth
+16 חָמֵשׁ = [was] five (five) ⟶ ZH: 二十五 | EN: —
+17 וְעֶשְׂרִים = and twenty (twenty) ⟶ ZH: 二十五 | EN: —
+18 בָּאַמָּה = by the cubit ⟶ ZH: 肘 | EN: by the cubit
+
+## 26:40:22
+JA: その窓、玄関、なつめやしの模様は、東に面する門の寸法と同じであった。七段の階段で上るようになっており、その玄関は階段の前にあった。
+1 וְחַלּוֹנָיו = and windows its (window) ⟶ ZH: 窗 | EN: windows
+2 וְאֵלַמָּיו = and porches its ⟶ ZH: 廊子 | EN: its
+3 וְתִמֹרָיו = and palm trees its (palm) ⟶ ZH: 和棕树 | EN: its
+4 כְּמִדַּת = [were] like [the] measurement of (measure) ⟶ ZH: 尺寸 | EN: —
+5 הַשַּׁעַר = the gate (gate) ⟶ ZH: 门 | EN: the gate
+6 אֲשֶׁר = which ⟶ ZH: — | EN: —
+7 פָּנָיו = face its ⟶ ZH: 朝 | EN: face
+8 דֶּרֶךְ = [was] [the] direction of (way) ⟶ ZH: — | EN: —
+9 הַקָּדִים = the east (east) ⟶ ZH: 东 | EN: —
+10 וּבְמַעֲלוֹת = and by steps (step) ⟶ ZH: 台阶 | EN: steps
+11 שֶׁבַע = seven ⟶ ZH: 七 | EN: seven
+12 יַעֲלוּ־ = people go up (to ascend) ⟶ ZH: 上 | EN: go
+13 בוֹ = in it (him) ⟶ ZH: 这门 | EN: —
+14 וְאֵילַמָּיו = and porches its ⟶ ZH: 廊子 | EN: its
+15 לִפְנֵיהֶם = [were] <to> before them ⟶ ZH: 前面 | EN: before

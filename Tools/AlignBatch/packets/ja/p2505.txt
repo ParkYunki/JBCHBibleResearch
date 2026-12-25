@@ -1,0 +1,222 @@
+## 42:3:15
+JA: さて民は待ち望んでいて、皆心の中でヨハネについて、もしかしたら彼がキリストではないかと考えていたので、
+1 Προσδοκῶντος = When were expecting (to look for) ⟶ ZH: 期待着 | EN: —
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+4 λαοῦ = people (a people) ⟶ ZH: 百姓 | EN: people
+5 καὶ = and ⟶ ZH: — | EN: and
+6 διαλογιζομένων = wondering (to reason) ⟶ ZH: 猜想 | EN: —
+7 πάντων = all ⟶ ZH: 人人 | EN: all
+8 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+9 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+10 καρδίαις = hearts (heart) ⟶ ZH: 心 | EN: hearts
+11 αὐτῶν = of them (he/she/it/self) ⟶ ZH: — | EN: —
+12 περὶ = concerning (about) ⟶ ZH: — | EN: concerning
+13 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Ἰωάννου = John, (John) ⟶ ZH: 约翰 | EN: John
+15 μήποτε = whether (lest + πότε=when) ⟶ ZH: 或许 | EN: whether
+16 αὐτὸς = he himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+17 εἴη = would be (to be) ⟶ ZH: 就是 | EN: —
+18 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+19 χριστός = Christ, (Christ) ⟶ ZH: 基督 | EN: Christ
+
+## 42:3:16
+JA: ヨハネはすべての人に答えて言った。「私は水であなたがたにバプテスマを施している。しかし私より力のある方が来る。私はその方のくつのひもを解く値打ちもない。その方は聖霊と火とであなたがたにバプテスマを施す。
+1 ἀπεκρίνατο = Answered (to answer) ⟶ ZH: 回答 | EN: answered
+2 λέγων = saying (to speak) ⟶ ZH: 说 | EN: saying
+3 πᾶσιν = [to] all (all) ⟶ ZH: 众人 | EN: to all
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰωάννης· = John: (John) ⟶ ZH: 约翰 | EN: John
+6 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+7 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+8 ὕδατι = with water (water) ⟶ ZH: 水 | EN: water
+9 βαπτίζω = baptize (to baptize) ⟶ ZH: 施洗 | EN: —
+10 ὑμᾶς· = you; (you) ⟶ ZH: 你们 | EN: you
+11 ἔρχεται = comes (to come/go) ⟶ ZH: 来 | EN: comes
+12 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+13 ὁ = the [One] (the/this/who) ⟶ ZH: — | EN: —
+14 ἰσχυρότερός = mightier (strong) ⟶ ZH: 更有能力 | EN: mightier
+15 μου = than I, (I/we) ⟶ ZH: 我 | EN: than I
+16 οὗ = of whom (which) ⟶ ZH: 他 | EN: of whom
+17 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+18 εἰμὶ = I am (to be) ⟶ ZH: 就是 | EN: I am
+19 ἱκανὸς = worthy (sufficient) ⟶ ZH: 配 | EN: worthy
+20 λῦσαι = to untie (to loose) ⟶ ZH: 解 | EN: —
+21 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+22 ἱμάντα = strap (leather strap) ⟶ ZH: 带 | EN: strap
+23 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+24 ὑποδημάτων = sandals (sandal) ⟶ ZH: 鞋 | EN: —
+25 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: — | EN: —
+26 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+27 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+28 βαπτίσει = will baptize (to baptize) ⟶ ZH: 施洗 | EN: —
+29 ἐν = with (in/on/among) ⟶ ZH: 用 | EN: —
+30 πνεύματι = [the] Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+31 ἁγίῳ = Holy ⟶ ZH: 圣灵 | EN: Holy
+32 καὶ = and ⟶ ZH: 和 | EN: and
+33 πυρί = with fire, (fire) ⟶ ZH: 火 | EN: fire
+
+## 42:3:17
+JA: その手には箕があり、打ち場を掃き清め、麦を倉に集める。しかし殻は消えない火で焼き尽くす。」
+1 οὗ = of whom (which) ⟶ ZH: — | EN: —
+2 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+3 πτύον = winnowing fork [is] (winnowing fork) ⟶ ZH: 簸箕 | EN: winnowing
+4 ἐν = in (in/on/among) ⟶ ZH: 里 | EN: in
+5 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+6 χειρὶ = hand ⟶ ZH: 手 | EN: hand
+7 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+8 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+9 διακαθᾶραι = to scour ⟶ ZH: 扬净 | EN: —
+10 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+11 ἅλωνα = threshing floor (threshing-floor) ⟶ ZH: 场 | EN: floor
+12 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+13 καὶ = and ⟶ ZH: — | EN: and
+14 συναγαγεῖν = to gather (to assemble) ⟶ ZH: 收 | EN: gather
+15 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+16 σῖτον = wheat (grain) ⟶ ZH: 麦子 | EN: wheat
+17 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+18 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+19 ἀποθήκην = barn (storehouse) ⟶ ZH: 仓 | EN: —
+20 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+21 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+22 δὲ = But (but/and) ⟶ ZH: 却 | EN: —
+23 ἄχυρον = the chaff (chaff) ⟶ ZH: 糠秕 | EN: chaff
+24 κατακαύσει = He will burn up (to burn) ⟶ ZH: 烧尽 | EN: burn
+25 πυρὶ = with fire (fire) ⟶ ZH: 火 | EN: fire
+26 ἀσβέστῳ = unquenchable. (unquenchable) ⟶ ZH: 不灭 | EN: unquenchable
+
+## 42:3:18
+JA: こうして彼はほかにも多くのことを勧めて、民に福音を宣べ伝えていた。
+1 Πολλὰ = Many (much) ⟶ ZH: 许多 | EN: many
+2 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+3 οὖν = therefore (therefore/then) ⟶ ZH: — | EN: therefore
+4 καὶ = other (and) ⟶ ZH: — | EN: other
+5 ἕτερα = things (other) ⟶ ZH: 别的 | EN: things
+6 παρακαλῶν = exhorting (to plead/comfort) ⟶ ZH: 劝勉 | EN: exhorting
+7 εὐηγγελίζετο = he was evangelising (to speak good news) ⟶ ZH: 传福音 | EN: —
+8 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+9 λαόν = people. (a people) ⟶ ZH: 百姓 | EN: people
+
+## 42:3:19
+JA: しかし領主ヘロデは、自分の兄弟の妻ヘロデヤのことと、ヘロデが行ったすべての悪事について彼にとがめられたので、
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: 但 | EN: and
+3 Ἡρῴδης = Herod ⟶ ZH: 希律 | EN: Herod
+4 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+5 τετραάρχης = tetrarch ⟶ ZH: 分封王 | EN: tetrarch
+6 ἐλεγχόμενος = being reproved (to rebuke) ⟶ ZH: 责备 | EN: being reproved
+7 ὑπ᾽ = by (by/under) ⟶ ZH: 受了 | EN: by
+8 αὐτοῦ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+9 περὶ = concerning (about) ⟶ ZH: 因 | EN: concerning
+10 Ἡρῳδιάδος = Herodias ⟶ ZH: 希罗底 | EN: Herodias
+11 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+12 γυναικὸς = wife (woman) ⟶ ZH: 妻子 | EN: wife
+13 φιλίππου = of Philip (Philip) ⟶ (직역에 없음: 짝 짓지 말 것)
+14 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+15 ἀδελφοῦ = brother ⟶ ZH: 兄弟 | EN: brother
+16 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他 | EN: —
+17 καὶ = and ⟶ ZH: 并 | EN: and
+18 περὶ = concerning (about) ⟶ ZH: 因 | EN: concerning
+19 πάντων = all ⟶ ZH: 一切 | EN: all
+20 ὧν = that (which) ⟶ ZH: 所 | EN: that
+21 ἐποίησεν = did (to do/make) ⟶ ZH: 行 | EN: did
+22 πονηρῶν = [the] evils (evil/bad) ⟶ ZH: 恶事 | EN: the evils
+23 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+24 Ἡρῴδης = Herod, (Herod) ⟶ ZH: 希律 | EN: Herod
+
+## 42:3:20
+JA: さらにすべてにこのことを加えた。ヨハネを牢に閉じ込めたのである。
+1 προσέθηκεν = added (to add (to)) ⟶ ZH: 添了 | EN: added
+2 καὶ = yet (and) ⟶ ZH: 又 | EN: —
+3 τοῦτο = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+4 ἐπὶ = to (upon/to/against) ⟶ ZH: 之上 | EN: to
+5 πᾶσιν· = all: (all) ⟶ ZH: 一切 | EN: all
+6 καὶ = Also (and) ⟶ ZH: — | EN: also
+7 κατέκλεισεν = he locked up (to lock up) ⟶ ZH: 关 | EN: up
+8 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+10 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+11 τῇ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 φυλακῇ = prison. (prison/watch) ⟶ ZH: 监 | EN: prison
+
+## 42:3:21
+JA: さて民がみなバプテスマを受けていたとき、イエスもバプテスマを受けて祈っていると、天が開け、
+1 Ἐγένετο = It came to pass (to be) ⟶ ZH: — | EN: it came to pass
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐν = in (in/on/among) ⟶ ZH: 时候 | EN: in
+4 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 βαπτισθῆναι = baptizing (to baptize) ⟶ ZH: 受洗 | EN: —
+6 ἅπαντα = all ⟶ ZH: 众 | EN: all
+7 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+8 λαὸν = people (a people) ⟶ ZH: 百姓 | EN: people
+9 καὶ = and ⟶ ZH: 也 | EN: and
+10 Ἰησοῦ = when Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+11 βαπτισθέντος = having been baptized (to baptize) ⟶ ZH: 受了洗 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: And
+13 προσευχομένου = having prayed (to pray) ⟶ ZH: 祷告 | EN: praying
+14 ἀνεῳχθῆναι = [was] opening (to open) ⟶ ZH: 开了 | EN: was opened
+15 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+16 οὐρανὸν = heaven ⟶ ZH: 天 | EN: Heaven
+
+## 42:3:22
+JA: 聖霊が鳩のような形をとって彼の上に下り、そして天から声があった。「あなたは私の愛する子、私はあなたを喜ぶ。」
+1 καὶ = and ⟶ ZH: — | EN: and
+2 καταβῆναι = descending (to come/go down) ⟶ ZH: 降 | EN: —
+3 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+4 πνεῦμα = Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+5 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 ἅγιον = Holy ⟶ ZH: 圣灵 | EN: Holy
+7 σωματικῷ = in a bodily (bodily) ⟶ ZH: 有形 | EN: in a bodily
+8 εἴδει = form (appearance) ⟶ ZH: 样子 | EN: —
+9 ὡς = as (which/how) ⟶ ZH: 像 | EN: as
+10 περιστερὰν = a dove (dove) ⟶ ZH: 鸽子 | EN: a dove
+11 ἐπ᾽ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+12 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+13 καὶ = and ⟶ ZH: 又 | EN: and
+14 φωνὴν = a voice (voice/sound) ⟶ ZH: 声音 | EN: a voice
+15 ἐξ = out of (out from) ⟶ ZH: 从 | EN: out of
+16 οὐρανοῦ = heaven ⟶ ZH: 天 | EN: Heaven
+17 γενέσθαι = coming (to be) ⟶ ZH: 来 | EN: —
+18 λέγουσαν· = saying: (to speak) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 σὺ = You yourself (you) ⟶ ZH: 你 | EN: —
+20 εἶ = are (to be) ⟶ ZH: 是 | EN: are
+21 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+22 υἱός = Son ⟶ ZH: 儿子 | EN: Son
+23 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+24 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: —
+25 ἀγαπητός = beloved, (beloved) ⟶ ZH: 蒙爱 | EN: Beloved
+26 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+27 σοὶ = You ⟶ ZH: 你 | EN: You
+28 εὐδόκησα = I am well pleased. (to delight) ⟶ ZH: 喜悦 | EN: —
+
+## 42:3:23
+JA: そしてイエス自身は、始められたとき約三十歳で、人々に思われていたところではヨセフの子であった。ヨセフはヘリの子、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 αὐτὸς = Himself (he/she/it/self) ⟶ ZH: 他 | EN: Himself
+3 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+4 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+6 ἀρχόμενος = beginning (be first) ⟶ ZH: 开始 | EN: beginning
+7 ὡσεὶ = about (like/as/about) ⟶ ZH: 约 | EN: about
+8 ἐτῶν = years [old] (year) ⟶ ZH: 岁 | EN: years
+9 τριάκοντα = thirty ⟶ ZH: 三十 | EN: thirty
+10 ὢν = being (to be) ⟶ ZH: 有 | EN: being
+11 υἱός = son, (son) ⟶ ZH: 儿子 | EN: Son
+12 ὡς = as (which/how) ⟶ ZH: 依 | EN: as
+13 ἐνομίζετο = was supposed (to think) ⟶ ZH: 看来 | EN: was supposed
+14 Ἰωσὴφ = of Joseph (Joseph) ⟶ ZH: 约瑟的 | EN: of Joseph
+15 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 Ἠλὶ = of Heli (Heli) ⟶ ZH: 希里的 | EN: —
+
+## 42:3:24
+JA: マタテの子、レビの子、メルキの子、ヤンナイの子、ヨセフの子、
+1 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 Μαθθὰτ = of Matthat (Matthat) ⟶ ZH: 玛塔的 | EN: Matthat
+3 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Λευὶ = of Levi (Levi) ⟶ ZH: 利未的 | EN: Levi
+5 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Μελχὶ = of Melchi (Melki) ⟶ ZH: 麦基的 | EN: Melchi
+7 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 Ἰανναὶ = of Jannai (Janna) ⟶ ZH: 雅拿的 | EN: Janna
+9 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἰωσὴφ = of Joseph (Joseph) ⟶ ZH: 约瑟的 | EN: Joseph

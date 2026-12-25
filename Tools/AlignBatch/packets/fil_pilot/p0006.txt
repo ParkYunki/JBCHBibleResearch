@@ -1,0 +1,201 @@
+## 10:11:17
+FIL: At lumabas ang mga lalaki ng lungsod at nakipaglaban kay Joab, at bumagsak ang ilan sa bayan, sa mga lingkod ni David; at namatay rin si Urias na Heteo.
+1 וַיֵּצְאוּ = and they went out (to come out) ⟶ EN: out | ES: salieron
+2 אַנְשֵׁי = [the] men of (human) ⟶ EN: the men of | ES: los hombres de
+3 הָעִיר = the city (city) ⟶ EN: the city | ES: la ciudad
+4 וַיִּלָּחֲמוּ = and they fought (to fight) ⟶ EN: — | ES: pelearon
+5 אֶת־ = with ⟶ EN: with | ES: con Joab
+6 יוֹאָב = Joab ⟶ EN: Joab | ES: con Joab
+7 וַיִּפֹּל = and it fell (to fall) ⟶ EN: — | ES: cayeron
+8 מִן־ = some of (from) ⟶ EN: of | ES: algunos del pueblo
+9 הָעָם = the people (people) ⟶ EN: the people | ES: algunos del pueblo
+10 מֵעַבְדֵי = some of [the] servants of (servant;_slave) ⟶ EN: servants | ES: de los siervos de
+11 דָוִד = David ⟶ EN: David | ES: David
+12 וַיָּמָת = and he died (to die) ⟶ EN: — | ES: murió
+13 גַּם = also ⟶ EN: also | ES: también
+14 אוּרִיָּה = Uriah ⟶ EN: Uriah | ES: Uría
+15 הַחִתִּי = the Hittite (Hittite) ⟶ EN: the Hittite | ES: el heteo
+
+## 10:11:20
+FIL: at kung mag-alab ang galit ng hari at sabihin niya sa iyo: Bakit kayo lumapit sa lungsod upang makipaglaban? Hindi ba ninyo alam na mamamana sila mula sa ibabaw ng pader?
+1 וְהָיָה = and it will be (to be) ⟶ EN: — | ES: y suceda
+2 אִם־ = if ⟶ EN: if | ES: si
+3 תַּעֲלֶה = it will rise (to ascend) ⟶ EN: — | ES: sube
+4 חֲמַת = [the] anger of (rage) ⟶ EN: — | ES: la ira del rey
+5 הַמֶּלֶךְ = the king (king) ⟶ EN: — | ES: la ira del rey
+6 וְאָמַר = and he will say (to say) ⟶ EN: said | ES: y te dice
+7 לְךָ = to <the> you (you) ⟶ EN: — | ES: y te dice
+8 מַדּוּעַ = why? ⟶ EN: Why | ES: Por qué
+9 נִגַּשְׁתֶּם = did you draw near (to approach) ⟶ EN: did you draw near | ES: os acercasteis
+10 אֶל־ = to (to(wards)) ⟶ EN: to | ES: a la ciudad
+11 הָעִיר = the city (city) ⟶ EN: the city | ES: a la ciudad
+12 לְהִלָּחֵם = to fight ⟶ EN: to fight | ES: para pelear
+13 הֲלוֹא = ¿ not (not) ⟶ EN: — | ES: No
+14 יְדַעְתֶּם = did you know (to know) ⟶ EN: know | ES: sabíais
+15 אֵת = <obj.> ([Obj.]) ⟶ EN: — | ES: —
+16 אֲשֶׁר־ = this: (which) ⟶ EN: — | ES: que
+17 יֹרוּ = they will shoot (to shoot) ⟶ EN: shoot | ES: tirarían
+18 מֵעַל = from on (upon) ⟶ EN: — | ES: desde el muro
+19 הַחוֹמָה = the wall (wall) ⟶ EN: the wall | ES: desde el muro
+
+## 10:17:13
+FIL: At kung sa isang lungsod siya magtitipon, ay magdadala ang buong Israel ng mga lubid sa lungsod na iyon, at hihilahin natin ito sa batis hanggang sa wala nang masumpungang kahit isang maliit na bato roon.
+1 וְאִם־ = and if (if) ⟶ EN: And if | ES: si
+2 אֶל־ = into ⟶ EN: — | ES: en una ciudad
+3 עִיר = a city ⟶ EN: a city | ES: en una ciudad
+4 יֵאָסֵף = he will be gathered (to gather) ⟶ EN: gathered | ES: se recoge
+5 וְהִשִּׂיאוּ = and they will cause to bring (to lift) ⟶ EN: — | ES: traerá
+6 כָל־ = all ⟶ EN: all | ES: todo
+7 יִשְׂרָאֵל = Israel ⟶ EN: Israel | ES: Israel
+8 אֶל־ = to ⟶ EN: to | ES: a
+9 הָעִיר = the city ⟶ EN: city | ES: aquella ciudad
+10 הַהִיא = <the> that (he;_she;_it) ⟶ EN: — | ES: aquella ciudad
+11 חֲבָלִים = ropes (cord) ⟶ EN: ropes | ES: cuerdas
+12 וְסָחַבְנוּ = and we will drag (to drag) ⟶ EN: — | ES: la arrastraremos
+13 אֹתוֹ = <obj.> him ([Obj.]) ⟶ EN: — | ES: la arrastraremos
+14 עַד־ = to ⟶ EN: to | ES: hasta el torrente
+15 הַנַּחַל = the wadi (torrent) ⟶ EN: — | ES: hasta el torrente
+16 עַד = until ⟶ EN: until | ES: hasta que
+17 אֲשֶׁר־ = that (which) ⟶ EN: that | ES: hasta que
+18 לֹא־ = not ⟶ EN: not | ES: no se halle
+19 נִמְצָא = it has been found (to find) ⟶ EN: found | ES: no se halle
+20 שָׁם = there ⟶ EN: there | ES: allí
+21 גַּם־ = also ⟶ EN: — | ES: ni una piedrecita
+22 צְרוֹר פ = a pebble (pebble) ⟶ EN: — | ES: ni una piedrecita
+
+## 10:18:6
+FIL: At lumabas ang bayan sa parang upang salubungin ang Israel, at ang labanan ay naganap sa gubat ng Efraim.
+1 וַיֵּצֵא = and it went out (to come out) ⟶ EN: out | ES: salió
+2 הָעָם = the people (people) ⟶ EN: the people | ES: el pueblo
+3 הַשָּׂדֶה = the field (land) ⟶ EN: the field | ES: al campo
+4 לִקְרַאת = to meet (to encounter) ⟶ EN: to meet | ES: al encuentro de
+5 יִשְׂרָאֵל = Israel ⟶ EN: Israel | ES: Israel
+6 וַתְּהִי = and it was (to be) ⟶ EN: — | ES: fue
+7 הַמִּלְחָמָה = the battle (battle) ⟶ EN: the battle | ES: la batalla
+8 בְּיַעַר = in [the] forest of (Forest) ⟶ EN: forest | ES: en el bosque de
+9 אֶפְרָיִם = Ephraim (of Ephraim) ⟶ EN: Ephraim | ES: Efraín
+
+## 11:14:20
+FIL: At ang mga araw na naghari si Jeroboam ay dalawampu't dalawang taon; at nahimlay siya kasama ng kaniyang mga ninuno, at naghari si Nadab na kaniyang anak kapalit niya.
+1 וְהַיָּמִים = and the days (day;_when) ⟶ EN: And the days | ES: los días
+2 אֲשֶׁר = which ⟶ EN: — | ES: que
+3 מָלַךְ = he reigned ⟶ EN: reigned | ES: reinó
+4 יָרָבְעָם = Jeroboam ⟶ EN: Jeroboam | ES: Jeroboam
+5 עֶשְׂרִים = [were] twenty (twenty) ⟶ EN: — | ES: veintidós
+6 וּשְׁתַּיִם = and two (two) ⟶ EN: — | ES: veintidós
+7 שָׁנָה = year[s] (year) ⟶ EN: years | ES: años
+8 וַיִּשְׁכַּב = and he lay down (to lie down) ⟶ EN: — | ES: se acostó
+9 עִם־ = with ⟶ EN: with | ES: con
+10 אֲבֹתָיו = ancestors his (father) ⟶ EN: — | ES: sus padres
+11 וַיִּמְלֹךְ = and he became king ⟶ EN: — | ES: reinó
+12 נָדָב = Nadab ⟶ EN: Nadab | ES: Nadab
+13 בְּנוֹ = son his (son) ⟶ EN: son | ES: su hijo
+14 תַּחְתָּיו פ = in place of him (underneath) ⟶ EN: — | ES: en su lugar
+
+## 11:14:26
+FIL: At kinuha niya ang mga kayamanan ng bahay ni Yahweh at ang mga kayamanan ng bahay ng hari; ang lahat ay kinuha niya; at kinuha niya ang lahat ng kalasag na ginto na ginawa ni Solomon.
+1 וַיִּקַּח = and he took ⟶ EN: and he takes | ES: tomó
+2 אֶת־ = <obj.> ⟶ EN: — | ES: —
+3 אֹצְרוֹת = [the] treasures of ⟶ EN: the treasures of | ES: los tesoros de
+4 בֵּית־ = [the] house of ⟶ EN: the house of | ES: la casa de
+5 יְהוָה = Yahweh (LORD) ⟶ EN: — | ES: Jehová
+6 וְאֶת־ = and <obj.> ⟶ EN: and | ES: —
+7 אוֹצְרוֹת = [the] treasures of ⟶ EN: the treasures of | ES: los tesoros de
+8 בֵּית = [the] house of ⟶ EN: the house of | ES: la casa
+9 הַמֶּלֶךְ = the king (king) ⟶ EN: the king | ES: del rey
+10 וְאֶת־ = and <obj.> ⟶ EN: and | ES: —
+11 הַכֹּל = <the> everything ⟶ EN: — | ES: todo
+12 לָקָח = he took ⟶ EN: he takes | ES: lo tomó
+13 וַיִּקַּח = and he took ⟶ EN: taken | ES: tomó
+14 אֶת־ = <obj.> ⟶ EN: — | ES: —
+15 כָּל־ = all ⟶ EN: all | ES: todos
+16 מָגִנֵּי = [the] shields of (shield) ⟶ EN: the shields of | ES: los escudos de
+17 הַזָּהָב = <the> gold (gold) ⟶ EN: gold | ES: oro
+18 אֲשֶׁר = which ⟶ EN: — | ES: que
+19 עָשָׂה = he had made (to make) ⟶ EN: made | ES: había hecho
+20 שְׁלֹמֹה = Solomon ⟶ EN: Solomon | ES: Salomón
+
+## 11:17:11
+FIL: At umalis ito upang kumuha; at tinawag niya ito at sinabi: Ikuha mo rin ako, pakiusap, ng isang pirasong tinapay sa iyong kamay.
+1 וַתֵּלֶךְ = and she went (to go) ⟶ EN: And she goes | ES: Y ella fue
+2 לָקַחַת = to get [it] ⟶ EN: — | ES: a traerla
+3 וַיִּקְרָא = and he called out (to call) ⟶ EN: calls | ES: y él la llamó
+4 אֵלֶיהָ = to her (to(wards)) ⟶ EN: to her | ES: y él la llamó
+5 וַיֹּאמַר = and he said (to say) ⟶ EN: says | ES: y dijo
+6 לִקְחִי־ = get ⟶ EN: — | ES: Trae
+7 נָא = please ⟶ EN: Please | ES: por favor
+8 לִי = for me (me) ⟶ EN: — | ES: para mí
+9 פַּת־ = a piece of (morsel) ⟶ EN: — | ES: un pedazo de pan
+10 לֶחֶם = bread (food) ⟶ EN: bread | ES: un pedazo de pan
+11 בְּיָדֵךְ = in hand your (hand) ⟶ EN: hand | ES: en tu mano
+
+## 11:17:12
+FIL: At sinabi nito: Buhay si Yahweh na iyong Diyos, wala akong tinapay, maliban sa isang dakot na harina sa banga at kaunting langis sa sisidlan; at narito, namumulot ako ng dalawang kahoy, at uuwi ako at ihahanda ko ito para sa akin at para sa aking anak, at kakainin namin ito at mamamatay kami.
+1 וַתֹּאמֶר = and she said (to say) ⟶ EN: she says | ES: Y ella dijo
+2 חַי־ = [by] [the] life (alive) ⟶ EN: lives | ES: Vive
+3 יְהוָה = of Yahweh (LORD) ⟶ EN: YHWH | ES: Jehová
+4 אֱלֹהֶיךָ = God your (God) ⟶ EN: Your God | ES: tu Dios
+5 אִם־ = if ⟶ EN: I do not have | ES: no tengo
+6 יֶשׁ־ = there ⟶ EN: I do not have | ES: no tengo
+7 לִי = to me ⟶ EN: I do not have | ES: no tengo
+8 מָעוֹג = [is] food (bun) ⟶ EN: a cake | ES: una torta
+9 כִּי = that ⟶ EN: but | ES: sino
+10 אִם־ = except ⟶ EN: but | ES: sino
+11 מְלֹא = [the] fullness of (fullness) ⟶ EN: the fullness of | ES: un puñado de harina
+12 כַף־ = a palm of (palm) ⟶ EN: the hand of | ES: un puñado de harina
+13 קֶמַח = flour ⟶ EN: meal | ES: un puñado de harina
+14 בַּכַּד = in <the> jar (jar) ⟶ EN: in a pitcher | ES: en la tinaja
+15 וּמְעַט־ = and a little of (little) ⟶ EN: a little oil | ES: y un poco de aceite
+16 שֶׁמֶן = oil ⟶ EN: a little oil | ES: y un poco de aceite
+17 בַּצַּפָּחַת = in <the> jug (jar) ⟶ EN: in a dish | ES: en la vasija
+18 וְהִנְנִי = and here I (look!) ⟶ EN: I am gathering | ES: Y mira
+19 מְקֹשֶׁשֶׁת = [am] gathering (to gather) ⟶ EN: I am gathering | ES: estoy recogiendo
+20 שְׁנַיִם = two ⟶ EN: two | ES: dos
+21 עֵצִים = wood<s> (tree) ⟶ EN: sticks | ES: leños
+22 וּבָאתִי = and I will go (to come (in)) ⟶ EN: have gone in | ES: y entraré
+23 וַעֲשִׂיתִיהוּ = and I will prepare it (to make) ⟶ EN: prepared it | ES: la prepararé
+24 לִי = for myself ⟶ EN: for myself | ES: para mí
+25 וְלִבְנִי = and for son my (son) ⟶ EN: for my son | ES: para mi hijo
+26 וַאֲכַלְנֻהוּ = and we will eat it (to eat) ⟶ EN: we have eaten it—and died | ES: y la comeremos
+27 וָמָתְנוּ = and we will die (to die) ⟶ EN: we have eaten it—and died | ES: y moriremos
+
+## 11:18:10
+FIL: Buhay si Yahweh na iyong Diyos, walang bansa o kaharian na hindi pinagsuguan ng aking panginoon upang hanapin ka; at nang sabihin nila: Wala siya rito, pinasumpa niya ang kaharian at ang bansa na hindi ka nila natagpuan.
+1 חַי = [by] [the] life (alive) ⟶ EN: — | ES: Vive
+2 יְהוָה = of Yahweh (LORD) ⟶ EN: — | ES: Jehová
+3 אֱלֹהֶיךָ = God your (God) ⟶ EN: God | ES: tu Dios
+4 אִם־ = if ⟶ EN: if | ES: no hay
+5 יֶשׁ־ = there ⟶ EN: there | ES: no hay
+6 גּוֹי = [is] a nation ⟶ EN: is a nation | ES: nación
+7 וּמַמְלָכָה = and a kingdom ⟶ EN: kingdom | ES: ni reino
+8 אֲשֶׁר = where (which) ⟶ EN: where | ES: adonde
+9 לֹא־ = not ⟶ EN: not | ES: no
+10 שָׁלַח = he has sent (to send) ⟶ EN: sent | ES: haya enviado
+11 אֲדֹנִי = master my (lord) ⟶ EN: — | ES: mi señor
+12 שָׁם = there ⟶ EN: — | ES: adonde
+13 לְבַקֶּשְׁךָ = to seek you (to seek) ⟶ EN: seek | ES: a buscarte
+14 וְאָמְרוּ = and they said (to say) ⟶ EN: and they said | ES: y decían
+15 אָיִן = not (nothing) ⟶ EN: not | ES: No está
+16 וְהִשְׁבִּיעַ = and he made swear (to swear) ⟶ EN: swear | ES: y hacía jurar
+17 אֶת־ = <obj.> ⟶ EN: — | ES: —
+18 הַמַּמְלָכָה = the kingdom ⟶ EN: the kingdom | ES: al reino
+19 וְאֶת־ = and <obj.> ⟶ EN: and | ES: y a la nación
+20 הַגּוֹי = the nation ⟶ EN: the nation | ES: y a la nación
+21 כִּי = that (for) ⟶ EN: that | ES: que
+22 לֹא = not ⟶ EN: not | ES: no
+23 יִמְצָאֶכָּה = it has found you (to find) ⟶ EN: find | ES: te habían hallado
+
+## 11:22:36
+FIL: At kumalat ang sigaw sa kampo nang lumubog ang araw, na sinasabi: Ang bawat isa sa kaniyang lungsod, at ang bawat isa sa kaniyang lupain!
+1 וַיַּעֲבֹר = and it passed (to pass) ⟶ EN: — | ES: pasó
+2 הָרִנָּה = the cry (cry) ⟶ EN: the cry | ES: el grito
+3 בַּמַּחֲנֶה = in the camp (camp) ⟶ EN: camp | ES: por el campamento
+4 כְּבֹא = when went (to come (in)) ⟶ EN: — | ES: al entrar
+5 הַשֶּׁמֶשׁ = the sun (sun) ⟶ EN: the sun | ES: el sol
+6 לֵאמֹר = <to> saying (to say) ⟶ EN: — | ES: diciendo
+7 אִישׁ = everyone ⟶ EN: — | ES: Cada uno
+8 אֶל־ = to ⟶ EN: to | ES: a
+9 עִירוֹ = city his (city) ⟶ EN: city | ES: su ciudad
+10 וְאִישׁ = and everyone ⟶ EN: — | ES: y cada uno
+11 אֶל־ = to ⟶ EN: to | ES: a
+12 אַרְצוֹ = land his (land) ⟶ EN: land | ES: su tierra

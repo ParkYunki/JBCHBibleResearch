@@ -1,0 +1,237 @@
+## 42:14:17
+JA: 夕食の時刻になったので、彼は招いておいた人々に『おいでください。もう用意ができました』と言わせるために、僕を遣わした。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἀπέστειλεν = he sent (to send) ⟶ ZH: 打发 | EN: he sent
+3 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+4 δοῦλον = servant (slave) ⟶ ZH: 仆人 | EN: servant
+5 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+6 τῇ = at the (the/this/who) ⟶ ZH: — | EN: —
+7 ὥρᾳ = hour ⟶ ZH: 时候 | EN: hour
+8 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 δείπνου = supper (dinner) ⟶ ZH: 坐席的 | EN: —
+10 εἰπεῖν = to say ⟶ ZH: 说 | EN: to say
+11 τοῖς = to those (the/this/who) ⟶ ZH: — | EN: to those
+12 κεκλημένοις· = invited; (to call) ⟶ ZH: 被请的人 | EN: —
+13 ἔρχεσθε = do come, (to come/go) ⟶ ZH: 请来 | EN: —
+14 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+15 ἤδη = now (already) ⟶ ZH: 已经 | EN: now
+16 ἕτοιμά = ready ⟶ ZH: 齐备 | EN: ready
+17 ἐστιν = [it] is (to be) ⟶ ZH: — | EN: —
+18 πάντα = all things. (all) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:14:18
+JA: ところが皆そろって断り始めた。最初の人は言った。『畑を買ったので、行って見なければなりません。どうか、お許しください。』
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἤρξαντο = began (be first) ⟶ ZH: 开始 | EN: began
+3 ἀπὸ = with (away from) ⟶ ZH: 一致 | EN: with
+4 μιᾶς = one [voice] (one) ⟶ ZH: 一致 | EN: voice
+5 πάντες = all ⟶ ZH: 众人 | EN: all
+6 παραιτεῖσθαι = to excuse themselves. (to refuse/excuse) ⟶ ZH: 推辞 | EN: to excuse themselves
+7 Ὁ = The (the/this/who) ⟶ ZH: — | EN: The
+8 πρῶτος = first ⟶ ZH: 第一个 | EN: first
+9 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+10 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 对他 | EN: to him
+11 ἀγρὸν = A field (field) ⟶ ZH: 田 | EN: a field
+12 ἠγόρασα = I have bought (to buy) ⟶ ZH: 买了 | EN: bought
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἔχω = I have (to have/be) ⟶ ZH: 必须 | EN: I have
+15 ἀνάγκην = need (necessity) ⟶ ZH: 必须 | EN: need
+16 ἐξελθὼν = going out (to go out) ⟶ ZH: 出去 | EN: —
+17 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+18 ἰδεῖν = to see (to perceive) ⟶ ZH: 看看 | EN: see
+19 αὐτόν· = it; (he/she/it/self) ⟶ ZH: — | EN: it
+20 ἐρωτῶ = I beg of (to ask) ⟶ ZH: 请 | EN: I beg of
+21 σε = you, (you) ⟶ ZH: 你 | EN: you
+22 ἔχε = do hold (to have/be) ⟶ ZH: 准 | EN: —
+23 με = me (I/we) ⟶ ZH: 我 | EN: me
+24 παρῃτημένον = excused. (to refuse/excuse) ⟶ ZH: 辞了 | EN: excused
+
+## 42:14:19
+JA: ほかの人は言った。『五くびきの牛を買ったので、それを試しに行くところです。どうか、お許しください。』
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 ἕτερος = another (other) ⟶ ZH: 一个 | EN: another
+3 εἶπεν· = said; (to say) ⟶ ZH: 说 | EN: said
+4 ζεύγη = Yoke (a yoke/pair) ⟶ ZH: 对 | EN: yoke
+5 βοῶν = of oxen (ox) ⟶ ZH: 牛 | EN: of oxen
+6 ἠγόρασα = I have bought (to buy) ⟶ ZH: 买了 | EN: bought
+7 πέντε = five ⟶ ZH: 五 | EN: five
+8 καὶ = and ⟶ ZH: — | EN: and
+9 πορεύομαι = I am going (to travel) ⟶ ZH: 去 | EN: —
+10 δοκιμάσαι = to prove (to test) ⟶ ZH: 试试 | EN: to prove
+11 αὐτά· = them; (he/she/it/self) ⟶ ZH: 它们 | EN: them
+12 ἐρωτῶ = I beg of (to ask) ⟶ ZH: 请 | EN: I beg of
+13 σε = you ⟶ ZH: 你 | EN: you
+14 ἔχε = do hold (to have/be) ⟶ ZH: 准 | EN: —
+15 με = me (I/we) ⟶ ZH: 我 | EN: me
+16 παρῃτημένον = excused. (to refuse/excuse) ⟶ ZH: 辞了 | EN: excused
+
+## 42:14:20
+JA: またほかの人は言った。『妻をめとったので、行くことができません。』
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 ἕτερος = another (other) ⟶ ZH: 一个 | EN: another
+3 εἶπεν· = said; (to say) ⟶ ZH: 说 | EN: said
+4 γυναῖκα = A wife (woman) ⟶ ZH: 妻 | EN: a wife
+5 ἔγημα = I have married (to marry) ⟶ ZH: 娶了 | EN: married
+6 καὶ = and ⟶ ZH: — | EN: and
+7 διὰ = because of (through/because of) ⟶ ZH: 所以 | EN: because of
+8 τοῦτο = this (this/he/she/it) ⟶ ZH: 所以 | EN: this
+9 οὐ = not (no) ⟶ ZH: 不 | EN: not
+10 δύναμαι = I am able (be able) ⟶ ZH: 能 | EN: able
+11 ἐλθεῖν = to come. (to come/go) ⟶ ZH: 去 | EN: to come
+
+## 42:14:21
+JA: 僕は帰って来て、これらのことを主人に報告した。すると家の主人は怒って僕に言った。『急いで町の大通りや路地に出て行って、貧しい人、体の不自由な人、目の見えない人、足の不自由な人をここに連れて来なさい。』
+1 καὶ = And ⟶ ZH: — | EN: And
+2 παραγενόμενος = having come (to come) ⟶ ZH: 回来 | EN: having come
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 δοῦλος = servant (slave) ⟶ ZH: 仆人 | EN: servant
+5 ἐκεῖνος = that ⟶ (직역에 없음: 짝 짓지 말 것)
+6 ἀπήγγειλεν = reported (to announce) ⟶ ZH: 告诉了 | EN: —
+7 τῷ = to the (the/this/who) ⟶ ZH: — | EN: —
+8 κυρίῳ = master (lord) ⟶ ZH: 主人 | EN: master
+9 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+10 ταῦτα = these things. (this/he/she/it) ⟶ ZH: 这些事 | EN: these things
+11 Τότε = Then ⟶ ZH: 就 | EN: then
+12 ὀργισθεὶς = having become angry (to anger) ⟶ ZH: 动怒 | EN: angry
+13 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+14 οἰκοδεσπότης = master of the house (householder) ⟶ ZH: 家主 | EN: house
+15 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+16 τῷ = to the (the/this/who) ⟶ ZH: — | EN: —
+17 δούλῳ = servant (slave) ⟶ ZH: 仆人 | EN: servant
+18 αὐτοῦ· = of him; (he/she/it/self) ⟶ ZH: 他的 | EN: —
+19 ἔξελθε = do go out (to go out) ⟶ ZH: 出去 | EN: Go
+20 ταχέως = soon (quickly) ⟶ ZH: 快 | EN: —
+21 εἰς = into (toward) ⟶ ZH: 到 | EN: into
+22 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+23 πλατείας = streets (wide) ⟶ ZH: 大街 | EN: —
+24 καὶ = and ⟶ ZH: — | EN: and
+25 ῥύμας = lanes (lane) ⟶ ZH: 小巷 | EN: lanes
+26 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+27 πόλεως = city, (city) ⟶ ZH: 城里的 | EN: city
+28 καὶ = and ⟶ ZH: — | EN: and
+29 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+30 πτωχοὺς = poor ⟶ ZH: 贫穷 | EN: poor
+31 καὶ = and ⟶ ZH: — | EN: and
+32 ἀναπείρους = crippled ⟶ ZH: 残废 | EN: —
+33 καὶ = and ⟶ ZH: — | EN: and
+34 τυφλοὺς = blind ⟶ ZH: 瞎眼 | EN: blind
+35 καὶ = and ⟶ ZH: — | EN: and
+36 χωλοὺς = lame ⟶ ZH: 瘸腿 | EN: lame
+37 εἰσάγαγε = do bring in (to bring in) ⟶ ZH: 领到 | EN: bring
+38 ὧδε = here. (here) ⟶ ZH: 这里 | EN: here
+
+## 42:14:22
+JA: やがて僕は言った。『ご主人様、仰せのとおりにいたしましたが、まだ席があります。』
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 δοῦλος· = servant; (slave) ⟶ ZH: 仆人 | EN: servant
+5 κύριε = Sir, (lord) ⟶ ZH: 主人 | EN: —
+6 γέγονεν = it has been done (to be) ⟶ ZH: 办了 | EN: it has been done
+7 ὃ = as (which) ⟶ ZH: 所 | EN: as
+8 ἐπέταξας = you did command, (to command) ⟶ ZH: 吩咐 | EN: commanded
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἔτι = still ⟶ ZH: 还 | EN: still
+11 τόπος = room (place) ⟶ ZH: 空位 | EN: room
+12 ἐστίν = there is. (to be) ⟶ ZH: 有 | EN: there is
+
+## 42:14:23
+JA: すると主人は僕に言った。『街道や垣根のところに出て行って、無理にでも人々を連れて来て、私の家をいっぱいにしなさい。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 κύριος = master (lord) ⟶ ZH: 主人 | EN: —
+5 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+6 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+7 δοῦλον· = servant; (slave) ⟶ ZH: 仆人 | EN: servant
+8 ἔξελθε = do go out (to go out) ⟶ ZH: 出去 | EN: Go
+9 εἰς = into (toward) ⟶ ZH: 到 | EN: into
+10 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+11 ὁδοὺς = highways (road) ⟶ ZH: 大路 | EN: —
+12 καὶ = and ⟶ ZH: 和 | EN: and
+13 φραγμοὺς = hedges (fence) ⟶ ZH: 篱笆 | EN: hedges
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἀνάγκασον = do compel [them] (to compel) ⟶ ZH: 勉强 | EN: —
+16 εἰσελθεῖν = to come in (to enter) ⟶ ZH: 进来 | EN: to come in
+17 ἵνα = so that (in order that/to) ⟶ ZH: — | EN: —
+18 γεμισθῇ = may be filled (to fill) ⟶ ZH: 坐满 | EN: may be filled
+19 μου = of mine (I/we) ⟶ ZH: 我的 | EN: —
+20 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+21 οἶκος = house. (house) ⟶ ZH: 屋子 | EN: house
+
+## 42:14:24
+JA: あなたがたに言う。あの招かれた人たちの中で、私の夕食を味わう者は一人もいない。招かれる者は多いが、選ばれる者は少ないからである。』」
+1 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+4 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+5 οὐδεὶς = not [one] (none) ⟶ ZH: 没有一个 | EN: none of those men
+6 τῶν = of the (the/this/who) ⟶ ZH: — | EN: none of those men
+7 ἀνδρῶν = men (man) ⟶ ZH: 人 | EN: none of those men
+8 ἐκείνων = of those (that) ⟶ ZH: — | EN: none of those men
+9 τῶν = which (the/this/who) ⟶ ZH: 的 | EN: who have been called
+10 κεκλημένων = invited (to call) ⟶ ZH: 被请 | EN: who have been called
+11 γεύσεταί = will taste (to taste) ⟶ ZH: 尝到 | EN: will taste
+12 μου = my (I/we) ⟶ ZH: 我的 | EN: my
+13 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 δείπνου = supper (dinner) ⟶ ZH: 筵席 | EN: dinner
+15 πολλοί = many (much) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 γὰρ = for ⟶ (직역에 없음: 짝 짓지 말 것)
+17 εἰσιν = are (to be) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 κλητοί = called ⟶ (직역에 없음: 짝 짓지 말 것)
+19 ὀλίγοι = few (little/few) ⟶ (직역에 없음: 짝 짓지 말 것)
+20 δέ = but (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+21 ἐκλεκτοί = chosen. (select) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:14:25
+JA: さて大勢の群衆が彼と一緒に進んでいた。彼は振り向いて彼らに言った。
+1 Συνεπορεύοντο = Were going with (to go with) ⟶ ZH: 同行 | EN: going
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 ὄχλοι = crowds (crowd) ⟶ ZH: 群众 | EN: —
+5 πολλοί = great. (much) ⟶ ZH: 许多 | EN: great
+6 καὶ = and ⟶ ZH: — | EN: and
+7 στραφεὶς = having turned (to turn) ⟶ ZH: 转过来 | EN: having turned
+8 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+9 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+10 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 42:14:26
+JA: 「だれでも私のもとに来ても、自分の父、母、妻、子、兄弟、姉妹、さらに自分の命までも憎まないなら、私の弟子となることはできない。
+1 εἴ = If ⟶ ZH: 若 | EN: If
+2 τις = anyone (one) ⟶ ZH: 人 | EN: anyone
+3 ἔρχεται = comes (to come/go) ⟶ ZH: 来 | EN: comes
+4 πρός = to (to/with) ⟶ ZH: 到 | EN: to
+5 με = Me (I/we) ⟶ ZH: 我这里 | EN: Me
+6 καὶ = and ⟶ ZH: — | EN: and
+7 οὐ = not (no) ⟶ ZH: 不 | EN: not
+8 μισεῖ = he hates (to hate) ⟶ ZH: 恨 | EN: —
+9 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+10 πατέρα = father ⟶ ZH: 父亲 | EN: father
+11 ἑαυτοῦ = of himself (my/your/him-self) ⟶ ZH: 他自己的 | EN: —
+12 καὶ = and ⟶ ZH: — | EN: and
+13 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+14 μητέρα = mother ⟶ ZH: 母亲 | EN: mother
+15 καὶ = and ⟶ ZH: — | EN: and
+16 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+17 γυναῖκα = wife (woman) ⟶ ZH: 妻子 | EN: wife
+18 καὶ = and ⟶ ZH: — | EN: and
+19 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+20 τέκνα = children (child) ⟶ ZH: 儿女 | EN: children
+21 καὶ = and ⟶ ZH: — | EN: and
+22 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+23 ἀδελφοὺς = brothers (brother) ⟶ ZH: 弟兄 | EN: brothers
+24 καὶ = and ⟶ ZH: — | EN: and
+25 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+26 ἀδελφάς = sisters (sister) ⟶ ZH: 姊妹 | EN: sisters
+27 ἔτι = yes (still) ⟶ ZH: 甚至 | EN: —
+28 τε = and (and/both) ⟶ ZH: 甚至 | EN: and
+29 καὶ = even (and) ⟶ ZH: 甚至 | EN: even
+30 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+31 ψυχὴν = life (soul) ⟶ ZH: 生命 | EN: life
+32 ἑαυτοῦ = his own (my/your/him-self) ⟶ ZH: 自己的 | EN: his own
+33 οὐ = not (no) ⟶ ZH: 不 | EN: not
+34 δύναται = he is able (be able) ⟶ ZH: 能 | EN: able
+35 εἶναί = to be ⟶ ZH: 作 | EN: to be
+36 μου = My (I/we) ⟶ ZH: 我的 | EN: My
+37 μαθητής = disciple. (disciple) ⟶ ZH: 门徒 | EN: disciple

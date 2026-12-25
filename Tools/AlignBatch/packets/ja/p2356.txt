@@ -1,0 +1,225 @@
+## 40:13:11
+JA: そこで彼は答えて言った。「あなたがたには天の国の奥義を知ることが許されているが、彼らには許されていないからである。
+1 ὁ = <the> (the/this/who) ⟶ ZH: 他 | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+4 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+5 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+6 ὅτι = Because (that/since) ⟶ ZH: 因为 | EN: —
+7 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: To you
+8 δέδοται = it has been granted (to give) ⟶ ZH: 赐给 | EN: —
+9 γνῶναι = to know ⟶ ZH: 知道 | EN: to know
+10 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+11 μυστήρια = mysteries (mystery) ⟶ ZH: 奥秘 | EN: —
+12 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+13 βασιλείας = kingdom ⟶ ZH: 天国的 | EN: kingdom
+14 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+15 οὐρανῶν = heavens, (heaven) ⟶ ZH: 天国的 | EN: heavens
+16 ἐκείνοις = to them (that) ⟶ ZH: 他们 | EN: —
+17 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+18 οὐ = not (no) ⟶ ZH: 不 | EN: not
+19 δέδοται = it has been granted. (to give) ⟶ ZH: 赐给 | EN: —
+
+## 40:13:12
+JA: なぜなら、持っている者は与えられて豊かになるが、持っていない者は持っているものまで取り去られるからである。
+1 ὅστις = Whoever (who/which) ⟶ ZH: 凡 | EN: whoever
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ἔχει = has, (to have/be) ⟶ ZH: 有 | EN: has
+4 δοθήσεται = will be given (to give) ⟶ ZH: 给 | EN: will be given
+5 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: to him
+6 καὶ = and ⟶ ZH: 还 | EN: and
+7 περισσευθήσεται· = will be abundant [to him] (to abound/exceed) ⟶ ZH: 有余 | EN: —
+8 ὅστις = whoever (who/which) ⟶ ZH: 凡 | EN: whoever
+9 δὲ = now (but/and) ⟶ ZH: — | EN: —
+10 οὐκ = not (no) ⟶ ZH: 没有 | EN: not
+11 ἔχει = has, (to have/be) ⟶ ZH: 没有 | EN: has
+12 καὶ = even (and) ⟶ ZH: 连 | EN: even
+13 ὃ = what (which) ⟶ ZH: 所 | EN: —
+14 ἔχει = he has (to have/be) ⟶ ZH: 有 | EN: he has
+15 ἀρθήσεται = will be taken away (to take up) ⟶ ZH: 夺去 | EN: taken
+16 ἀπ᾽ = from (away from) ⟶ ZH: — | EN: from
+17 αὐτοῦ = him. (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 40:13:13
+JA: このゆえに、私は彼らに譬えで話す。彼らは見ていても見ず、聞いていても聞かず、また悟らないからである。
+1 διὰ = Because of (through/because of) ⟶ ZH: 因此 | EN: Because of
+2 τοῦτο = this (this/he/she/it) ⟶ ZH: 因此 | EN: this
+3 ἐν = in (in/on/among) ⟶ ZH: 用 | EN: in
+4 παραβολαῖς = parables (parable) ⟶ ZH: 比喻 | EN: —
+5 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+6 λαλῶ = I speak (to speak) ⟶ ZH: 讲 | EN: I speak
+7 ὅτι = Because (that/since) ⟶ ZH: 因为 | EN: because
+8 βλέποντες = seeing (to see) ⟶ ZH: 看 | EN: seeing
+9 οὐ = not (no) ⟶ ZH: 看不见 | EN: not
+10 βλέπουσιν = do they see (to see) ⟶ ZH: 看不见 | EN: see
+11 καὶ = and ⟶ ZH: — | EN: and
+12 ἀκούοντες = hearing (to hear) ⟶ ZH: 听 | EN: hearing
+13 οὐκ = not (no) ⟶ ZH: 听不见 | EN: not
+14 ἀκούουσιν = do they hear (to hear) ⟶ ZH: 听不见 | EN: hear
+15 οὐδὲ = nor (and not) ⟶ ZH: 也不 | EN: nor
+16 συνίουσιν = do they understand. (to understand) ⟶ ZH: 明白 | EN: understand
+
+## 40:13:14
+JA: そしてイザヤの預言が彼らに成就する。言わく、『あなたがたは聞くには聞くが決して悟らず、見るには見るが決して認めない。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἀναπληροῦται = is fulfilled (to fulfil) ⟶ ZH: 应验了 | EN: fulfilled
+3 ἐπ᾽ = concerning (upon/to/against) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 αὐτοῖς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+6 προφητεία = prophecy ⟶ ZH: 预言 | EN: prophecy
+7 Ἠσαΐου = of Isaiah (Isaiah) ⟶ ZH: 以赛亚的 | EN: of Isaiah
+8 ἡ = who (the/this/who) ⟶ ZH: — | EN: —
+9 λέγουσα· = is saying: (to speak) ⟶ ZH: 说 | EN: says
+10 ἀκοῇ = In hearing (hearing) ⟶ ZH: 听 | EN: hearing
+11 ἀκούσετε = you will hear (to hear) ⟶ ZH: 听 | EN: you will hear
+12 καὶ = and ⟶ ZH: 却 | EN: and
+13 οὐ = certainly (no) ⟶ ZH: 绝不 | EN: —
+14 μὴ = not ⟶ ZH: 绝不 | EN: not
+15 συνῆτε = may understand, (to understand) ⟶ ZH: 明白 | EN: understand
+16 καὶ = and ⟶ ZH: — | EN: and
+17 βλέποντες = looking (to see) ⟶ ZH: 看 | EN: —
+18 βλέψετε = you will look (to see) ⟶ ZH: 看 | EN: —
+19 καὶ = and ⟶ ZH: 却 | EN: and
+20 οὐ = certainly (no) ⟶ ZH: 绝不 | EN: —
+21 μὴ = not ⟶ ZH: 绝不 | EN: not
+22 ἴδητε = may perceive. (to perceive) ⟶ ZH: 晓得 | EN: perceive
+
+## 40:13:15
+JA: なぜなら、この民の心は鈍くなり、耳で聞くことはかろうじてで、その目を閉じたからである。彼らが目で見、耳で聞き、心で悟り、立ち返って、私が彼らをいやすことのないために。』
+1 ἐπαχύνθη = Has grown dull (to thicken) ⟶ ZH: 变得迟钝 | EN: —
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+4 καρδία = heart ⟶ ZH: 心 | EN: heart
+5 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+6 λαοῦ = people (a people) ⟶ ZH: 百姓的 | EN: people
+7 τούτου = this, (this/he/she/it) ⟶ ZH: 这 | EN: this
+8 καὶ = and ⟶ ZH: — | EN: and
+9 τοῖς = with the (the/this/who) ⟶ ZH: — | EN: with the
+10 ὠσὶν = ears (ear) ⟶ ZH: 耳朵 | EN: ears
+11 βαρέως = barely (difficultly) ⟶ ZH: 不清 | EN: barely
+12 ἤκουσαν = they have heard, (to hear) ⟶ ZH: 听 | EN: heard
+13 καὶ = and ⟶ ZH: 也 | EN: and
+14 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+15 ὀφθαλμοὺς = eyes (eye) ⟶ ZH: 眼睛 | EN: eyes
+16 αὐτῶν = of them (he/she/it/self) ⟶ ZH: — | EN: —
+17 ἐκάμμυσαν· = they have closed; (to close) ⟶ ZH: 闭上了 | EN: closed
+18 μήποτε = otherwise (lest + πότε=when) ⟶ ZH: 免得 | EN: —
+19 ἴδωσιν = they may see (to perceive) ⟶ ZH: 看见 | EN: see
+20 τοῖς = with the (the/this/who) ⟶ ZH: — | EN: with the
+21 ὀφθαλμοῖς = eyes (eye) ⟶ ZH: 眼睛 | EN: eyes
+22 καὶ = and ⟶ ZH: — | EN: and
+23 τοῖς = with the (the/this/who) ⟶ ZH: — | EN: with the
+24 ὠσὶν = ears (ear) ⟶ ZH: 耳朵 | EN: ears
+25 ἀκούσωσιν = they may hear (to hear) ⟶ ZH: 听见 | EN: hear
+26 καὶ = and ⟶ ZH: — | EN: and
+27 τῇ = with the (the/this/who) ⟶ ZH: — | EN: —
+28 καρδίᾳ = heart ⟶ ZH: 心里 | EN: heart
+29 συνῶσιν = they may understand (to understand) ⟶ ZH: 明白 | EN: understand
+30 καὶ = and ⟶ ZH: — | EN: and
+31 ἐπιστρέψωσιν = may return (to turn) ⟶ ZH: 回转过来 | EN: —
+32 καὶ = and ⟶ ZH: 就 | EN: and
+33 ἰάσομαι = I will heal (to heal) ⟶ ZH: 医治 | EN: heal
+34 αὐτούς = them.’ (he/she/it/self) ⟶ ZH: 他们 | EN: them
+
+## 40:13:16
+JA: しかし、あなたがたの目は見るから幸いであり、あなたがたの耳は聞くから幸いである。
+1 ὑμῶν = Of you (you) ⟶ ZH: 你们的 | EN: —
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 μακάριοι = blessed [are] (blessed) ⟶ ZH: 有福 | EN: blessed are
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+5 ὀφθαλμοὶ = eyes (eye) ⟶ ZH: 眼睛 | EN: eyes
+6 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+7 βλέπουσιν = they see (to see) ⟶ ZH: 看见了 | EN: they see
+8 καὶ = and ⟶ ZH: 也 | EN: and
+9 τὰ = the (the/this/who) ⟶ ZH: — | EN: —
+10 ὦτα = ears (ear) ⟶ ZH: 耳朵 | EN: ears
+11 ὑμῶν = of you (you) ⟶ ZH: 你们的 | EN: —
+12 ὅτι = because (that/since) ⟶ ZH: 因为 | EN: because
+13 ἀκούουσιν = they hear. (to hear) ⟶ ZH: 听见了 | EN: they hear
+
+## 40:13:17
+JA: なぜなら、アーメン、あなたがたに言う。多くの預言者や義人たちが、あなたがたが見ているものを見たいと望んだが見ず、あなたがたが聞いているものを聞きたいと望んだが聞かなかったからである。
+1 Ἀμὴν = Amen ⟶ ZH: 阿们 | EN: —
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+4 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+5 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+6 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+7 προφῆται = prophets (prophet) ⟶ ZH: 先知 | EN: prophets
+8 καὶ = and ⟶ ZH: 和 | EN: and
+9 δίκαιοι = righteous [men] (just) ⟶ ZH: 义人 | EN: righteous men
+10 ἐπεθύμησαν = longed (to long for) ⟶ ZH: 想要 | EN: —
+11 ἰδεῖν = to see (to perceive) ⟶ ZH: 看 | EN: to see
+12 ἃ = what (which) ⟶ ZH: 所 | EN: —
+13 βλέπετε = you see, (to see) ⟶ ZH: 看 | EN: see
+14 καὶ = and ⟶ ZH: 却 | EN: and
+15 οὐκ = not (no) ⟶ ZH: 没有 | EN: not
+16 εἶδαν = saw, (to perceive) ⟶ ZH: 看见 | EN: —
+17 καὶ = and ⟶ ZH: — | EN: and
+18 ἀκοῦσαι = to hear ⟶ ZH: 听 | EN: to hear
+19 ἃ = what (which) ⟶ ZH: 所 | EN: —
+20 ἀκούετε = you hear, (to hear) ⟶ ZH: 听 | EN: you hear
+21 καὶ = and ⟶ ZH: 却 | EN: and
+22 οὐκ = not (no) ⟶ ZH: 没有 | EN: not
+23 ἤκουσαν = heard. (to hear) ⟶ ZH: 听见 | EN: hear
+
+## 40:13:18
+JA: それゆえ、あなたがた自身は種をまいた者の譬えを聞け。
+1 Ὑμεῖς = You yourselves (you) ⟶ ZH: 你们 | EN: You
+2 οὖν = therefore (therefore/then) ⟶ ZH: 所以 | EN: therefore
+3 ἀκούσατε = do hear (to hear) ⟶ ZH: 听 | EN: hear
+4 τὴν = the (the/this/who) ⟶ ZH: 那 | EN: the allegory
+5 παραβολὴν = parable ⟶ ZH: 比喻 | EN: the allegory
+6 τοῦ = of the [one] (the/this/who) ⟶ ZH: — | EN: of the sower
+7 σπείραντος· = having sown: (to sow) ⟶ ZH: 撒种的 | EN: of the sower
+
+## 40:13:19
+JA: 御国の言葉を聞いて悟らない者がいるとき、悪い者が来て、その心にまかれたものを奪い去る。これが道ばたにまかれた者である。
+1 παντὸς = Everyone (all) ⟶ ZH: 凡 | EN: Everyone
+2 ἀκούοντος = hearing (to hear) ⟶ ZH: 听见 | EN: hearing
+3 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+4 λόγον = word ⟶ ZH: 道 | EN: word
+5 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+6 βασιλείας = kingdom ⟶ ZH: 天国的 | EN: kingdom
+7 καὶ = and ⟶ ZH: 而 | EN: and
+8 μὴ = not ⟶ ZH: 不 | EN: not
+9 συνιέντος = understanding (to understand) ⟶ ZH: 明白 | EN: —
+10 ἔρχεται = comes (to come/go) ⟶ ZH: 来 | EN: comes
+11 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: the
+12 πονηρὸς = evil one (evil/bad) ⟶ ZH: 恶者 | EN: evil one
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἁρπάζει = snatches away (to seize) ⟶ ZH: 夺去 | EN: snatches
+15 τὸ = that (the/this/who) ⟶ ZH: — | EN: that
+16 ἐσπαρμένον = having been sown (to sow) ⟶ ZH: 撒 | EN: sown
+17 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+18 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+19 καρδίᾳ = heart ⟶ ZH: 心里 | EN: heart
+20 αὐτοῦ· = of him; (he/she/it/self) ⟶ ZH: 他 | EN: —
+21 οὗτός = This (this/he/she/it) ⟶ ZH: 这 | EN: this
+22 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+23 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+24 παρὰ = on (from with) ⟶ ZH: 旁 | EN: —
+25 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+26 ὁδὸν = path (road) ⟶ ZH: 路 | EN: —
+27 σπαρείς = having been sown. (to sow) ⟶ ZH: 撒 | EN: sown
+
+## 40:13:20
+JA: さて岩地にまかれたもの、これは言葉を聞いてすぐに喜んでそれを受け入れる者である。
+1 ὁ = That which (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ἐπὶ = upon (upon/to/against) ⟶ ZH: 上 | EN: —
+4 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+5 πετρώδη = rocky places (rocky) ⟶ ZH: 石头地 | EN: rocky places
+6 σπαρείς = having been sown, (to sow) ⟶ ZH: 撒 | EN: sown
+7 οὗτός = this (this/he/she/it) ⟶ ZH: 就是 | EN: this
+8 ἐστιν = is (to be) ⟶ ZH: 就是 | EN: is
+9 ὁ = the [one] (the/this/who) ⟶ ZH: — | EN: —
+10 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+11 λόγον = word ⟶ ZH: 道 | EN: word
+12 ἀκούων = hearing (to hear) ⟶ ZH: 听了 | EN: hearing
+13 καὶ = and ⟶ ZH: — | EN: and
+14 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+15 μετὰ = with (with/after) ⟶ ZH: 欢喜 | EN: with
+16 χαρᾶς = joy ⟶ ZH: 欢喜 | EN: joy
+17 λαμβάνων = receiving (to take) ⟶ ZH: 领受 | EN: receiving
+18 αὐτόν = it. (he/she/it/self) ⟶ ZH: — | EN: it

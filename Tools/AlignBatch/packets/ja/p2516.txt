@@ -1,0 +1,232 @@
+## 42:6:4
+JA: すなわち、彼は神の家に入り、供えのパンを取って食べ、共にいた者たちにも与えた。それは祭司たちのほかは食べてはならないものであった。」
+1 ὡς = how (which/how) ⟶ ZH: 怎样 | EN: how
+2 εἰσῆλθεν = he entered (to enter) ⟶ ZH: 进了 | EN: —
+3 εἰς = into (toward) ⟶ ZH: — | EN: into
+4 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+5 οἶκον = house ⟶ ZH: 殿 | EN: house
+6 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 θεοῦ = of God, (God) ⟶ ZH: 上帝的 | EN: of God
+8 καὶ = and ⟶ ZH: — | EN: and
+9 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἄρτους = loaves (bread) ⟶ ZH: 饼 | EN: —
+11 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+12 προθέσεως = presentation (purpose) ⟶ ZH: 陈设 | EN: Presentation
+13 λαβὼν = having taken (to take) ⟶ ZH: 拿 | EN: took
+14 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+15 ἔφαγεν = ate (to eat) ⟶ ZH: 吃 | EN: ate
+16 καὶ = and ⟶ ZH: 又 | EN: and
+17 ἔδωκεν = gave (to give) ⟶ ZH: 给 | EN: gave
+18 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+19 τοῖς = to those (the/this/who) ⟶ ZH: 的人 | EN: to those
+20 μετ᾽ = with (with/after) ⟶ ZH: 跟从 | EN: with
+21 αὐτοῦ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+22 οὓς = which ⟶ ZH: 这 | EN: which
+23 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+24 ἔξεστιν = it is lawful (it is permitted) ⟶ ZH: 可 | EN: lawful
+25 φαγεῖν = to eat ⟶ ZH: 吃 | EN: to eat
+26 εἰ = only (if) ⟶ ZH: 除了 | EN: only
+27 μὴ = except (not) ⟶ ZH: 以外 | EN: except
+28 μόνους = solely (alone) ⟶ ZH: — | EN: —
+29 τοὺς = to the (the/this/who) ⟶ ZH: — | EN: to the
+30 ἱερεῖς; = priests? (priest) ⟶ ZH: 祭司 | EN: priests
+
+## 42:6:5
+JA: そして彼らに言っていた。「人の子は安息日の主である。」
+1 καὶ = And ⟶ ZH: 又 | EN: And
+2 ἔλεγεν = He was saying (to speak) ⟶ ZH: 说 | EN: said
+3 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+4 ὅτι· = that: (that/since) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 κύριός = Lord ⟶ ZH: 主 | EN: Lord
+6 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+7 καὶ = also (and) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 σαββάτου = Sabbath ⟶ ZH: 安息日的 | EN: Sabbath
+10 ὁ = the (the/this/who) ⟶ ZH: — | EN: The
+11 υἱὸς = Son ⟶ ZH: 人子 | EN: Son
+12 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 ἀνθρώπου = of Man. (a human) ⟶ ZH: 人子 | EN: of Man
+
+## 42:6:6
+JA: また別の安息日に、彼は会堂に入って教えていた。そこに一人の人がいて、その右手がなえていた。
+1 Ἐγένετο = It came to pass (to be) ⟶ ZH: 有 | EN: it came to pass
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἐν = on (in/on/among) ⟶ ZH: — | EN: on
+5 ἑτέρῳ = another (other) ⟶ ZH: 又 | EN: another
+6 σαββάτῳ = Sabbath ⟶ ZH: 安息日 | EN: Sabbath
+7 εἰσελθεῖν = entering (to enter) ⟶ ZH: 进了 | EN: —
+8 αὐτὸν = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+9 εἰς = into (toward) ⟶ ZH: — | EN: into
+10 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+11 συναγωγὴν = synagogue ⟶ ZH: 会堂 | EN: synagogue
+12 καὶ = and ⟶ ZH: — | EN: and
+13 διδάσκειν· = teaching; (to teach) ⟶ ZH: 教导 | EN: teaches
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἦν = there was (to be) ⟶ ZH: 有 | EN: there was
+16 ἄνθρωπος = a man (a human) ⟶ ZH: 人 | EN: a man
+17 ἐκεῖ = there ⟶ ZH: 在那里 | EN: there
+18 καὶ = and ⟶ ZH: — | EN: and
+19 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+20 χεὶρ = hand ⟶ ZH: 手 | EN: hand
+21 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+22 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+23 δεξιὰ = right ⟶ ZH: 右 | EN: right
+24 ἦν = was (to be) ⟶ ZH: — | EN: was
+25 ξηρά = withered. (dried up/withered) ⟶ ZH: 枯干了 | EN: withered
+
+## 42:6:7
+JA: 律法学者たちとパリサイ人たちは、彼を訴える口実を見つけようとして、彼が安息日にいやすかどうか、じっとうかがっていた。
+1 παρετηροῦντο = Were closely watching (to observe) ⟶ ZH: 窥探 | EN: watching
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+5 γραμματεῖς = scribes (scribe) ⟶ ZH: 文士 | EN: scribes
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+8 Φαρισαῖοι = Pharisees (Pharisee) ⟶ ZH: 法利赛人 | EN: Pharisees
+9 εἰ = whether (if) ⟶ ZH: 看 | EN: —
+10 ἐν = on (in/on/among) ⟶ ZH: 在 | EN: on
+11 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+12 σαββάτῳ = Sabbath ⟶ ZH: 安息日 | EN: Sabbath
+13 θεραπεύει = He heals (to serve/heal) ⟶ ZH: 治病 | EN: heal
+14 ἵνα = that (in order that/to) ⟶ ZH: 好 | EN: that
+15 εὕρωσιν = they may find [reason] (to find/meet) ⟶ ZH: 找把柄 | EN: find
+16 κατηγορεῖν = to accuse ⟶ ZH: 告 | EN: —
+17 αὐτοῦ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:6:8
+JA: しかし彼自身は彼らの考えを知っていた。そして手のなえた人に言った。「起きて、真ん中に立ちなさい。」すると彼は起き上がって立った。
+1 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: He Himself
+2 δὲ = now (but/and) ⟶ ZH: 但 | EN: —
+3 ᾔδει = knew (to perceive) ⟶ ZH: 知道 | EN: known
+4 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+5 διαλογισμοὺς = thoughts (reasoning) ⟶ ZH: 意念 | EN: —
+6 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+7 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+8 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+9 δὲ = now (but/and) ⟶ ZH: — | EN: —
+10 τῷ = to the (the/this/who) ⟶ ZH: — | EN: —
+11 ἀνδρὶ = man ⟶ ZH: 人 | EN: man
+12 τῷ = the (the/this/who) ⟶ ZH: 那 | EN: the
+13 ξηρὰν = withered (dried up/withered) ⟶ ZH: 枯干了 | EN: withered
+14 ἔχοντι = having (to have/be) ⟶ ZH: — | EN: having
+15 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+16 χεῖρα· = hand; (hand) ⟶ ZH: 手 | EN: hand
+17 ἔγειρε = do arise (to arise) ⟶ ZH: 起来 | EN: —
+18 καὶ = and ⟶ ZH: — | EN: and
+19 στῆθι = do stand (to stand) ⟶ ZH: 站 | EN: stand
+20 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+21 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+22 μέσον = midst. (midst) ⟶ ZH: 中间 | EN: midst
+23 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+24 καὶ = And ⟶ ZH: 就 | EN: and
+25 ἀναστὰς = having risen up (to arise) ⟶ ZH: 起来 | EN: risen
+26 ἔστη = he stood. (to stand) ⟶ ZH: 站着 | EN: stood
+
+## 42:6:9
+JA: そこでイエスは彼らに言った。「あなたがたに尋ねる。安息日に善を行うのと悪を行うのと、命を救うのと滅ぼすのと、どちらが許されているか。」
+1 εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 δὲ = then (but/and) ⟶ ZH: — | EN: Then
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+6 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+7 ἐπερωτῶ = I ask (to question) ⟶ ZH: 问 | EN: —
+8 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+9 εἰ = if ⟶ ZH: — | EN: —
+10 ἔξεστιν = it is lawful (it is permitted) ⟶ ZH: 可以 | EN: lawful
+11 τῷ = on the (the/this/who) ⟶ ZH: 在 | EN: on the
+12 σαββάτῳ = Sabbath ⟶ ZH: 安息日 | EN: Sabbaths
+13 ἀγαθοποιῆσαι = to do good ⟶ ZH: 行善 | EN: to do good
+14 ἢ = or (or/than) ⟶ ZH: 还是 | EN: or
+15 κακοποιῆσαι; = to do evil? (to do evil/harm) ⟶ ZH: 作恶 | EN: to do evil
+16 ψυχὴν = Life (soul) ⟶ ZH: 命 | EN: life
+17 σῶσαι = to save ⟶ ZH: 救 | EN: To save
+18 ἢ = or (or/than) ⟶ ZH: 还是 | EN: or
+19 ἀπολέσαι; = to destroy? (to destroy) ⟶ ZH: 害 | EN: —
+
+## 42:6:10
+JA: そして彼ら一同を見回して、その人に言った。「手を伸ばしなさい。」すると彼はそうした。するとその手は元どおりになった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 περιβλεψάμενος = having looked around (to look around) ⟶ ZH: 四面看着 | EN: having looked around
+3 πάντας = all ⟶ ZH: 众人 | EN: all
+4 αὐτοὺς = on them (he/she/it/self) ⟶ ZH: 他们 | EN: on them
+5 εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+6 αὐτῷ· = to him; (he/she/it/self) ⟶ ZH: 他 | EN: —
+7 ἔκτεινον = do stretch out (to stretch out) ⟶ ZH: 伸出 | EN: Stretch
+8 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+9 χεῖρά = hand ⟶ ZH: 手 | EN: hand
+10 σου = of you. (you) ⟶ ZH: 你的 | EN: —
+11 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 δὲ = And (but/and) ⟶ ZH: — | EN: and
+13 ἐποίησεν = he did (to do/make) ⟶ ZH: 做 | EN: he did
+14 οὕτως· = thus; (thus(-ly)) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 καὶ = and ⟶ ZH: 就 | EN: and
+16 ἀπεκατεστάθη = was restored (to restore) ⟶ ZH: 复原了 | EN: was restored
+17 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+18 χεὶρ = hand ⟶ ZH: 手 | EN: hand
+19 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+20 ὑγιὴς = sound (healthy) ⟶ (직역에 없음: 짝 짓지 말 것)
+21 ὡς = as (which/how) ⟶ (직역에 없음: 짝 짓지 말 것)
+22 ἡ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+23 ἄλλη = another. (another) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:6:11
+JA: しかし彼らは怒りに満たされ、イエスに何をしようかと互いに話し合っていた。
+1 αὐτοὶ = They themselves (he/she/it/self) ⟶ ZH: 他们 | EN: they
+2 δὲ = then (but/and) ⟶ ZH: 就 | EN: and
+3 ἐπλήσθησαν = were filled (to fill) ⟶ ZH: 满 | EN: were filled
+4 ἀνοίας = with rage (folly) ⟶ ZH: 大怒 | EN: with madness
+5 καὶ = and ⟶ ZH: — | EN: and
+6 διελάλουν = were discussing (to discuss) ⟶ ZH: 商议 | EN: were speaking
+7 πρὸς = with (to/with) ⟶ ZH: 彼此 | EN: with one another
+8 ἀλλήλους = one another ⟶ ZH: 彼此 | EN: with one another
+9 τί = what (which?) ⟶ ZH: 怎样 | EN: what
+10 ἂν = maybe (if) ⟶ ZH: — | EN: they might do
+11 ποιήσαιεν = they would do (to do/make) ⟶ ZH: 对待 | EN: they might do
+12 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: to Jesus
+13 Ἰησοῦ = to Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: to Jesus
+
+## 42:6:12
+JA: さてそのころ、彼は祈るために山に出て行き、神への祈りのうちに夜を明かしていた。
+1 Ἐγένετο = It came to pass (to be) ⟶ ZH: — | EN: it came to pass
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+4 ταῖς = the (the/this/who) ⟶ ZH: — | EN: the
+5 ἡμέραις = days (day) ⟶ ZH: 日子 | EN: days
+6 ταύταις = those (this/he/she/it) ⟶ ZH: 那些 | EN: those
+7 ἐξελθεῖν = to go out ⟶ ZH: 出去 | EN: went
+8 αὐτὸν = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+9 εἰς = to (toward) ⟶ ZH: 上 | EN: to
+10 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ὄρος = mountain ⟶ ZH: 山 | EN: mountain
+12 προσεύξασθαι· = to pray; (to pray) ⟶ ZH: 祷告 | EN: to pray
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἦν = He was (to be) ⟶ ZH: — | EN: —
+15 διανυκτερεύων = spending the night (to spend the night) ⟶ ZH: 整夜 | EN: night
+16 ἐν = in (in/on/among) ⟶ ZH: 向 | EN: in
+17 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+18 προσευχῇ = prayer ⟶ ZH: 祷告 | EN: prayer
+19 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 θεοῦ = to God. (God) ⟶ ZH: 上帝 | EN: God
+
+## 42:6:13
+JA: そして朝になると、彼は弟子たちを呼び寄せ、その中から十二人を選び、彼らを使徒と名づけた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ὅτε = when ⟶ ZH: 到了 | EN: when
+3 ἐγένετο = it became (to be) ⟶ ZH: 亮 | EN: it became
+4 ἡμέρα = day, (day) ⟶ ZH: 天 | EN: day
+5 προσεφώνησεν = He called to [Him] (to call to/summon) ⟶ ZH: 叫 | EN: called
+6 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+7 μαθητὰς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+8 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他的 | EN: —
+9 καὶ = also (and) ⟶ ZH: — | EN: also
+10 ἐκλεξάμενος = having chosen out (to select) ⟶ ZH: 挑选了 | EN: chosen
+11 ἀπ᾽ = from (away from) ⟶ ZH: 从 | EN: from
+12 αὐτῶν = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+13 δώδεκα = twelve ⟶ ZH: 十二 | EN: twelve
+14 οὓς = whom (which) ⟶ ZH: 他们 | EN: whom
+15 καὶ = also (and) ⟶ ZH: 又 | EN: also
+16 ἀποστόλους = apostles (apostle) ⟶ ZH: 使徒 | EN: apostles
+17 ὠνόμασεν· = He named: (to name) ⟶ ZH: 称 | EN: named

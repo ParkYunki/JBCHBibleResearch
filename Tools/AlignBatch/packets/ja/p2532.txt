@@ -1,0 +1,240 @@
+## 42:9:9
+JA: しかしヘロデは言った。「ヨハネは私が首をはねた。ではこのようなうわさの主は、いったい何者だろう。」そして彼に会ってみたいと思っていた。
+1 Καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 Εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+3 δὲ = then (but/and) ⟶ ZH: — | EN: —
+4 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 Ἡρῴδης· = Herod; (Herod) ⟶ ZH: 希律 | EN: Herod
+6 Ἰωάννην = John ⟶ ZH: 约翰 | EN: John
+7 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+8 ἀπεκεφάλισα· = beheaded; (to behead) ⟶ ZH: 斩首了 | EN: beheaded
+9 τίς = who (which?) ⟶ ZH: 谁 | EN: who
+10 δέ = however (but/and) ⟶ ZH: 却 | EN: —
+11 ἐστιν = is (to be) ⟶ ZH: 是 | EN: is
+12 οὗτος = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+13 περὶ = concerning (about) ⟶ ZH: — | EN: concerning
+14 οὗ = whom (which) ⟶ ZH: 他 | EN: whom
+15 ἐγὼ = I myself (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 ἀκούω = I hear (to hear) ⟶ ZH: 听见 | EN: I hear
+17 τοιαῦτα; = such things? (such as this) ⟶ ZH: 这样的事 | EN: such things
+18 καὶ = And ⟶ ZH: 就 | EN: And
+19 ἐζήτει = he was seeking (to seek) ⟶ ZH: 想要 | EN: he was seeking
+20 ἰδεῖν = to see (to perceive) ⟶ ZH: 见 | EN: to see
+21 αὐτόν = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:9:10
+JA: 使徒たちは帰って来て、自分たちのしたことをすべて彼に話した。そこで彼は彼らを連れて、ベツサイダという町へひそかに退いた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ὑποστρέψαντες = having returned (to return) ⟶ ZH: 回来 | EN: having
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἀπόστολοι = apostles (apostle) ⟶ ZH: 使徒 | EN: apostles
+5 διηγήσαντο = related (to relate fully) ⟶ ZH: 告诉 | EN: —
+6 αὐτῷ = to Him (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+7 ὅσα = as much as (just as/how much) ⟶ ZH: 所 | EN: —
+8 ἐποίησαν = they had done. (to do/make) ⟶ ZH: 做 | EN: —
+9 καὶ = And ⟶ ZH: 就 | EN: and
+10 παραλαβὼν = having taken (to take) ⟶ ZH: 带 | EN: having taken
+11 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+12 ὑπεχώρησεν = He withdrew (to withdraw) ⟶ ZH: 退 | EN: He withdrew
+13 κατ᾽ = by (according to) ⟶ ZH: 私下 | EN: by
+14 ἰδίαν = in private (one's own/private) ⟶ ZH: 私下 | EN: —
+15 εἰς = into (toward) ⟶ ZH: 到 | EN: into
+16 τόπον = place ⟶ (직역에 없음: 짝 짓지 말 것)
+17 ἔρημον = solitary (deserted) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 πόλιν = a town (city) ⟶ ZH: 城 | EN: —
+19 καλουμένην = being called (to call) ⟶ ZH: 名叫 | EN: called
+20 Βηθσαϊδά = Bethsaida. (Bethsaida) ⟶ ZH: 伯赛大 | EN: Bethsaida
+
+## 42:9:11
+JA: ところが群衆はそれを知って、彼について来た。そこで彼は彼らを迎えて、神の国のことを話し、また治療を必要とする人々をいやした。
+1 οἱ = The (the/this/who) ⟶ ZH: — | EN: the
+2 δὲ = now (but/and) ⟶ ZH: 但 | EN: —
+3 ὄχλοι = crowds (crowd) ⟶ ZH: 群众 | EN: —
+4 γνόντες = having known [it] (to know) ⟶ ZH: 知道了 | EN: known
+5 ἠκολούθησαν = they followed (to follow) ⟶ ZH: 跟着 | EN: followed
+6 αὐτῷ = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+7 καὶ = and ⟶ ZH: — | EN: and
+8 ἀποδεξάμενος = having received (to receive) ⟶ ZH: 接待 | EN: having received
+9 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+10 ἐλάλει = He was speaking (to speak) ⟶ ZH: 讲论 | EN: He was speaking
+11 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+12 περὶ = concerning (about) ⟶ ZH: — | EN: concerning
+13 τῆς = the (the/this/who) ⟶ ZH: — | EN: the
+14 βασιλείας = kingdom ⟶ ZH: 国 | EN: Kingdom
+15 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 θεοῦ = of God, (God) ⟶ ZH: 上帝的 | EN: of God
+17 καὶ = and ⟶ ZH: 又 | EN: and
+18 τοὺς = those (the/this/who) ⟶ ZH: 那些 | EN: those
+19 χρείαν = need ⟶ ZH: 需要 | EN: need
+20 ἔχοντας = having (to have/be) ⟶ ZH: 需要 | EN: having
+21 θεραπείας = of healing (service) ⟶ ZH: 医治 | EN: —
+22 ἰᾶτο = He was healing. (to heal) ⟶ ZH: 医治 | EN: —
+
+## 42:9:12
+JA: さて日が傾きかけたので、十二人は近寄って来て彼に言った。「群衆を解散させてください。そうすれば周りの村や里に行って宿を取り、食べ物を見つけるでしょう。私たちはこんな寂しい所にいるのですから。」
+1 Ἡ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 ἡμέρα = the day (day) ⟶ ZH: 天色 | EN: the day
+4 ἤρξατο = began (be first) ⟶ ZH: 渐渐 | EN: began
+5 κλίνειν = to decline. (to bow/lay down) ⟶ ZH: 晚了 | EN: to decline
+6 προσελθόντες = having come (to come near/agree) ⟶ ZH: 前来 | EN: having come
+7 δὲ = then (but/and) ⟶ ZH: — | EN: —
+8 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+9 δώδεκα = Twelve ⟶ ZH: 十二 | EN: Twelve
+10 εἶπαν = said (to say) ⟶ ZH: 说 | EN: said
+11 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+12 ἀπόλυσον = do dismiss (to release) ⟶ ZH: 散开 | EN: —
+13 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+14 ὄχλον = crowd ⟶ ZH: 群众 | EN: —
+15 ἵνα = that (in order that/to) ⟶ ZH: 好 | EN: that
+16 πορευθέντες = having travelled (to travel) ⟶ ZH: 往 | EN: having
+17 εἰς = into (toward) ⟶ ZH: 往 | EN: into
+18 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+19 κύκλῳ = surrounding ⟶ ZH: 四面的 | EN: surrounding
+20 κώμας = villages (village) ⟶ ZH: 村庄 | EN: villages
+21 καὶ = and ⟶ ZH: 和 | EN: and
+22 τοὺς = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+23 ἀγροὺς = countryside (field) ⟶ ZH: 乡下 | EN: —
+24 καταλύσωσιν = they may lodge (to destroy/lodge) ⟶ ZH: 借宿 | EN: they may lodge
+25 καὶ = and ⟶ ZH: — | EN: and
+26 εὕρωσιν = they may find (to find/meet) ⟶ ZH: 找 | EN: find
+27 ἐπισιτισμόν· = provisions; (food) ⟶ ZH: 食物 | EN: provision
+28 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+29 ὧδε = here ⟶ ZH: 这里 | EN: here
+30 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+31 ἐρήμῳ = a desolate (deserted) ⟶ ZH: 荒野的 | EN: a desolate
+32 τόπῳ = place ⟶ ZH: 地方 | EN: place
+33 ἐσμέν = we are. (to be) ⟶ ZH: 是 | EN: we are
+
+## 42:9:13
+JA: しかし彼は彼らに言った。「あなたがたが彼らに食べ物を与えなさい。」すると彼らは言った。「私たちにはパン五つと魚二匹しかありません。私たちが出かけて行って、この民全体のために食べ物を買わない限りは。」
+1 Εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+4 αὐτούς· = them; (he/she/it/self) ⟶ ZH: 他们 | EN: them
+5 δότε = do give (to give) ⟶ ZH: 给 | EN: give
+6 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+7 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+8 φαγεῖν = to eat. (to eat) ⟶ ZH: 吃 | EN: to eat
+9 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 δὲ = But (but/and) ⟶ ZH: — | EN: —
+11 εἶπαν· = they said; (to say) ⟶ ZH: 说 | EN: they said
+12 οὐκ = Not (no) ⟶ ZH: 只 | EN: —
+13 εἰσὶν = there are (to be) ⟶ ZH: 有 | EN: —
+14 ἡμῖν = to us (I/we) ⟶ ZH: 我们 | EN: —
+15 πλεῖον = more (greater) ⟶ ZH: 只 | EN: more
+16 ἢ = than (or/than) ⟶ ZH: 只 | EN: than
+17 ἄρτοι = loaves (bread) ⟶ ZH: 饼 | EN: loaves
+18 πέντε = five ⟶ ZH: 五个 | EN: five
+19 καὶ = and ⟶ ZH: 和 | EN: and
+20 ἰχθύες = fish ⟶ ZH: 鱼 | EN: fishes
+21 δύο = two, (two) ⟶ ZH: 两条 | EN: two
+22 εἰ = except (if) ⟶ ZH: 除非 | EN: except
+23 μήτι = surely even (not + τις=one) ⟶ ZH: 除非 | EN: —
+24 πορευθέντες = having gone (to travel) ⟶ ZH: 去 | EN: having gone
+25 ἡμεῖς = we ourselves (I/we) ⟶ ZH: 我们 | EN: —
+26 ἀγοράσωμεν = shall buy (to buy) ⟶ ZH: 买 | EN: buy
+27 εἰς = for (toward) ⟶ ZH: 为 | EN: for
+28 πάντα = all ⟶ ZH: 全体 | EN: all
+29 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+30 λαὸν = people (a people) ⟶ ZH: 百姓 | EN: people
+31 τοῦτον = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+32 βρώματα = food. (food) ⟶ ZH: 食物 | EN: food
+
+## 42:9:14
+JA: 男がおよそ五千人もいたからである。そこで彼は弟子たちに言った。「彼らを五十人ぐらいずつの組にして座らせなさい。」
+1 ἦσαν = They were (to be) ⟶ ZH: 有 | EN: they were
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 ὡσεὶ = about (like/as/about) ⟶ ZH: 约 | EN: about
+4 ἄνδρες = men (man) ⟶ ZH: 男人 | EN: men
+5 πεντακισχίλιοι = five thousand. (five thousand) ⟶ ZH: 五千 | EN: five thousand
+6 Εἶπεν = He said (to say) ⟶ ZH: 说 | EN: He said
+7 δὲ = then (but/and) ⟶ ZH: — | EN: —
+8 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+9 τοὺς = the (the/this/who) ⟶ ZH: — | EN: —
+10 μαθητὰς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+11 αὐτοῦ· = of Him; (he/she/it/self) ⟶ ZH: 他的 | EN: —
+12 κατακλίνατε = do make sit down (to sit) ⟶ ZH: 坐下 | EN: —
+13 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+14 κλισίας = groups (group) ⟶ ZH: 一组一组 | EN: —
+15 ὡσεὶ = of about (like/as/about) ⟶ ZH: 约 | EN: —
+16 ἀνὰ = in (each) ⟶ ZH: 每 | EN: in
+17 πεντήκοντα = fifty. (fifty) ⟶ ZH: 五十 | EN: fifty
+
+## 42:9:15
+JA: そこで彼らはそのようにして、皆を座らせた。
+1 καὶ = And ⟶ ZH: 就 | EN: and
+2 ἐποίησαν = they did (to do/make) ⟶ ZH: 做 | EN: they did
+3 οὕτως = so (thus(-ly)) ⟶ ZH: 这样 | EN: so
+4 καὶ = and ⟶ ZH: — | EN: and
+5 κατέκλιναν = he sat (to sit) ⟶ ZH: 坐下 | EN: —
+6 ἅπαντας = all. (all) ⟶ ZH: 众人都 | EN: all
+
+## 42:9:16
+JA: そして彼は五つのパンと二匹の魚を取り、天を仰いでそれらを祝福して裂き、群衆に配るように弟子たちに与えていった。
+1 λαβὼν = Having taken (to take) ⟶ ZH: 拿着 | EN: having taken
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 τοὺς = the (the/this/who) ⟶ ZH: 这 | EN: the
+4 πέντε = five ⟶ ZH: 五个 | EN: five
+5 ἄρτους = loaves (bread) ⟶ ZH: 饼 | EN: loaves
+6 καὶ = and ⟶ ZH: 和 | EN: and
+7 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+8 δύο = two ⟶ ZH: 两条 | EN: two
+9 ἰχθύας = fish, (fish) ⟶ ZH: 鱼 | EN: fishes
+10 ἀναβλέψας = having looked up (to look up/see again) ⟶ ZH: 望着 | EN: having looked up
+11 εἰς = to (toward) ⟶ ZH: — | EN: to
+12 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+13 οὐρανὸν = heaven ⟶ ZH: 天 | EN: —
+14 εὐλόγησεν = He blessed (to praise/bless) ⟶ ZH: 祝福 | EN: He blessed
+15 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 它们 | EN: them
+16 καὶ = and ⟶ ZH: — | EN: and
+17 κατέκλασεν = broke [them] (to break) ⟶ ZH: 擘开 | EN: broke
+18 καὶ = and ⟶ ZH: — | EN: and
+19 ἐδίδου = He was giving [them] (to give) ⟶ ZH: 递给 | EN: giving
+20 τοῖς = to the (the/this/who) ⟶ ZH: — | EN: to the
+21 μαθηταῖς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+22 παραθεῖναι = to set (to set before) ⟶ ZH: 摆 | EN: to set
+23 τῷ = before the (the/this/who) ⟶ ZH: 面前 | EN: before the
+24 ὄχλῳ = crowd. (crowd) ⟶ ZH: 群众 | EN: —
+
+## 42:9:17
+JA: そして皆が食べて満腹した。そして彼らの余ったパン切れを集めると、十二のかごがあった。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἔφαγον = they ate (to eat) ⟶ ZH: 吃 | EN: they ate
+3 καὶ = and ⟶ ZH: 并且 | EN: and
+4 ἐχορτάσθησαν = were satisfied (to feed) ⟶ ZH: 吃饱了 | EN: —
+5 πάντες = all, (all) ⟶ ZH: 都 | EN: all
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ἤρθη = was taken up (to take up) ⟶ ZH: 收拾起来 | EN: was taken up
+8 τὸ = that (the/this/who) ⟶ ZH: — | EN: —
+9 περισσεῦσαν = having been a surplus (to abound/exceed) ⟶ ZH: 剩下的 | EN: —
+10 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+11 κλασμάτων = of fragments (fragment) ⟶ ZH: 碎块 | EN: —
+12 κόφινοι = hand-baskets (basket) ⟶ ZH: 篮子 | EN: —
+13 δώδεκα = twelve. (twelve) ⟶ ZH: 十二 | EN: twelve
+
+## 42:9:18
+JA: さて彼がひとりで祈っていたとき、弟子たちが彼と共にいた。そこで彼は彼らに尋ねて言った。「群衆は私をだれだと言っているか。」
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐγένετο = it came to pass (to be) ⟶ ZH: — | EN: it came to pass
+3 ἐν = as (in/on/among) ⟶ ZH: 的时候 | EN: as
+4 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 εἶναι = happening (to be) ⟶ ZH: — | EN: —
+6 αὐτὸν = He (he/she/it/self) ⟶ ZH: 他 | EN: He
+7 προσευχόμενον = is praying (to pray) ⟶ ZH: 祷告 | EN: is praying
+8 κατὰ = in (according to) ⟶ ZH: 独自 | EN: —
+9 μόνας = solitary (alone) ⟶ ZH: 独自 | EN: —
+10 συνῆσαν = were with (be with) ⟶ ZH: 在一起 | EN: were with
+11 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+12 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+13 μαθηταί = disciples, (disciple) ⟶ ZH: 门徒 | EN: disciples
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ἐπηρώτησεν = He questioned (to question) ⟶ ZH: 问 | EN: He questioned
+16 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+17 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+18 τίνα = Whom (which?) ⟶ ZH: 谁 | EN: —
+19 με = Me (I/we) ⟶ ZH: 我 | EN: —
+20 λέγουσιν = do pronounce (to speak) ⟶ ZH: 说 | EN: —
+21 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+22 ὄχλοι = crowds (crowd) ⟶ ZH: 群众 | EN: —
+23 εἶναι; = to be? (to be) ⟶ ZH: 是 | EN: —

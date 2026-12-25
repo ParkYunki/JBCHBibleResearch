@@ -1,0 +1,199 @@
+## 42:4:27
+JA: また預言者エリシャの時代に、イスラエルには多くのらい病人がいた。しかし彼らのうちのだれも清められず、ただシリヤ人ナアマンだけが清められた。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 πολλοὶ = many (much) ⟶ ZH: 许多 | EN: many
+3 λεπροὶ = lepers (leprous) ⟶ ZH: 长大麻风 | EN: lepers
+4 ἦσαν = were (to be) ⟶ ZH: 有 | EN: were
+5 ἐν = in (in/on/among) ⟶ ZH: 中 | EN: in
+6 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Ἰσραὴλ = Israel ⟶ ZH: 以色列 | EN: Israel
+8 ἐπὶ = in the time (upon/to/against) ⟶ ZH: 时候 | EN: time
+9 Ἐλισαίου = of Elisha (Elisha) ⟶ ZH: 以利沙的 | EN: of Elisha
+10 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+11 προφήτου· = prophet; (prophet) ⟶ ZH: 先知 | EN: prophet
+12 καὶ = and ⟶ ZH: 但 | EN: and
+13 οὐδεὶς = none ⟶ ZH: 没有一个 | EN: none
+14 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们 | EN: of them
+15 ἐκαθαρίσθη = was cleansed (to clean) ⟶ ZH: 得洁净 | EN: was cleansed
+16 εἰ = only (if) ⟶ ZH: 除了 | EN: —
+17 μὴ = except (not) ⟶ ZH: 除了 | EN: —
+18 Ναιμὰν = Naaman ⟶ ZH: 乃缦 | EN: —
+19 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+20 Σύρος = Syrian. (Syrian) ⟶ ZH: 叙利亚人 | EN: Syrian
+
+## 42:4:28
+JA: これを聞いて、会堂にいた者は皆憤りに満たされ、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐπλήσθησαν = were filled (to fill) ⟶ ZH: 满 | EN: were filled
+3 πάντες = all ⟶ ZH: 都 | EN: all
+4 θυμοῦ = with anger (wrath) ⟶ ZH: 怒气 | EN: —
+5 ἐν = in (in/on/among) ⟶ ZH: 会堂里 | EN: in
+6 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+7 συναγωγῇ = synagogue ⟶ ZH: 会堂里 | EN: synagogue
+8 ἀκούοντες = hearing (to hear) ⟶ ZH: 听见 | EN: hearing
+9 ταῦτα· = these things; (this/he/she/it) ⟶ ZH: 这些话 | EN: these things
+
+## 42:4:29
+JA: 立ち上がって彼を町の外に追い出し、彼らの町が建っている丘の崖まで連れて行って、突き落とそうとした。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 ἀναστάντες = having risen up (to arise) ⟶ ZH: 起来 | EN: risen
+3 ἐξέβαλον = they cast (to expel) ⟶ ZH: 赶 | EN: cast
+4 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+5 ἔξω = out (out/outside(r)) ⟶ ZH: 出 | EN: —
+6 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+7 πόλεως = city ⟶ ZH: 城 | EN: city
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἤγαγον = led (to bring) ⟶ ZH: 带 | EN: —
+10 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+11 ἕως = unto (until) ⟶ ZH: 到 | EN: —
+12 τῆς = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+13 ὀφρύος = brow ⟶ ZH: 山崖 | EN: brow
+14 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+15 ὄρους = hill (mountain) ⟶ ZH: 山 | EN: hill
+16 ἐφ᾽ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+17 οὗ = which ⟶ ZH: 所 | EN: which
+18 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+19 πόλις = town (city) ⟶ ZH: 城 | EN: —
+20 ᾠκοδόμητο = had been built (to build) ⟶ ZH: 建 | EN: —
+21 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+22 ὥστε = in order (so) ⟶ ZH: 要 | EN: —
+23 κατακρημνίσαι = to throw over (to cast down) ⟶ ZH: 推下去 | EN: —
+24 αὐτόν = him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:4:30
+JA: しかし彼は彼らの真ん中を通り抜けて去って行った。
+1 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+2 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+3 διελθὼν = having passed (to pass through) ⟶ ZH: 穿过 | EN: having
+4 διὰ = through (through/because of) ⟶ ZH: 从 | EN: through
+5 μέσου = [the] midst (midst) ⟶ ZH: 中间 | EN: the midst
+6 αὐτῶν = of them (he/she/it/self) ⟶ ZH: 他们 | EN: of them
+7 ἐπορεύετο = was going away. (to travel) ⟶ ZH: 走了 | EN: away
+
+## 42:4:31
+JA: そして彼はガリラヤの町カペナウムに下り、安息日ごとに彼らを教えていた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 κατῆλθεν = He went down (to descend) ⟶ ZH: 下 | EN: down
+3 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+4 Καφαρναοὺμ = Capernaum ⟶ ZH: 迦百农 | EN: Capernaum
+5 πόλιν = a city (city) ⟶ ZH: 一座城 | EN: a city
+6 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Γαλιλαίας = of Galilee (Galilee) ⟶ ZH: 加利利的 | EN: of Galilee
+8 καὶ = And ⟶ ZH: — | EN: and
+9 ἦν = He was (to be) ⟶ ZH: — | EN: —
+10 διδάσκων = teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+11 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+12 ἐν = on (in/on/among) ⟶ ZH: 在 | EN: on
+13 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+14 σάββασιν = Sabbaths. (Sabbath) ⟶ ZH: 安息日 | EN: Sabbaths
+
+## 42:4:32
+JA: そして彼らはその教えに驚いていた。彼の言葉には権威があったからである。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 ἐξεπλήσσοντο = they were astonished (be astonished) ⟶ ZH: 惊奇 | EN: they were astonished
+3 ἐπὶ = at (upon/to/against) ⟶ ZH: 对 | EN: at
+4 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+5 διδαχῇ = teaching ⟶ ZH: 教导 | EN: teaching
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+7 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+8 ἐν = with (in/on/among) ⟶ ZH: — | EN: with
+9 ἐξουσίᾳ = authority ⟶ ZH: 权柄 | EN: authority
+10 ἦν = was (to be) ⟶ ZH: 有 | EN: was
+11 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+12 λόγος = message (word) ⟶ ZH: 话 | EN: —
+13 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:4:33
+JA: そして会堂に、汚れた悪霊の霊につかれた人がいて、大声で叫んだ。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+3 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+4 συναγωγῇ = synagogue ⟶ ZH: 会堂里 | EN: synagogue
+5 ἦν = was (to be) ⟶ ZH: 有 | EN: was
+6 ἄνθρωπος = a man (a human) ⟶ ZH: 一个人 | EN: a man
+7 ἔχων = having (to have/be) ⟶ ZH: 附着 | EN: having
+8 πνεῦμα = a spirit (spirit/breath) ⟶ ZH: 灵 | EN: a spirit
+9 δαιμονίου = of a demon (demon) ⟶ ZH: 鬼 | EN: demon
+10 ἀκαθάρτου = unclean, (unclean) ⟶ ZH: 污秽的 | EN: unclean
+11 καὶ = and ⟶ ZH: — | EN: and
+12 ἀνέκραξεν = he cried out (to yell) ⟶ ZH: 喊叫 | EN: he cried out
+13 φωνῇ = in a voice (voice/sound) ⟶ ZH: 声 | EN: voice
+14 μεγάλῃ· = loud; (great) ⟶ ZH: 大 | EN: —
+
+## 42:4:34
+JA: 「ああ、ナザレのイエスよ、私たちとあなたに何の関係があるのか。私たちを滅ぼしに来たのか。私はあなたがだれであるか知っている。神の聖者だ。」
+1 λέγων = saying (to speak) ⟶ (직역에 없음: 짝 짓지 말 것)
+2 ἔα = Ha! (ha!/aha!) ⟶ ZH: 唉 | EN: —
+3 τί = What (which?) ⟶ ZH: 什么 | EN: What
+4 ἡμῖν = to us (I/we) ⟶ ZH: 我们 | EN: —
+5 καὶ = and ⟶ ZH: 与 | EN: and
+6 σοί = to You, (you) ⟶ ZH: 你 | EN: —
+7 Ἰησοῦ = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+8 Ναζαρηνέ; = of Nazareth? (Nazarene) ⟶ ZH: 拿撒勒人 | EN: —
+9 ἦλθες = Are You come (to come/go) ⟶ ZH: 来 | EN: came
+10 ἀπολέσαι = to destroy ⟶ ZH: 灭 | EN: to destroy
+11 ἡμᾶς; = us? (I/we) ⟶ ZH: 我们 | EN: us
+12 οἶδά = I know (to perceive) ⟶ ZH: 知道 | EN: known
+13 σε = You ⟶ ZH: 你 | EN: You
+14 τίς = who (which?) ⟶ ZH: 谁 | EN: who
+15 εἶ = are, (to be) ⟶ ZH: 是 | EN: —
+16 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+17 ἅγιος = Holy [One] (holy) ⟶ ZH: 圣者 | EN: Holy One
+18 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+19 θεοῦ = of God. (God) ⟶ ZH: 上帝的 | EN: of God
+
+## 42:4:35
+JA: そこでイエスは彼を叱って言った。「黙れ。この人から出て行け。」すると悪霊はその人を真ん中に投げ倒し、何の害も与えずに彼から出て行った。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐπετίμησεν = rebuked (to rebuke) ⟶ ZH: 斥责 | EN: rebuked
+3 αὐτῷ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+6 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+7 φιμώθητι = do be silent (to muzzle) ⟶ ZH: 不要作声 | EN: —
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἔξελθε = do come forth (to go out) ⟶ ZH: 出来 | EN: forth
+10 ἀπ᾽ = out of (away from) ⟶ ZH: 从 | EN: out of
+11 αὐτοῦ = him! (he/she/it/self) ⟶ ZH: 他身上 | EN: him
+12 καὶ = And ⟶ ZH: — | EN: and
+13 ῥῖψαν = having thrown (to throw/lay down) ⟶ ZH: 摔倒 | EN: having
+14 αὐτὸν = him (he/she/it/self) ⟶ ZH: 那人 | EN: him
+15 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+16 δαιμόνιον = demon ⟶ ZH: 鬼 | EN: demon
+17 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+18 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+19 μέσον = midst ⟶ ZH: 中间 | EN: midst
+20 ἐξῆλθεν = it came out (to go out) ⟶ ZH: 出来了 | EN: came
+21 ἀπ᾽ = from (away from) ⟶ ZH: 从 | EN: from
+22 αὐτοῦ = him (he/she/it/self) ⟶ ZH: 他身上 | EN: him
+23 μηδὲν = in nothing (nothing) ⟶ ZH: 一点也没有 | EN: nothing
+24 βλάψαν = having hurt (to hurt) ⟶ ZH: 伤害 | EN: having hurt
+25 αὐτόν = him. (he/she/it/self) ⟶ ZH: 他 | EN: him
+
+## 42:4:36
+JA: すると皆に驚きが起こり、互いに語り合って言っていた。「この言葉は何だろう。権威と力をもって汚れた霊に命じると、彼らは出て行くのだ。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐγένετο = came (to be) ⟶ ZH: — | EN: came
+3 θάμβος = astonishment (amazement) ⟶ ZH: 惊讶 | EN: —
+4 ἐπὶ = upon (upon/to/against) ⟶ ZH: — | EN: —
+5 πάντας = all, (all) ⟶ ZH: 众人 | EN: all
+6 καὶ = and ⟶ ZH: — | EN: and
+7 συνελάλουν = they were speaking (to talk with) ⟶ ZH: 议论 | EN: they were speaking
+8 πρὸς = to (to/with) ⟶ ZH: — | EN: —
+9 ἀλλήλους = one another ⟶ ZH: 彼此 | EN: one another
+10 λέγοντες· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+11 τίς = What (which?) ⟶ ZH: 什么 | EN: What
+12 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 λόγος = word ⟶ ZH: 话 | EN: word
+14 οὗτος = [is] this (this/he/she/it) ⟶ ZH: 这 | EN: this
+15 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+16 ἐν = with (in/on/among) ⟶ ZH: 用 | EN: with
+17 ἐξουσίᾳ = authority ⟶ ZH: 权柄 | EN: authority
+18 καὶ = and ⟶ ZH: 和 | EN: and
+19 δυνάμει = power ⟶ ZH: 能力 | EN: power
+20 ἐπιτάσσει = He commands (to command) ⟶ ZH: 吩咐 | EN: He commands
+21 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+22 ἀκαθάρτοις = unclean ⟶ ZH: 污秽的 | EN: unclean
+23 πνεύμασιν = spirits, (spirit/breath) ⟶ ZH: 灵 | EN: spirits
+24 καὶ = and ⟶ ZH: — | EN: and
+25 ἐξέρχονται; = they come out? (to go out) ⟶ ZH: 出来了 | EN: come

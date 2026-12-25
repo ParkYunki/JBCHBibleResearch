@@ -1,0 +1,187 @@
+## 40:11:1
+JA: そして、イエスが十二人の弟子たちに命じ終えると、彼らの町々で教え、宣べ伝えるために、そこを去った。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐγένετο = it came to pass (to be) ⟶ ZH: — | EN: it came to pass
+3 ὅτε = when ⟶ ZH: — | EN: when
+4 ἐτέλεσεν = finished (to finish) ⟶ ZH: 完了 | EN: finished
+5 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+7 διατάσσων = commanding (to direct) ⟶ ZH: 吩咐 | EN: —
+8 τοῖς = the (the/this/who) ⟶ ZH: — | EN: —
+9 δώδεκα = twelve ⟶ ZH: 十二 | EN: twelve
+10 μαθηταῖς = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+11 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他的 | EN: —
+12 μετέβη = He departed (to depart) ⟶ ZH: 离开 | EN: He departed
+13 ἐκεῖθεν = from there ⟶ ZH: 那里 | EN: from there
+14 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+15 διδάσκειν = to teach ⟶ ZH: 教导 | EN: to teach
+16 καὶ = and ⟶ ZH: — | EN: and
+17 κηρύσσειν = to preach ⟶ ZH: 传道 | EN: to preach
+18 ἐν = in (in/on/among) ⟶ ZH: 往 | EN: in
+19 ταῖς = the (the/this/who) ⟶ ZH: — | EN: —
+20 πόλεσιν = cities (city) ⟶ ZH: 城 | EN: cities
+21 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+
+## 40:11:2
+JA: さてヨハネは牢でキリストのわざを聞いて、彼の弟子たちを通して人を遣わし、
+1 Ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 Ἰωάννης = John ⟶ ZH: 约翰 | EN: John
+4 ἀκούσας = having heard (to hear) ⟶ ZH: 听见 | EN: having heard
+5 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+6 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+7 δεσμωτηρίῳ = prison ⟶ ZH: 监狱 | EN: prison
+8 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+9 ἔργα = works (work) ⟶ ZH: 事 | EN: works
+10 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+11 Χριστοῦ = Christ, (Christ) ⟶ ZH: 基督 | EN: Christ
+12 πέμψας = having sent (to send) ⟶ ZH: 打发 | EN: having sent
+13 διὰ = on account of (through/because of) ⟶ ZH: — | EN: —
+14 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+15 μαθητῶν = disciples (disciple) ⟶ ZH: 门徒 | EN: disciples
+16 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 40:11:3
+JA: 彼に言った。「来たるべき方はあなたですか。それとも別の方を待つべきですか。」
+1 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+2 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+3 σὺ = You yourself (you) ⟶ ZH: 你 | EN: —
+4 εἶ = are (to be) ⟶ ZH: 是 | EN: is
+5 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: —
+6 ἐρχόμενος = coming [One], (to come/go) ⟶ ZH: 来 | EN: coming
+7 ἢ = or (or/than) ⟶ ZH: 还是 | EN: or
+8 ἕτερον = another (other) ⟶ ZH: 别的 | EN: another
+9 προσδοκῶμεν; = are we to look for? (to look for) ⟶ ZH: 等候 | EN: look
+
+## 40:11:4
+JA: そしてイエスは答えて彼らに言った。「行って、あなたがたが聞き、また見ていることをヨハネに告げよ。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἀποκριθεὶς = answering (to answer) ⟶ ZH: 回答 | EN: answering
+3 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+5 εἶπεν = said (to say) ⟶ ZH: 说 | EN: said
+6 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+7 πορευθέντες = Having gone (to travel) ⟶ ZH: 去 | EN: Having gone
+8 ἀπαγγείλατε = do relate (to announce) ⟶ ZH: 告诉 | EN: —
+9 Ἰωάννῃ = to John (John) ⟶ ZH: 约翰 | EN: to John
+10 ἃ = what (which) ⟶ ZH: — | EN: —
+11 ἀκούετε = you hear (to hear) ⟶ ZH: 听见 | EN: you hear
+12 καὶ = and ⟶ ZH: — | EN: and
+13 βλέπετε· = see: (to see) ⟶ ZH: 看见 | EN: see
+
+## 40:11:5
+JA: 盲人は見え、足の不自由な者は歩き、らい病人はきよめられ、耳の聞こえない者は聞き、死者はよみがえらされ、貧しい者は福音を告げ知らされている。
+1 τυφλοὶ = Blind ⟶ ZH: 瞎子 | EN: blind
+2 ἀναβλέπουσιν = receive sight, (to look up/see again) ⟶ ZH: 看见 | EN: receive sight
+3 καὶ = and ⟶ ZH: — | EN: and
+4 χωλοὶ = lame ⟶ ZH: 瘸子 | EN: lame
+5 περιπατοῦσιν = walk, (to walk) ⟶ ZH: 行走 | EN: walk
+6 λεπροὶ = lepers (leprous) ⟶ ZH: 长大麻风的 | EN: lepers
+7 καθαρίζονται = are cleansed, (to clean) ⟶ ZH: 洁净 | EN: are cleansed
+8 καὶ = and ⟶ ZH: — | EN: and
+9 κωφοὶ = deaf (deaf/mute) ⟶ ZH: 聋子 | EN: deaf
+10 ἀκούουσιν = hear, (to hear) ⟶ ZH: 听见 | EN: hear
+11 καὶ = and ⟶ ZH: — | EN: and
+12 νεκροὶ = dead ⟶ ZH: 死人 | EN: dead
+13 ἐγείρονται = are raised, (to arise) ⟶ ZH: 复活 | EN: are raised
+14 καὶ = and ⟶ ZH: — | EN: —
+15 πτωχοὶ = poor ⟶ ZH: 穷人 | EN: poor
+16 εὐαγγελίζονται· = are evangelised; (to speak good news) ⟶ ZH: 福音传 | EN: —
+
+## 40:11:6
+JA: そして私につまずかない者は幸いである。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 μακάριός = blessed ⟶ ZH: 有福了 | EN: blessed
+3 ἐστιν = is (to be) ⟶ ZH: — | EN: is
+4 ὃς = he who (which) ⟶ ZH: 凡 | EN: he who
+5 ἐὰν = only (if) ⟶ ZH: — | EN: —
+6 μὴ = unless (not) ⟶ ZH: 不 | EN: —
+7 σκανδαλισθῇ = shall fall away (to cause to stumble) ⟶ ZH: 跌倒 | EN: —
+8 ἐν = in (in/on/among) ⟶ ZH: 因 | EN: in
+9 ἐμοί = Me myself. (I/we) ⟶ ZH: 我 | EN: —
+
+## 40:11:7
+JA: さて彼らが去って行くと、イエスはヨハネについて群衆に語り始めた。「あなたがたは何を見に荒野に出て行ったのか。風に揺られる葦か。
+1 Τούτων = As these (this/he/she/it) ⟶ ZH: 他们 | EN: —
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 πορευομένων = were going away (to travel) ⟶ ZH: 走 | EN: going
+4 ἤρξατο = began (be first) ⟶ ZH: 开始 | EN: began
+5 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+7 λέγειν = to speak ⟶ ZH: 讲论 | EN: —
+8 τοῖς = to the (the/this/who) ⟶ ZH: 对 | EN: to the
+9 ὄχλοις = crowds (crowd) ⟶ ZH: 群众 | EN: —
+10 περὶ = concerning (about) ⟶ ZH: — | EN: concerning
+11 Ἰωάννου· = John: (John) ⟶ ZH: 约翰 | EN: John
+12 τί = What (which?) ⟶ ZH: 什么 | EN: What
+13 ἐξήλθατε = went you out (to go out) ⟶ ZH: 出 | EN: out
+14 εἰς = into (toward) ⟶ ZH: 到 | EN: —
+15 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+16 ἔρημον = wilderness (deserted) ⟶ ZH: 旷野 | EN: wilderness
+17 θεάσασθαι; = to see? (to look at) ⟶ ZH: 看 | EN: —
+18 κάλαμον = A reed (reed/stick/pen) ⟶ ZH: 芦苇 | EN: A reed
+19 ὑπὸ = by [the] (by/under) ⟶ ZH: 被 | EN: by the
+20 ἀνέμου = wind ⟶ ZH: 风 | EN: wind
+21 σαλευόμενον; = shaken? (to shake) ⟶ ZH: 吹动 | EN: shaken
+
+## 40:11:8
+JA: では何を見に出て行ったのか。柔らかな衣を着た人か。見よ、柔らかなものを着ている者は王たちの家にいる。
+1 ἀλλὰ = But ⟶ ZH: — | EN: But
+2 τί = what (which?) ⟶ ZH: 什么 | EN: what
+3 ἐξήλθατε = did you go out (to go out) ⟶ ZH: 出去 | EN: did you go out
+4 ἰδεῖν; = to see? (to perceive) ⟶ ZH: 看 | EN: to see
+5 ἄνθρωπον = A man (a human) ⟶ ZH: 人 | EN: A man
+6 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+7 μαλακοῖς = delicate (soft/effeminate) ⟶ ZH: 柔软 | EN: —
+8 ἱματίοις = garments (clothing) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 ἠμφιεσμένον; = dressed? (to clothe) ⟶ ZH: 穿着 | EN: —
+10 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: Behold
+11 οἱ = those (the/this/who) ⟶ ZH: 那 | EN: those
+12 τὰ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 μαλακὰ = delicate [clothing] (soft/effeminate) ⟶ ZH: 柔软 | EN: clothed
+14 φοροῦντες = wearing (to wear) ⟶ ZH: 穿 | EN: wearing
+15 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+16 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+17 οἴκοις = houses (house) ⟶ ZH: 王宫 | EN: houses
+18 τῶν = <the> (the/this/who) ⟶ ZH: — | EN: —
+19 βασιλέων = of kings (king) ⟶ ZH: 王宫 | EN: kings
+20 εἰσίν· = are; (to be) ⟶ ZH: 是 | EN: are
+
+## 40:11:9
+JA: では何を見に出て行ったのか。預言者か。そうだ、あなたがたに言う、預言者よりもまさった者である。
+1 ἀλλὰ = But ⟶ ZH: — | EN: But
+2 τί = what (which?) ⟶ ZH: 什么 | EN: what
+3 ἐξήλθατε = did you go out (to go out) ⟶ ZH: 出去 | EN: did you go out
+4 ἰδεῖν; = to see? (to perceive) ⟶ ZH: 看 | EN: to see
+5 προφήτην; = a prophet? (prophet) ⟶ ZH: 先知 | EN: A prophet
+6 ναὶ = Yes ⟶ ZH: 是的 | EN: Yes
+7 λέγω = I say (to speak) ⟶ ZH: 告诉 | EN: I say
+8 ὑμῖν· = to you; (you) ⟶ ZH: 你们 | EN: to you
+9 καὶ = and [one] (and) ⟶ ZH: — | EN: —
+10 περισσότερον = more excellent (more-abundantly) ⟶ ZH: 更大 | EN: more
+11 προφήτου = than a prophet. (prophet) ⟶ ZH: 先知 | EN: than a prophet
+
+## 40:11:10
+JA: この人こそ、『見よ、私はわが使いをあなたの顔の前に遣わす。彼はあなたの前にあなたの道を備える』と書かれている者である。
+1 οὗτός = For this (this/he/she/it) ⟶ ZH: 这 | EN: for this
+2 γάρ = for ⟶ (직역에 없음: 짝 짓지 말 것)
+3 ἐστιν = is [he] (to be) ⟶ ZH: 是 | EN: is he
+4 περὶ = concerning (about) ⟶ ZH: — | EN: —
+5 οὗ = whom (which) ⟶ ZH: 那人 | EN: whom
+6 γέγραπται· = it has been written: (to write) ⟶ ZH: 经上所记 | EN: it has been written
+7 ἰδοὺ = Behold (look!) ⟶ ZH: 看哪 | EN: Behold
+8 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+9 ἀποστέλλω = send (to send) ⟶ ZH: 差遣 | EN: send
+10 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+11 ἄγγελόν = messenger (angel) ⟶ ZH: 使者 | EN: messenger
+12 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+13 πρὸ = before ⟶ ZH: 在 | EN: before
+14 προσώπου = [the] face (face) ⟶ ZH: 面前 | EN: face
+15 σου = of You (you) ⟶ ZH: 你 | EN: —
+16 ὃς = who (which) ⟶ ZH: 他 | EN: who
+17 κατασκευάσει = will prepare (to prepare) ⟶ ZH: 预备 | EN: will prepare
+18 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+19 ὁδόν = way (road) ⟶ ZH: 道路 | EN: way
+20 σου = of You (you) ⟶ ZH: 你的 | EN: —
+21 ἔμπροσθέν = before ⟶ ZH: 前面 | EN: before
+22 σου = You.’ (you) ⟶ ZH: 你 | EN: You

@@ -1,0 +1,178 @@
+## 27:9:2
+JA: その治世の元年に、わたしダニエルは書物によって、エルサレムの荒廃が満ちるまでの年数、すなわち預言者エレミヤに臨んだエホバの言葉による七十年を悟った。
+1 בִּשְׁנַת = in year ⟶ ZH: 年 | EN: year
+2 אַחַת = one ⟶ ZH: 第一 | EN: —
+3 לְמָלְכוֹ = of reigning his (to reign) ⟶ ZH: 他作王 | EN: reign
+4 אֲנִי = I ⟶ ZH: 我 | EN: I
+5 דָּנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+6 בִּינֹתִי = I observed (to understand) ⟶ ZH: 得知 | EN: —
+7 בַּסְּפָרִים = in the scrolls (scroll) ⟶ ZH: 书卷 | EN: scrolls
+8 מִסְפַּר = [the] number of (number) ⟶ ZH: 年数 | EN: the number of
+9 הַשָּׁנִים = the years ⟶ ZH: 年数 | EN: the years
+10 אֲשֶׁר = which ⟶ ZH: 所 | EN: —
+11 הָיָה = it came (to be) ⟶ ZH: 临 | EN: —
+12 דְבַר־ = [the] word of (word) ⟶ ZH: 话 | EN: word
+13 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+14 אֶל־ = to (to(wards)) ⟶ ZH: 到 | EN: to
+15 יִרְמִיָה = Jeremiah ⟶ ZH: 耶利米 | EN: Jeremiah
+16 הַנָּבִיא = the prophet (prophet) ⟶ ZH: 先知 | EN: the prophet
+17 לְמַלֹּאות = to complete (to fill) ⟶ ZH: 满 | EN: —
+18 לְחָרְבוֹת = to [the] ruins of (desolation) ⟶ ZH: 荒凉 | EN: —
+19 יְרוּשָׁלִַם = Jerusalem ⟶ ZH: 耶路撒冷 | EN: —
+20 שִׁבְעִים = seventy ⟶ ZH: 七十 | EN: —
+21 שָׁנָה = year[s] ⟶ ZH: 年 | EN: years
+
+## 27:9:3
+JA: わたしは主なる神に顔を向け、断食し、荒布をまとい、灰をかぶって、祈りと嘆願をもって求めた。
+1 וָאֶתְּנָה = and I set ! (to give) ⟶ ZH: 定睛 | EN: and I set
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 פָּנַי = face my (face) ⟶ ZH: 定睛 | EN: face
+4 אֶל־ = to (to(wards)) ⟶ ZH: 向 | EN: to
+5 אֲדֹנָי = [the] Lord (Lord) ⟶ ZH: 主 | EN: the Lord
+6 הָאֱלֹהִים = <the> God (God) ⟶ ZH: 上帝 | EN: God
+7 לְבַקֵּשׁ = to seek ⟶ ZH: 寻求 | EN: seek
+8 תְּפִלָּה = prayer ⟶ ZH: 祷告 | EN: prayer
+9 וְתַחֲנוּנִים = and supplications (supplication) ⟶ ZH: 恳求 | EN: and supplications
+10 בְּצוֹם = with fasting (fast) ⟶ ZH: 用禁食 | EN: with fasting
+11 וְשַׂק = and sackcloth (sackcloth) ⟶ ZH: 披麻 | EN: and sackcloth
+12 וָאֵפֶר = and ash[es] (ashes) ⟶ ZH: 蒙灰 | EN: and ashes
+
+## 27:9:4
+JA: わたしはわが神エホバに祈り、告白して言った。「ああ、主よ、大いなる畏るべき神、ご自分を愛し、ご自分の戒めを守る者に対して、契約といつくしみを守られる方よ。
+1 וָאֶתְפַּלְלָה = and I prayed ! (to pray) ⟶ ZH: 祈祷 | EN: And I pray
+2 לַיהוָה = to Yahweh (LORD) ⟶ ZH: 向耶和华 | EN: —
+3 אֱלֹהַי = God my (God) ⟶ ZH: 我的上帝 | EN: God
+4 וָאֶתְוַדֶּה = and I confessed (to give thanks) ⟶ ZH: 认罪 | EN: —
+5 וָאֹמְרָה = and I said ! (to say) ⟶ ZH: 说 | EN: say
+6 אָנָּא = I beg you (Please!) ⟶ ZH: 哎 | EN: —
+7 אֲדֹנָי = O Lord (Lord) ⟶ ZH: 主 | EN: O Lord
+8 הָאֵל = <the> God (God) ⟶ ZH: 上帝 | EN: God
+9 הַגָּדוֹל = <the> great (great) ⟶ ZH: 大 | EN: great
+10 וְהַנּוֹרָא = and <the> awesome (to fear) ⟶ ZH: 可畏 | EN: —
+11 שֹׁמֵר = [who] keeps ⟶ ZH: 守 | EN: keeping
+12 הַבְּרִית = the covenant (covenant) ⟶ ZH: 约 | EN: the covenant
+13 וְהַחֶסֶד = and <the> covenant loyalty (kindness) ⟶ ZH: 慈爱 | EN: —
+14 לְאֹהֲבָיו = to [those who] love him (to love) ⟶ ZH: 爱你 | EN: those
+15 וּלְשֹׁמְרֵי = and to [those who] keep ⟶ ZH: 守 | EN: those
+16 מִצְוֹתָיו = <of> commandments his (commandment) ⟶ ZH: 诫命 | EN: —
+
+## 27:9:5
+JA: わたしたちは罪を犯し、不義を行い、悪を行い、反逆し、あなたの戒めとあなたの定めから離れました。
+1 חָטָאנוּ = we have sinned (to sin) ⟶ ZH: 犯了罪 | EN: we have sinned
+2 וְעָוִינוּ = and we have committed iniquity (to pervert) ⟶ ZH: 作了孽 | EN: —
+3 הִרְשַׁעְנוּ = we have acted wickedly (be wicked) ⟶ ZH: 行了恶 | EN: wickedly
+4 וּמָרָדְנוּ = and we have rebelled (to rebel) ⟶ ZH: 叛逆了 | EN: rebelled
+5 וְסוֹר = and we have turned aside (to turn aside) ⟶ ZH: 偏离 | EN: aside
+6 מִמִּצְוֹתֶךָ = from commandments your (commandment) ⟶ ZH: 诫命 | EN: —
+7 וּמִמִּשְׁפָּטֶיךָ = and from judgments your (justice) ⟶ ZH: 典章 | EN: judgments
+
+## 27:9:6
+JA: わたしたちは、あなたの名によってわたしたちの王たち、君たち、先祖たち、およびその地のすべての民に語った、あなたのしもべである預言者たちに聞き従いませんでした。
+1 וְלֹא = and not (not) ⟶ ZH: 没有 | EN: —
+2 שָׁמַעְנוּ = we have listened (to hear) ⟶ ZH: 听从 | EN: listened
+3 אֶל־ = to ⟶ ZH: — | EN: to
+4 עֲבָדֶיךָ = servants your (servant;_slave) ⟶ ZH: 你的仆人 | EN: servants
+5 הַנְּבִיאִים = the prophets (prophet) ⟶ ZH: 众先知 | EN: the prophets
+6 אֲשֶׁר = who (which) ⟶ ZH: — | EN: who
+7 דִּבְּרוּ = they spoke (to speak) ⟶ ZH: 说话 | EN: spoken
+8 בְּשִׁמְךָ = in name your (name) ⟶ ZH: 奉你的名 | EN: Name
+9 אֶל־ = to ⟶ ZH: 向 | EN: to
+10 מְלָכֵינוּ = kings our (king) ⟶ ZH: 君王 | EN: kings, our
+11 שָׂרֵינוּ = leaders our (ruler) ⟶ ZH: 首领 | EN: —
+12 וַאֲבֹתֵינוּ = and ancestors our (father) ⟶ ZH: 列祖 | EN: —
+13 וְאֶל = and to ⟶ ZH: 和 | EN: and to
+14 כָּל־ = all ⟶ ZH: 一切 | EN: all
+15 עַם = [the] people of (people) ⟶ ZH: 百姓 | EN: the people of
+16 הָאָרֶץ = the land (land) ⟶ ZH: 地 | EN: the land
+
+## 27:9:7
+JA: 主よ、正義はあなたのものですが、顔の恥は今日のようにわたしたちのものです。ユダの人々、エルサレムの住民、およびあなたが追いやられたすべての国々にいる、近くの者も遠くの者もすべてのイスラエルのものです。彼らがあなたにそむいた、そのそむきのためです。
+1 לְךָ = [belongs] to you ⟶ ZH: 你 | EN: —
+2 אֲדֹנָי = O Lord (Lord) ⟶ ZH: 主 | EN: O Lord
+3 הַצְּדָקָה = <the> righteousness (righteousness) ⟶ ZH: 公义 | EN: righteousness
+4 וְלָנוּ = and [belongs] to us (us) ⟶ ZH: 我们 | EN: —
+5 בֹּשֶׁת = [the] shame of (shame) ⟶ ZH: 羞愧 | EN: the shame of
+6 הַפָּנִים = the faces (face) ⟶ ZH: 脸上 | EN: —
+7 כַּיּוֹם = as the day (day) ⟶ ZH: 正如今日 | EN: day
+8 הַזֶּה = <the> this (this) ⟶ ZH: 正如今日 | EN: this
+9 לְאִישׁ = to everyone of (man) ⟶ ZH: 犹大人 | EN: —
+10 יְהוּדָה = Judah ⟶ ZH: 犹大人 | EN: Judah
+11 וּלְיוֹשְׁבֵי = and to [the] inhabitants of (to dwell) ⟶ ZH: 居民 | EN: and to the inhabitants of
+12 יְרוּשָׁלִַם = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+13 וּלְכָל־ = and to all ⟶ ZH: 众人 | EN: and to all
+14 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+15 הַקְּרֹבִים = <the> near (near) ⟶ ZH: 近处 | EN: near
+16 וְהָרְחֹקִים = and <the> far (distant) ⟶ ZH: 远处 | EN: far
+17 בְּכָל־ = in all ⟶ ZH: 各地 | EN: in all
+18 הָאֲרָצוֹת = the lands (land) ⟶ ZH: 各地 | EN: the lands
+19 אֲשֶׁר = where ⟶ ZH: 所 | EN: where
+20 הִדַּחְתָּם = you have banished them (to banish) ⟶ ZH: 赶 | EN: —
+21 שָׁם = there ⟶ ZH: — | EN: —
+22 בְּמַעֲלָם = in unfaithfulness their (unfaithfulness) ⟶ ZH: 因 | EN: —
+23 אֲשֶׁר = which ⟶ ZH: 所 | EN: —
+24 מָעֲלוּ־ = they acted unfaithfully (be unfaithful) ⟶ ZH: 不忠 | EN: —
+25 בָךְ = against you ⟶ ZH: 向你 | EN: against You
+
+## 27:9:8
+JA: エホバよ、顔の恥はわたしたちのもの、わたしたちの王たち、君たち、先祖たちのものです。わたしたちはあなたに罪を犯したからです。
+1 יְהוָה = O Yahweh (LORD) ⟶ ZH: 耶和华 | EN: O Lord
+2 לָנוּ = [belongs] to us (us) ⟶ ZH: 属于我们 | EN: to us
+3 בֹּשֶׁת = [the] shame of (shame) ⟶ ZH: 羞愧 | EN: the shame of face
+4 הַפָּנִים = the faces (face) ⟶ ZH: 脸上 | EN: the shame of face
+5 לִמְלָכֵינוּ = to kings our (king) ⟶ ZH: 我们的君王 | EN: to our kings
+6 לְשָׂרֵינוּ = to leaders our (ruler) ⟶ ZH: 首领 | EN: to our heads
+7 וְלַאֲבֹתֵינוּ = and to ancestors our (father) ⟶ ZH: 列祖 | EN: to our fathers
+8 אֲשֶׁר = that (which) ⟶ ZH: 因为 | EN: in that
+9 חָטָאנוּ = we have sinned (to sin) ⟶ ZH: 得罪了 | EN: we have sinned
+10 לָךְ = to you (you) ⟶ ZH: 你 | EN: against You
+
+## 27:9:9
+JA: あわれみと赦しは、わたしたちの神である主のものです。わたしたちは主に反逆したからです。
+1 לַאדֹנָי = [belong] to [the] Lord (Lord) ⟶ ZH: 主 | EN: Lord
+2 אֱלֹהֵינוּ = God our (God) ⟶ ZH: 我们的上帝 | EN: God
+3 הָרַחֲמִים = <the> compassion<s> (compassion) ⟶ ZH: 怜悯 | EN: —
+4 וְהַסְּלִחוֹת = and <the> forgiveness<es> (forgiveness) ⟶ ZH: 饶恕 | EN: —
+5 כִּי = for ⟶ ZH: 因为 | EN: for
+6 מָרַדְנוּ = we have rebelled (to rebel) ⟶ ZH: 背叛了 | EN: we have rebelled
+7 בּוֹ = against him (him) ⟶ ZH: 祂 | EN: against Him
+
+## 27:9:10
+JA: わたしたちは、わたしたちの神エホバの声に聞き従わず、主がそのしもべである預言者たちによってわたしたちの前に置かれた律法に歩みませんでした。
+1 וְלֹא = and not (not) ⟶ ZH: 没有 | EN: —
+2 שָׁמַעְנוּ = we have listened (to hear) ⟶ ZH: 听从 | EN: listened
+3 בְּקוֹל = to [the] voice of (voice) ⟶ ZH: 声音 | EN: to the voice of
+4 יְהוָה = Yahweh (LORD) ⟶ ZH: 耶和华 | EN: —
+5 אֱלֹהֵינוּ = God our (God) ⟶ ZH: 我们上帝 | EN: God
+6 לָלֶכֶת = to walk (to go) ⟶ ZH: 遵行 | EN: to walk
+7 בְּתוֹרֹתָיו = in laws his (instruction) ⟶ ZH: 律法 | EN: laws
+8 אֲשֶׁר = which ⟶ ZH: 所 | EN: —
+9 נָתַן = he set (to give) ⟶ ZH: 陈明 | EN: set
+10 לְפָנֵינוּ = <to> before us (face) ⟶ ZH: 向我们 | EN: before
+11 בְּיַד = by [the] hand of (hand) ⟶ ZH: 藉 | EN: by the hand of
+12 עֲבָדָיו = servants his (servant;_slave) ⟶ ZH: 仆人 | EN: servants
+13 הַנְּבִיאִים = the prophets (prophet) ⟶ ZH: 众先知 | EN: the prophets
+
+## 27:9:11
+JA: 全イスラエルはあなたの律法を犯し、離れ去って、あなたの声に聞き従いませんでした。それで、神のしもべモーセの律法に書かれているのろいと誓いが、わたしたちの上に注がれました。わたしたちが神に罪を犯したからです。
+1 וְכָל־ = and all (all) ⟶ ZH: 众人 | EN: and all
+2 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+3 עָבְרוּ = they have transgressed (to pass) ⟶ ZH: 违犯了 | EN: transgressed
+4 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+5 תּוֹרָתֶךָ = law your ⟶ ZH: 律法 | EN: law
+6 וְסוֹר = and they have turned aside (to turn aside) ⟶ ZH: 偏离了 | EN: aside
+7 לְבִלְתִּי = to not (lest) ⟶ ZH: 不 | EN: —
+8 שְׁמוֹעַ = to listen (to hear) ⟶ ZH: 听从 | EN: to listen
+9 בְּקֹלֶךָ = to voice your (voice) ⟶ ZH: 声音 | EN: voice
+10 וַתִּתַּךְ = and it has poured forth (to pour) ⟶ ZH: 倾倒 | EN: poured
+11 עָלֵינוּ = on us (upon) ⟶ ZH: 我们身上 | EN: on us
+12 הָאָלָה = the curse (oath) ⟶ ZH: 咒诅 | EN: —
+13 וְהַשְּׁבֻעָה = and the oath (oath) ⟶ ZH: 誓言 | EN: and the oath
+14 אֲשֶׁר = which ⟶ ZH: 所 | EN: —
+15 כְּתוּבָה = [was] written (to write) ⟶ ZH: 写 | EN: is written
+16 בְּתוֹרַת = in [the] law of ⟶ ZH: 律法上 | EN: in the Law of
+17 מֹשֶׁה = Moses ⟶ ZH: 摩西 | EN: Moses
+18 עֶבֶד־ = [the] servant of (servant;_slave) ⟶ ZH: 仆人 | EN: servant
+19 הָאֱלֹהִים = <the> God (God) ⟶ ZH: 上帝 | EN: God
+20 כִּי = for ⟶ ZH: 因为 | EN: —
+21 חָטָאנוּ = we have sinned (to sin) ⟶ ZH: 得罪了 | EN: we have sinned
+22 לוֹ = to him (him) ⟶ ZH: 祂 | EN: —

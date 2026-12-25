@@ -1,0 +1,166 @@
+## 27:2:12
+JA: このために王は怒り、大いに憤り、バビロンのすべての知者を滅ぼせと命じた。
+1 כָּל־ = as to (to) ⟶ ZH: 因此 | EN: —
+2 קֳבֵל = because (before) ⟶ ZH: 因此 | EN: —
+3 דְּנָה = this ⟶ ZH: 因此 | EN: —
+4 מַלְכָּא = king the (king) ⟶ ZH: 王 | EN: king
+5 בְּנַס = he was angry (be angry) ⟶ ZH: 发怒 | EN: angry
+6 וּקְצַף = and he was furious (be angry) ⟶ ZH: 恼怒 | EN: furious
+7 שַׂגִּיא = exceedingly (greatly) ⟶ ZH: 大大 | EN: —
+8 וַאֲמַר = and he said (to say) ⟶ ZH: 吩咐 | EN: said
+9 לְהוֹבָדָה = to destroy ⟶ ZH: 灭绝 | EN: to destroy
+10 לְכֹל = <obj.> all (all) ⟶ ZH: 所有 | EN: all
+11 חַכִּימֵי = [the] wise men of (wise) ⟶ ZH: 智慧人 | EN: the wise men of
+12 בָבֶל = Babylon ⟶ ZH: 巴比伦 | EN: Babylon
+
+## 27:2:13
+JA: その命令が出て、知者たちは殺されようとしていた。人々はダニエルとその仲間たちをも殺そうと捜した。
+1 וְדָתָא = and decree the (law) ⟶ ZH: 命令 | EN: —
+2 נֶפְקַת = it went out (to take) ⟶ ZH: 发出 | EN: gone
+3 וְחַכִּימַיָּא = and wise men the (wise) ⟶ ZH: 智慧人 | EN: wise
+4 מִתְקַטְּלִין = [were] about to be killed ⟶ ZH: 将要被杀 | EN: —
+5 וּבְעוֹ = and they sought (to ask) ⟶ ZH: 寻找 | EN: sought
+6 דָּנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+7 וְחַבְרוֹהִי = and companions his (fellow) ⟶ ZH: 和他的同伴 | EN: companions
+8 לְהִתְקְטָלָה פ = to be killed ⟶ ZH: 杀 | EN: —
+
+## 27:2:14
+JA: その時ダニエルは、バビロンの知者たちを殺しに出て来た王の侍衛長アリオクに、思慮と分別をもって答えた。
+1 בֵּאדַיִן = <in> then (then) ⟶ ZH: 那时 | EN: Then
+2 דָּנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+3 הֲתִיב = he sent back (to return) ⟶ ZH: 回答 | EN: —
+4 עֵטָא = counsel ⟶ ZH: 谋略 | EN: counsel
+5 וּטְעֵם = and discretion (command) ⟶ ZH: 和智慧 | EN: and discretion
+6 לְאַרְיוֹךְ = to Arioch (Arioch) ⟶ ZH: 亚略 | EN: to Arioch
+7 רַב־ = [the] chief (great) ⟶ ZH: 长 | EN: chief
+8 טַבָּחַיָּא = executioners the (guardsman) ⟶ ZH: 护卫 | EN: executioners
+9 דִּי = of ⟶ ZH: 王的 | EN: of
+10 מַלְכָּא = king the (king) ⟶ ZH: 王的 | EN: king
+11 דִּי = who ⟶ ZH: — | EN: who
+12 נְפַק = he went out (to take) ⟶ ZH: 出来 | EN: gone
+13 לְקַטָּלָה = to kill (to slay) ⟶ ZH: 杀 | EN: —
+14 לְחַכִּימֵי = <obj.> [the] wise men of (wise) ⟶ ZH: 智慧人 | EN: the wise men of
+15 בָּבֶל = Babylon ⟶ ZH: 巴比伦 | EN: Babylon
+
+## 27:2:15
+JA: 彼は王の高官アリオクに答えて言った。「なぜ王からの命令はこれほど厳しいのですか。」アリオクはその事をダニエルに知らせた。
+1 עָנֵה = [he was] replying (to answer) ⟶ ZH: — | EN: —
+2 וְאָמַר = and [he was] saying (to say) ⟶ ZH: 说 | EN: said
+3 לְאַרְיוֹךְ = to Arioch ⟶ ZH: 亚略 | EN: to Arioch
+4 שַׁלִּיטָא = captain the (ruling) ⟶ ZH: 大臣 | EN: captain
+5 דִי־ = of (that) ⟶ ZH: 王的 | EN: —
+6 מַלְכָּא = king the ⟶ ZH: 王的 | EN: king
+7 עַל־ = on (since) ⟶ ZH: 为何 | EN: —
+8 מָה = what? ⟶ ZH: 为何 | EN: —
+9 דָתָא = [is] decree the (law) ⟶ ZH: 命令 | EN: —
+10 מְהַחְצְפָה = harsh (to to be hasty) ⟶ ZH: 严厉 | EN: —
+11 מִן־ = from ⟶ ZH: — | EN: from
+12 קֳדָם = before ⟶ ZH: — | EN: before
+13 מַלְכָּא = king the ⟶ ZH: 王 | EN: —
+14 אֱדַיִן = then ⟶ ZH: 就 | EN: Then
+15 מִלְּתָא = matter the (word) ⟶ ZH: 这事 | EN: —
+16 הוֹדַע = he made known (to know) ⟶ ZH: 告诉 | EN: made
+17 אַרְיוֹךְ = Arioch ⟶ ZH: 亚略 | EN: Arioch
+18 לְדָנִיֵּאל = to Daniel (Daniel) ⟶ ZH: 但以理 | EN: to Daniel
+
+## 27:2:16
+JA: ダニエルは入って行き、王に時を与えてくださるよう願い、解き明かしを王に示すことにした。
+1 וְדָנִיֵּאל = and Daniel (Daniel) ⟶ ZH: 但以理 | EN: and Daniel
+2 עַל = he went in (to come) ⟶ ZH: 进去 | EN: gone
+3 וּבְעָה = and he asked (to ask) ⟶ ZH: 求 | EN: —
+4 מִן־ = from ⟶ ZH: — | EN: —
+5 מַלְכָּא = king the ⟶ ZH: 王 | EN: king
+6 דִּי = that ⟶ ZH: — | EN: that
+7 זְמָן = time ⟶ ZH: 时间 | EN: time
+8 יִנְתֵּן־ = he will give (to give) ⟶ ZH: 给 | EN: give
+9 לֵהּ = to him (him) ⟶ ZH: 他 | EN: —
+10 וּפִשְׁרָא = and interpretation the (interpretation) ⟶ ZH: 讲解 | EN: interpretation
+11 לְהַחֲוָיָה = to declare (to show) ⟶ ZH: 说明 | EN: —
+12 לְמַלְכָּא פ = to king the ⟶ ZH: 给王 | EN: king
+
+## 27:2:17
+JA: ダニエルは家に帰り、その事を仲間のハナニヤ、ミシャエル、アザリヤに知らせた。
+1 אֱדַיִן = then ⟶ ZH: 于是 | EN: Then
+2 דָּנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+3 לְבַיְתֵהּ = to house his (house) ⟶ ZH: 他的家 | EN: house
+4 אֲזַל = he went (to go) ⟶ ZH: 回到 | EN: gone
+5 וְלַחֲנַנְיָה = and to Hananiah (Hananiah) ⟶ ZH: 哈拿尼雅 | EN: and to Hananiah
+6 מִישָׁאֵל = Mishael ⟶ ZH: 米沙利 | EN: Mishael
+7 וַעֲזַרְיָה = and Azariah (Azariah) ⟶ ZH: 亚撒利雅 | EN: and Azariah
+8 חַבְרוֹהִי = companions his (fellow) ⟶ ZH: 他的同伴 | EN: companions
+9 מִלְּתָא = matter the (word) ⟶ ZH: 这事 | EN: —
+10 הוֹדַע = he made known (to know) ⟶ ZH: 告诉 | EN: made
+
+## 27:2:18
+JA: それは、この秘密について天の神のあわれみを求め、ダニエルとその仲間たちが他のバビロンの知者たちとともに滅ぼされないためであった。
+1 וְרַחֲמִין = and compassion<s> (compassion) ⟶ ZH: 怜悯 | EN: —
+2 לְמִבְעֵא = to ask ⟶ ZH: 祈求 | EN: —
+3 מִן־ = from ⟶ ZH: 向 | EN: from
+4 קֳדָם = before ⟶ ZH: 向 | EN: before
+5 אֱלָהּ = [the] God of (god) ⟶ ZH: 上帝 | EN: the God of
+6 שְׁמַיָּא = heavens the (heaven) ⟶ ZH: 天上 | EN: heavens
+7 עַל־ = concerning (since) ⟶ ZH: 为 | EN: concerning
+8 רָזָה = secret the (mystery) ⟶ ZH: 奥秘 | EN: secret
+9 דְּנָה = this ⟶ ZH: 这 | EN: this
+10 דִּי = that ⟶ ZH: 免得 | EN: that
+11 לָא = not ⟶ ZH: 免得 | EN: not
+12 יְהֹבְדוּן = they will destroy (to destroy) ⟶ ZH: 灭亡 | EN: destroy
+13 דָּנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+14 וְחַבְרוֹהִי = and companions his (fellow) ⟶ ZH: 和他的同伴 | EN: companions
+15 עִם־ = with ⟶ ZH: 与 | EN: with
+16 שְׁאָר = [the] rest of (remainder) ⟶ ZH: 其余 | EN: the rest of
+17 חַכִּימֵי = [the] wise men of (wise) ⟶ ZH: 智慧人 | EN: the wise men of
+18 בָבֶל = Babylon ⟶ ZH: 巴比伦 | EN: Babylon
+
+## 27:2:19
+JA: その時、夜の幻のうちに秘密がダニエルに示された。ダニエルは天の神をほめたたえた。
+1 אֱדַיִן = then ⟶ ZH: 就 | EN: Then
+2 לְדָנִיֵּאל = to Daniel ⟶ ZH: 但以理 | EN: to Daniel
+3 בְּחֶזְוָא = in vision the (vision) ⟶ ZH: 异象 | EN: vision
+4 דִי־ = of (that) ⟶ ZH: 夜间的 | EN: of
+5 לֵילְיָא = night the (night) ⟶ ZH: 夜间的 | EN: night, the
+6 רָזָה = secret the (mystery) ⟶ ZH: 奥秘 | EN: secret
+7 גֲלִי = it was revealed (to reveal) ⟶ ZH: 显明 | EN: revealed
+8 אֱדַיִן = then ⟶ ZH: 于是 | EN: Then
+9 דָּנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+10 בָּרִךְ = he blessed (to bless) ⟶ ZH: 称颂 | EN: blessed
+11 לֶאֱלָהּ = <obj.> [the] God of (god) ⟶ ZH: 上帝 | EN: the God of
+12 שְׁמַיָּא = heavens the (heaven) ⟶ ZH: 天上 | EN: heavens
+
+## 27:2:20
+JA: ダニエルは答えて言った。「神の名はとこしえからとこしえまでほめたたえられよ。知恵と力は神のものだからである。
+1 עָנֵה = [was] replying (to answer) ⟶ ZH: 回答 | EN: —
+2 דָנִיֵּאל = Daniel ⟶ ZH: 但以理 | EN: Daniel
+3 וְאָמַר = and [was] saying (to say) ⟶ ZH: 说 | EN: said
+4 לֶהֱוֵא = let it be (to be) ⟶ ZH: 当 | EN: Let
+5 שְׁמֵהּ = name his (name) ⟶ ZH: 名 | EN: Name
+6 דִּי־ = of ⟶ ZH: 上帝的 | EN: of
+7 אֱלָהָא = true God the (god) ⟶ ZH: 上帝的 | EN: God
+8 מְבָרַךְ = [be] blessed (to bless) ⟶ ZH: 受称颂 | EN: be blessed
+9 מִן־ = from ⟶ ZH: 从 | EN: from
+10 עָלְמָא = <the> antiquity ⟶ ZH: 亘古 | EN: —
+11 וְעַד־ = and to (till) ⟶ ZH: 直到 | EN: —
+12 עָלְמָא = <the> perpetuity ⟶ ZH: 永远 | EN: —
+13 דִּי = that ⟶ ZH: 因为 | EN: —
+14 חָכְמְתָא = <the> wisdom (wisdom) ⟶ ZH: 智慧 | EN: wisdom
+15 וּגְבוּרְתָא = and <the> power (might) ⟶ ZH: 和能力 | EN: —
+16 דִּי = which ⟶ ZH: 属于 | EN: —
+17 לֵהּ־ = [is] to him (him) ⟶ ZH: 祂 | EN: —
+18 הִיא = it (he;_she;_it) ⟶ ZH: — | EN: —
+
+## 27:2:21
+JA: 神は時と季節を変え、王を廃し、王を立て、知者に知恵を、悟りを知る者に知識を与えられる。
+1 וְהוּא = and he (he;_she;_it) ⟶ ZH: 祂 | EN: And He
+2 מְהַשְׁנֵא = [is] changing (to change) ⟶ ZH: 改变 | EN: is changing
+3 עִדָּנַיָּא = times the (time) ⟶ ZH: 时候 | EN: times
+4 וְזִמְנַיָּא = and appointed times the (time) ⟶ ZH: 和季节 | EN: —
+5 מְהַעְדֵּה = [he is] removing (to pass on;_over;_away) ⟶ ZH: 废 | EN: —
+6 מַלְכִין = kings ⟶ ZH: 王 | EN: kings
+7 וּמְהָקֵים = and [he is] setting up (to stand) ⟶ ZH: 立 | EN: up
+8 מַלְכִין = kings ⟶ ZH: 王 | EN: kings
+9 יָהֵב = [he is] giving (to give) ⟶ ZH: 赐给 | EN: He is giving
+10 חָכְמְתָא = <the> wisdom (wisdom) ⟶ ZH: 智慧 | EN: wisdom
+11 לְחַכִּימִין = to wise men (wise) ⟶ ZH: 智慧人 | EN: wise
+12 וּמַנְדְּעָא = and <the> understanding (knowledge) ⟶ ZH: 知识 | EN: understanding
+13 לְיָדְעֵי = to ones knowing (to know) ⟶ ZH: 有 | EN: —
+14 בִינָה = <of> discernment (understanding) ⟶ ZH: 悟性 | EN: —

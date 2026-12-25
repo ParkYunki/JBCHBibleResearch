@@ -1,0 +1,211 @@
+## 41:1:5
+JA: そしてユダヤ全地方とエルサレムの人々はみな彼のもとに出て行き、自分の罪を告白して、ヨルダン川で彼からバプテスマを受けていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐξεπορεύετο = were going out (to depart) ⟶ ZH: 出去 | EN: going
+3 πρὸς = to (to/with) ⟶ ZH: 到 | EN: to
+4 αὐτὸν = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+5 πᾶσα = all ⟶ ZH: 全 | EN: all
+6 ἡ = the (the/this/who) ⟶ ZH: — | EN: the
+7 Ἰουδαία = of Judea (Judea) ⟶ ZH: 犹太 | EN: of Judea
+8 χώρα = region (country) ⟶ ZH: 地 | EN: region
+9 καὶ = and ⟶ ZH: 和 | EN: and
+10 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Ἱεροσολυμῖται = of Jerusalem ⟶ ZH: 耶路撒冷 | EN: of Jerusalem
+12 πάντες = all ⟶ ZH: 所有 | EN: all
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἐβαπτίζοντο = were being baptized (to baptize) ⟶ ZH: 受 | EN: —
+15 ὑπ᾽ = by (by/under) ⟶ ZH: — | EN: by
+16 αὐτοῦ = him (he/she/it/self) ⟶ ZH: 他 | EN: him
+17 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+18 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+19 Ἰορδάνῃ = Jordan ⟶ ZH: 约但 | EN: Jordan
+20 ποταμῷ = river ⟶ ZH: 河 | EN: river
+21 ἐξομολογούμενοι = confessing (to agree) ⟶ ZH: 承认 | EN: confessing
+22 τὰς = the (the/this/who) ⟶ ZH: — | EN: —
+23 ἁμαρτίας = sins (sin) ⟶ ZH: 罪 | EN: sins
+24 αὐτῶν = of them. (he/she/it/self) ⟶ ZH: 他们的 | EN: —
+
+## 41:1:6
+JA: さてヨハネはらくだの毛を着て、腰に皮の帯を締め、いなごと野蜜を食べていた。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἦν = was (to be) ⟶ ZH: — | EN: was
+3 δὲ = now (but/and) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰωάννης = John ⟶ ZH: 约翰 | EN: John
+6 ἐνδεδυμένος = having clothed himself in (to put on) ⟶ ZH: 穿着 | EN: clothed
+7 τρίχας = hair ⟶ ZH: 毛 | EN: hair
+8 καμήλου = of a camel (camel) ⟶ ZH: 骆驼 | EN: —
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ζώνην = a belt (belt/sash/girdle) ⟶ ZH: 带 | EN: —
+11 δερματίνην = of leather (made of leather) ⟶ ZH: 皮 | EN: —
+12 περὶ = around (about) ⟶ ZH: 间 | EN: around
+13 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+14 ὀσφὺν = waist (loins) ⟶ ZH: 腰 | EN: —
+15 αὐτοῦ = of him (he/she/it/self) ⟶ ZH: — | EN: —
+16 καὶ = and ⟶ ZH: — | EN: and
+17 ἐσθίων = he is eating (to eat) ⟶ ZH: 吃 | EN: eating
+18 ἀκρίδας = locusts (locust) ⟶ ZH: 蝗虫 | EN: locusts
+19 καὶ = and ⟶ ZH: 和 | EN: and
+20 μέλι = honey ⟶ ZH: 蜜 | EN: honey
+21 ἄγριον = wild. (wild) ⟶ ZH: 野 | EN: —
+
+## 41:1:7
+JA: そして彼は宣べ伝えて言った。「私より力ある方が私の後に来る。私はかがんでその方の履物のひもを解く値打ちもない。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἐκήρυσσεν = he was preaching (to preach) ⟶ ZH: 传道 | EN: —
+3 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+4 ἔρχεται = He comes (to come/go) ⟶ ZH: 来 | EN: —
+5 ὁ = who (the/this/who) ⟶ ZH: — | EN: —
+6 ἰσχυρότερός = [is] mightier (strong) ⟶ ZH: 有能力 | EN: is mightier
+7 μου = than I (I/we) ⟶ ZH: 比我 | EN: than
+8 ὀπίσω = after ⟶ ZH: 以后 | EN: —
+9 μου = me, (I/we) ⟶ ZH: 我 | EN: me
+10 οὗ = of whom (which) ⟶ ZH: — | EN: of whom
+11 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+12 εἰμὶ = I am (to be) ⟶ ZH: 我就是 | EN: I am
+13 ἱκανὸς = sufficient ⟶ ZH: 配 | EN: —
+14 κύψας = having stooped down (to stoop/bend down) ⟶ ZH: 弯腰 | EN: stooped
+15 λῦσαι = to untie (to loose) ⟶ ZH: 解 | EN: —
+16 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+17 ἱμάντα = strap (leather strap) ⟶ ZH: 带 | EN: strap
+18 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+19 ὑποδημάτων = sandals (sandal) ⟶ ZH: 鞋 | EN: sandals
+20 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他 | EN: —
+
+## 41:1:8
+JA: 私はあなたがたに水でバプテスマを施したが、その方は聖霊によってあなたがたにバプテスマを施す。」
+1 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+2 μὲν = indeed (on one hand) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 ἐβάπτισα = baptized (to baptize) ⟶ ZH: 施洗 | EN: —
+4 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+5 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 ὕδατι = water, (water) ⟶ ZH: — | EN: water
+7 αὐτὸς = He himself (he/she/it/self) ⟶ ZH: 他 | EN: —
+8 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+9 βαπτίσει = will baptize (to baptize) ⟶ ZH: 施洗 | EN: —
+10 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+11 ἐν = with (in/on/among) ⟶ ZH: 用 | EN: —
+12 πνεύματι = [the] Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+13 ἁγίῳ = Holy. (holy) ⟶ ZH: 圣灵 | EN: Holy
+
+## 41:1:9
+JA: そしてそのころ、イエスがガリラヤのナザレから来て、ヨルダンでヨハネからバプテスマを受けた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐγένετο = it came to pass (to be) ⟶ ZH: — | EN: it came to pass
+3 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+4 ἐκείναις = those (that) ⟶ ZH: 那些 | EN: those
+5 ταῖς = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 ἡμέραις = days (day) ⟶ ZH: 日子 | EN: days
+7 ἦλθεν = [that] came (to come/go) ⟶ ZH: 来 | EN: came
+8 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+9 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+10 Ναζαρὲτ = Nazareth ⟶ ZH: 拿撒勒 | EN: Nazareth
+11 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Γαλιλαίας = of Galilee (Galilee) ⟶ ZH: 加利利的 | EN: of Galilee
+13 καὶ = and ⟶ ZH: — | EN: and
+14 ἐβαπτίσθη = was baptized (to baptize) ⟶ ZH: 受了 | EN: —
+15 εἰς = in (toward) ⟶ ZH: 在 | EN: in
+16 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+17 Ἰορδάνην = Jordan ⟶ ZH: 约但 | EN: Jordan
+18 ὑπὸ = by (by/under) ⟶ ZH: — | EN: by
+19 Ἰωάννου = John. (John) ⟶ ZH: 约翰 | EN: John
+
+## 41:1:10
+JA: そして水から上がるとすぐ、天が裂け、霊が鳩のように自分の上に降って来るのを見た。
+1 καὶ = And ⟶ ZH: 就 | EN: and
+2 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+3 ἀναβαίνων = going up (to ascend) ⟶ ZH: 上来 | EN: up
+4 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ὕδατος = water ⟶ ZH: 水 | EN: water
+7 εἶδεν = he saw (to perceive) ⟶ ZH: 看见 | EN: He saw
+8 σχιζομένους = tearing open (to split) ⟶ ZH: 裂开了 | EN: —
+9 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+10 οὐρανοὺς = heavens (heaven) ⟶ ZH: 天 | EN: heavens
+11 καὶ = and ⟶ ZH: — | EN: and
+12 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+13 πνεῦμα = Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+14 ὡς = as (which/how) ⟶ ZH: 像 | EN: as
+15 περιστερὰν = a dove (dove) ⟶ ZH: 鸽子 | EN: a dove
+16 καταβαῖνον = descending (to come/go down) ⟶ ZH: 降 | EN: —
+17 εἰς = upon (toward) ⟶ ZH: 在 | EN: —
+18 αὐτόν· = Him; (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 41:1:11
+JA: そして天から声があった。「あなたは私の愛する子、私はあなたを喜ぶ。」
+1 καὶ = And ⟶ ZH: 又 | EN: and
+2 φωνὴ = a voice (voice/sound) ⟶ ZH: 声音 | EN: a voice
+3 ἐγένετο = came (to be) ⟶ ZH: 有 | EN: came
+4 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+5 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+6 οὐρανῶν· = heavens: (heaven) ⟶ ZH: 天 | EN: heavens
+7 σὺ = You yourself (you) ⟶ ZH: 你 | EN: —
+8 εἶ = are (to be) ⟶ ZH: 是 | EN: are
+9 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+10 υἱός = Son ⟶ ZH: 儿子 | EN: Son
+11 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+12 ὁ = the (the/this/who) ⟶ ZH: 那 | EN: —
+13 ἀγαπητός = beloved, (beloved) ⟶ ZH: 蒙爱的 | EN: Beloved
+14 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+15 σοὶ = you ⟶ ZH: 你 | EN: You
+16 εὐδόκησα = I am well pleased. (to delight) ⟶ ZH: 喜悦 | EN: —
+
+## 41:1:12
+JA: そしてすぐに、霊は彼を荒野へ追いやる。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 εὐθὺς = immediately ⟶ ZH: 立刻 | EN: immediately
+3 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+4 πνεῦμα = Spirit (spirit/breath) ⟶ ZH: 圣灵 | EN: Spirit
+5 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+6 ἐκβάλλει = drives out (to expel) ⟶ ZH: 赶 | EN: —
+7 εἰς = into (toward) ⟶ ZH: 到 | EN: into
+8 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+9 ἔρημον = wilderness. (deserted) ⟶ ZH: 旷野 | EN: wilderness
+
+## 41:1:13
+JA: そして彼は荒野で四十日間サタンの試みを受けていた。また野獣とともにおられ、御使いたちが彼に仕えていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 ἦν = He was (to be) ⟶ ZH: 在 | EN: He was
+3 ἐκεῖ = there ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+5 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἐρήμῳ = wilderness (deserted) ⟶ ZH: 旷野 | EN: wilderness
+7 τεσσεράκοντα = forty ⟶ ZH: 四十 | EN: forty
+8 ἡμέρας = days (day) ⟶ ZH: 天 | EN: days
+9 πειραζόμενος = being tempted (to test/tempt) ⟶ ZH: 试探 | EN: being tempted
+10 ὑπὸ = by (by/under) ⟶ ZH: 受 | EN: by
+11 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 σατανᾶ = Satan ⟶ ZH: 撒但 | EN: Satan
+13 καὶ = And ⟶ ZH: 并 | EN: and
+14 ἦν = He was (to be) ⟶ ZH: 同在 | EN: He was
+15 μετὰ = with (with/after) ⟶ ZH: 与 | EN: with
+16 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+17 θηρίων· = wild animals; (wild animal) ⟶ ZH: 野兽 | EN: —
+18 καὶ = and ⟶ ZH: — | EN: and
+19 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+20 ἄγγελοι = angels (angel) ⟶ ZH: 天使 | EN: —
+21 διηκόνουν = were ministering (to serve) ⟶ ZH: 服事 | EN: were ministering
+22 αὐτῷ = to Him. (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+
+## 41:1:14
+JA: さてヨハネが引き渡された後、イエスはガリラヤに来て、神の福音を宣べ伝え、
+1 Καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 μετὰ = after (with/after) ⟶ ZH: 以后 | EN: after
+3 δὲ = And (but/and) ⟶ ZH: — | EN: —
+4 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+5 παραδοθῆναι = delivering up (to deliver) ⟶ ZH: 交出去 | EN: delivering up
+6 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 Ἰωάννην = of John (John) ⟶ ZH: 约翰 | EN: of John
+8 ἦλθεν = came (to come/go) ⟶ ZH: 来 | EN: came
+9 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+11 εἰς = into (toward) ⟶ ZH: 到 | EN: —
+12 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 Γαλιλαίαν = Galilee ⟶ ZH: 加利利 | EN: Galilee
+14 κηρύσσων = proclaiming (to preach) ⟶ ZH: 宣讲 | EN: proclaiming
+15 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+16 εὐαγγέλιον = gospel ⟶ ZH: 福音 | EN: —
+17 τῆς = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 βασιλείας = kingdom ⟶ (직역에 없음: 짝 짓지 말 것)
+19 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+20 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God

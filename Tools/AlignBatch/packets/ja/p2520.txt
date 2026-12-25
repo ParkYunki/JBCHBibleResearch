@@ -1,0 +1,243 @@
+## 42:6:44
+JA: 木はそれぞれ、その実によって知られる。いばらからいちじくを集めることはなく、野ばらからぶどうを摘むこともない。
+1 ἕκαστον = Each ⟶ ZH: 每 | EN: each
+2 γὰρ = for ⟶ ZH: 因为 | EN: for
+3 δένδρον = tree ⟶ ZH: 树 | EN: tree
+4 ἐκ = by (out from) ⟶ ZH: 凭着 | EN: —
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+6 ἰδίου = own (one's own/private) ⟶ ZH: 自己 | EN: own
+7 καρποῦ = fruit ⟶ ZH: 果子 | EN: fruit
+8 γινώσκεται = is known. (to know) ⟶ ZH: 认出来 | EN: is known
+9 οὐ = Not (no) ⟶ ZH: 不是 | EN: not
+10 γὰρ = for ⟶ ZH: — | EN: for
+11 ἐξ = from (out from) ⟶ ZH: 从 | EN: from
+12 ἀκανθῶν = thorns (a thorn) ⟶ ZH: 荆棘 | EN: thorns
+13 συλλέγουσιν = do they gather (to collect) ⟶ ZH: 摘 | EN: gather
+14 σῦκα = figs (fig) ⟶ ZH: 无花果 | EN: figs
+15 οὐδὲ = nor (and not) ⟶ ZH: 也不是 | EN: nor
+16 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+17 βάτου = a bramble bush (thorn bush) ⟶ ZH: 蒺藜 | EN: bramble
+18 σταφυλὴν = grapes ⟶ ZH: 葡萄 | EN: —
+19 τρυγῶσιν = gather they. (to harvest) ⟶ ZH: 摘 | EN: —
+
+## 42:6:45
+JA: 善い人は心の善い倉から善いものを出し、悪い人は悪い倉から悪いものを出す。心に満ちているものを口が語るからである。
+1 Ὁ = The (the/this/who) ⟶ ZH: — | EN: The
+2 ἀγαθὸς = good (good-doer) ⟶ ZH: 善 | EN: good
+3 ἄνθρωπος = man (a human) ⟶ ZH: 人 | EN: man
+4 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+5 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἀγαθοῦ = good (good-doer) ⟶ ZH: 善 | EN: good
+7 θησαυροῦ = treasure ⟶ ZH: 所存 | EN: treasure
+8 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 καρδίας = [his] heart (heart) ⟶ ZH: 心里 | EN: his heart
+10 αὐτοῦ = of him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 προφέρει = brings forth (to bring out) ⟶ ZH: 发出 | EN: brings forth
+12 τὸ = that which [is] (the/this/who) ⟶ ZH: — | EN: is
+13 ἀγαθόν = good, (good-doer) ⟶ ZH: 善 | EN: good
+14 καὶ = and ⟶ ZH: — | EN: and
+15 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+16 πονηρὸς = evil (evil/bad) ⟶ ZH: 恶 | EN: evil
+17 ἄνθρωπος = man (a human) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 ἐκ = out of (out from) ⟶ ZH: 从 | EN: out of
+19 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+20 πονηροῦ = evil (evil/bad) ⟶ ZH: 恶 | EN: evil
+21 θησαυροῦ = treasure ⟶ (직역에 없음: 짝 짓지 말 것)
+22 τῆς = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+23 καρδίας = heart ⟶ (직역에 없음: 짝 짓지 말 것)
+24 αὑτοῦ = his own (my/your/him-self) ⟶ (직역에 없음: 짝 짓지 말 것)
+25 προφέρει = brings forth (to bring out) ⟶ ZH: 发出 | EN: brings forth
+26 τὸ = that which [is] (the/this/who) ⟶ ZH: — | EN: is
+27 πονηρόν· = evil; (evil/bad) ⟶ ZH: 恶 | EN: evil
+28 ἐκ = Out of (out from) ⟶ ZH: — | EN: out
+29 γὰρ = for ⟶ ZH: 因为 | EN: for
+30 τοῦ = of the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+31 περισσεύματος = overflow ⟶ ZH: 充满 | EN: —
+32 τῆς = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+33 καρδίας = of his heart (heart) ⟶ ZH: 心里 | EN: heart
+34 λαλεῖ = speaks (to speak) ⟶ ZH: 说出来 | EN: speaks
+35 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+36 στόμα = mouth ⟶ ZH: 口 | EN: mouth
+37 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:6:46
+JA: なぜ私を『主よ、主よ』と呼びながら、私の言うことを行わないのか。
+1 τί = Why (which?) ⟶ ZH: 为什么 | EN: why
+2 δέ = now (but/and) ⟶ ZH: — | EN: —
+3 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+4 καλεῖτε· = do you call: (to call) ⟶ ZH: 称呼 | EN: do you call
+5 κύριε = Lord ⟶ ZH: 主 | EN: Lord
+6 κύριε = Lord, (lord) ⟶ ZH: 主 | EN: Lord
+7 καὶ = and ⟶ ZH: 却 | EN: and
+8 οὐ = not (no) ⟶ ZH: 不 | EN: not
+9 ποιεῖτε = do (to do/make) ⟶ ZH: 遵行 | EN: do
+10 ἃ = what (which) ⟶ ZH: 所 | EN: what
+11 λέγω; = I say? (to speak) ⟶ ZH: 说 | EN: I say
+
+## 42:6:47
+JA: 私のもとに来て、私の言葉を聞いて行う者がどんな人に似ているか、あなたがたに示そう。
+1 Πᾶς = Everyone (all) ⟶ ZH: 凡 | EN: Everyone
+2 ὁ = who (the/this/who) ⟶ ZH: — | EN: who
+3 ἐρχόμενος = is coming (to come/go) ⟶ ZH: 来 | EN: is coming
+4 πρός = to (to/with) ⟶ ZH: 到 | EN: to
+5 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ἀκούων = hearing (to hear) ⟶ ZH: 听见 | EN: hearing
+8 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+9 τῶν = the (the/this/who) ⟶ ZH: — | EN: —
+10 λόγων = words (word) ⟶ ZH: 话 | EN: words
+11 καὶ = and ⟶ ZH: 又 | EN: and
+12 ποιῶν = doing (to do/make) ⟶ ZH: 行 | EN: doing
+13 αὐτούς = them, (he/she/it/self) ⟶ ZH: — | EN: them
+14 ὑποδείξω = I will show (to show) ⟶ ZH: 指示 | EN: I will show
+15 ὑμῖν = you ⟶ ZH: 你们 | EN: you
+16 τίνι = to whom (which?) ⟶ ZH: 什么人 | EN: to whom
+17 ἐστὶν = he is (to be) ⟶ ZH: — | EN: he is
+18 ὅμοιος = like. (like) ⟶ ZH: 像 | EN: like
+
+## 42:6:48
+JA: それは家を建てるとき、地を深く掘り下げ、岩の上に土台を据えた人に似ている。洪水が起こって奔流がその家に押し寄せても、それを揺り動かすことはできなかった。よく建てられていたからである。
+1 ὅμοιός = Like ⟶ ZH: 像 | EN: like
+2 ἐστιν = he is (to be) ⟶ ZH: — | EN: he is
+3 ἀνθρώπῳ = to a man (a human) ⟶ ZH: 一个人 | EN: to a man
+4 οἰκοδομοῦντι = building (to build) ⟶ ZH: 盖 | EN: building
+5 οἰκίαν = a house (home) ⟶ ZH: 房子 | EN: a house
+6 ὃς = who (which) ⟶ ZH: — | EN: who
+7 ἔσκαψεν = dug (to dig) ⟶ ZH: 挖 | EN: dug
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἐβάθυνεν = he deepened (to dig deep) ⟶ ZH: 深 | EN: deepened
+10 καὶ = and ⟶ ZH: — | EN: and
+11 ἔθηκεν = he laid (to place) ⟶ ZH: 安 | EN: laid
+12 θεμέλιον = a foundation (foundation) ⟶ ZH: 根基 | EN: a foundation
+13 ἐπὶ = on (upon/to/against) ⟶ ZH: 上 | EN: on
+14 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+15 πέτραν = rock. (rock) ⟶ ZH: 磐石 | EN: rock
+16 πλημμύρης = when a flood (flood) ⟶ ZH: 大水 | EN: flood
+17 δὲ = then (but/and) ⟶ ZH: — | EN: —
+18 γενομένης = having come (to be) ⟶ ZH: 发 | EN: having come
+19 προσέρηξεν = burst upon (to strike upon) ⟶ ZH: 冲 | EN: —
+20 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+21 ποταμὸς = stream (river) ⟶ ZH: 河水 | EN: stream
+22 τῇ = the (the/this/who) ⟶ ZH: — | EN: the
+23 οἰκίᾳ = house (home) ⟶ ZH: 房子 | EN: house
+24 ἐκείνῃ = that, (that) ⟶ ZH: 那 | EN: that
+25 καὶ = and ⟶ ZH: — | EN: and
+26 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+27 ἴσχυσεν = was able (be strong) ⟶ ZH: 能 | EN: able
+28 σαλεῦσαι = to shake ⟶ ZH: 摇动 | EN: to shake
+29 αὐτὴν = it (he/she/it/self) ⟶ ZH: 它 | EN: it
+30 διὰ = because (through/because of) ⟶ ZH: 因为 | EN: —
+31 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+32 καλῶς = well ⟶ ZH: 得好 | EN: —
+33 οἰκοδομῆσθαι = to have been built (to build) ⟶ ZH: 盖造 | EN: —
+34 αὐτήν = it (he/she/it/self) ⟶ ZH: 它 | EN: it
+35 ἐπὶ = upon (upon/to/against) ⟶ (직역에 없음: 짝 짓지 말 것)
+36 τὴν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+37 πέτραν = rock. (rock) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:6:49
+JA: しかし聞いても行わない者は、土台なしに地面に家を建てた人に似ている。奔流がその家に押し寄せると、たちまち倒れてしまい、その家の崩壊はひどいものであった。」
+1 Ὁ = The [one] (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 ἀκούσας = having heard (to hear) ⟶ ZH: 听见 | EN: heard
+4 καὶ = and ⟶ ZH: 而 | EN: and
+5 μὴ = not ⟶ ZH: 不 | EN: not
+6 ποιήσας = having done (to do/make) ⟶ ZH: 行 | EN: having
+7 ὅμοιός = like ⟶ ZH: 像 | EN: like
+8 ἐστιν = it is (to be) ⟶ ZH: — | EN: —
+9 ἀνθρώπῳ = to a man (a human) ⟶ ZH: 人 | EN: to a man
+10 οἰκοδομήσαντι = having built (to build) ⟶ ZH: 盖 | EN: built
+11 οἰκίαν = a house (home) ⟶ ZH: 房子 | EN: a house
+12 ἐπὶ = on (upon/to/against) ⟶ ZH: 在 | EN: on
+13 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+14 γῆν = ground (earth) ⟶ ZH: 地 | EN: —
+15 χωρὶς = without ⟶ ZH: 没有 | EN: without
+16 θεμελίου = a foundation (foundation) ⟶ ZH: 根基 | EN: a foundation
+17 ᾗ = on which (which) ⟶ ZH: — | EN: —
+18 προσέρηξεν = burst (to strike upon) ⟶ ZH: 冲 | EN: —
+19 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+20 ποταμός = stream, (river) ⟶ ZH: 河水 | EN: stream
+21 καὶ = and ⟶ ZH: — | EN: and
+22 εὐθὺς = immediately ⟶ ZH: 随即 | EN: immediately
+23 συνέπεσεν = it fell, (be downcast) ⟶ ZH: 倒塌了 | EN: it fell
+24 καὶ = and ⟶ ZH: 并且 | EN: and
+25 ἐγένετο = was (to be) ⟶ ZH: — | EN: is
+26 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+27 ῥῆγμα = ruin (destruction) ⟶ ZH: 毁坏 | EN: ruin
+28 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+29 οἰκίας = house (home) ⟶ ZH: 房子 | EN: house
+30 ἐκείνης = that ⟶ ZH: 那 | EN: that
+31 μέγα = great [one]. (great) ⟶ ZH: 很大 | EN: great
+
+## 42:7:1
+JA: 彼は民の聞いているところで自分の言葉をすべて語り終えると、カペナウムに入った。
+1 Ἐπειδὴ = And since (since) ⟶ ZH: — | EN: —
+2 ἐπλήρωσεν = He had completed (to fulfill) ⟶ ZH: 讲完了 | EN: completed
+3 πάντα = all ⟶ ZH: 一切 | EN: all
+4 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+5 ῥήματα = declarations (declaration) ⟶ ZH: 话 | EN: —
+6 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+7 εἰς = in (toward) ⟶ ZH: 对 | EN: in
+8 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+9 ἀκοὰς = hearing ⟶ ZH: — | EN: —
+10 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+11 λαοῦ = people, (a people) ⟶ ZH: 百姓 | EN: people
+12 εἰσῆλθεν = He entered (to enter) ⟶ ZH: 进了 | EN: —
+13 εἰς = into (toward) ⟶ ZH: — | EN: into
+14 Καφαρναούμ = Capernaum. (Capernaum) ⟶ ZH: 迦百农 | EN: Capernaum
+
+## 42:7:2
+JA: さて、ある百卒長の僕が病気で死にかけていた。この僕は彼にとって大切な者であった。
+1 ἑκατοντάρχου = Of a centurion (centurion) ⟶ ZH: 百夫长的 | EN: —
+2 δέ = then (but/and) ⟶ ZH: — | EN: —
+3 τινος = a certain (one) ⟶ ZH: 一个 | EN: a certain
+4 δοῦλος = servant (slave) ⟶ ZH: 奴仆 | EN: servant
+5 κακῶς = sick (badly) ⟶ ZH: 害病 | EN: —
+6 ἔχων = being (to have/be) ⟶ ZH: 害病 | EN: being
+7 ἤμελλεν = was about (to ensue) ⟶ ZH: 快要 | EN: was about
+8 τελευτᾶν = to die (to decease) ⟶ ZH: 死了 | EN: to die
+9 ὃς = who (which) ⟶ ZH: 奴仆 | EN: who
+10 ἦν = was (to be) ⟶ ZH: 是 | EN: was
+11 αὐτῷ = to him (he/she/it/self) ⟶ ZH: 他 | EN: —
+12 ἔντιμος = valued highly. (valued/honored) ⟶ ZH: 看重 | EN: valued
+
+## 42:7:3
+JA: 彼はイエスのことを聞いて、ユダヤ人の長老たちを彼のもとに遣わし、来て僕を救ってくださるように願った。
+1 ἀκούσας = Having heard (to hear) ⟶ ZH: 听见 | EN: having heard
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 περὶ = about ⟶ ZH: — | EN: about
+4 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰησοῦ = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+6 ἀπέστειλεν = he sent (to send) ⟶ ZH: 托 | EN: he sent
+7 πρὸς = to (to/with) ⟶ ZH: — | EN: to
+8 αὐτὸν = Him (he/she/it/self) ⟶ ZH: — | EN: Him
+9 πρεσβυτέρους = elders (elder) ⟶ ZH: 长老 | EN: elders
+10 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+11 Ἰουδαίων = Jews (Jewish) ⟶ ZH: 犹太人的 | EN: Jews
+12 ἐρωτῶν = begging (to ask) ⟶ ZH: 求 | EN: —
+13 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+14 ὅπως = that ⟶ ZH: — | EN: that
+15 ἐλθὼν = having come (to come/go) ⟶ ZH: 来 | EN: having come
+16 διασώσῃ = He may save (to save) ⟶ ZH: 救 | EN: save
+17 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+18 δοῦλον = servant (slave) ⟶ ZH: 奴仆 | EN: servant
+19 αὐτοῦ = of him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:7:4
+JA: 彼らはイエスのもとに来て、熱心に彼に願って言った。「あの人は、あなたにこのことをしていただくのにふさわしい人です。
+1 οἱ = <the> (the/this/who) ⟶ ZH: 他们 | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 παραγενόμενοι = having come (to come) ⟶ ZH: 到了 | EN: having come
+4 πρὸς = to (to/with) ⟶ ZH: 那里 | EN: to
+5 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+7 παρεκάλουν = they were begging (to plead/comfort) ⟶ ZH: 求 | EN: —
+8 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+9 σπουδαίως = earnestly (diligently) ⟶ ZH: 恳切地 | EN: earnestly
+10 λέγοντες = saying (to speak) ⟶ ZH: 说 | EN: saying
+11 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+12 ἄξιός = Worthy ⟶ ZH: 配得 | EN: worthy
+13 ἐστιν = he is (to be) ⟶ ZH: 是 | EN: He is
+14 ᾧ = to whom (which) ⟶ ZH: 他 | EN: to whom
+15 παρέξῃ = You will grant (to furnish occasion) ⟶ ZH: 给 | EN: —
+16 τοῦτο· = this; (this/he/she/it) ⟶ ZH: 这事 | EN: this

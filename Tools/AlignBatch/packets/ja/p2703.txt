@@ -1,0 +1,215 @@
+## 44:3:24
+JA: また、サムエルをはじめ、その後に続いて語ったすべての預言者たちも、この時について告げ知らせました。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 πάντες = all ⟶ ZH: 众 | EN: all
+3 δὲ = now (but/and) ⟶ ZH: — | EN: —
+4 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+5 προφῆται = prophets (prophet) ⟶ ZH: 先知 | EN: prophets
+6 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+7 Σαμουὴλ = Samuel ⟶ ZH: 撒母耳 | EN: Samuel
+8 καὶ = and ⟶ ZH: — | EN: and
+9 τῶν = those (the/this/who) ⟶ ZH: — | EN: those
+10 καθεξῆς = subsequently (in order) ⟶ ZH: — | EN: —
+11 ὅσοι = as many as (just as/how much) ⟶ ZH: 凡 | EN: as many as
+12 ἐλάλησαν = spoke (to speak) ⟶ ZH: 说预言 | EN: spoke
+13 καὶ = also (and) ⟶ ZH: 也 | EN: also
+14 κατήγγειλαν = told of (to proclaim) ⟶ ZH: 宣告了 | EN: —
+15 τὰς = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 ἡμέρας = days (day) ⟶ ZH: 日子 | EN: days
+17 ταύτας = these, (this/he/she/it) ⟶ ZH: 这些 | EN: these
+
+## 44:3:25
+JA: あなたがたは預言者たちの子孫であり、神があなたがたの先祖と結ばれた契約の子孫です。神はアブラハムに、『あなたの子孫によって、地上のすべての民族は祝福を受ける』と言われました。
+1 ὑμεῖς = You yourselves (you) ⟶ ZH: 你们 | EN: —
+2 ἐστε = are (to be) ⟶ ZH: 是 | EN: are
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 υἱοὶ = sons (son) ⟶ ZH: 子孙 | EN: sons
+5 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+6 προφητῶν = prophets (prophet) ⟶ ZH: 先知的 | EN: prophets
+7 καὶ = and ⟶ ZH: 也 | EN: and
+8 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 διαθήκης = covenant ⟶ ZH: 约 | EN: covenant
+10 ἧς = that (which) ⟶ ZH: 所 | EN: that
+11 διέθετο = made (to make a covenant) ⟶ ZH: 立 | EN: made
+12 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 θεὸς = God ⟶ ZH: 上帝 | EN: God
+14 πρὸς = with (to/with) ⟶ ZH: 与 | EN: —
+15 τοὺς = the (the/this/who) ⟶ ZH: — | EN: the
+16 πατέρας = fathers (father) ⟶ ZH: 祖宗 | EN: fathers
+17 ὑμῶν = of you (you) ⟶ ZH: 你们 | EN: —
+18 λέγων = saying (to speak) ⟶ ZH: 说 | EN: saying
+19 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+20 Ἀβραάμ· = Abraham; (Abraham) ⟶ ZH: 亚伯拉罕 | EN: Abraham
+21 καὶ = And ⟶ ZH: — | EN: And
+22 ἐν = in (in/on/among) ⟶ ZH: 因 | EN: in
+23 τῷ = the (the/this/who) ⟶ ZH: — | EN: —
+24 σπέρματί = seed ⟶ ZH: 后裔 | EN: Seed
+25 σου = of you (you) ⟶ ZH: 你的 | EN: —
+26 ἐνευλογηθήσονται = will be blessed (be blessed) ⟶ ZH: 得福 | EN: blessed
+27 πᾶσαι = all ⟶ ZH: 万 | EN: all
+28 αἱ = the (the/this/who) ⟶ ZH: — | EN: —
+29 πατριαὶ = families (family line) ⟶ ZH: 族 | EN: families
+30 τῆς = of the (the/this/who) ⟶ ZH: — | EN: —
+31 γῆς = earth.’ (earth) ⟶ ZH: 地上 | EN: earth
+
+## 44:3:26
+JA: 神は、まずあなたがたのために、その僕を起こし、あなたがたを祝福するために遣わされました。それは、あなたがた一人一人を悪から立ち返らせるためです。」
+1 ὑμῖν = To you (you) ⟶ ZH: 你们 | EN: to you
+2 πρῶτον = first ⟶ ZH: 先 | EN: first
+3 ἀναστήσας = having raised up (to arise) ⟶ ZH: 兴起了 | EN: having raised up
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 θεὸς = God ⟶ ZH: 上帝 | EN: God
+6 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+7 παῖδα = servant (child) ⟶ ZH: 仆人 | EN: —
+8 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+9 Ἰησοῦν = Jesus (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+10 ἀπέστειλεν = sent (to send) ⟶ ZH: 差 | EN: sent
+11 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+12 εὐλογοῦντα = blessing (to praise/bless) ⟶ ZH: 赐福 | EN: blessing
+13 ὑμᾶς = you ⟶ ZH: 你们 | EN: you
+14 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+15 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 ἀποστρέφειν = turning away (to turn away) ⟶ ZH: 回转 | EN: turning away
+17 ἕκαστον = each ⟶ ZH: 各人 | EN: each
+18 ἀπὸ = from (away from) ⟶ ZH: 离开 | EN: from
+19 τῶν = the (the/this/who) ⟶ ZH: — | EN: —
+20 πονηριῶν = wickednesses (evil) ⟶ ZH: 恶行 | EN: —
+21 ὑμῶν = of you. (you) ⟶ ZH: 你们的 | EN: —
+
+## 44:4:1
+JA: 彼らが民に語っていると、祭司たちと宮の守衛長とサドカイ人たちが、彼らのところにやって来た。
+1 Λαλούντων = When are speaking (to speak) ⟶ ZH: 说话 | EN: speaking
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 αὐτῶν = they (he/she/it/self) ⟶ ZH: 他们 | EN: they
+4 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+5 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+6 λαὸν = people (a people) ⟶ ZH: 百姓 | EN: people
+7 ἐπέστησαν = came (to approach) ⟶ ZH: 来到 | EN: came
+8 αὐτοῖς = upon them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+9 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἱερεῖς = priests (priest) ⟶ ZH: 祭司们 | EN: priests
+11 καὶ = and ⟶ ZH: 和 | EN: and
+12 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+13 στρατηγὸς = captain (officer/magistrate) ⟶ ZH: 守殿官 | EN: —
+14 τοῦ = of the (the/this/who) ⟶ ZH: 守殿官 | EN: of the
+15 ἱεροῦ = temple ⟶ ZH: 守殿官 | EN: temple
+16 καὶ = and ⟶ ZH: 并 | EN: and
+17 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+18 Σαδδουκαῖοι = Sadducees, (Sadducee) ⟶ ZH: 撒都该人 | EN: Sadducees
+
+## 44:4:2
+JA: 彼らが民を教え、イエスにおける死人の中からの復活を宣べ伝えていることに、いらだったのである。
+1 διαπονούμενοι = being distressed (be vexed) ⟶ ZH: 恼怒 | EN: being
+2 διὰ = because of (through/because of) ⟶ ZH: 因为 | EN: because of
+3 τὸ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 διδάσκειν = teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+5 αὐτοὺς = of theirs (he/she/it/self) ⟶ ZH: 他们 | EN: —
+6 τὸν = to the (the/this/who) ⟶ ZH: — | EN: —
+7 λαὸν = people (a people) ⟶ ZH: 百姓 | EN: people
+8 καὶ = and ⟶ ZH: 又 | EN: and
+9 καταγγέλλειν = [their] proclaiming (to proclaim) ⟶ ZH: 传讲 | EN: —
+10 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+11 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 Ἰησοῦ = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+13 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+14 ἀνάστασιν = resurrection ⟶ ZH: 复活 | EN: resurrection
+15 τὴν = that (the/this/who) ⟶ ZH: — | EN: —
+16 ἐκ = out from ⟶ ZH: 从 | EN: out
+17 νεκρῶν· = [the] dead; (dead) ⟶ ZH: 死人 | EN: the dead
+
+## 44:4:3
+JA: そして二人に手をかけ、翌日まで留置しておいた。もう夕方だったからである。
+1 καὶ = and ⟶ ZH: 于是 | EN: and
+2 ἐπέβαλον = they laid (to put on/seize) ⟶ ZH: 拿住 | EN: they laid
+3 αὐτοῖς = on them (he/she/it/self) ⟶ ZH: 他们 | EN: on them
+4 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+5 χεῖρας = hands (hand) ⟶ ZH: 下手 | EN: hands
+6 καὶ = and ⟶ ZH: — | EN: and
+7 ἔθεντο = put [them] (to place) ⟶ ZH: 押 | EN: put them
+8 εἰς = in (toward) ⟶ ZH: — | EN: in
+9 τήρησιν = custody (jail/keeping) ⟶ ZH: 押 | EN: custody
+10 εἰς = until (toward) ⟶ ZH: 到 | EN: until
+11 τὴν = the (the/this/who) ⟶ ZH: — | EN: —
+12 αὔριον· = next day; (tomorrow) ⟶ ZH: 第二天 | EN: next day
+13 ἦν = it was (to be) ⟶ ZH: — | EN: it was
+14 γὰρ = for ⟶ ZH: 因为 | EN: for
+15 ἑσπέρα = evening ⟶ ZH: 晚了 | EN: evening
+16 ἤδη = already. (already) ⟶ ZH: 已经 | EN: already
+
+## 44:4:4
+JA: しかし、言葉を聞いた人々の多くが信じ、男の数はおよそ五千人になった。
+1 πολλοὶ = Many (much) ⟶ ZH: 许多 | EN: many
+2 δὲ = however (but/and) ⟶ ZH: 但 | EN: —
+3 τῶν = of those (the/this/who) ⟶ ZH: 人 | EN: of those
+4 ἀκουσάντων = having heard (to hear) ⟶ ZH: 听 | EN: hearing
+5 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+6 λόγον = word ⟶ ZH: 道 | EN: word
+7 ἐπίστευσαν· = believed; (to trust (in)) ⟶ ZH: 信了 | EN: believed
+8 καὶ = and ⟶ ZH: — | EN: and
+9 ἐγενήθη = became (to be) ⟶ ZH: 有 | EN: became
+10 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ἀριθμὸς = number ⟶ ZH: 数目 | EN: number
+12 τῶν = of the (the/this/who) ⟶ ZH: — | EN: —
+13 ἀνδρῶν = men (man) ⟶ ZH: 男人的 | EN: men
+14 ὡς = about (which/how) ⟶ ZH: 约 | EN: —
+15 χιλιάδες = thousand ⟶ ZH: 千 | EN: thousand
+16 πέντε = five. (five) ⟶ ZH: 五 | EN: five
+
+## 44:4:5
+JA: 翌日、彼らの議員、長老、律法学者たちがエルサレムに集まった。
+1 Ἐγένετο = It came to pass (to be)
+2 δὲ = then (but/and)
+3 ἐπὶ = on (upon/to/against)
+4 τὴν = the (the/this/who)
+5 αὔριον = next day (tomorrow)
+6 συναχθῆναι = assembling (to assemble)
+7 αὐτῶν = their (he/she/it/self)
+8 τοὺς = <the> (the/this/who)
+9 ἄρχοντας = rulers (ruler)
+10 καὶ = and
+11 τοὺς = <the> (the/this/who)
+12 πρεσβυτέρους = elders (elder)
+13 καὶ = and
+14 τοὺς = <the> (the/this/who)
+15 γραμματεῖς = scribes (scribe)
+16 ἐν = [6] in (in/on/among)
+17 Ἰερουσαλὴμ = Jerusalem
+
+## 44:4:6
+JA: 大祭司アンナス、カヤパ、ヨハネ、アレキサンデル、そのほか大祭司の一族の者もみな一緒であった。
+1 καὶ = and ⟶ ZH: 还有 | EN: and
+2 Ἅννας = Annas ⟶ ZH: 亚那 | EN: Annas
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἀρχιερεὺς = high priest (high-priest) ⟶ ZH: 大祭司 | EN: priest
+5 καὶ = and ⟶ ZH: — | EN: and
+6 Καϊάφας = Caiaphas ⟶ ZH: 该亚法 | EN: Caiaphas
+7 καὶ = and ⟶ ZH: — | EN: and
+8 Ἰωάννης = John ⟶ ZH: 约翰 | EN: John
+9 καὶ = and ⟶ ZH: — | EN: and
+10 Ἀλέξανδρος = Alexander ⟶ ZH: 亚历山大 | EN: Alexander
+11 καὶ = and ⟶ ZH: 并 | EN: and
+12 ὅσοι = as many as (just as/how much) ⟶ ZH: 凡 | EN: as many as
+13 ἦσαν = were (to be) ⟶ ZH: 是 | EN: were
+14 ἐκ = of (out from) ⟶ ZH: — | EN: of
+15 γένους = descent (family) ⟶ ZH: 亲族 | EN: —
+16 ἀρχιερατικοῦ = high-priestly, (high-priestly) ⟶ ZH: 大祭司的 | EN: —
+
+## 44:4:7
+JA: 彼らは二人を真ん中に立たせて尋ねた。「何の力によって、また何の名によって、あなたがたはこのことをしたのか。」
+1 καὶ = And ⟶ ZH: — | EN: and
+2 στήσαντες = having placed (to stand) ⟶ ZH: 站 | EN: having
+3 αὐτοὺς = them (he/she/it/self) ⟶ ZH: 他们 | EN: them
+4 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+5 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+6 μέσῳ = midst ⟶ ZH: 中间 | EN: midst
+7 ἐπυνθάνοντο· = they were inquiring; (to inquire) ⟶ ZH: 查问 | EN: they were inquiring
+8 ἐν = In (in/on/among) ⟶ ZH: 凭着 | EN: In
+9 ποίᾳ = what (what?) ⟶ ZH: 什么 | EN: what
+10 δυνάμει = power ⟶ ZH: 能力 | EN: power
+11 ἢ = or (or/than) ⟶ ZH: — | EN: or
+12 ἐν = in (in/on/among) ⟶ ZH: 奉 | EN: in
+13 ποίῳ = what (what?) ⟶ ZH: 谁 | EN: what
+14 ὀνόματι = name ⟶ ZH: 名 | EN: name
+15 ἐποιήσατε = did (to do/make) ⟶ ZH: 做 | EN: did
+16 τοῦτο = this (this/he/she/it) ⟶ ZH: 这事 | EN: this
+17 ὑμεῖς; = you yourselves? (you) ⟶ ZH: 你们 | EN: —

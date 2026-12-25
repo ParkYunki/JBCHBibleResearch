@@ -1,0 +1,188 @@
+## 26:41:4
+JA: 彼がその長さを測ると二十キュビト、幅は二十キュビトで、本殿の前にあった。彼はわたしに言った。「これが至聖所である。」
+1 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: And he measures
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 אָרְכּוֹ = length its (length) ⟶ ZH: 长 | EN: its
+4 עֶשְׂרִים = twenty ⟶ ZH: 二十 | EN: —
+5 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+6 וְרֹחַב = and [the] breadth (width) ⟶ ZH: 宽 | EN: —
+7 עֶשְׂרִים = [was] twenty ⟶ ZH: 二十 | EN: —
+8 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+9 אֶל־ = to ⟶ ZH: 在 | EN: to
+10 פְּנֵי = [the] face of (face) ⟶ ZH: 前面 | EN: —
+11 הַהֵיכָל = the temple (temple) ⟶ ZH: 殿 | EN: the temple
+12 וַיֹּאמֶר = and he said (to say) ⟶ ZH: 说 | EN: and he says
+13 אֵלַי = to me ⟶ ZH: 对我 | EN: to me
+14 זֶה = this ⟶ ZH: 这 | EN: This
+15 קֹדֶשׁ = [is] [the] holy place of ⟶ ZH: 至圣所 | EN: Holy
+16 הַקֳּדָשִׁים = the holy places ⟶ ZH: 至圣所 | EN: —
+
+## 26:41:5
+JA: 彼が宮の壁を測ると六キュビト、脇間の幅は四キュビトで、宮の周りを囲んでいた。
+1 וַיָּמָד = and he measured (to measure) ⟶ ZH: 量 | EN: And he measures
+2 קִיר־ = [the] wall of (wall) ⟶ ZH: 墙 | EN: the wall of
+3 הַבַּיִת = the house ⟶ ZH: 殿 | EN: the house
+4 שֵׁשׁ = six ⟶ ZH: 六 | EN: —
+5 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+6 וְרֹחַב = and [the] breadth of (width) ⟶ ZH: 宽 | EN: and the breadth of
+7 הַצֵּלָע = the side-chamber (side) ⟶ ZH: 旁屋 | EN: —
+8 אַרְבַּע = [was] four (four) ⟶ ZH: 四 | EN: —
+9 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+10 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+11 סָבִיב = all around ⟶ ZH: 四围 | EN: —
+12 לַבַּיִת = to the house ⟶ ZH: 殿 | EN: —
+13 סָבִיב = all around ⟶ ZH: 围着 | EN: —
+
+## 26:41:6
+JA: 脇間は脇間の上に重なって三層、各層三十で、宮に属する壁には周りの脇間のための張り出しがあって支えとなり、宮の壁の中に差し込んで支えとはしなかった。
+1 וְהַצְּלָעוֹת = and the side-chambers ⟶ ZH: 旁屋 | EN: the side-chambers
+2 צֵלָע = side-chamber ⟶ ZH: 一间 | EN: side-chamber
+3 אֶל־ = to (to(wards)) ⟶ ZH: 挨 | EN: by
+4 צֵלָע = side-chamber ⟶ ZH: 一间 | EN: side-chamber
+5 שָׁלוֹשׁ = [were] three (three) ⟶ ZH: 三 | EN: thirty-three
+6 וּשְׁלֹשִׁים = and thirty (thirty) ⟶ ZH: 三十 | EN: thirty-three
+7 פְּעָמִים = times (beat) ⟶ ZH: 层 | EN: times
+8 וּבָאוֹת = and [were] going (to come (in)) ⟶ ZH: 伸入 | EN: they are entering
+9 בַּקִּיר = in the wall ⟶ ZH: 墙 | EN: into the wall
+10 אֲשֶׁר־ = which ⟶ ZH: — | EN: which
+11 לַבַּיִת = [belonged] to the house ⟶ ZH: 殿 | EN: house
+12 לַצְּלָעוֹת = for the side-chambers ⟶ ZH: 旁屋 | EN: side-chambers
+13 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+14 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+15 לִהְיוֹת = to be ⟶ ZH: 作为 | EN: to be taken hold of
+16 אֲחוּזִים = supports ⟶ ZH: 支撑 | EN: to be taken hold of
+17 וְלֹא־ = and not (not) ⟶ ZH: 不 | EN: they are not
+18 יִהְיוּ = they will be ⟶ ZH: 支撑 | EN: they are not
+19 אֲחוּזִים = supports ⟶ ZH: 支撑 | EN: taken hold of
+20 בְּקִיר = in [the] wall of ⟶ ZH: 墙 | EN: wall
+21 הַבָּיִת = the house ⟶ ZH: 殿 | EN: the house
+
+## 26:41:7
+JA: 脇間は上へ上へと広くなり、巡っていた。宮の周りを上へ上へと巡るものがあったので、宮の幅は上に行くほど広く、こうして人は下の層から中の層を通って上の層に上った。
+1 וְרָחֲבָה = and it was broad (to enlarge) ⟶ ZH: 宽 | EN: And it has become wider
+2 וְנָסְבָה = and it surrounded (to turn) ⟶ ZH: 围绕着 | EN: has turned
+3 לְמַעְלָה = <to> upwards <towards> ⟶ ZH: 上 | EN: even higher
+4 לְמַעְלָה = <to> upwards <towards> ⟶ ZH: 上 | EN: even higher
+5 לַצְּלָעוֹת = to the side-chambers (side) ⟶ ZH: 旁屋 | EN: toward the side-chambers
+6 כִּי = for ⟶ ZH: 因为 | EN: for
+7 מוּסַב־ = [the] surrounding of (surrounding) ⟶ ZH: 围绕 | EN: encompassment
+8 הַבַּיִת = the house ⟶ ZH: 殿 | EN: the house
+9 לְמַעְלָה = <to> upwards <towards> ⟶ ZH: 上 | EN: even higher
+10 לְמַעְלָה = <to> upwards <towards> ⟶ ZH: 上 | EN: even higher
+11 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+12 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+13 לַבַּיִת = to the house ⟶ ZH: 殿 | EN: the house
+14 עַל־ = there- ⟶ ZH: 所以 | EN: therefore
+15 כֵּן = -fore ⟶ ZH: 所以 | EN: therefore
+16 רֹחַב־ = [the] breadth (width) ⟶ ZH: 宽度 | EN: breadth
+17 לַבַּיִת = of the house ⟶ ZH: 殿 | EN: the house
+18 לְמָעְלָה = <to> upwards <towards> ⟶ ZH: 往上 | EN: upwards
+19 וְכֵן = and thus ⟶ ZH: — | EN: so
+20 הַתַּחְתּוֹנָה = the lower [story] (lower) ⟶ ZH: 下层 | EN: lower
+21 יַעֲלֶה = someone will ascend (to ascend) ⟶ ZH: 上到 | EN: goes up
+22 עַל־ = to ⟶ ZH: 上到 | EN: to
+23 הָעֶלְיוֹנָה = the upper [story] (high) ⟶ ZH: 上层 | EN: higher
+24 לַתִּיכוֹנָה = to the middle [story] (middle) ⟶ ZH: 中层 | EN: the middle
+
+## 26:41:8
+JA: わたしは、宮の周りに高い台があるのを見た。脇間の基礎は満ちた一竿で、継ぎ目まで六キュビトであった。
+1 וְרָאִיתִי = and I saw (to see) ⟶ ZH: 看见 | EN: —
+2 לַבַּיִת = [belonged] to the house (house) ⟶ ZH: 殿 | EN: house
+3 גֹּבַהּ = a height (height) ⟶ ZH: 高台 | EN: height
+4 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+5 סָבִיב = all around ⟶ ZH: 四围 | EN: —
+6 מוּסְדוֹת = [the] foundations of (appointment) ⟶ ZH: 根基 | EN: the foundations of
+7 הַצְּלָעוֹת = the side-chambers (side) ⟶ ZH: 旁屋 | EN: the side-chambers
+8 מְלוֹ = [was] [the] fullness of (fullness) ⟶ ZH: 满 | EN: of
+9 הַקָּנֶה = the reed (branch) ⟶ ZH: 一竿 | EN: the reed
+10 שֵׁשׁ = six ⟶ ZH: 六 | EN: six
+11 אַמּוֹת = cubits (cubit) ⟶ ZH: 肘 | EN: cubits
+12 אַצִּילָה = a joint (joint) ⟶ ZH: 大 | EN: —
+
+## 26:41:9
+JA: 脇間の外側の壁の厚さは五キュビトであった。宮に属する脇間の間には空き地があった。
+1 רֹחַב = [the] breadth of (width) ⟶ ZH: 厚 | EN: The breadth of
+2 הַקִּיר = the wall (wall) ⟶ ZH: 墙 | EN: wall
+3 אֲשֶׁר־ = which ⟶ ZH: — | EN: —
+4 לַצֵּלָע = [belonged] to the side-chamber ⟶ ZH: 旁屋 | EN: side-chamber
+5 אֶל־ = to (to(wards)) ⟶ ZH: — | EN: —
+6 הַחוּץ = the outside (outside) ⟶ ZH: 外 | EN: the outside
+7 חָמֵשׁ = [was] five (five) ⟶ ZH: 五 | EN: five
+8 אַמּוֹת = cubits (cubit) ⟶ ZH: 肘 | EN: cubits
+9 וַאֲשֶׁר = and which ⟶ ZH: — | EN: —
+10 מֻנָּח = [was] free space (to rest) ⟶ ZH: 余地 | EN: space
+11 בֵּית = between ⟶ ZH: 之间 | EN: —
+12 צְלָעוֹת = [the] side-chambers ⟶ ZH: 旁屋 | EN: —
+13 אֲשֶׁר = which ⟶ ZH: — | EN: —
+14 לַבָּיִת = [belonged] to the house ⟶ ZH: 殿 | EN: house
+
+## 26:41:10
+JA: 部屋と部屋の間には、宮の周りに幅二十キュビトの所があった。
+1 וּבֵין = and between (between) ⟶ ZH: 之间 | EN: and between
+2 הַלְּשָׁכוֹת = the rooms (chamber) ⟶ ZH: 屋子 | EN: —
+3 רֹחַב = [the] breadth (width) ⟶ ZH: 宽 | EN: breadth
+4 עֶשְׂרִים = [was] twenty (twenty) ⟶ ZH: 二十 | EN: twenty
+5 אַמָּה = cubit[s] (cubit) ⟶ ZH: 肘 | EN: cubits
+6 סָבִיב = around ⟶ ZH: 围绕 | EN: around
+7 לַבַּיִת = <to> the house (house) ⟶ ZH: 殿 | EN: house
+8 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+9 סָבִיב = all around ⟶ ZH: 四围 | EN: —
+
+## 26:41:11
+JA: 脇間の入口は空き地に面し、一つの入口は北に、一つの入口は南にあった。空き地の幅は周りにわたって五キュビトであった。
+1 וּפֶתַח = and [the] entrance of ⟶ ZH: 门 | EN: —
+2 הַצֵּלָע = the side-chamber (side) ⟶ ZH: 旁屋 | EN: the side-chamber
+3 לַמֻּנָּח = [was] to the free space ⟶ ZH: 余地 | EN: space
+4 פֶּתַח = an entrance ⟶ ZH: 门 | EN: —
+5 אֶחָד = one ⟶ ZH: 一 | EN: one
+6 דֶּרֶךְ = [was] [the] direction of (way) ⟶ ZH: 朝 | EN: —
+7 הַצָּפוֹן = the north (north) ⟶ ZH: 北 | EN: —
+8 וּפֶתַח = and an entrance ⟶ ZH: 门 | EN: —
+9 אֶחָד = one ⟶ ZH: 一 | EN: one
+10 לַדָּרוֹם = [was] to the south (south) ⟶ ZH: 南 | EN: —
+11 וְרֹחַב = and [the] breadth of (width) ⟶ ZH: 宽度 | EN: and the breadth of
+12 מְקוֹם = [the] place of (standing place) ⟶ ZH: — | EN: —
+13 הַמֻּנָּח = the free space ⟶ ZH: 余地 | EN: space
+14 חָמֵשׁ = [was] five (five) ⟶ ZH: 五 | EN: five
+15 אַמּוֹת = cubits (cubit) ⟶ ZH: 肘 | EN: cubits
+16 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+17 סָבִיב = all around ⟶ ZH: 四围 | EN: —
+
+## 26:41:12
+JA: 西側の、区切られた所の前にある建物は、幅七十キュビト、その建物の壁は周りにわたって厚さ五キュビト、長さ九十キュビトであった。
+1 וְהַבִּנְיָן = and the structure ⟶ ZH: 建筑 | EN: the building
+2 אֲשֶׁר = which ⟶ ZH: — | EN: that
+3 אֶל־ = [was] to (to(wards)) ⟶ ZH: 前面 | EN: the front
+4 פְּנֵי = [the] face of (face) ⟶ ZH: 前面 | EN: the front
+5 הַגִּזְרָה = the separate place (cutting|separation) ⟶ ZH: 空地 | EN: the separate place
+6 פְּאַת = [the] side of (side) ⟶ ZH: 西边 | EN: corner
+7 דֶּרֶךְ־ = [the] direction of (way) ⟶ ZH: 西边 | EN: westward
+8 הַיָּם = the sea (sea) ⟶ ZH: 西边 | EN: westward
+9 רֹחַב = [the] breadth ⟶ ZH: 宽 | EN: breadth
+10 שִׁבְעִים = [was] seventy (seventy) ⟶ ZH: 七十 | EN: seventy
+11 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+12 וְקִיר = and [the] wall of (wall) ⟶ ZH: 墙 | EN: wall
+13 הַבִּנְיָן = the structure ⟶ ZH: 建筑 | EN: the building
+14 חָמֵשׁ־ = [was] five (five) ⟶ ZH: 五 | EN: five
+15 אַמּוֹת = cubits ⟶ ZH: 肘 | EN: cubits
+16 רֹחַב = breadth ⟶ ZH: 厚 | EN: broad
+17 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+18 סָבִיב = all around ⟶ ZH: 四围 | EN: all around
+19 וְאָרְכּוֹ = and length its (length) ⟶ ZH: 长 | EN: its length
+20 תִּשְׁעִים = [was] ninety (ninety) ⟶ ZH: 九十 | EN: ninety
+21 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+
+## 26:41:13
+JA: 彼が宮を測ると長さ百キュビト、区切られた所と建物とその壁も長さ百キュビトであった。
+1 וּמָדַד = and he measured (to measure) ⟶ ZH: 量 | EN: measured
+2 אֶת־ = <obj.> ([Obj.]) ⟶ ZH: — | EN: —
+3 הַבַּיִת = the house (house) ⟶ ZH: 殿 | EN: the house
+4 אֹרֶךְ = [the] length ⟶ ZH: 长 | EN: the length
+5 מֵאָה = [was] a hundred ⟶ ZH: 一百 | EN: hundred
+6 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits
+7 וְהַגִּזְרָה = and the separate place (cutting|separation) ⟶ ZH: 空地 | EN: and the separate place
+8 וְהַבִּנְיָה = and the structure (building) ⟶ ZH: 建筑 | EN: —
+9 וְקִירוֹתֶיהָ = and walls its (wall) ⟶ ZH: 墙 | EN: walls
+10 אֹרֶךְ = [the] length ⟶ ZH: 长 | EN: the length
+11 מֵאָה = [was] a hundred ⟶ ZH: 一百 | EN: hundred
+12 אַמָּה = cubit[s] ⟶ ZH: 肘 | EN: cubits

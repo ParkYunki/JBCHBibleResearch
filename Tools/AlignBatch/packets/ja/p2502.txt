@@ -1,0 +1,202 @@
+## 42:2:37
+JA: その後やもめとなり、八十四歳になっていた。彼女は宮を離れず、断食と祈りとをもって夜も昼も仕えていた。
+1 καὶ = and ⟶ ZH: 并 | EN: and
+2 αὐτὴ = she (he/she/it/self) ⟶ ZH: — | EN: she
+3 χήρα = [was] a widow (widow) ⟶ ZH: 寡居 | EN: widow
+4 ἕως = until ⟶ ZH: 直到 | EN: —
+5 ἐτῶν = years (year) ⟶ ZH: 岁 | EN: years
+6 ὀγδοήκοντα = eighty [and] (eighty) ⟶ ZH: 八十 | EN: —
+7 τεσσάρων = four ⟶ ZH: 四 | EN: —
+8 ἣ = who (which) ⟶ ZH: — | EN: who
+9 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+10 ἀφίστατο = was departing (to leave) ⟶ ZH: 离开 | EN: depart
+11 ἀπὸ = from (away from) ⟶ (직역에 없음: 짝 짓지 말 것)
+12 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+13 ἱεροῦ = temple ⟶ ZH: 圣殿 | EN: temple
+14 νηστείαις = with fastings (fasting) ⟶ ZH: 禁食 | EN: —
+15 καὶ = and ⟶ ZH: — | EN: and
+16 δεήσεσιν = prayers (petition) ⟶ ZH: 祈求 | EN: —
+17 λατρεύουσα = serving (to minister) ⟶ ZH: 事奉 | EN: serving
+18 νύκτα = night ⟶ ZH: 夜 | EN: night
+19 καὶ = and ⟶ ZH: — | EN: and
+20 ἡμέραν· = day; (day) ⟶ ZH: 昼 | EN: day
+
+## 42:2:38
+JA: そしてちょうどその時、彼女も近づいて来て神に感謝し、エルサレムの贖いを待ち望んでいるすべての人々に、彼について語っていた。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 αὕτη = this (this/he/she/it) ⟶ (직역에 없음: 짝 짓지 말 것)
+3 αὐτῇ = she (he/she/it/self) ⟶ ZH: 她 | EN: she
+4 τῇ = at that (the/this/who) ⟶ ZH: 那 | EN: at that
+5 ὥρᾳ = hour ⟶ ZH: 时 | EN: hour
+6 ἐπιστᾶσα = having come up (to approach) ⟶ ZH: 进前来 | EN: come
+7 ἀνθωμολογεῖτο = she was giving praise (to praise) ⟶ ZH: 称谢 | EN: —
+8 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 θεῷ = to God (God) ⟶ ZH: 上帝 | EN: —
+10 καὶ = and ⟶ ZH: 又 | EN: and
+11 ἐλάλει = was speaking (to speak) ⟶ ZH: 讲论 | EN: was speaking
+12 περὶ = concerning (about) ⟶ ZH: — | EN: concerning
+13 αὐτοῦ = Him (he/she/it/self) ⟶ ZH: 这孩子 | EN: Him
+14 πᾶσιν = to all (all) ⟶ ZH: 一切 | EN: to all
+15 τοῖς = those (the/this/who) ⟶ ZH: 人 | EN: those
+16 προσδεχομένοις = waiting for (to wait for/welcome) ⟶ ZH: 等候 | EN: —
+17 λύτρωσιν = [the] redemption (redemption) ⟶ ZH: 救赎 | EN: redemption
+18 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 Ἰερουσαλήμ = of Jerusalem. (Jerusalem) ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+
+## 42:2:39
+JA: そして主の律法に従ってすべてを果たしたので、彼らはガリラヤの自分たちの町ナザレに帰った。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ὡς = when (which/how) ⟶ ZH: — | EN: when
+3 ἐτέλεσαν = they had performed (to finish) ⟶ ZH: 办完了 | EN: —
+4 πάντα = everything (all) ⟶ ZH: 一切 | EN: —
+5 τὰ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 κατὰ = according to ⟶ ZH: 照 | EN: according to
+7 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+8 νόμον = law ⟶ ZH: 律法 | EN: Law
+9 κυρίου = of [the] Lord, (lord) ⟶ ZH: 主的 | EN: of the LORD
+10 ἐπέστρεψαν = they returned (to turn) ⟶ ZH: 回 | EN: —
+11 εἰς = to (toward) ⟶ ZH: — | EN: to
+12 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 Γαλιλαίαν = Galilee ⟶ ZH: 加利利 | EN: Galilee
+14 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+15 τὴν = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+16 πόλιν = town (city) ⟶ ZH: 城 | EN: —
+17 ἑαυτῶν = of themselves (my/your/him-self) ⟶ ZH: 自己的 | EN: —
+18 Ναζαρέθ = Nazareth. (Nazareth) ⟶ ZH: 拿撒勒 | EN: Nazareth
+
+## 42:2:40
+JA: そして幼子は成長し、強くなり、知恵に満たされ、神の恵みがその上にあった。
+1 Τὸ = <the> (the/this/who) ⟶ ZH: 那 | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: and
+3 παιδίον = the Child (child) ⟶ ZH: 孩子 | EN: the Child
+4 ηὔξανεν = was continuing to grow (to grow) ⟶ ZH: 渐渐长大 | EN: —
+5 καὶ = and ⟶ ZH: — | EN: and
+6 ἐκραταιοῦτο = He was being strengthened (to strengthen) ⟶ ZH: 强健 | EN: strengthened
+7 πνεύματι = in spirit (spirit/breath) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 πληρούμενον = being filled (to fulfill) ⟶ ZH: 充满 | EN: being filled
+9 σοφίᾳ = with wisdom, (wisdom) ⟶ ZH: 智慧 | EN: with wisdom
+10 καὶ = and ⟶ ZH: 又 | EN: and
+11 χάρις = [the] grace (grace) ⟶ ZH: 恩 | EN: the grace
+12 θεοῦ = of God (God) ⟶ ZH: 上帝的 | EN: of God
+13 ἦν = was (to be) ⟶ ZH: 有 | EN: was
+14 ἐπ᾽ = upon (upon/to/against) ⟶ ZH: 在 | EN: —
+15 αὐτό = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:2:41
+JA: さて彼の両親は、毎年過越の祭りにエルサレムへ行っていた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐπορεύοντο = were going (to travel) ⟶ ZH: 上 | EN: were going
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+4 γονεῖς = parents (parent) ⟶ ZH: 父母 | EN: parents
+5 αὐτοῦ = of Him (he/she/it/self) ⟶ ZH: 他的 | EN: —
+6 κατ᾽ = every (according to) ⟶ ZH: 每 | EN: —
+7 ἔτος = year ⟶ ZH: 年 | EN: —
+8 εἰς = to (toward) ⟶ ZH: 到 | EN: to
+9 Ἰερουσαλὴμ = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+10 τῇ = at the (the/this/who) ⟶ ZH: — | EN: —
+11 ἑορτῇ = feast (festival) ⟶ ZH: 节 | EN: —
+12 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+13 πάσχα = Passover. (Passover) ⟶ ZH: 逾越 | EN: Passover
+
+## 42:2:42
+JA: そして彼が十二歳になったとき、彼らは祭りの慣例に従って上って行った。
+1 Καὶ = And ⟶ ZH: — | EN: and
+2 ὅτε = when ⟶ ZH: 当 | EN: when
+3 ἐγένετο = He was (to be) ⟶ ZH: — | EN: —
+4 ἐτῶν = years [old] (year) ⟶ ZH: 岁 | EN: years old
+5 δώδεκα = twelve ⟶ ZH: 十二 | EN: twelve
+6 ἀναβαινόντων = when were going up (to ascend) ⟶ ZH: 上去 | EN: up
+7 αὐτῶν = they (he/she/it/self) ⟶ ZH: 他们 | EN: they
+8 εἰς = into (toward) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 Ἱεροσόλυμα = Jerusalem ⟶ (직역에 없음: 짝 짓지 말 것)
+10 κατὰ = according to ⟶ ZH: 按着 | EN: according to
+11 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+12 ἔθος = custom ⟶ ZH: 规矩 | EN: custom
+13 τῆς = of the (the/this/who) ⟶ ZH: — | EN: of the
+14 ἑορτῆς = Feast (festival) ⟶ ZH: 节期的 | EN: —
+
+## 42:2:43
+JA: そして祭りの日々を終えて帰るとき、少年イエスはエルサレムに残っていた。しかし彼の両親はそれを知らなかった。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 τελειωσάντων = when having completed (to perfect) ⟶ ZH: 守满了 | EN: having
+3 τὰς = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἡμέρας = days (day) ⟶ ZH: 节期 | EN: days
+5 ἐν = in (in/on/among) ⟶ ZH: 时候 | EN: in
+6 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+7 ὑποστρέφειν = returning (to return) ⟶ ZH: 回去 | EN: returning
+8 αὐτοὺς = of them (he/she/it/self) ⟶ ZH: 他们 | EN: —
+9 ὑπέμεινεν = remained behind (to remain/endure) ⟶ ZH: 仍留 | EN: remained behind
+10 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+11 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+12 παῖς = boy (child) ⟶ ZH: 孩童 | EN: —
+13 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+14 Ἰερουσαλήμ = Jerusalem, (Jerusalem) ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+15 καὶ = But (and) ⟶ ZH: 并 | EN: —
+16 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+17 ἔγνωσαν = knew (to know) ⟶ ZH: 知道 | EN: know
+18 οἱ = the (the/this/who) ⟶ ZH: — | EN: —
+19 γονεῖς = parents (parent) ⟶ ZH: 父母 | EN: —
+20 Ἰωσὴφ = Joseph ⟶ (직역에 없음: 짝 짓지 말 것)
+21 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+22 ἡ = the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+23 μήτηρ = mother ⟶ (직역에 없음: 짝 짓지 말 것)
+24 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:2:44
+JA: しかし彼が同行者たちの中にいると思って、一日の道のりを行き、親族や知人の間で彼を捜した。
+1 νομίσαντες = Having supposed (to think) ⟶ ZH: 以为 | EN: having supposed
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 εἶναι = to be ⟶ ZH: — | EN: to be
+5 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+6 τῇ = their (the/this/who) ⟶ ZH: — | EN: —
+7 συνοδίᾳ = company (caravan) ⟶ ZH: 同行的人 | EN: company
+8 ἦλθον = they went (to come/go) ⟶ ZH: 走了 | EN: they went
+9 ἡμέρας = a day’s (day) ⟶ ZH: 一天的 | EN: a day’s
+10 ὁδὸν = journey (road) ⟶ ZH: 路程 | EN: journey
+11 καὶ = and ⟶ ZH: 就 | EN: and
+12 ἀνεζήτουν = were seeking (to search) ⟶ ZH: 找 | EN: were seeking
+13 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+14 ἐν = among (in/on/among) ⟶ ZH: 在 | EN: among
+15 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+16 συγγενεῦσιν = relatives (kindred) ⟶ ZH: 亲族 | EN: relatives
+17 καὶ = and ⟶ ZH: 和 | EN: and
+18 ἐν = in (in/on/among) ⟶ (직역에 없음: 짝 짓지 말 것)
+19 τοῖς = the (the/this/who) ⟶ ZH: — | EN: the
+20 γνωστοῖς = acquaintances. (acquainted with) ⟶ ZH: 熟识的人 | EN: acquaintances
+
+## 42:2:45
+JA: そして見つからなかったので、彼を捜しながらエルサレムに引き返した。
+1 καὶ = and ⟶ ZH: — | EN: and
+2 μὴ = not ⟶ ZH: 找不着 | EN: not
+3 εὑρόντες = having found (to find/meet) ⟶ ZH: 找不着 | EN: found
+4 αὐτόν = Him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+5 ὑπέστρεψαν = they returned (to return) ⟶ ZH: 回 | EN: —
+6 εἰς = to (toward) ⟶ ZH: — | EN: to
+7 Ἰερουσαλὴμ = Jerusalem ⟶ ZH: 耶路撒冷 | EN: Jerusalem
+8 ἀναζητοῦντες = searching (to search) ⟶ ZH: 找 | EN: —
+9 αὐτόν = Him. (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 42:2:46
+JA: そして三日の後、彼が宮で教師たちの真ん中に座り、彼らの話を聞いたり質問したりしているのを見つけた。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐγένετο = it came to pass (to be) ⟶ ZH: 过了 | EN: it came to pass
+3 μετὰ = after (with/after) ⟶ ZH: — | EN: after
+4 ἡμέρας = days (day) ⟶ ZH: 天 | EN: days
+5 τρεῖς = three ⟶ ZH: 三 | EN: three
+6 εὗρον = they found (to find/meet) ⟶ ZH: 发现 | EN: they found
+7 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+8 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+9 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+10 ἱερῷ = temple ⟶ ZH: 殿 | EN: temple
+11 καθεζόμενον = sitting (to sit down) ⟶ ZH: 坐 | EN: sitting
+12 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+13 μέσῳ = [the] midst (midst) ⟶ ZH: 中间 | EN: the midst
+14 τῶν = of the (the/this/who) ⟶ ZH: — | EN: of the
+15 διδασκάλων = teachers (teacher) ⟶ ZH: 教师 | EN: teachers
+16 καὶ = both (and) ⟶ ZH: 一面 | EN: both
+17 ἀκούοντα = hearing (to hear) ⟶ ZH: 听 | EN: hearing
+18 αὐτῶν = them (he/she/it/self) ⟶ ZH: — | EN: them
+19 καὶ = and ⟶ ZH: 一面 | EN: and
+20 ἐπερωτῶντα = questioning (to question) ⟶ ZH: 问 | EN: questioning
+21 αὐτούς = them. (he/she/it/self) ⟶ ZH: 他们 | EN: them

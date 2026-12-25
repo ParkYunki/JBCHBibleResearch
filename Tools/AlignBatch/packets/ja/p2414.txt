@@ -1,0 +1,178 @@
+## 40:27:1
+JA: さて朝になると、すべての祭司長たちと民の長老たちは、イエスを死刑にするために、彼に対して協議した。
+1 Πρωΐας = As morning (early morning) ⟶ ZH: 早晨 | EN: morning
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 γενομένης = having arrived (to be) ⟶ ZH: 到了 | EN: having
+4 συμβούλιον = counsel (counsel/council) ⟶ ZH: 商议 | EN: counsel
+5 ἔλαβον = took (to take) ⟶ ZH: 商议 | EN: took
+6 πάντες = all ⟶ ZH: 众 | EN: all
+7 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἀρχιερεῖς = chief priests (high-priest) ⟶ ZH: 祭司长 | EN: chief priests
+9 καὶ = and ⟶ ZH: 和 | EN: and
+10 οἱ = the (the/this/who) ⟶ ZH: — | EN: the
+11 πρεσβύτεροι = elders (elder) ⟶ ZH: 长老 | EN: elders
+12 τοῦ = of the (the/this/who) ⟶ ZH: 民间的 | EN: —
+13 λαοῦ = people (a people) ⟶ ZH: 民间的 | EN: people
+14 κατὰ = against (according to) ⟶ ZH: 攻击 | EN: against
+15 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 Ἰησοῦ = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+17 ὥστε = so that (so) ⟶ ZH: 要 | EN: so
+18 θανατῶσαι = they might put to death (to kill) ⟶ ZH: 处死 | EN: death
+19 αὐτόν = him, (he/she/it/self) ⟶ ZH: 他 | EN: Him
+
+## 40:27:2
+JA: そして彼を縛って連れて行き、総督ピラトに引き渡した。
+1 καὶ = And ⟶ ZH: 就 | EN: and
+2 δήσαντες = having bound (to bind) ⟶ ZH: 捆绑 | EN: having bound
+3 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+4 ἀπήγαγον = they led away [Him] (to lead away) ⟶ ZH: 带去 | EN: away
+5 καὶ = and ⟶ ZH: — | EN: and
+6 παρέδωκαν = delivered (to deliver) ⟶ ZH: 交给 | EN: delivered
+7 αὐτὸν = Him (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+8 Ποντίῳ = to Pontius (Pontius) ⟶ (직역에 없음: 짝 짓지 말 것)
+9 Πιλάτῳ = Pilate ⟶ ZH: 彼拉多 | EN: Pilate
+10 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+11 ἡγεμόνι = governor. (ruler) ⟶ ZH: 总督 | EN: governor
+
+## 40:27:3
+JA: そのとき彼を裏切ったユダは、彼が罪に定められたのを見て後悔し、その銀貨三十を祭司長たちと長老たちに返して
+1 Τότε = Then ⟶ ZH: 那时 | EN: Then
+2 ἰδὼν = having seen (to perceive) ⟶ ZH: 看见 | EN: having
+3 Ἰούδας = Judas (Judah/Judas/Jude) ⟶ ZH: 犹大 | EN: —
+4 ὁ = the [one who] (the/this/who) ⟶ ZH: — | EN: —
+5 παραδιδοὺς = betraying (to deliver) ⟶ ZH: 出卖 | EN: —
+6 αὐτὸν = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+7 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+8 κατεκρίθη = He was condemned, (to condemn) ⟶ ZH: 被定罪 | EN: He was condemned
+9 μεταμεληθεὶς = having regretted [it] (to repent) ⟶ ZH: 后悔 | EN: regretted
+10 ἔστρεψεν = he turned (to turn) ⟶ ZH: 还 | EN: —
+11 τὰ = the (the/this/who) ⟶ ZH: 那 | EN: the
+12 τριάκοντα = thirty ⟶ ZH: 三十 | EN: thirty
+13 ἀργύρια = pieces of silver (money) ⟶ ZH: 银子 | EN: pieces of silver
+14 τοῖς = to the (the/this/who) ⟶ ZH: 给 | EN: to the
+15 ἀρχιερεῦσιν = chief priests (high-priest) ⟶ ZH: 祭司长 | EN: chief priests
+16 καὶ = and ⟶ ZH: 和 | EN: and
+17 τοῖς = to the (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 πρεσβυτέροις = elders (elder) ⟶ ZH: 长老 | EN: elders
+
+## 40:27:4
+JA: 言った。「私は罪のない血を裏切って罪を犯した。」しかし彼らは言った。「我々に何の関わりがあるか。お前自身が見るがよい。」
+1 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: said
+2 ἥμαρτον = I sinned (to sin) ⟶ ZH: 犯罪了 | EN: I sinned
+3 παραδοὺς = having betrayed (to deliver) ⟶ ZH: 出卖了 | EN: having
+4 αἷμα = blood ⟶ ZH: 血 | EN: blood
+5 ἀθῷον = innocent. (innocent) ⟶ ZH: 无辜的 | EN: innocent
+6 οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 δὲ = Then (but/and) ⟶ ZH: — | EN: —
+8 εἶπαν· = they said; (to say) ⟶ ZH: 说 | EN: —
+9 τί = What [is that] (which?) ⟶ ZH: 什么 | EN: that
+10 πρὸς = to (to/with) ⟶ ZH: 与 | EN: to
+11 ἡμᾶς; = us? (I/we) ⟶ ZH: 我们 | EN: us
+12 σὺ = You yourself (you) ⟶ ZH: 你自己 | EN: —
+13 ὄψῃ = will see. (to see) ⟶ ZH: 承当 | EN: will see
+
+## 40:27:5
+JA: そして彼は銀貨を神殿に投げ込んで立ち去り、行って首をつった。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ῥίψας = having cast down (to throw/lay down) ⟶ ZH: 丢 | EN: having cast down
+3 τὰ = the (the/this/who) ⟶ ZH: 那 | EN: the
+4 ἀργύρια = pieces of silver (money) ⟶ ZH: 银子 | EN: pieces of silver
+5 εἰς = into (toward) ⟶ ZH: 在 | EN: —
+6 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+7 ναὸν = temple ⟶ ZH: 圣殿 | EN: temple
+8 ἀνεχώρησεν = he withdrew, (to leave) ⟶ ZH: 退去 | EN: —
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ἀπελθὼν = having gone away (to go away) ⟶ ZH: 出去 | EN: having gone away
+11 ἀπήγξατο = hanged himself. (to strangle) ⟶ ZH: 吊死了 | EN: himself
+
+## 40:27:6
+JA: しかし祭司長たちはその銀貨を取って言った。「これは血の代価だから、神殿の金庫に入れるのは許されない。」
+1 Οἱ = <the> (the/this/who) ⟶ ZH: — | EN: —
+2 δὲ = And (but/and) ⟶ ZH: — | EN: And
+3 ἀρχιερεῖς = the chief priests (high-priest) ⟶ ZH: 祭司长 | EN: the chief priests
+4 λαβόντες = having taken (to take) ⟶ ZH: 拿起 | EN: having taken
+5 τὰ = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἀργύρια = pieces of silver (money) ⟶ ZH: 银子 | EN: pieces of silver
+7 εἶπαν· = said; (to say) ⟶ ZH: 说 | EN: said
+8 οὐκ = Not (no) ⟶ ZH: 不 | EN: not
+9 ἔξεστιν = it is lawful (it is permitted) ⟶ ZH: 可 | EN: lawful
+10 βαλεῖν = to put (to throw) ⟶ ZH: 放 | EN: to put
+11 αὐτὰ = them (he/she/it/self) ⟶ ZH: 它 | EN: them
+12 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+13 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+14 κορβανᾶν = treasury (Corban) ⟶ ZH: 库 | EN: treasury
+15 ἐπεὶ = since [the] (since) ⟶ ZH: 因为 | EN: —
+16 τιμὴ = price (honor) ⟶ ZH: 价 | EN: price
+17 αἵματός = of blood (blood) ⟶ ZH: 血 | EN: of blood
+18 ἐστιν = it is. (to be) ⟶ ZH: 是 | EN: it is
+
+## 40:27:7
+JA: そして協議して、それで陶器師の畑を買い、旅人たちの墓地とした。
+1 Συμβούλιον = Counsel (counsel/council) ⟶ ZH: 商议 | EN: counsel
+2 δὲ = then (but/and) ⟶ ZH: 就 | EN: —
+3 λαβόντες = having taken (to take) ⟶ ZH: 用 | EN: having taken
+4 ἠγόρασαν = they bought (to buy) ⟶ ZH: 买了 | EN: they bought
+5 ἐξ = with (out from) ⟶ ZH: — | EN: with
+6 αὐτῶν = them (he/she/it/self) ⟶ ZH: 它 | EN: them
+7 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+8 ἀγρὸν = field ⟶ ZH: 田 | EN: field
+9 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+10 κεραμέως = potter ⟶ ZH: 窑户的 | EN: —
+11 εἰς = for (toward) ⟶ ZH: 作为 | EN: for
+12 ταφὴν = a burial place (burial (place)) ⟶ ZH: 埋葬 | EN: burial
+13 τοῖς = for the (the/this/who) ⟶ ZH: — | EN: —
+14 ξένοις = strangers. (foreign) ⟶ ZH: 外乡人 | EN: strangers
+
+## 40:27:8
+JA: それゆえ、その畑は今日まで血の畑と呼ばれている。
+1 διὸ = Therefore (for) ⟶ ZH: 所以 | EN: therefore
+2 ἐκλήθη = was called (to call) ⟶ ZH: 叫作 | EN: was called
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+4 ἀγρὸς = field ⟶ ZH: 田 | EN: Field
+5 ἐκεῖνος = that ⟶ ZH: 那 | EN: that
+6 ἀγρὸς = Field ⟶ ZH: 田 | EN: field
+7 αἵματος = of Blood (blood) ⟶ ZH: 血 | EN: of Blood
+8 ἕως = until ⟶ ZH: 直到 | EN: —
+9 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+10 σήμερον = this day. (today) ⟶ ZH: 今日 | EN: this day
+
+## 40:27:9
+JA: そのとき、預言者エレミヤを通して言われたことが成就した。言わく、「そして彼らは銀貨三十を取った。値をつけられた者、イスラエルの子らによって値をつけられた者の値である。
+1 Τότε = Then ⟶ ZH: 那时 | EN: Then
+2 ἐπληρώθη = was fulfilled (to fulfill) ⟶ ZH: 应验了 | EN: was fulfilled
+3 τὸ = that (the/this/who) ⟶ ZH: 话 | EN: that
+4 ῥηθὲν = having been spoken (to say) ⟶ ZH: 所说 | EN: spoken
+5 διὰ = through (through/because of) ⟶ ZH: 藉着 | EN: through
+6 Ἰερεμίου = Jeremiah ⟶ ZH: 耶利米 | EN: Jeremiah
+7 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+8 προφήτου = prophet ⟶ ZH: 先知 | EN: prophet
+9 λέγοντος· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+10 καὶ = And ⟶ ZH: — | EN: And
+11 ἔλαβον = they took (to take) ⟶ ZH: 拿了 | EN: took
+12 τὰ = the (the/this/who) ⟶ ZH: 那 | EN: the
+13 τριάκοντα = thirty ⟶ ZH: 三十 | EN: thirty
+14 ἀργύρια = pieces of silver, (money) ⟶ ZH: 银子 | EN: pieces of silver
+15 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+16 τιμὴν = price (honor) ⟶ ZH: 价钱 | EN: price
+17 τοῦ = of the [One] (the/this/who) ⟶ ZH: — | EN: —
+18 τετιμημένου = priced, (to honor) ⟶ ZH: 被估定之人 | EN: priced
+19 ὃν = whom (which) ⟶ ZH: — | EN: whom
+20 ἐτιμήσαντο = they set a price on (to honor) ⟶ ZH: 估定 | EN: —
+21 ἀπὸ = by [the] (away from) ⟶ ZH: 中 | EN: —
+22 υἱῶν = sons (son) ⟶ ZH: 人 | EN: sons
+23 Ἰσραήλ = of Israel, (Israel) ⟶ ZH: 以色列 | EN: of Israel
+
+## 40:27:10
+JA: そして主が私に命じたように、それを陶器師の畑の代価として与えた。」
+1 καὶ = and ⟶ ZH: — | EN: and
+2 ἔδωκαν = they gave (to give) ⟶ ZH: 买了 | EN: gave
+3 αὐτὰ = them (he/she/it/self) ⟶ ZH: 银子 | EN: them
+4 εἰς = for (toward) ⟶ ZH: — | EN: for
+5 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+6 ἀγρὸν = field ⟶ ZH: 田 | EN: field
+7 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: —
+8 κεραμέως = potter, (potter) ⟶ ZH: 窑户的 | EN: —
+9 καθὰ = as (as/just as) ⟶ ZH: 正如 | EN: as
+10 συνέταξέν = directed (to direct) ⟶ ZH: 吩咐 | EN: —
+11 μοι = me (I/we) ⟶ ZH: 我 | EN: me
+12 κύριος = [the] Lord (lord) ⟶ ZH: 主 | EN: the LORD

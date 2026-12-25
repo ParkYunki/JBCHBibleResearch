@@ -1,0 +1,244 @@
+## 43:8:19
+JA: そこで彼らは彼に言った。「あなたの父はどこにいるのか。」イエスは答えられた。「あなたがたは私をも私の父をも知らない。もし私を知っていたなら、私の父をも知っていたであろう。」
+1 ἔλεγον = They were saying (to speak) ⟶ ZH: 说 | EN: said
+2 οὖν = therefore (therefore/then) ⟶ ZH: 就 | EN: therefore
+3 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 对他 | EN: to Him
+4 ποῦ = Where (where?) ⟶ ZH: 哪里 | EN: Where
+5 ἐστιν = is (to be) ⟶ ZH: 在 | EN: is
+6 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+7 πατήρ = Father ⟶ ZH: 父 | EN: father
+8 σου; = of You? (you) ⟶ ZH: 你的 | EN: —
+9 Ἀπεκρίθη = Answered (to answer) ⟶ ZH: 回答 | EN: answered
+10 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+11 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+12 οὔτε = Neither ⟶ ZH: 不 | EN: neither
+13 ἐμὲ = Me myself (I/we) ⟶ ZH: 我 | EN: —
+14 οἴδατε = you know (to perceive) ⟶ ZH: 认识 | EN: known
+15 οὔτε = nor [know] (neither) ⟶ ZH: 也不 | EN: known
+16 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+17 πατέρα = Father ⟶ ZH: 父 | EN: Father
+18 μου = of Mine. (I/we) ⟶ ZH: 我的 | EN: —
+19 εἰ = If ⟶ ZH: 若是 | EN: if
+20 ἐμὲ = Me myself (I/we) ⟶ ZH: 我 | EN: —
+21 ᾔδειτε = you had known (to perceive) ⟶ ZH: 认识 | EN: known
+22 καὶ = also (and) ⟶ ZH: 也 | EN: also
+23 τὸν = the (the/this/who) ⟶ ZH: — | EN: —
+24 πατέρα = Father ⟶ ZH: 父 | EN: Father
+25 μου = of Mine (I/we) ⟶ ZH: 我的 | EN: —
+26 ἂν = then would (if) ⟶ ZH: 就 | EN: —
+27 ᾔδειτε = you have known. (to perceive) ⟶ ZH: 认识 | EN: —
+
+## 43:8:20
+JA: 彼はこれらの言葉を、宮で教えていたとき、献金箱の所で語られた。しかしだれも彼を捕らえなかった。彼の時がまだ来ていなかったからである。
+1 ταῦτα = These (this/he/she/it) ⟶ ZH: 这些 | EN: these
+2 τὰ = <the> (the/this/who) ⟶ ZH: — | EN: —
+3 ῥήματα = declarations (declaration) ⟶ ZH: 话 | EN: —
+4 ἐλάλησεν = He spoke (to speak) ⟶ ZH: 说 | EN: spoke
+5 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 ἐν = in (in/on/among) ⟶ ZH: 里 | EN: in
+8 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+9 γαζοφυλακίῳ = treasury ⟶ ZH: 库房 | EN: treasury
+10 διδάσκων = teaching (to teach) ⟶ ZH: 教导 | EN: teaching
+11 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+12 τῷ = the (the/this/who) ⟶ ZH: — | EN: the
+13 ἱερῷ = temple, (temple) ⟶ ZH: 殿 | EN: temple
+14 καὶ = and ⟶ ZH: 也 | EN: and
+15 οὐδεὶς = no [one] (none) ⟶ ZH: 没有人 | EN: no one
+16 ἐπίασεν = seized (to arrest/catch) ⟶ ZH: 拿 | EN: seized
+17 αὐτόν = Him, (he/she/it/self) ⟶ ZH: 他 | EN: Him
+18 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+19 οὔπω = not yet ⟶ ZH: 还没有 | EN: not yet
+20 ἐληλύθει = had come (to come/go) ⟶ ZH: 到 | EN: come
+21 ἡ = the (the/this/who) ⟶ ZH: — | EN: —
+22 ὥρα = hour ⟶ ZH: 时候 | EN: hour
+23 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 43:8:21
+JA: そこで彼は再び彼らに言われた。「私は去って行く。あなたがたは私を捜すが、自分の罪の中で死ぬ。私が行く所に、あなたがたは来ることができない。」
+1 Εἶπεν = He said (to say) ⟶ ZH: 说 | EN: said
+2 οὖν = then (therefore/then) ⟶ ZH: — | EN: —
+3 πάλιν = again ⟶ ZH: 又 | EN: again
+4 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 对他们 | EN: to them
+5 ὁ = <the> (the/this/who) ⟶ (직역에 없음: 짝 짓지 말 것)
+6 Ἰησοῦς· = Jesus: (Jesus/Joshua) ⟶ (직역에 없음: 짝 짓지 말 것)
+7 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+8 ὑπάγω = am going away (to go) ⟶ ZH: 去 | EN: away
+9 καὶ = and ⟶ ZH: — | EN: and
+10 ζητήσετέ = you will seek (to seek) ⟶ ZH: 找 | EN: you will seek
+11 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+12 καὶ = and ⟶ ZH: 并且 | EN: and
+13 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+14 τῇ = the (the/this/who) ⟶ ZH: — | EN: —
+15 ἁμαρτίᾳ = sin ⟶ ZH: 罪 | EN: sin
+16 ὑμῶν = of you (you) ⟶ ZH: 你们的 | EN: —
+17 ἀποθανεῖσθε· = you will die; (to die) ⟶ ZH: 死 | EN: you will die
+18 ὅπου = where (where(-ever)) ⟶ ZH: 地方 | EN: where
+19 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+20 ὑπάγω = go (to go) ⟶ ZH: 去 | EN: go
+21 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+22 οὐ = not (no) ⟶ ZH: 不 | EN: not
+23 δύνασθε = are able (be able) ⟶ ZH: 能 | EN: able
+24 ἐλθεῖν = to come. (to come/go) ⟶ ZH: 到 | EN: to come
+
+## 43:8:22
+JA: そこでユダヤ人たちは言っていた。「まさか自殺するつもりではあるまい。『私が行く所に、あなたがたは来ることができない』と言っているのだから。」
+1 ἔλεγον = Were saying (to speak) ⟶ ZH: 说 | EN: said
+2 οὖν = therefore (therefore/then) ⟶ ZH: 于是 | EN: therefore
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: The
+4 Ἰουδαῖοι· = Jews; (Jewish) ⟶ ZH: 犹太人 | EN: Jews
+5 μήτι = surely not ever (not + τις=one) ⟶ ZH: 难道 | EN: —
+6 ἀποκτενεῖ = will He kill (to kill) ⟶ ZH: 杀 | EN: Will He kill
+7 ἑαυτόν = Himself, (my/your/him-self) ⟶ ZH: 自 | EN: Himself
+8 ὅτι = for (that/since) ⟶ ZH: 因为 | EN: —
+9 λέγει· = He says; (to speak) ⟶ ZH: 说 | EN: He says
+10 ὅπου = Where (where(-ever)) ⟶ ZH: 地方 | EN: where
+11 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+12 ὑπάγω = go (to go) ⟶ ZH: 去 | EN: go
+13 ὑμεῖς = you yourselves (you) ⟶ ZH: 你们 | EN: —
+14 οὐ = not (no) ⟶ ZH: 不 | EN: not
+15 δύνασθε = are able (be able) ⟶ ZH: 能 | EN: able
+16 ἐλθεῖν; = to come’? (to come/go) ⟶ ZH: 到 | EN: to come
+
+## 43:8:23
+JA: そして彼は彼らに言っておられた。「あなたがたは下から出た者であり、私は上から出た者である。あなたがたはこの世の者であり、私はこの世の者ではない。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἔλεγεν = He was saying (to speak) ⟶ ZH: 说 | EN: said
+3 αὐτοῖς· = to them; (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+4 ὑμεῖς = You yourselves (you) ⟶ ZH: 你们 | EN: —
+5 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+6 τῶν = <the> (the/this/who) ⟶ ZH: — | EN: —
+7 κάτω = below (under) ⟶ ZH: 下面 | EN: —
+8 ἐστέ = are, (to be) ⟶ ZH: 是 | EN: are
+9 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+10 ἐκ = from (out from) ⟶ ZH: 从 | EN: from
+11 τῶν = <the> (the/this/who) ⟶ ZH: — | EN: —
+12 ἄνω = above ⟶ ZH: 上面 | EN: above
+13 εἰμί· = am; (to be) ⟶ ZH: 是 | EN: am
+14 ὑμεῖς = You yourselves (you) ⟶ ZH: 你们 | EN: —
+15 ἐκ = of (out from) ⟶ ZH: 属 | EN: of
+16 τούτου = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+17 τοῦ = the (the/this/who) ⟶ ZH: — | EN: —
+18 κόσμου = world ⟶ ZH: 世界 | EN: world
+19 ἐστέ = are, (to be) ⟶ ZH: 是 | EN: am
+20 ἐγὼ = I myself (I/we) ⟶ ZH: 我 | EN: —
+21 οὐκ = not (no) ⟶ ZH: 不 | EN: not
+22 εἰμὶ = am (to be) ⟶ ZH: 是 | EN: are
+23 ἐκ = of (out from) ⟶ ZH: 属 | EN: of
+24 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+25 κόσμου = world ⟶ ZH: 世界 | EN: world
+26 τούτου = this. (this/he/she/it) ⟶ ZH: 这 | EN: this
+
+## 43:8:24
+JA: それで私は、あなたがたは自分の罪の中で死ぬ、とあなたがたに言ったのである。私がそれであることを信じなければ、あなたがたは自分の罪の中で死ぬからである。」
+1 εἶπον = I said (to say) ⟶ ZH: 说 | EN: I said
+2 οὖν = therefore (therefore/then) ⟶ ZH: 所以 | EN: therefore
+3 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+4 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+5 ἀποθανεῖσθε = you will die (to die) ⟶ ZH: 死 | EN: you will die
+6 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+7 ταῖς = the (the/this/who) ⟶ ZH: — | EN: —
+8 ἁμαρτίαις = sins (sin) ⟶ ZH: 罪 | EN: sins
+9 ὑμῶν· = of you; (you) ⟶ ZH: 你们的 | EN: —
+10 ἐὰν = only (if) ⟶ ZH: 若 | EN: —
+11 γὰρ = for ⟶ ZH: 因为 | EN: for
+12 μὴ = unless (not) ⟶ ZH: 不 | EN: —
+13 πιστεύσητε = you shall believe (to trust (in)) ⟶ ZH: 信 | EN: believe
+14 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+15 ἐγώ = I myself (I/we) ⟶ ZH: 我 | EN: —
+16 εἰμι = am [He], (to be) ⟶ ZH: 就是 | EN: —
+17 ἀποθανεῖσθε = you will die (to die) ⟶ ZH: 死 | EN: you will die
+18 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+19 ταῖς = the (the/this/who) ⟶ ZH: — | EN: —
+20 ἁμαρτίαις = sins (sin) ⟶ ZH: 罪 | EN: sins
+21 ὑμῶν = of you. (you) ⟶ ZH: 你们的 | EN: —
+
+## 43:8:25
+JA: そこで彼らは彼に言っていた。「あなたはだれなのか。」イエスは彼らに言われた。「初めから私があなたがたに語っているとおりの者である。
+1 ἔλεγον = They were saying (to speak) ⟶ ZH: 说 | EN: said
+2 οὖν = therefore (therefore/then) ⟶ ZH: 就 | EN: therefore
+3 αὐτῷ· = to Him; (he/she/it/self) ⟶ ZH: 他 | EN: to Him
+4 σὺ = You yourself (you) ⟶ ZH: 你 | EN: —
+5 τίς = who (which?) ⟶ ZH: 谁 | EN: —
+6 εἶ; = are? (to be) ⟶ ZH: 是 | EN: are
+7 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+8 εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+9 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+10 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+12 τὴν = From the (the/this/who) ⟶ ZH: 从 | EN: —
+13 ἀρχὴν = beginning ⟶ ZH: 起初 | EN: beginning
+14 ὅ = [which] (which) ⟶ ZH: 所 | EN: —
+15 τι = one ⟶ ZH: 所 | EN: —
+16 καὶ = also (and) ⟶ ZH: — | EN: —
+17 λαλῶ = I am saying (to speak) ⟶ ZH: 说 | EN: —
+18 ὑμῖν = to you. (you) ⟶ ZH: 你们 | EN: to you
+
+## 43:8:26
+JA: 私には、あなたがたについて語るべきこと、裁くべきことが多くある。しかし私を遣わした方は真実であり、私はその方から聞いたことを、そのまま世に語っている。」
+1 πολλὰ = Many things (much) ⟶ ZH: 许多事 | EN: many things
+2 ἔχω = I have (to have/be) ⟶ ZH: 有 | EN: I have
+3 περὶ = concerning (about) ⟶ ZH: — | EN: concerning
+4 ὑμῶν = you ⟶ ZH: 你们 | EN: you
+5 λαλεῖν = to say (to speak) ⟶ ZH: 讲论 | EN: say
+6 καὶ = and ⟶ ZH: — | EN: and
+7 κρίνειν· = to judge; (to judge) ⟶ ZH: 判断 | EN: to judge
+8 ἀλλ᾽ = but ⟶ ZH: 但 | EN: but
+9 ὁ = the [One] (the/this/who) ⟶ ZH: 那 | EN: —
+10 πέμψας = having sent (to send) ⟶ ZH: 差 | EN: sent
+11 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+12 ἀληθής = true ⟶ ZH: 真实 | EN: true
+13 ἐστιν = is, (to be) ⟶ ZH: 是 | EN: is
+14 κἀγὼ = and I myself (and I) ⟶ ZH: 我 | EN: —
+15 ἃ = what (which) ⟶ ZH: 所 | EN: —
+16 ἤκουσα = I have heard (to hear) ⟶ ZH: 听见 | EN: heard
+17 παρ᾽ = from (from with) ⟶ ZH: 从 | EN: from
+18 αὐτοῦ = Him, (he/she/it/self) ⟶ ZH: 他 | EN: —
+19 ταῦτα = these things (this/he/she/it) ⟶ ZH: — | EN: things
+20 λαλῶ = I say (to speak) ⟶ ZH: 说 | EN: —
+21 εἰς = to (toward) ⟶ ZH: 对 | EN: to
+22 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+23 κόσμον = world. (world) ⟶ ZH: 世界 | EN: world
+
+## 43:8:27
+JA: 彼らは、彼が父について自分たちに語っておられることを悟らなかった。
+1 οὐκ = Not (no) ⟶ ZH: 不 | EN: not
+2 ἔγνωσαν = they understood (to know) ⟶ ZH: 明白 | EN: —
+3 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+4 τὸν = [about] the (the/this/who) ⟶ ZH: — | EN: —
+5 πατέρα = Father ⟶ ZH: 父 | EN: Father
+6 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: 他们 | EN: to them
+7 ἔλεγεν = He was speaking. (to speak) ⟶ ZH: 说 | EN: spoke
+
+## 43:8:28
+JA: そこでイエスは彼らに言われた。「あなたがたが人の子を上げたとき、そのとき、私がそれであること、また私が自分からは何もせず、父が私に教えてくださったとおりにこれらのことを語っていることを、あなたがたは知るであろう。
+1 εἶπεν = Said (to say) ⟶ ZH: 说 | EN: said
+2 οὖν = therefore (therefore/then) ⟶ ZH: 于是 | EN: therefore
+3 αὐτοῖς = to them (he/she/it/self) ⟶ ZH: — | EN: to them
+4 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 Ἰησοῦς· = Jesus; (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+6 ὅταν = When (when(-ever)) ⟶ ZH: 以后 | EN: When
+7 ὑψώσητε = you may have lifted up (to lift up) ⟶ ZH: 举起 | EN: lift
+8 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+9 υἱὸν = Son ⟶ ZH: 人子 | EN: Son
+10 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 ἀνθρώπου = of Man, (a human) ⟶ ZH: 人子 | EN: of Man
+12 τότε = then ⟶ ZH: 就 | EN: then
+13 γνώσεσθε = you will know (to know) ⟶ ZH: 知道 | EN: you will know
+14 ὅτι = that (that/since) ⟶ ZH: — | EN: that
+15 ἐγώ = I myself (I/we) ⟶ ZH: 我 | EN: Myself
+16 εἰμι = am [He], (to be) ⟶ ZH: 就是 | EN: —
+17 καὶ = and ⟶ ZH: 并且 | EN: and
+18 ἀπ᾽ = from (away from) ⟶ ZH: 凭着 | EN: —
+19 ἐμαυτοῦ = Myself ⟶ ZH: 自己 | EN: —
+20 ποιῶ = I do (to do/make) ⟶ ZH: 做 | EN: I do
+21 οὐδέν = no [thing], (none) ⟶ ZH: 没有一件事 | EN: things
+22 ἀλλὰ = but ⟶ ZH: 乃是 | EN: but
+23 καθὼς = even as (as/just as) ⟶ ZH: 照着 | EN: —
+24 ἐδίδαξέν = taught (to teach) ⟶ ZH: 教导 | EN: taught
+25 με = Me (I/we) ⟶ ZH: 我 | EN: Me
+26 ὁ = the (the/this/who) ⟶ ZH: — | EN: —
+27 πατὴρ = Father ⟶ ZH: 父 | EN: Father
+28 μου = of mine (I/we) ⟶ (직역에 없음: 짝 짓지 말 것)
+29 ταῦτα = these things (this/he/she/it) ⟶ ZH: 这些话 | EN: these
+30 λαλῶ = I speak. (to speak) ⟶ ZH: 说 | EN: I speak

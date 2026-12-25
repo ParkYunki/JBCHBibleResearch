@@ -1,0 +1,177 @@
+## 42:23:55
+JA: イエスと一緒にガリラヤから来た婦人たちは、ヨセフの後について行き、墓と、イエスの遺体が納められている有様とを見届け、
+1 κατακολουθήσασαι = Having followed (to follow) ⟶ ZH: 跟在后面 | EN: having followed
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+4 αἱ = the (the/this/who) ⟶ ZH: 那些 | EN: the
+5 γυναῖκες = women (woman) ⟶ ZH: 妇女 | EN: women
+6 αἵτινες = who (who/which) ⟶ ZH: — | EN: who
+7 ἦσαν = were (to be) ⟶ ZH: — | EN: was
+8 συνεληλυθυῖαι = having come (to assemble) ⟶ ZH: 一同来 | EN: come
+9 ἐκ = from (out from) ⟶ ZH: 从 | EN: —
+10 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+11 Γαλιλαίας = Galilee ⟶ ZH: 加利利 | EN: Galilee
+12 αὐτῷ = with Him (he/she/it/self) ⟶ ZH: 他 | EN: with Him
+13 ἐθεάσαντο = saw (to look at) ⟶ ZH: 看见了 | EN: —
+14 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+15 μνημεῖον = tomb (grave) ⟶ ZH: 坟墓 | EN: tomb
+16 καὶ = and ⟶ ZH: 和 | EN: and
+17 ὡς = how (which/how) ⟶ ZH: 怎样 | EN: how
+18 ἐτέθη = was laid (to place) ⟶ ZH: 安放 | EN: —
+19 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+20 σῶμα = body ⟶ ZH: 身体 | EN: body
+21 αὐτοῦ = of Him. (he/she/it/self) ⟶ ZH: 他的 | EN: —
+
+## 42:23:56
+JA: 家に帰って、香料と香油を準備した。婦人たちは、安息日には掟に従って休んだ。
+1 ὑποστρέψασαι = Having returned (to return) ⟶ ZH: 回去 | EN: having
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 ἡτοίμασαν = they prepared (to make ready) ⟶ ZH: 预备了 | EN: —
+4 ἀρώματα = spices ⟶ ZH: 香料 | EN: spices
+5 καὶ = and ⟶ ZH: — | EN: and
+6 μύρα = anointing oils (ointment) ⟶ ZH: 香膏 | EN: —
+7 καὶ = And ⟶ ZH: — | EN: and
+8 τὸ = on the (the/this/who) ⟶ ZH: 在 | EN: on the
+9 μὲν = indeed (on one hand) ⟶ ZH: — | EN: indeed
+10 σάββατον = Sabbath ⟶ ZH: 安息日 | EN: Sabbath
+11 ἡσύχασαν = they rested (be quiet/give up) ⟶ ZH: 安息了 | EN: they rested
+12 κατὰ = according to ⟶ ZH: 遵着 | EN: according to
+13 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+14 ἐντολήν = commandment. (commandment) ⟶ ZH: 诫命 | EN: —
+
+## 42:24:1
+JA: そして、週の初めの日の明け方早く、準備しておいた香料を持って墓に行った。
+1 Τῇ = The (the/this/who) ⟶ ZH: — | EN: the
+2 δὲ = however (but/and) ⟶ ZH: — | EN: —
+3 μιᾷ = on [the] first [day] (one) ⟶ ZH: 第一日 | EN: first
+4 τῶν = of the (the/this/who) ⟶ ZH: 七日的 | EN: of the
+5 σαββάτων = week (Sabbath) ⟶ ZH: 七日的 | EN: weeks
+6 ὄρθρου = dawn ⟶ ZH: 黎明 | EN: dawn
+7 βαθέως = very early (deep) ⟶ ZH: 很早 | EN: early
+8 ἐπὶ = to (upon/to/against) ⟶ ZH: — | EN: to
+9 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+10 μνῆμα = tomb ⟶ ZH: 坟墓 | EN: tomb
+11 ἦλθον = they came (to come/go) ⟶ ZH: 来到 | EN: they came
+12 φέρουσαι = bringing (to bear/lead) ⟶ ZH: 带着 | EN: —
+13 ἃ = that (which) ⟶ ZH: 所 | EN: —
+14 ἡτοίμασαν = they had prepared (to make ready) ⟶ ZH: 预备 | EN: —
+15 ἀρώματα = spices ⟶ ZH: 香料 | EN: spices
+16 καί = and ⟶ (직역에 없음: 짝 짓지 말 것)
+17 τινές = certain (one) ⟶ (직역에 없음: 짝 짓지 말 것)
+18 σὺν = with ⟶ (직역에 없음: 짝 짓지 말 것)
+19 αὐταῖς = them. (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+
+## 42:24:2
+JA: 見ると、石が墓のわきに転がしてあり、
+1 εὗρον = They found (to find/meet) ⟶ ZH: 看见 | EN: they found
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+4 λίθον = stone ⟶ ZH: 石头 | EN: stone
+5 ἀποκεκυλισμένον = rolled away (to roll away) ⟶ ZH: 滚开了 | EN: rolled away
+6 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: from
+7 τοῦ = the (the/this/who) ⟶ ZH: — | EN: the
+8 μνημείου = tomb. (grave) ⟶ ZH: 坟墓 | EN: tomb
+
+## 42:24:3
+JA: 中に入っても、主イエスの遺体が見当たらなかった。
+1 Καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 εἰσελθοῦσαι = Having entered (to enter) ⟶ ZH: 进去 | EN: having
+3 δὲ = however (but/and) ⟶ ZH: 却 | EN: —
+4 οὐχ = not (no) ⟶ ZH: 找不着 | EN: not
+5 εὗρον = they found (to find/meet) ⟶ ZH: 找不着 | EN: find
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+7 σῶμα = body ⟶ ZH: 身体 | EN: body
+8 τοῦ = of the (the/this/who) ⟶ ZH: — | EN: of the
+9 κυρίου = Lord ⟶ ZH: 主 | EN: Lord
+10 Ἰησοῦ = Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣的 | EN: Jesus
+
+## 42:24:4
+JA: そのため途方に暮れていると、見よ、輝く衣を着た二人の人がそばに現れた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἐγένετο = it came to pass (to be) ⟶ ZH: — | EN: it came to pass
+3 ἐν = while (in/on/among) ⟶ ZH: 正 | EN: while
+4 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 ἀπορεῖσθαι = perplexing (be perplexed) ⟶ ZH: 困惑 | EN: perplexed
+6 αὐτὰς = they (he/she/it/self) ⟶ ZH: 她们 | EN: they
+7 περὶ = about ⟶ ZH: 为 | EN: about
+8 τούτου = this (this/he/she/it) ⟶ ZH: 这事 | EN: this
+9 καὶ = that (and) ⟶ ZH: — | EN: that
+10 ἰδοὺ = behold (look!) ⟶ ZH: 看哪 | EN: behold
+11 ἄνδρες = men (man) ⟶ ZH: 人 | EN: men
+12 δύο = two ⟶ ZH: 两个 | EN: two
+13 ἐπέστησαν = stood by (to approach) ⟶ ZH: 站在 | EN: stood by
+14 αὐταῖς = them (he/she/it/self) ⟶ ZH: 她们 | EN: them
+15 ἐν = in (in/on/among) ⟶ ZH: — | EN: in
+16 ἐσθῆτι = garment (clothing) ⟶ ZH: 衣服 | EN: —
+17 ἀστραπτούσῃ = dazzling. (to flash) ⟶ ZH: 放光 | EN: —
+
+## 42:24:5
+JA: 婦人たちが恐れて地に顔を伏せると、二人は言った。「なぜ、生きておられる方を死者の中に捜すのか。
+1 ἐμφόβων = Terrified (afraid) ⟶ ZH: 害怕 | EN: —
+2 δὲ = then (but/and) ⟶ ZH: — | EN: —
+3 γενομένων = were becoming (to be) ⟶ ZH: — | EN: —
+4 αὐτῶν = they (he/she/it/self) ⟶ ZH: 她们 | EN: they
+5 καὶ = and ⟶ ZH: — | EN: and
+6 κλινουσῶν = bowing (to bow/lay down) ⟶ ZH: 伏 | EN: —
+7 τὰ = their (the/this/who) ⟶ ZH: — | EN: their
+8 πρόσωπα = faces (face) ⟶ ZH: 脸 | EN: —
+9 εἰς = to (toward) ⟶ ZH: 在 | EN: to
+10 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+11 γῆν = ground (earth) ⟶ ZH: 地 | EN: —
+12 εἶπαν = they said (to say) ⟶ ZH: 说 | EN: said
+13 πρὸς = to (to/with) ⟶ ZH: 对 | EN: to
+14 αὐτάς· = them; (he/she/it/self) ⟶ ZH: 她们 | EN: them
+15 τί = Why (which?) ⟶ ZH: 为什么 | EN: Why
+16 ζητεῖτε = seek you (to seek) ⟶ ZH: 找 | EN: seek
+17 τὸν = the (the/this/who) ⟶ ZH: — | EN: the
+18 ζῶντα = living (to live) ⟶ ZH: 活人 | EN: living
+19 μετὰ = among (with/after) ⟶ ZH: 在 | EN: —
+20 τῶν = the (the/this/who) ⟶ ZH: — | EN: the
+21 νεκρῶν; = dead? (dead) ⟶ ZH: 死人 | EN: dead
+
+## 42:24:6
+JA: あの方は、ここにはおられない。復活なさったのだ。まだガリラヤにおられたころ、お話しになったことを思い出しなさい。
+1 οὐκ = Not (no) ⟶ ZH: 不 | EN: not
+2 ἔστιν = He is (to be) ⟶ ZH: 在 | EN: He is
+3 ὧδε = here ⟶ ZH: 这里 | EN: here
+4 ἀλλ᾽ = but ⟶ ZH: 而是 | EN: but
+5 ἠγέρθη· = He is risen! (to arise) ⟶ ZH: 复活了 | EN: —
+6 μνήσθητε = do remember (to remember) ⟶ ZH: 记念 | EN: remember
+7 ὡς = how (which/how) ⟶ ZH: 怎样 | EN: how
+8 ἐλάλησεν = He spoke (to speak) ⟶ ZH: 告诉 | EN: He spoke
+9 ὑμῖν = to you (you) ⟶ ZH: 你们 | EN: to you
+10 ἔτι = yet (still) ⟶ ZH: 还 | EN: yet
+11 ὢν = being (to be) ⟶ ZH: 在 | EN: being
+12 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+13 τῇ = <the> (the/this/who) ⟶ ZH: — | EN: —
+14 Γαλιλαίᾳ = Galilee ⟶ ZH: 加利利 | EN: Galilee
+
+## 42:24:7
+JA: 人の子は必ず、罪人の手に渡され、十字架につけられ、三日目に復活することになっている、と言われたではないか。」
+1 λέγων = saying (to speak) ⟶ ZH: 说 | EN: saying
+2 τὸν = The (the/this/who) ⟶ ZH: — | EN: the
+3 υἱὸν = Son ⟶ ZH: 人子 | EN: Son
+4 τοῦ = <the> (the/this/who) ⟶ ZH: — | EN: —
+5 ἀνθρώπου = of Man (a human) ⟶ ZH: 人子 | EN: of Man
+6 ὅτι = that (that/since) ⟶ ZH: — | EN: —
+7 δεῖ = it behooves (be necessary) ⟶ ZH: 必须 | EN: —
+8 παραδοθῆναι = to be delivered (to deliver) ⟶ ZH: 交 | EN: to be delivered
+9 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+10 χεῖρας = hands (hand) ⟶ ZH: 手 | EN: hands
+11 ἀνθρώπων = of men (a human) ⟶ ZH: 罪人 | EN: men
+12 ἁμαρτωλῶν = sinful ⟶ ZH: 罪人 | EN: sinful
+13 καὶ = and ⟶ ZH: — | EN: and
+14 σταυρωθῆναι = to be crucified (to crucify) ⟶ ZH: 钉十字架 | EN: to be crucified
+15 καὶ = and ⟶ ZH: — | EN: and
+16 τῇ = on the (the/this/who) ⟶ ZH: — | EN: the
+17 τρίτῃ = third ⟶ ZH: 第三 | EN: third
+18 ἡμέρᾳ = day ⟶ ZH: 天 | EN: day
+19 ἀναστῆναι = to arise. (to arise) ⟶ ZH: 复活 | EN: —
+
+## 42:24:8
+JA: そこで、婦人たちはイエスの言葉を思い出した。
+1 καὶ = And ⟶ ZH: — | EN: And
+2 ἐμνήσθησαν = they remembered (to remember) ⟶ ZH: 想起 | EN: they remembered
+3 τῶν = the (the/this/who) ⟶ ZH: — | EN: —
+4 ῥημάτων = declarations (declaration) ⟶ ZH: 话 | EN: His sayings
+5 αὐτοῦ = of Him, (he/she/it/self) ⟶ ZH: 他的 | EN: His sayings

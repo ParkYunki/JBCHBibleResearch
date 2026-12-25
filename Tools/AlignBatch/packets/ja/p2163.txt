@@ -1,0 +1,163 @@
+## 26:44:21
+JA: 祭司はだれも、内庭に入るときにぶどう酒を飲んではならない。
+1 וְיַיִן = and wine (wine) ⟶ ZH: 酒 | EN: wine
+2 לֹא־ = not ⟶ ZH: 不 | EN: —
+3 יִשְׁתּוּ = they will drink (to drink) ⟶ ZH: 喝 | EN: drinks
+4 כָּל־ = any (all) ⟶ ZH: 任何 | EN: —
+5 כֹּהֵן = priest ⟶ ZH: 祭司 | EN: priest
+6 בְּבוֹאָם = when come they (to come (in)) ⟶ ZH: 进入 | EN: —
+7 אֶל־ = into (to(wards)) ⟶ ZH: 进入 | EN: into
+8 הֶחָצֵר = the courtyard (court) ⟶ ZH: 内院 | EN: —
+9 הַפְּנִימִית = <the> inner (inner) ⟶ ZH: 内院 | EN: inner
+
+## 26:44:22
+JA: やもめや離縁された女を妻にめとってはならない。ただイスラエルの家の子孫のおとめ、あるいは祭司のやもめとなった女をめとることができる。
+1 וְאַלְמָנָה = and a widow ⟶ ZH: 寡妇 | EN: widow
+2 וּגְרוּשָׁה = and a divorced [woman] (to drive out) ⟶ ZH: 被休的妇人 | EN: divorced
+3 לֹא־ = not ⟶ ZH: 不 | EN: not
+4 יִקְחוּ = they will take ⟶ ZH: 娶 | EN: take
+5 לָהֶם = for themselves (them) ⟶ ZH: — | EN: themselves
+6 לְנָשִׁים = to wives (woman) ⟶ ZH: 为妻 | EN: wives
+7 כִּי = that ⟶ ZH: 只 | EN: —
+8 אִם־ = except (if) ⟶ ZH: 只 | EN: —
+9 בְּתוּלֹת = virgins (virgin) ⟶ ZH: 处女 | EN: virgins
+10 מִזֶּרַע = from [the] offspring of (seed) ⟶ ZH: 后裔 | EN: —
+11 בֵּית = [the] house of (house) ⟶ ZH: 家 | EN: the house of
+12 יִשְׂרָאֵל = Israel ⟶ ZH: 以色列 | EN: Israel
+13 וְהָאַלְמָנָה = and the widow ⟶ ZH: — | EN: and the widow
+14 אֲשֶׁר = who (which) ⟶ ZH: 遗留的 | EN: who
+15 תִּהְיֶה = she will be (to be) ⟶ ZH: 遗留的 | EN: —
+16 אַלְמָנָה = a widow ⟶ ZH: 寡妇 | EN: widow
+17 מִכֹּהֵן = from a priest (priest) ⟶ ZH: 祭司 | EN: priest
+18 יִקָּחוּ = they will take ⟶ ZH: 娶 | EN: take
+
+## 26:44:23
+JA: 彼らはわたしの民に、聖なるものと俗なるものとの区別を教え、汚れたものと清いものとの区別を知らせなければならない。
+1 וְאֶת־ = and <obj.> ([Obj.]) ⟶ ZH: — | EN: And
+2 עַמִּי = people my (people) ⟶ ZH: 我的百姓 | EN: people
+3 יוֹרוּ = they will instruct (to show) ⟶ ZH: 教导 | EN: —
+4 בֵּין = between ⟶ ZH: 分别 | EN: between
+5 קֹדֶשׁ = a holy thing (holiness) ⟶ ZH: 圣 | EN: holy
+6 לְחֹל = and a profane thing (common) ⟶ ZH: 俗 | EN: —
+7 וּבֵין־ = and between ⟶ ZH: — | EN: between
+8 טָמֵא = an unclean [thing] (unclean) ⟶ ZH: 不洁净 | EN: unclean
+9 לְטָהוֹר = and a clean [thing] (clean) ⟶ ZH: 洁净 | EN: clean
+10 יוֹדִעֻם = they will make known to them (to know) ⟶ ZH: 使他们知道 | EN: —
+
+## 26:44:24
+JA: 争いがあれば、彼らは立って裁きを行い、わたしの定めに従ってそれを裁く。わたしのすべての定めの祭りに、わたしの律法と掟を守り、わたしの安息日を聖とする。
+1 וְעַל־ = and on (upon) ⟶ ZH: 有 | EN: —
+2 רִיב = a dispute (strife) ⟶ ZH: 争讼 | EN: —
+3 הֵמָּה = they (they(masc.)) ⟶ ZH: 他们 | EN: they
+4 יַעַמְדוּ = they will stand (to stand) ⟶ ZH: 站立 | EN: stand
+5 לְמִשְׁפָּט = for judgment ⟶ ZH: 审判 | EN: for judgment
+6 בְּמִשְׁפָּטַי = by judgments my ⟶ ZH: 按我的典章 | EN: judgments
+7 יִשְׁפְּטוּהוּ = they will judge it ⟶ ZH: 审判 | EN: judge
+8 וְאֶת־ = and <obj.> ⟶ ZH: — | EN: and
+9 תּוֹרֹתַי = laws my (instruction) ⟶ ZH: 律法 | EN: law
+10 וְאֶת־ = and <obj.> ⟶ ZH: 和 | EN: and
+11 חֻקֹּתַי = statutes my (statute) ⟶ ZH: 律例 | EN: statutes
+12 בְּכָל־ = in all (all) ⟶ ZH: 在我一切的 | EN: in all
+13 מוֹעֲדַי = appointed times my (meeting) ⟶ ZH: 节期 | EN: appointed
+14 יִשְׁמֹרוּ = they will observe (to keep) ⟶ ZH: 谨守 | EN: —
+15 וְאֶת־ = and <obj.> ⟶ ZH: — | EN: and
+16 שַׁבְּתוֹתַי = sabbaths my (Sabbath) ⟶ ZH: 安息日 | EN: Sabbaths
+17 יְקַדֵּשׁוּ = they will sanctify (to consecrate) ⟶ ZH: 为圣 | EN: sanctify
+
+## 26:44:25
+JA: 彼は死人に近づいて身を汚してはならない。ただし父、母、息子、娘、兄弟、夫のない姉妹のためには身を汚してもよい。
+1 וְאֶל־ = and to (to(wards)) ⟶ ZH: 挨近 | EN: —
+2 מֵת = dead (to die) ⟶ ZH: 死 | EN: dead
+3 אָדָם = a person (man) ⟶ ZH: 人 | EN: —
+4 לֹא = not ⟶ ZH: 不 | EN: not
+5 יָבוֹא = he will go (to come (in)) ⟶ ZH: 挨近 | EN: —
+6 לְטָמְאָה = to become unclean ⟶ ZH: 沾染 | EN: —
+7 כִּי = that ⟶ ZH: 只 | EN: —
+8 אִם־ = except (if) ⟶ ZH: 只 | EN: —
+9 לְאָב = for a father (father) ⟶ ZH: 为父亲 | EN: father
+10 וּלְאֵם = and for a mother (mother) ⟶ ZH: 母亲 | EN: mother
+11 וּלְבֵן = and for a son (son) ⟶ ZH: 儿子 | EN: son
+12 וּלְבַת = and for a daughter (daughter) ⟶ ZH: 女儿 | EN: daughter
+13 לְאָח = for a brother (brother) ⟶ ZH: 弟兄 | EN: brother
+14 וּלְאָחוֹת = and for a sister (sister) ⟶ ZH: 姐妹 | EN: sister
+15 אֲשֶׁר־ = who (which) ⟶ ZH: 出嫁的 | EN: who
+16 לֹא־ = not ⟶ ZH: 未 | EN: not
+17 הָיְתָה = she has belonged (to be) ⟶ ZH: — | EN: —
+18 לְאִישׁ = to a husband (man) ⟶ ZH: 出嫁的 | EN: —
+19 יִטַּמָּאוּ = they will make themselves unclean ⟶ ZH: 沾染自己 | EN: themselves
+
+## 26:44:26
+JA: 彼が清められた後、さらに七日を数える。
+1 וְאַחֲרֵי = and after (after) ⟶ ZH: 之后 | EN: And after
+2 טָהֳרָתוֹ = purification his (purifying) ⟶ ZH: 他得洁净 | EN: —
+3 שִׁבְעַת = seven ⟶ ZH: 七 | EN: seven
+4 יָמִים = days (day;_when) ⟶ ZH: 日 | EN: days
+5 יִסְפְּרוּ־ = people will count (to recount) ⟶ ZH: 计算 | EN: —
+6 לוֹ = for him (him) ⟶ ZH: 为他 | EN: —
+
+## 26:44:27
+JA: 聖所で仕えるために聖所、すなわち内庭に入る日には、彼は自分のために罪祭をささげなければならない、と主エホバは言われる。
+1 וּבְיוֹם = and on [the] day (day;_when) ⟶ ZH: 日子 | EN: And in the day
+2 בֹּאוֹ = goes he (to come (in)) ⟶ ZH: 进入 | EN: his coming
+3 אֶל־ = into ⟶ ZH: 进入 | EN: into the sanctuary
+4 הַקֹּדֶשׁ = the holy place ⟶ ZH: 圣所 | EN: into the sanctuary
+5 אֶל־ = into ⟶ ZH: 进入 | EN: into the inner court
+6 הֶחָצֵר = the courtyard (court) ⟶ ZH: 内院 | EN: into the inner court
+7 הַפְּנִימִית = <the> inner (inner) ⟶ ZH: 内院 | EN: into the inner court
+8 לְשָׁרֵת = to serve (to minister) ⟶ ZH: 供职 | EN: to minister
+9 בַּקֹּדֶשׁ = in the holy place ⟶ ZH: 在圣所 | EN: in the sanctuary
+10 יַקְרִיב = he will bring near (to present) ⟶ ZH: 献 | EN: he brings
+11 חַטָּאתוֹ = sin offering his (sin) ⟶ ZH: 他的赎罪祭 | EN: his sin-offering
+12 נְאֻם = [the] utterance of (utterance) ⟶ ZH: 说的 | EN: declaration
+13 אֲדֹנָי = [the] Lord (Lord) ⟶ ZH: 主 | EN: Lord
+14 יְהוִה = Yahweh (YHWH|Yahweh) ⟶ ZH: 耶和华 | EN: YHWH
+
+## 26:44:28
+JA: これが彼らの嗣業である。わたしが彼らの嗣業である。あなたがたはイスラエルの中で彼らに所有地を与えてはならない。わたしが彼らの所有である。
+1 וְהָיְתָה = and it will become (to be) ⟶ ZH: — | EN: —
+2 לָהֶם = for them ⟶ ZH: 他们的 | EN: —
+3 לְנַחֲלָה = <into> an inheritance ⟶ ZH: 产业 | EN: inheritance
+4 אֲנִי = I ⟶ ZH: 我 | EN: I
+5 נַחֲלָתָם = [am] inheritance their ⟶ ZH: 他们的产业 | EN: inheritance
+6 וַאֲחֻזָּה = and a possession ⟶ ZH: 地业 | EN: possession
+7 לֹא־ = not ⟶ ZH: 不 | EN: not
+8 תִתְּנוּ = you will give (to give) ⟶ ZH: 给 | EN: give
+9 לָהֶם = to them ⟶ ZH: 他们 | EN: to them
+10 בְּיִשְׂרָאֵל = in Israel (Israel) ⟶ ZH: 在以色列中 | EN: in Israel
+11 אֲנִי = I ⟶ ZH: 我 | EN: I
+12 אֲחֻזָּתָם = [am] possession their ⟶ ZH: 他们的地业 | EN: possession
+
+## 26:44:29
+JA: 素祭、罪祭、愆祭は彼らが食べる。イスラエルの中のすべての奉納物は彼らのものとなる。
+1 הַמִּנְחָה = the grain offering (offering) ⟶ ZH: 素祭 | EN: —
+2 וְהַחַטָּאת = and the sin offering (sin) ⟶ ZH: 赎罪祭 | EN: —
+3 וְהָאָשָׁם = and the guilt offering (guilt (offering)) ⟶ ZH: 赎愆祭 | EN: —
+4 הֵמָּה = they (they(masc.)) ⟶ ZH: 他们 | EN: they
+5 יֹאכְלוּם = they will eat them (to eat) ⟶ ZH: 吃 | EN: eat
+6 וְכָל־ = and every (all) ⟶ ZH: 一切 | EN: and every
+7 חֵרֶם = devoted thing ⟶ ZH: 永献之物 | EN: devoted thing
+8 בְּיִשְׂרָאֵל = in Israel (Israel) ⟶ ZH: 以色列 | EN: in Israel
+9 לָהֶם = to them (them) ⟶ ZH: 他们 | EN: —
+10 יִהְיֶה = it will belong (to be) ⟶ ZH: 归 | EN: —
+
+## 26:44:30
+JA: あらゆる種類の初物の最上のものと、あなたがたのすべての献げ物のうちのあらゆる献げ物は、祭司のものとなる。あなたがたはこね粉の最上のものを祭司に与え、あなたの家に祝福がとどまるようにせよ。
+1 וְרֵאשִׁית = and [the] best of ⟶ ZH: 最好 | EN: —
+2 כָּל־ = all ⟶ ZH: 各样 | EN: all
+3 בִּכּוּרֵי = [the] first-fruits of (firstfruit) ⟶ ZH: 初熟之物 | EN: the first-fruits of
+4 כֹל = everything ⟶ ZH: 各样 | EN: —
+5 וְכָל־ = and every ⟶ ZH: 和 | EN: and every
+6 תְּרוּמַת = contribution of ⟶ ZH: 举祭 | EN: —
+7 כֹּל = everything ⟶ ZH: 各样 | EN: —
+8 מִכֹּל = from all ⟶ ZH: 你们一切举祭 | EN: all
+9 תְּרוּמוֹתֵיכֶם = contributions your ⟶ ZH: 你们一切举祭 | EN: —
+10 לַכֹּהֲנִים = to the priests ⟶ ZH: 祭司 | EN: to the priest
+11 יִהְיֶה = it will belong (to be) ⟶ ZH: 归给 | EN: —
+12 וְרֵאשִׁית = and [the] best of ⟶ ZH: 最好 | EN: —
+13 עֲרִסוֹתֵיכֶם = dough<s> your (dough) ⟶ ZH: 面团 | EN: —
+14 תִּתְּנוּ = you will give (to give) ⟶ ZH: 给 | EN: give
+15 לַכֹּהֵן = to the priest ⟶ ZH: 祭司 | EN: priests
+16 לְהָנִיחַ = to cause to rest (to rest) ⟶ ZH: 使 | EN: cause
+17 בְּרָכָה = blessing ⟶ ZH: 福气 | EN: blessing
+18 אֶל־ = to (to(wards)) ⟶ ZH: 临到 | EN: to
+19 בֵּיתֶךָ = house your (house) ⟶ ZH: 你的家 | EN: house

@@ -1,0 +1,181 @@
+## 42:23:45
+JA: 太陽は光を失っていた。神殿の垂れ幕が真ん中から裂けた。
+1 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+2 τοῦ = The (the/this/who) ⟶ ZH: — | EN: the
+3 ἡλίου = sun ⟶ ZH: 太阳 | EN: sun
+4 ἐκλιπόντος = darkened. (to fail) ⟶ ZH: 失去了 | EN: darkened
+5 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+6 ἐσχίσθη = was torn (to split) ⟶ ZH: 裂开了 | EN: was torn
+7 δὲ = then (but/and) ⟶ ZH: — | EN: —
+8 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+9 καταπέτασμα = veil (curtain) ⟶ ZH: 幔子 | EN: veil
+10 τοῦ = of the (the/this/who) ⟶ ZH: 殿里的 | EN: —
+11 ναοῦ = temple ⟶ ZH: 殿里的 | EN: temple
+12 μέσον = in [the] middle. (midst) ⟶ ZH: 当中 | EN: in the middle
+
+## 42:23:46
+JA: イエスは大声で叫んだ。「父よ、私の霊を御手にゆだねます。」こう言って息を引き取った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 φωνήσας = having called out (to call) ⟶ ZH: 喊着 | EN: having
+3 φωνῇ = in a voice (voice/sound) ⟶ ZH: 声 | EN: voice
+4 μεγάλῃ = loud (great) ⟶ ZH: 大 | EN: loud
+5 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+6 Ἰησοῦς = Jesus (Jesus/Joshua) ⟶ ZH: 耶稣 | EN: Jesus
+7 εἶπεν· = said; (to say) ⟶ ZH: 说 | EN: said
+8 πάτερ = Father, (father) ⟶ ZH: 父 | EN: Father
+9 εἰς = into (toward) ⟶ ZH: 在 | EN: into
+10 χεῖράς = [the] hands (hand) ⟶ ZH: 手 | EN: hands
+11 σου = of You (you) ⟶ ZH: 你 | EN: —
+12 παρατίθεμαι = I myself commit (to set before) ⟶ ZH: 交 | EN: commit
+13 τὸ = the (the/this/who) ⟶ ZH: — | EN: —
+14 πνεῦμά = Spirit (spirit/breath) ⟶ ZH: 灵 | EN: spirit
+15 μου = of Mine. (I/we) ⟶ ZH: 我的 | EN: —
+16 τοῦτο = This (this/he/she/it) ⟶ ZH: 这话 | EN: this
+17 δὲ = now (but/and) ⟶ ZH: — | EN: now
+18 εἰπὼν = having said (to say) ⟶ ZH: 说了 | EN: having said
+19 ἐξέπνευσεν = He breathed His last. (to expire) ⟶ ZH: 气就断了 | EN: He breathed His last
+
+## 42:23:47
+JA: 百卒長はこの出来事を見て、「本当に、この人は正しい人だった」と言って、神を賛美した。
+1 Ἰδὼν = Having seen (to perceive) ⟶ ZH: 看见 | EN: having seen
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 ὁ = the (the/this/who) ⟶ ZH: — | EN: the
+4 ἑκατοντάρχης = centurion ⟶ ZH: 百夫长 | EN: centurion
+5 τὸ = that (the/this/who) ⟶ ZH: 所 | EN: —
+6 γενόμενον = having taken place (to be) ⟶ ZH: 发生 | EN: —
+7 ἐδόξαζεν = he was glorifying (to glorify) ⟶ ZH: 荣耀 | EN: —
+8 τὸν = <the> (the/this/who) ⟶ ZH: — | EN: —
+9 θεὸν = God ⟶ ZH: 上帝 | EN: God
+10 λέγων· = saying; (to speak) ⟶ ZH: 说 | EN: saying
+11 ὄντως = Certainly (really) ⟶ ZH: 真 | EN: —
+12 ὁ = <the> (the/this/who) ⟶ ZH: — | EN: —
+13 ἄνθρωπος = man (a human) ⟶ ZH: 义人 | EN: Man
+14 οὗτος = this (this/he/she/it) ⟶ ZH: 这 | EN: this
+15 δίκαιος = righteous (just) ⟶ ZH: 义人 | EN: righteous
+16 ἦν = was. (to be) ⟶ ZH: 是 | EN: was
+
+## 42:23:48
+JA: 見物に集まっていた群衆も皆、これらの出来事を見て、胸を打ちながら帰って行った。
+1 καὶ = And ⟶ ZH: — | EN: and
+2 πάντες = all ⟶ ZH: 都 | EN: all
+3 οἱ = the (the/this/who) ⟶ ZH: — | EN: the multitudes
+4 συμπαραγενόμενοι = having come together (to assemble) ⟶ ZH: 聚集 | EN: having come together
+5 ὄχλοι = crowds (crowd) ⟶ ZH: 众人 | EN: the multitudes
+6 ἐπὶ = to (upon/to/against) ⟶ ZH: — | EN: to
+7 τὴν = <the> (the/this/who) ⟶ ZH: — | EN: —
+8 θεωρίαν = spectacle (sight) ⟶ ZH: 景象 | EN: this sight
+9 ταύτην = this, (this/he/she/it) ⟶ ZH: 这 | EN: this sight
+10 θεωρήσαντες = having seen (to see/experience) ⟶ ZH: 看见 | EN: beholding
+11 τὰ = the [things] (the/this/who) ⟶ ZH: 事 | EN: the things
+12 γενόμενα = having taken place, (to be) ⟶ ZH: 发生 | EN: that came to pass
+13 τύπτοντες = beating (to strike) ⟶ ZH: 捶着 | EN: striking
+14 ἑαυτῶν = their own (my/your/him-self) ⟶ (직역에 없음: 짝 짓지 말 것)
+15 τὰ = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 στήθη = breasts (chest) ⟶ ZH: 胸 | EN: their breasts
+17 ὑπέστρεφον = were returning [home]. (to return) ⟶ ZH: 回去了 | EN: turned back
+
+## 42:23:49
+JA: イエスを知っていたすべての人たちと、ガリラヤから従って来た婦人たちとは遠くに立って、これらのことを見ていた。
+1 Εἱστήκεισαν = Had stood (to stand) ⟶ ZH: 站着 | EN: stood
+2 δὲ = now (but/and) ⟶ ZH: — | EN: —
+3 πάντες = all ⟶ ZH: 一切 | EN: all
+4 οἱ = those who (the/this/who) ⟶ ZH: — | EN: —
+5 γνωστοὶ = knew (acquainted with) ⟶ ZH: 熟识 | EN: —
+6 αὐτῷ = with Him (he/she/it/self) ⟶ ZH: 他 | EN: —
+7 ἀπὸ = from (away from) ⟶ ZH: 远远地 | EN: from
+8 μακρόθεν = afar off (from afar) ⟶ ZH: 远远地 | EN: off
+9 καὶ = also (and) ⟶ ZH: 和 | EN: —
+10 γυναῖκες = women (woman) ⟶ ZH: 妇女们 | EN: women
+11 αἱ = those (the/this/who) ⟶ ZH: — | EN: —
+12 συνακολουθοῦσαι = having followed (to accompany) ⟶ ZH: 跟着 | EN: followed
+13 αὐτῷ = Him (he/she/it/self) ⟶ ZH: 他 | EN: Him
+14 ἀπὸ = from (away from) ⟶ ZH: 从 | EN: —
+15 τῆς = <the> (the/this/who) ⟶ ZH: — | EN: —
+16 Γαλιλαίας = Galilee ⟶ ZH: 加利利 | EN: Galilee
+17 ὁρῶσαι = beholding (to see) ⟶ ZH: 看 | EN: beholding
+18 ταῦτα = these things. (this/he/she/it) ⟶ ZH: 这些事 | EN: these things
+
+## 42:23:50
+JA: さて、ヨセフという議員がいたが、善良な正しい人で、
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἰδοὺ = behold (look!) ⟶ ZH: 看哪 | EN: behold
+3 ἀνὴρ = a man (man) ⟶ ZH: 一个人 | EN: a man
+4 ὀνόματι = named (name) ⟶ ZH: 名叫 | EN: —
+5 Ἰωσὴφ = Joseph ⟶ ZH: 约瑟 | EN: Joseph
+6 βουλευτὴς = a Council member (member of a council) ⟶ ZH: 议员 | EN: —
+7 ὑπάρχων = being (to be) ⟶ ZH: 是 | EN: being
+8 καὶ = also (and) ⟶ ZH: — | EN: —
+9 ἀνὴρ = a man (man) ⟶ ZH: — | EN: a man
+10 ἀγαθὸς = good (good-doer) ⟶ ZH: 善良 | EN: good
+11 καὶ = and ⟶ ZH: — | EN: and
+12 δίκαιος· = righteous; (just) ⟶ ZH: 公义 | EN: righteous
+
+## 42:23:51
+JA: 同僚の決議や行動には同意しなかった。ユダヤ人の町アリマタヤの出身で、神の国を待ち望んでいたのである。
+1 οὗτος = he (this/he/she/it) ⟶ ZH: 他 | EN: he
+2 οὐκ = not (no) ⟶ ZH: 没有 | EN: not
+3 ἦν = was (to be) ⟶ ZH: 没有 | EN: was
+4 συγκατατεθειμένος = having consented (to consent) ⟶ ZH: 附从 | EN: consenting
+5 τῇ = to the (the/this/who) ⟶ ZH: — | EN: —
+6 βουλῇ = counsel (plan) ⟶ ZH: 计谋 | EN: counsel
+7 καὶ = and ⟶ ZH: 和 | EN: and
+8 τῇ = to the (the/this/who) ⟶ ZH: — | EN: —
+9 πράξει = deed (action) ⟶ ZH: 行为 | EN: deed
+10 αὐτῶν· = of them; (he/she/it/self) ⟶ ZH: 众人的 | EN: —
+11 ἀπὸ = from (away from) ⟶ ZH: 是 | EN: from
+12 Ἁριμαθαίας = Arimathea ⟶ ZH: 亚利马太 | EN: Arimathea
+13 πόλεως = a city (city) ⟶ ZH: 城 | EN: a city
+14 τῶν = of the (the/this/who) ⟶ ZH: 犹太人的 | EN: of the
+15 Ἰουδαίων = Jews, (Jewish) ⟶ ZH: 犹太人的 | EN: Jews
+16 ὃς = who (which) ⟶ ZH: — | EN: who
+17 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+18 προσεδέχετο = he was waiting for (to wait for/welcome) ⟶ ZH: 盼望 | EN: —
+19 καὶ = and ⟶ (직역에 없음: 짝 짓지 말 것)
+20 αὐτὸς = himself (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+21 τὴν = the (the/this/who) ⟶ ZH: — | EN: the
+22 βασιλείαν = kingdom ⟶ ZH: 国 | EN: Kingdom
+23 τοῦ = <the> (the/this/who) ⟶ ZH: 上帝的 | EN: —
+24 θεοῦ = of God, (God) ⟶ ZH: 上帝的 | EN: of God
+
+## 42:23:52
+JA: この人がピラトのところに行き、イエスの遺体を渡してくれるようにと願い出て、
+1 οὗτος = He (this/he/she/it) ⟶ ZH: 这人 | EN: he
+2 προσελθὼν = having gone (to come near/agree) ⟶ ZH: 去见 | EN: having gone
+3 τῷ = <the> (the/this/who) ⟶ ZH: — | EN: —
+4 Πιλάτῳ = to Pilate (Pilate) ⟶ ZH: 彼拉多 | EN: to Pilate
+5 ᾐτήσατο = asked [for] (to ask) ⟶ ZH: 求 | EN: asked for
+6 τὸ = the (the/this/who) ⟶ ZH: — | EN: the
+7 σῶμα = body ⟶ ZH: 身体 | EN: body
+8 τοῦ = <the> (the/this/who) ⟶ ZH: 耶稣的 | EN: —
+9 Ἰησοῦ = of Jesus. (Jesus/Joshua) ⟶ ZH: 耶稣的 | EN: of Jesus
+
+## 42:23:53
+JA: 遺体を十字架から降ろして亜麻布で包み、まだだれも葬られたことのない、岩に掘った墓の中に納めた。
+1 καὶ = And ⟶ ZH: 就 | EN: and
+2 καθελὼν = having taken down (to take down) ⟶ ZH: 取下来 | EN: taken
+3 αὐτὸ = it (he/she/it/self) ⟶ (직역에 없음: 짝 짓지 말 것)
+4 ἐνετύλιξεν = he wrapped (to wrap up) ⟶ ZH: 裹好 | EN: he wrapped
+5 αὐτὸ = it (he/she/it/self) ⟶ ZH: — | EN: it
+6 σινδόνι = in a linen cloth (linen) ⟶ ZH: 细麻布 | EN: linen
+7 καὶ = and ⟶ ZH: — | EN: and
+8 ἔθηκεν = placed (to place) ⟶ ZH: 安放 | EN: placed
+9 αὐτὸν = it (he/she/it/self) ⟶ ZH: — | EN: it
+10 ἐν = in (in/on/among) ⟶ ZH: 在 | EN: in
+11 μνήματι = a tomb (tomb) ⟶ ZH: 坟墓 | EN: tomb
+12 λαξευτῷ = cut in a rock (engraved) ⟶ ZH: 磐石凿成的 | EN: —
+13 οὗ = in which (whither) ⟶ ZH: 那里 | EN: —
+14 οὐκ = no ⟶ ZH: 没有 | EN: no
+15 ἦν = were (to be) ⟶ ZH: 没有 | EN: was
+16 οὐδεὶς = no [one] (none) ⟶ ZH: 人 | EN: one
+17 οὔπω = not yet ⟶ ZH: 从来 | EN: yet
+18 κείμενος = laid. (to lay/be appointed) ⟶ ZH: 葬过 | EN: laid
+
+## 42:23:54
+JA: その日は準備の日であり、安息日が始まろうとしていた。
+1 Καὶ = And ⟶ ZH: — | EN: And
+2 ἡμέρα = [the] Day (day) ⟶ ZH: 那日 | EN: Day
+3 ἦν = it was (to be) ⟶ ZH: 是 | EN: it was
+4 παρασκευῆς = of Preparation, (Preparation Day) ⟶ ZH: 预备日 | EN: of Preparation
+5 καὶ = and ⟶ ZH: 也 | EN: and
+6 σάββατον = Sabbath ⟶ ZH: 安息日 | EN: Sabbath
+7 ἐπέφωσκεν = was just beginning. (to dawn) ⟶ ZH: 快到了 | EN: —
