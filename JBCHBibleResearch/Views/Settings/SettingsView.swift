@@ -683,9 +683,9 @@ private struct AppearanceSettingsTab: View {
 
     private static let fontFamilies: [String] = {
         #if os(macOS)
-        return NSFontManager.shared.availableFontFamilies.sorted().filter(isNotBundledFamily)
+        return NSFontManager.shared.availableFontFamilies.sorted().filter { isNotBundledFamily($0) }
         #elseif os(iOS)
-        return UIFont.familyNames.sorted().filter(isNotBundledFamily)
+        return UIFont.familyNames.sorted().filter { isNotBundledFamily($0) }
         #else
         return []
         #endif

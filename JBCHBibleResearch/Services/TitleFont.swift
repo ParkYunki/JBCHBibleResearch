@@ -55,14 +55,14 @@ enum TitleFont {
 
     /// 실제 표시 문자열 기준 타이틀 서체 PostScript 이름(파일 상단 규칙).
     static func postScriptName(for text: String) -> String {
-        let scalars: [Unicode.Scalar] = text.unicodeScalars.filter(isCoverageRelevant)
+        let scalars: [Unicode.Scalar] = text.unicodeScalars.filter { isCoverageRelevant($0) }
         let primary = SpecialPurposeFonts.titleSerif
-        if scalars.contains(where: isHangul) { return primary }
+        if scalars.contains(where: { isHangul($0) }) { return primary }
 
         let languageDefault = languageDefaultPostScriptName
         if languageDefault != primary, covers(languageDefault, scalars) { return languageDefault }
         if covers(primary, scalars) { return primary }
-        if scalars.contains(where: isThai) { return SpecialPurposeFonts.titleSerifThai }
+        if scalars.contains(where: { isThai($0) }) { return SpecialPurposeFonts.titleSerifThai }
         if covers(SpecialPurposeFonts.titleSerifLatinFallback, scalars) { return SpecialPurposeFonts.titleSerifLatinFallback }
         return primary
     }
