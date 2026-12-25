@@ -13,7 +13,8 @@
 //  - `Literal_<언어>.sqlite`는 아직 생성 전이라 파일이 없으면 nil을 돌려준다(에러 아님).
 //  - [2026-11-02 interlin1] 단어 짝(`alignedPhrases`): 앱 언어 `Literal_<언어>.sqlite`(한국어는 `Literal_ko.sqlite`)의 `WordAlignment`.
 //    표가 없으면 빈 결과 — 화면은 "—"로 보인다.
-//  - [2026-12-25 wordgloss1] 원어 단어의 한글 사전 뜻(`koreanWordGlosses`): `Literal_ko.sqlite`의 `WordGloss`.
+//  - [2026-12-25 wordgloss1] 원어 단어의 앱 언어 사전 뜻(`appLanguageWordGlosses`): 앱 언어 `Literal_<언어>.sqlite`의 `WordGloss`.
+//    표가 없는 언어는 빈 결과 — 화면이 영어 뜻이나 기기 번역을 쓴다.
 //
 
 import Foundation
@@ -52,9 +53,10 @@ final class LiteralCommentaryService {
         alignedPhraseSpans(bookId: bookId, chapter: chapter, verse: verse, literal: literal).mapValues(\.text)
     }
 
-    /// [2026-12-25 wordgloss1] 원어 단어 카드의 한글 사전 뜻. 파일·표가 없거나 조회에 실패하면 빈 결과(화면은 영어 뜻을 보인다).
-    func koreanWordGlosses(for words: [OriginalWordInfo]) -> [OriginalWordGlossKey: String] {
-        guard let store = store(forLanguage: "ko") else { return [:] }
+    /// [2026-12-25 wordgloss1] 원어 단어 카드의 앱 언어 사전 뜻. 그 언어의 파일·표가 없거나 조회에 실패하면 빈 결과
+    /// (화면은 한국어·영어면 영어 뜻, 다른 언어면 기기 번역을 쓴다). 표를 넣은 언어는 코드 변경 없이 바로 쓰인다.
+    func appLanguageWordGlosses(for words: [OriginalWordInfo]) -> [OriginalWordGlossKey: String] {
+        guard let store = store(forLanguage: AppLanguage.isKorean ? "ko" : AppLanguage.baseCode) else { return [:] }
         do {
             return try store.wordGlosses(for: Set(words.map(\.glossKey)))
         } catch {

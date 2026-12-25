@@ -45,6 +45,28 @@ public struct OriginalWordInfo: Sendable, Hashable, Identifiable {
     /// 히브리어("H")/그리스어("G") 구분 — `strongCode`의 첫 글자로 판단한다.
     public var isHebrew: Bool { strongCode.hasPrefix("H") }
 
+    /// [2026-12-25 glossfmt1] 화면에 보이거나 번역에 넘길 영어 뜻. STEPBible 원본의 구분 기호만 읽기 쉽게 바꾼다.
+    /// 뜻을 찾거나 저장하는 키(`glossKey`)에는 원본 `glossEn`을 그대로 쓴다.
+    public var displayGlossEn: String { Self.displayGloss(glossEn) }
+
+    /// "day;_when" → "day, when" / "street|plaza" → "street/plaza" / "Cush@Gen.2.13-Act" → "Cush" /
+    /// "no + ἔτι=still" → "no + still" / "(Mount )Hermon" → "(Mount) Hermon" / "Great( Sea)" → "Great (Sea)".
+    static func displayGloss(_ raw: String) -> String {
+        // "@" 뒤는 같은 이름을 가리는 원본의 성경 위치 표시라 끝까지 뺀다.
+        let base = raw.firstIndex(of: "@").map { String(raw[..<$0]) } ?? raw
+        return base
+            .components(separatedBy: " + ")
+            .map { part in part.firstIndex(of: "=").map { String(part[part.index(after: $0)...]) } ?? part }
+            .joined(separator: " + ")
+            .replacingOccurrences(of: ";_", with: ", ")
+            .replacingOccurrences(of: "_", with: " ")
+            .replacingOccurrences(of: "|!", with: "!")
+            .replacingOccurrences(of: "|", with: "/")
+            .replacingOccurrences(of: " )", with: ") ")
+            .replacingOccurrences(of: "( ", with: " (")
+            .trimmingCharacters(in: .whitespaces)
+    }
+
     /// [2026-12-25 wordgloss1] 단어 뜻 키.
     public var glossKey: OriginalWordGlossKey { OriginalWordGlossKey(strongCode: strongCode, glossEn: glossEn) }
 

@@ -29,7 +29,7 @@ private let SQLITE_TRANSIENT = unsafeBitCast(-1, to: sqlite3_destructor_type.sel
 //     phrase,       -- 그 단어에 짝지은 직역 문장 속 말
 //     start,        -- 직역 문장 속 시작 위치(Unicode scalar, 0부터)
 //     PRIMARY KEY(book_id, chapter, verse, word_index)) WITHOUT ROWID
-//   CREATE TABLE WordGloss (              -- [2026-12-25 wordgloss1] 원어 단어 카드의 사전 뜻(AI 생성). 지금은 `Literal_ko.sqlite`에만 있다.
+//   CREATE TABLE WordGloss (              -- [2026-12-25 wordgloss1] 원어 단어 카드의 사전 뜻(AI 생성). 만든 언어의 파일에만 있다(ko, fil).
 //     strong_code TEXT NOT NULL,
 //     gloss_en TEXT NOT NULL,             -- `original_words.gloss_en`과 글자까지 같다
 //     gloss TEXT NOT NULL,                -- 그 언어의 뜻

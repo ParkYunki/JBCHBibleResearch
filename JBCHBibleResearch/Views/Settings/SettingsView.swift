@@ -1284,7 +1284,7 @@ private struct LicenseSettingsTab: View {
             } header: {
                 Label("오픈소스 라이선스 고지", systemImage: "doc.plaintext")
             } footer: {
-                Text("원문 정보 화면의 한글 뜻풀이는 위 STEPBible 영어 뜻풀이와 성경 본문의 쓰임을 바탕으로 AI가 만든 것이며, 사용자가 직접 수정할 수 있습니다. 신학 용어의 표준 역어와 다를 수 있습니다.")
+                Text("원문 정보 화면의 단어 뜻풀이는 위 STEPBible 영어 뜻풀이와 성경 본문의 쓰임을 바탕으로 AI가 만들었거나, 언어에 따라 기기에서 자동 번역(Apple Translation 프레임워크)한 것입니다. 영어 화면에서는 STEPBible 뜻풀이를 그대로 보여 줍니다. 신학 용어의 표준 역어와 다를 수 있으며, 한글 뜻풀이는 직접 수정할 수 있습니다.")
             }
             .settingsRowBackground()
 

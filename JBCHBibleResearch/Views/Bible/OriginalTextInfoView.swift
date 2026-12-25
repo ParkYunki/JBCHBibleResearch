@@ -8,15 +8,16 @@
 //  번역본 선택이나 구간 드래그가 필요 없다. 형태소 설명은 `HebrewMorphologyDescriber`가
 //  히브리어만 지원해 그리스어는 영어 뜻풀이로 대체한다.
 //
-//  한글 뜻풀이 [2026-12-25 wordgloss1]: 번들 사전(`Literal_ko.sqlite`의 `WordGloss`, AI 생성)에서 Strong 번호 + 영어 뜻으로 찾는다.
-//  사용자가 연필로 고친 뜻(`StrongGlossTranslation`)이 있으면 그것이 우선이다. 예전의 Apple 번역 캐시는 쓰지 않는다.
+//  뜻풀이 [2026-12-25 wordgloss1·2]: 앱 언어의 번들 사전(`Literal_<언어>.sqlite`의 `WordGloss`, AI 생성 — 지금은 ko, fil)에서
+//  Strong 번호 + 영어 뜻으로 찾는다. 사전이 없는 언어는 영어 뜻을 기기 번역으로 옮긴다(영어는 그대로).
+//  한국어는 사용자가 연필로 고친 뜻(`StrongGlossTranslation`)이 있으면 그것이 우선이다. 예전의 Apple 번역 캐시는 쓰지 않는다.
 //
 //  [2026-10-12] 다국어 개편(목업 승인):
 //  - 구절 카드: 성경 조회에 켜 둔 열의 번역본 본문(`verseSources`). 차이 설명이 있는 번역본이 둘 이상이면 칩으로 전환.
 //    열 정보가 없으면 예전처럼 KRV.
 //  - 직역 카드: 앱 언어 직역(AI) → 원어 어순(STEPBible 문맥 번역) → 영어 직역 LSV(항상 접힌 상태로 시작) →
 //    번역과의 차이(고른 번역본 이름 표시). 데이터 출처는 `LiteralCommentaryService`.
-//  - 단어 카드: 뜻풀이를 앱 언어로(한국어는 번들 사전 + 수정 기능, 다른 언어는 기기 번역 결과를 실행 중에만
+//  - 단어 카드: 뜻풀이를 앱 언어로(한국어는 번들 사전 + 수정 기능, 번들 사전이 없는 언어는 기기 번역 결과를 실행 중에만
 //    메모리에 보관하고 수정 기능 없음, 영어는 원문 뜻 그대로) + "문맥" 줄(`translationEn`).
 //
 //  [2026-11-02 interlin1] 원문 정보 개편(사양: original-text-interlinear-proposal-2026-10-31, 목업 승인):
@@ -97,15 +98,15 @@ struct OriginalTextInfoView: View {
     @State private var differences: [String: String] = [:]
     /// 구절 카드·차이 설명에 지금 보여주는 번역본 코드.
     @State private var selectedSourceCode: String?
-    /// 한국어가 아닌 앱 언어의 단어 뜻(영어 뜻 → 기기 번역). 키는 영어 뜻 문자열.
+    /// 한국어가 아닌 앱 언어에서 번들 사전에 없는 단어의 뜻(영어 뜻 → 기기 번역). 키는 화면용 영어 뜻(`displayGlossEn`).
     @State private var foreignGlosses: [String: String] = [:]
     /// 실행 중 번역 결과 보관(시트를 다시 열어도 재번역하지 않도록). 키 "언어|영어 뜻".
     private static var foreignGlossCache: [String: String] = [:]
     /// 번들 기본 번역본(KRV 개역한글)에서 읽은 절 본문. 원문 정보는 절에만 종속되므로
     /// 화면에 켜 둔 번역본과 무관하게 항상 KRV로 고정한다.
     @State private var krvVerseText: String = ""
-    /// 한국어 화면의 단어 뜻(번들 사전, 사용자가 고친 뜻이 우선).
-    @State private var koreanGlosses: [OriginalWordGlossKey: String] = [:]
+    /// 앱 언어 번들 사전의 단어 뜻. 한국어는 사용자가 고친 뜻이 우선. 사전이 없는 언어는 비어 있다.
+    @State private var bundledGlosses: [OriginalWordGlossKey: String] = [:]
     @State private var translationConfiguration: TranslationSession.Configuration?
     @State private var isTranslating = false
     /// 편집 중인 단어(연필 아이콘을 누른 단어). nil이면 편집 알림창이 뜨지 않는다.
@@ -749,7 +750,8 @@ struct OriginalTextInfoView: View {
             .font(.system(size: 16, weight: .bold))
             .foregroundStyle(settings.bibleTextColor ?? .primary)
             .multilineTextAlignment(.center)
-            .lineLimit(2)
+            // [2026-12-25 wordgloss2] 필리핀어처럼 낱말이 긴 언어는 뜻 셋이 좁은 카드에서 3줄이 된다(한국어 사전 뜻은 2줄 안).
+            .lineLimit(3)
             .fixedSize(horizontal: false, vertical: true)
 
             // 5. 이 절에서 — 짝 데이터가 지금 직역과 맞을 때만(`alignedPhrases`).
@@ -956,24 +958,24 @@ struct OriginalTextInfoView: View {
     private func morphOrFallbackText(_ word: OriginalWordInfo) -> String {
         if AppLanguage.isKorean {
             let morph = word.morphDescriptionKo
-            return morph.isEmpty ? word.glossEn : morph
+            return morph.isEmpty ? word.displayGlossEn : morph
         }
         // [2026-10-12] 형태 설명은 한국어 전용이라 다른 언어는 영어 사전 뜻을 보여준다. 제목이 이미 영어 뜻이면
         // (영어 화면, 번역 실패) 같은 글자를 두 번 쓰지 않도록 형태 코드를 보여준다.
-        if word.glossEn.isEmpty || headlineGloss(for: word) == word.glossEn {
+        if word.glossEn.isEmpty || headlineGloss(for: word) == word.displayGlossEn {
             return word.morphCode
         }
-        return word.glossEn
+        return word.displayGlossEn
     }
 
-    /// 단어 카드 제목(앱 언어 뜻). 한국어는 번들 사전(사용자가 고친 뜻 우선, 없으면 영어 뜻), 영어는 원문 뜻,
-    /// 그 밖은 기기 번역 결과. 아직 없으면 nil.
+    /// 단어 카드 제목(앱 언어 뜻). 번들 사전(한국어는 사용자가 고친 뜻 우선)이 먼저고, 사전에 없으면
+    /// 한국어·영어는 영어 뜻, 그 밖은 기기 번역 결과. 아직 없으면 nil.
     private func headlineGloss(for word: OriginalWordInfo) -> String? {
-        if AppLanguage.isKorean, let gloss = koreanGlosses[word.glossKey] { return gloss }
+        if let gloss = bundledGlosses[word.glossKey] { return gloss }
         guard !word.glossEn.isEmpty else { return nil }
-        if AppLanguage.isKorean { return word.glossEn }
-        if AppLanguage.baseCode == "en" { return word.glossEn }
-        return foreignGlosses[word.glossEn]
+        if AppLanguage.isKorean { return word.displayGlossEn }
+        if AppLanguage.baseCode == "en" { return word.displayGlossEn }
+        return foreignGlosses[word.displayGlossEn]
     }
 
     // biblehub은 REST API가 없어 URL에 영문 책 이름 슬러그가 필요하다(`1_kings`처럼 숫자+밑줄, 아가서만 `songs`).
@@ -1148,13 +1150,15 @@ struct OriginalTextInfoView: View {
         }
     }
 
-    /// 이 절 단어들의 뜻을 앱 언어로 채운다. 한국어는 번들 사전을 읽고, 사용자가 고친 뜻이 있으면 그 위에 덮는다.
+    /// 이 절 단어들의 뜻을 앱 언어로 채운다. 번들 사전을 읽고, 한국어는 사용자가 고친 뜻이 있으면 그 위에 덮는다.
+    /// 다른 언어는 사전에 없는 단어만 기기 번역으로 넘긴다.
     private func loadGlosses() {
+        var glosses = LiteralCommentaryService.shared.appLanguageWordGlosses(for: words)
         guard AppLanguage.isKorean else {
-            loadForeignGlosses()
+            bundledGlosses = glosses
+            loadForeignGlosses(excluding: Set(glosses.keys))
             return
         }
-        var glosses = LiteralCommentaryService.shared.koreanWordGlosses(for: words)
         let keys = Set(words.map(\.glossKey))
         var keyByEditKey: [String: OriginalWordGlossKey] = [:]
         for key in keys { keyByEditKey[StrongGlossTranslation.editKey(for: key)] = key }
@@ -1170,14 +1174,14 @@ struct OriginalTextInfoView: View {
                 if let key = keyByEditKey[entry.strongCode] { glosses[key] = entry.koreanGloss }
             }
         }
-        koreanGlosses = glosses
+        bundledGlosses = glosses
     }
 
-    /// [2026-10-12] 한국어가 아닌 앱 언어의 단어 뜻. 실행 중 캐시에 없는 영어 뜻만 기기 번역에 넘긴다.
+    /// [2026-10-12] 한국어가 아닌 앱 언어에서 번들 사전에 없는(`excluding` 밖의) 단어 뜻. 실행 중 캐시에 없는 영어 뜻만 기기 번역에 넘긴다.
     /// 영어 화면은 번역하지 않는다(`headlineGloss`가 원문 뜻을 바로 쓴다).
-    private func loadForeignGlosses() {
+    private func loadForeignGlosses(excluding bundled: Set<OriginalWordGlossKey>) {
         let language = AppLanguage.code
-        let glosses = Array(Set(words.map(\.glossEn).filter { !$0.isEmpty }))
+        let glosses = Array(Set(words.filter { !bundled.contains($0.glossKey) }.map(\.displayGlossEn).filter { !$0.isEmpty }))
         guard AppLanguage.baseCode != "en", !glosses.isEmpty else {
             foreignGlosses = [:]
             return
@@ -1248,7 +1252,7 @@ struct OriginalTextInfoView: View {
 
     /// 편집창 초기값을 현재 값(없으면 빈 문자열)으로 채운다.
     private func beginEditingKorean(for word: OriginalWordInfo) {
-        editingText = koreanGlosses[word.glossKey] ?? ""
+        editingText = bundledGlosses[word.glossKey] ?? ""
         editingWord = word
     }
 
@@ -1260,8 +1264,8 @@ struct OriginalTextInfoView: View {
         let trimmed = editingText.trimmingCharacters(in: .whitespacesAndNewlines)
         defer { editingWord = nil }
         // 바꾸지 않고 저장하면 행을 만들지 않는다 — 만들면 나중에 번들 사전의 뜻을 바로잡아도 이 단어만 옛 뜻으로 남는다.
-        guard !trimmed.isEmpty, trimmed != koreanGlosses[word.glossKey] else { return }
-        koreanGlosses[word.glossKey] = trimmed
+        guard !trimmed.isEmpty, trimmed != bundledGlosses[word.glossKey] else { return }
+        bundledGlosses[word.glossKey] = trimmed
         saveKoreanEdit(trimmed, for: word.glossKey)
         try? modelContext.save()
     }

@@ -1,0 +1,86 @@
+diff --git a/JBCHBibleResearch/BibleResearchPlatform/Sources/BibleResearchModels/BibleReference/OriginalTextModels.swift b/JBCHBibleResearch/BibleResearchPlatform/Sources/BibleResearchModels/BibleReference/OriginalTextModels.swift
+index 3d7d44e..092bcec 100644
+--- a/JBCHBibleResearch/BibleResearchPlatform/Sources/BibleResearchModels/BibleReference/OriginalTextModels.swift
++++ b/JBCHBibleResearch/BibleResearchPlatform/Sources/BibleResearchModels/BibleReference/OriginalTextModels.swift
+@@ -45,6 +45,28 @@ public struct OriginalWordInfo: Sendable, Hashable, Identifiable {
+     /// 히브리어("H")/그리스어("G") 구분 — `strongCode`의 첫 글자로 판단한다.
+     public var isHebrew: Bool { strongCode.hasPrefix("H") }
+ 
++    /// [2026-12-25 glossfmt1] 화면에 보이거나 번역에 넘길 영어 뜻. STEPBible 원본의 구분 기호만 읽기 쉽게 바꾼다.
++    /// 뜻을 찾거나 저장하는 키(`glossKey`)에는 원본 `glossEn`을 그대로 쓴다.
++    public var displayGlossEn: String { Self.displayGloss(glossEn) }
++
++    /// "day;_when" → "day, when" / "street|plaza" → "street/plaza" / "Cush@Gen.2.13-Act" → "Cush" /
++    /// "no + ἔτι=still" → "no + still" / "(Mount )Hermon" → "(Mount) Hermon" / "Great( Sea)" → "Great (Sea)".
++    static func displayGloss(_ raw: String) -> String {
++        // "@" 뒤는 같은 이름을 가리는 원본의 성경 위치 표시라 끝까지 뺀다.
++        let base = raw.firstIndex(of: "@").map { String(raw[..<$0]) } ?? raw
++        return base
++            .components(separatedBy: " + ")
++            .map { part in part.firstIndex(of: "=").map { String(part[part.index(after: $0)...]) } ?? part }
++            .joined(separator: " + ")
++            .replacingOccurrences(of: ";_", with: ", ")
++            .replacingOccurrences(of: "_", with: " ")
++            .replacingOccurrences(of: "|!", with: "!")
++            .replacingOccurrences(of: "|", with: "/")
++            .replacingOccurrences(of: " )", with: ") ")
++            .replacingOccurrences(of: "( ", with: " (")
++            .trimmingCharacters(in: .whitespaces)
++    }
++
+     /// [2026-12-25 wordgloss1] 단어 뜻 키.
+     public var glossKey: OriginalWordGlossKey { OriginalWordGlossKey(strongCode: strongCode, glossEn: glossEn) }
+ 
+diff --git a/JBCHBibleResearch/Views/Bible/OriginalTextInfoView.swift b/JBCHBibleResearch/Views/Bible/OriginalTextInfoView.swift
+index 442759c..0cd495b 100644
+--- a/JBCHBibleResearch/Views/Bible/OriginalTextInfoView.swift
++++ b/JBCHBibleResearch/Views/Bible/OriginalTextInfoView.swift
+@@ -97,7 +97,7 @@ struct OriginalTextInfoView: View {
+     @State private var differences: [String: String] = [:]
+     /// 구절 카드·차이 설명에 지금 보여주는 번역본 코드.
+     @State private var selectedSourceCode: String?
+-    /// 한국어가 아닌 앱 언어의 단어 뜻(영어 뜻 → 기기 번역). 키는 영어 뜻 문자열.
++    /// 한국어가 아닌 앱 언어의 단어 뜻(영어 뜻 → 기기 번역). 키는 화면용 영어 뜻(`displayGlossEn`).
+     @State private var foreignGlosses: [String: String] = [:]
+     /// 실행 중 번역 결과 보관(시트를 다시 열어도 재번역하지 않도록). 키 "언어|영어 뜻".
+     private static var foreignGlossCache: [String: String] = [:]
+@@ -956,14 +956,14 @@ struct OriginalTextInfoView: View {
+     private func morphOrFallbackText(_ word: OriginalWordInfo) -> String {
+         if AppLanguage.isKorean {
+             let morph = word.morphDescriptionKo
+-            return morph.isEmpty ? word.glossEn : morph
++            return morph.isEmpty ? word.displayGlossEn : morph
+         }
+         // [2026-10-12] 형태 설명은 한국어 전용이라 다른 언어는 영어 사전 뜻을 보여준다. 제목이 이미 영어 뜻이면
+         // (영어 화면, 번역 실패) 같은 글자를 두 번 쓰지 않도록 형태 코드를 보여준다.
+-        if word.glossEn.isEmpty || headlineGloss(for: word) == word.glossEn {
++        if word.glossEn.isEmpty || headlineGloss(for: word) == word.displayGlossEn {
+             return word.morphCode
+         }
+-        return word.glossEn
++        return word.displayGlossEn
+     }
+ 
+     /// 단어 카드 제목(앱 언어 뜻). 한국어는 번들 사전(사용자가 고친 뜻 우선, 없으면 영어 뜻), 영어는 원문 뜻,
+@@ -971,9 +971,9 @@ struct OriginalTextInfoView: View {
+     private func headlineGloss(for word: OriginalWordInfo) -> String? {
+         if AppLanguage.isKorean, let gloss = koreanGlosses[word.glossKey] { return gloss }
+         guard !word.glossEn.isEmpty else { return nil }
+-        if AppLanguage.isKorean { return word.glossEn }
+-        if AppLanguage.baseCode == "en" { return word.glossEn }
+-        return foreignGlosses[word.glossEn]
++        if AppLanguage.isKorean { return word.displayGlossEn }
++        if AppLanguage.baseCode == "en" { return word.displayGlossEn }
++        return foreignGlosses[word.displayGlossEn]
+     }
+ 
+     // biblehub은 REST API가 없어 URL에 영문 책 이름 슬러그가 필요하다(`1_kings`처럼 숫자+밑줄, 아가서만 `songs`).
+@@ -1177,7 +1177,7 @@ struct OriginalTextInfoView: View {
+     /// 영어 화면은 번역하지 않는다(`headlineGloss`가 원문 뜻을 바로 쓴다).
+     private func loadForeignGlosses() {
+         let language = AppLanguage.code
+-        let glosses = Array(Set(words.map(\.glossEn).filter { !$0.isEmpty }))
++        let glosses = Array(Set(words.map(\.displayGlossEn).filter { !$0.isEmpty }))
+         guard AppLanguage.baseCode != "en", !glosses.isEmpty else {
+             foreignGlosses = [:]
+             return

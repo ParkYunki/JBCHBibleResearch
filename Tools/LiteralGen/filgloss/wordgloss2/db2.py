@@ -1,0 +1,10 @@
+import sqlite3,shutil
+S='../filgloss/src/Literal_fil.sqlite';D='db/Literal_fil.sqlite';shutil.copy(S,D)
+c=sqlite3.connect(D);k=sqlite3.connect('file:../filgloss/results/filgloss_v1.sqlite?mode=ro',uri=True)
+c.execute('CREATE TABLE WordGloss (strong_code TEXT NOT NULL, gloss_en TEXT NOT NULL, gloss TEXT NOT NULL, PRIMARY KEY(strong_code, gloss_en)) WITHOUT ROWID')
+c.executemany('insert into WordGloss values(?,?,?)',k.execute('select strong_code,gloss_en,gloss_fil from WordGlossFil order by 1,2'));c.commit();c.close()
+a=sqlite3.connect(f'file:{S}?mode=ro',uri=True);b=sqlite3.connect(f'file:{D}?mode=ro',uri=True)
+print(b.execute('pragma integrity_check').fetchone(),b.execute('pragma journal_mode').fetchone())
+for (t,q) in a.execute("select name,sql from sqlite_master where type='table'"): print(t,q==b.execute('select sql from sqlite_master where name=?',(t,)).fetchone()[0],a.execute(f'select * from {t}').fetchall()==b.execute(f'select * from {t}').fetchall())
+b.execute("attach 'file:db/OriginalText.sqlite?mode=ro' as o")
+print(b.execute('select count(*) from WordGloss').fetchone(),'뜻 없는 단어',b.execute('select count(*) from o.original_words w left join WordGloss g on g.strong_code=w.strong_code and g.gloss_en=w.gloss_en where g.gloss is null').fetchone())
